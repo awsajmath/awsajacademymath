@@ -4,7 +4,7 @@
   "3713bcd991": "Give the split: 6 is 3 and 3 is written. Student does 7 + 3, then 10 + 3.",
   "f395c23320": "Smaller: double 5 first (10). Then double 8: 8 + 2 = 10, then 6 more.",
   "b4fe497238": "Smaller: 1 rod and 5 ones first (15). Then 2 rods and 5 ones.",
-  "14a19cf234": "Choice of 2: show half past 9 and 9 o'clock. Ask, where is the long hand at half past?",
+  "10fd78916b": "Choice of 2: show half past 9 and 9 o'clock. Ask, where is the long hand at half past?",
   "62665d5a47": "Smaller: 2 rods and 1 cube first. Say tens, then ones. Then 4 rods and 5 cubes.",
   "fbe9d58977": "Prerequisite first: 15 = 10 + 5. Then 45 = 40 + 5.",
   "5669d13e7f": "Smaller: 1 ten and 2 ones first (12). Then 3 tens and 2 ones.",
@@ -26,6 +26,9 @@
   "dbd5a3ebe3": "Fewer: show 2 cards only, 40 + 12 and 50 + 20. Ask, which makes 52?",
   "edf491c7e4": "Choice of 2: show only b) 35 and a) 215. Do 20 + 15 first.",
   "bd646dad2a": "Smaller: 31 = ? + 21 first (10). Then 81 = ? + 21.",
-  "fb2326bb9d": "Prerequisite first: 20 + 13 = 33 alone. Then ask, true or false, it is 213?"
+  "fb2326bb9d": "Prerequisite first: 20 + 13 = 33 alone. Then ask, true or false, it is 213?",
+  "531567af51": "Prerequisite first: 60 + 3 = 63 alone. Then ask, true or false, 73 = 60 + 3?",
+  "a47250fae8": "Give the first step: 85 = 80 + 5 is written. Student moves 1 ten: 10 + 5 = 15.",
+  "bc542de3cf": "Smaller: 1 ten and 14 ones first (24). Then 4 tens and 14 ones."
  }
 }

@@ -1,0 +1,558 @@
+{
+ "id": "G4_Round_within_100000",
+ "module": "g4_round_within_100000",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Circle True or False: 62,777 rounded to the nearest 10,000 is 70,000.\", svg=dig5(62777, \"TTh\"),\n             work=TF + fr(\"It rounds to {B}.\"), a=\"False: the thousands digit is 2, so 60,000.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 62777}]\"></div><h4>Introduce</h4><p>In this problem we check a statement.</p><h4>Teaching point</h4><p>Nearest 10,000: the thousands digit is 2, less than 5, so 62,777 rounds to 60,000. False.</p><h4>How to do it</h4><ol><li>Shade the ten thousands.</li><li>Look one place right: 2.</li><li>2 is less than 5: 60,000.</li><li>Circle False.</li></ol><h4>Teacher words</h4><p>“Nearest 10,000: look at the thousands digit.”</p><h4>ELL access</h4><p>Students say: “Nearest 10,000: / I check the *thousands*. / 2 is less than 5. | 62,777 rounds to [60,000]. / It is [false].”</p><h4>Tier 2-3 access</h4><p>Smaller: round 62 to the nearest 10 first (60). Then 62,777 to the nearest 10,000.</p><h4>Watch for</h4><p>Looking at the 7s. Response: “Which column is next to TTh?”</p><h4>If stuck</h4><p>Reteach the prerequisite: the digit to the right. Put the number in a place value chart, shade the rounding column and ring the next digit.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 62777}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 60000, &quot;to&quot;: 70000, &quot;step&quot;: 1000, &quot;marks&quot;: [62777, 65000]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 62,777 with counters.</li><li>Cover the TTh column. Look one place right: 2 thousands.</li><li>2 is less than 5: stay at 60,000.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 62777}]\"></div><h5>Visual</h5><ol><li>Number line 60,000 to 70,000. Mark halfway, 65,000.</li><li>62,777 is before halfway.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 60000, &quot;to&quot;: 70000, &quot;step&quot;: 1000, &quot;marks&quot;: [62777, 65000]}]\"></div><h5>Teacher words</h5><p>“Look at the thousands, not the 7s. 2 is less than 5.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 62777}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 60000, &quot;to&quot;: 70000, &quot;step&quot;: 1000, &quot;marks&quot;: [62777, 65000]}, {&quot;k&quot;: &quot;arrowcards&quot;, &quot;n&quot;: 62777, &quot;split&quot;: true}]\"></div>",
+   "steps": {
+    "goal": "We decide: does 62,777 round to 70,000 to the nearest 10,000?",
+    "steps": [
+     "62,777 is between 60,000 and 70,000.",
+     "Halfway is 65,000.",
+     "The thousands digit is 2. 2 is less than 5.",
+     "So 62,777 rounds to 60,000, not 70,000. Circle False."
+    ],
+    "why": "A number before halfway is nearer the lower ten thousand.",
+    "say": [
+     "Look at the thousands digit, 2.",
+     "62,777 is before halfway.",
+     "It rounds to 60,000."
+    ],
+    "answer": "False. 62,777 rounds to 60,000.",
+    "pic": {
+     "fp": "1vnrt6b",
+     "make": [
+      [
+       "Build 62,777 with counters.",
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "cnt": [
+         {
+          "TTh": 6,
+          "Th": 2,
+          "H": 7,
+          "T": 7,
+          "O": 7
+         }
+        ]
+       }
+      ],
+      [
+       "We round to the nearest 10,000. Look one place to the right of the ten thousands. How many thousands?",
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "cnt": [
+         {
+          "TTh": 6,
+          "Th": 2,
+          "H": 7,
+          "T": 7,
+          "O": 7
+         }
+        ],
+        "hl": [
+         "Th"
+        ]
+       }
+      ],
+      [
+       "There are 2 thousands. Do 2 thousands reach halfway, 5 thousands?",
+       {
+        "k": "pv",
+        "cols": "TTh Th H T O",
+        "cnt": [
+         {
+          "TTh": 6,
+          "Th": 2,
+          "H": 7,
+          "T": 7,
+          "O": 7
+         }
+        ],
+        "hl": [
+         "Th"
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at 62,777 in the chart. The blue box is the ten thousands: 6.",
+       {
+        "k": "own",
+        "marks": []
+       }
+      ],
+      [
+       "62,777 is between 60,000 and 70,000. What number is halfway?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           2,
+           42,
+           196,
+           78
+          ]
+         ],
+         "h": 120
+        },
+        {
+         "k": "line",
+         "lo": 60000,
+         "hi": 70000,
+         "step": 1000,
+         "lab": "ends",
+         "half": 65000
+        }
+       ]
+      ],
+      [
+       "Halfway is 65,000. Look at the thousands digit, 2. Is 62,777 before or after halfway?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           100,
+           44,
+           96,
+           74
+          ]
+         ],
+         "h": 120
+        },
+        {
+         "k": "line",
+         "lo": 60000,
+         "hi": 70000,
+         "step": 1000,
+         "lab": [
+          60000,
+          70000,
+          65000
+         ],
+         "pts": [],
+         "half": 65000
+        }
+       ]
+      ],
+      [
+       "Put 62,777 on the line. Is it nearer 60,000 or 70,000?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           100,
+           44,
+           96,
+           74
+          ]
+         ],
+         "h": 120
+        },
+        {
+         "k": "line",
+         "lo": 60000,
+         "hi": 70000,
+         "step": 1000,
+         "lab": [
+          60000,
+          70000,
+          65000
+         ],
+         "pts": [
+          [
+           62777,
+           "62,777",
+           "r"
+          ]
+         ],
+         "half": 65000
+        }
+       ]
+      ],
+      [
+       "So decide: does 62,777 round to 70,000? Circle. Write what it rounds to.",
+       [
+        {
+         "k": "line",
+         "lo": 60000,
+         "hi": 70000,
+         "step": 1000,
+         "lab": [
+          60000,
+          70000,
+          65000
+         ],
+         "pts": [
+          [
+           62777,
+           "62,777",
+           "r"
+          ]
+         ],
+         "half": 65000
+        },
+        {
+         "k": "cards",
+         "items": [
+          "True",
+          "False"
+         ]
+        }
+       ]
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Look at the thousands digit, just right of the ten thousands digit.",
+    "ask": "Is it True or False?",
+    "right": "False: 60,000",
+    "mistake": "Looks at the 7s: circles True."
+   },
+   "materials": "29 place value counters, 1 place value chart"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(prompt=\"Circle all the numbers that round to 60,000 (nearest 10,000).\", work=choices([\"65,000\", \"54,999\", \"62,300\", \"55,000\"]),\n             a=\"62,300 and 55,000\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 50000, &quot;to&quot;: 70000, &quot;step&quot;: 5000, &quot;marks&quot;: [54999, 55000, 62300, 65000]}]\"></div><h4>Introduce</h4><p>In this problem we circle all the numbers that round to 60,000.</p><h4>Teaching point</h4><p>Numbers from 55,000 up to 64,999 round to 60,000: 62,300 and 55,000.</p><h4>How to do it</h4><ol><li>Check each number.</li><li>Look at the thousands digit.</li><li>Circle 62,300 and 55,000.</li></ol><h4>Teacher words</h4><p>“Look at the thousands digit of each number.”</p><h4>ELL access</h4><p>Students say: “55,000 up to 64,999 / round to *60,000*. / 65,000 rounds up. | I circle [62,300] / and [55,000].”</p><h4>Tier 2-3 access</h4><p>Fewer: test 54,999 and 55,000 only. Say: halfway rounds up.</p><h4>Watch for</h4><p>Circling 65,000. Response: “65,000 is halfway to 70,000: the next multiple.”</p><h4>If stuck</h4><p>Reteach the prerequisite: halfway. Fold a strip between the 2 multiples in half: the fold is halfway.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 50000, &quot;to&quot;: 70000, &quot;step&quot;: 1000, &quot;marks&quot;: [54999, 55000, 62300, 65000]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Write each number on a card.</li><li>Place the cards on a floor line 50,000 to 70,000.</li><li>Keep the cards between 55,000 and 64,999.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 50000, &quot;to&quot;: 70000, &quot;step&quot;: 1000, &quot;marks&quot;: [54999, 55000, 62300, 65000]}]\"></div><h5>Visual</h5><ol><li>Number line 50,000 to 70,000. Mark 55,000 and 65,000.</li><li>Shade the part between them: those round to 60,000.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 50000, &quot;to&quot;: 70000, &quot;step&quot;: 1000, &quot;marks&quot;: [54999, 55000, 62300, 65000]}]\"></div><h5>Teacher words</h5><p>“From 55,000 up to 64,999 rounds to 60,000.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 50000, &quot;to&quot;: 70000, &quot;step&quot;: 5000, &quot;marks&quot;: [54999, 55000, 62300, 65000]}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 54999}, {&quot;k&quot;: &quot;sorter&quot;, &quot;items&quot;: [65000, 54999, 62300, 55000], &quot;groups&quot;: [&quot;rounds to 60,000&quot;, &quot;does not round to 60,000&quot;], &quot;answers&quot;: [1, 1, 0, 0]}]\"></div>",
+   "steps": {
+    "goal": "We find: the numbers that round to 60,000.",
+    "steps": [
+     "Round each number to the nearest 10,000.",
+     "65,000 rounds to 70,000. No.",
+     "54,999 rounds to 50,000. No.",
+     "62,300 rounds to 60,000. Yes.",
+     "55,000 rounds to 60,000. Yes.",
+     "So circle 62,300 and 55,000."
+    ],
+    "why": "Only the numbers whose nearer ten thousand is 60,000 round to it.",
+    "say": [
+     "Round each number.",
+     "Is it 60,000?",
+     "Circle the ones that are."
+    ],
+    "answer": "The numbers that round to 60,000: 62,300, 55,000.",
+    "pic": {
+     "fp": "3pisaj",
+     "make": [
+      [
+       "Put a paper line on the floor from 50,000 to 70,000.",
+       {
+        "k": "line",
+        "lo": 50000,
+        "hi": 70000,
+        "step": 5000,
+        "lab": 10000
+       }
+      ],
+      [
+       "Put tape on the 2 halfway numbers: 55,000 and 65,000.",
+       {
+        "k": "line",
+        "lo": 50000,
+        "hi": 70000,
+        "step": 5000,
+        "ring": [
+         55000,
+         65000
+        ],
+        "lab": 5000
+       }
+      ],
+      [
+       "Put the cards 62,300 and 65,000 on the line.",
+       {
+        "k": "line",
+        "lo": 50000,
+        "hi": 70000,
+        "step": 5000,
+        "pts": [
+         [
+          62300,
+          "62,300"
+         ],
+         [
+          65000,
+          "65,000"
+         ]
+        ],
+        "lab": 5000
+       }
+      ],
+      [
+       "54,999 and 55,000 are only 1 apart. Look closely: which one is before halfway?",
+       {
+        "k": "line",
+        "lo": 54998,
+        "hi": 55002,
+        "step": 1,
+        "half": 55000,
+        "pts": [
+         [
+          54999,
+          "",
+          "r"
+         ],
+         [
+          55000,
+          "",
+          "b"
+         ]
+        ],
+        "lab": 1
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Draw 50,000, 60,000 and 70,000. Each number goes to the nearest one.",
+       {
+        "k": "line",
+        "lo": 50000,
+        "hi": 70000,
+        "step": 5000,
+        "pts": [
+         [
+          60000,
+          "60,000",
+          "g"
+         ]
+        ],
+        "hide": [
+         60000
+        ],
+        "lab": 10000
+       }
+      ],
+      [
+       "54,999 is 1 before halfway. 55,000 is on halfway. Halfway rounds up.",
+       {
+        "k": "line",
+        "lo": 54998,
+        "hi": 55002,
+        "step": 1,
+        "half": 55000,
+        "pts": [
+         [
+          54999,
+          "",
+          "r"
+         ],
+         [
+          55000,
+          "",
+          "b"
+         ]
+        ],
+        "lab": 1
+       }
+      ],
+      [
+       "65,000 is halfway too. It rounds up to 70,000.",
+       {
+        "k": "line",
+        "lo": 50000,
+        "hi": 70000,
+        "step": 5000,
+        "jumps": [
+         [
+          65000,
+          70000,
+          "up"
+         ]
+        ],
+        "pts": [
+         [
+          65000
+         ]
+        ],
+        "lab": 5000
+       }
+      ],
+      [
+       "62,300 is between 55,000 and 65,000. Which ten thousand is nearest?",
+       {
+        "k": "line",
+        "lo": 50000,
+        "hi": 70000,
+        "step": 5000,
+        "shade": [
+         [
+          55000,
+          65000,
+          "y"
+         ]
+        ],
+        "pts": [
+         [
+          62300,
+          "62,300"
+         ]
+        ],
+        "lab": 5000
+       }
+      ],
+      [
+       "So circle every number that rounds to 60,000.",
+       {
+        "k": "cards",
+        "items": [
+         "65,000",
+         "54,999",
+         "62,300",
+         "55,000"
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "line",
+       "lo": 50000,
+       "hi": 70000,
+       "step": 5000,
+       "lab": 5000,
+       "pts": [
+        [
+         54999,
+         "54,999"
+        ],
+        [
+         62300,
+         "62,300"
+        ],
+        [
+         65000,
+         "65,000"
+        ]
+       ]
+      },
+      {
+       "k": "line",
+       "lo": 50000,
+       "hi": 70000,
+       "step": 5000,
+       "lab": 5000,
+       "jumps": [
+        [
+         65000,
+         70000,
+         "up"
+        ]
+       ],
+       "pts": [
+        [
+         65000
+        ]
+       ]
+      },
+      {
+       "k": "line",
+       "lo": 50000,
+       "hi": 60000,
+       "step": 1000,
+       "lab": "ends",
+       "half": 55000,
+       "jumps": [
+        [
+         54999,
+         50000,
+         "down"
+        ]
+       ],
+       "pts": [
+        [
+         54999,
+         "54,999"
+        ]
+       ]
+      },
+      {
+       "k": "line",
+       "lo": 50000,
+       "hi": 70000,
+       "step": 5000,
+       "lab": 5000,
+       "jumps": [
+        [
+         62300,
+         60000,
+         "down"
+        ]
+       ],
+       "pts": [
+        [
+         62300,
+         "62,300"
+        ]
+       ]
+      },
+      {
+       "k": "line",
+       "lo": 50000,
+       "hi": 60000,
+       "step": 1000,
+       "lab": "ends",
+       "half": 55000,
+       "jumps": [
+        [
+         55000,
+         60000,
+         "up"
+        ]
+       ],
+       "pts": [
+        [
+         55000,
+         "55,000"
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "65,000",
+          "54,999",
+          [
+           "62,300",
+           "now"
+          ],
+          [
+           "55,000",
+           "now"
+          ]
+         ]
+        ]
+       ]
+      }
+     ]
+    },
+    "ask": "Circle all the numbers that round to 60,000 (nearest 10,000). {65,000|54,999|*62,300|*55,000}"
+   },
+   "g3": {
+    "say": "Halfway rounds to the next multiple.",
+    "ask": "Which numbers round to 60,000?",
+    "right": "62,300 and 55,000",
+    "mistake": "Circles 65,000: it rounds to 70,000."
+   },
+   "materials": "1 floor number line for the class, 1 set of number cards"
+  }
+ ]
+}

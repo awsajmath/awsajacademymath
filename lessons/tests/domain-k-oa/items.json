@@ -215,7 +215,7 @@
     },
     {
      "id": "K_Subtraction_take_away_cross_out",
-     "title": "Subtraction - take away cross out (How many left )",
+     "title": "Subtraction - take away cross out (How many left)",
      "week": "W25",
      "codes": [
       "K.OA.A.1"
@@ -229,7 +229,7 @@
     },
     {
      "id": "K_Subtraction_take_away_How_many_left",
-     "title": "Subtraction - take away (How many left )",
+     "title": "Subtraction - take away (How many left)",
      "week": "W26",
      "codes": [
       "K.OA.A.2"
@@ -416,7 +416,7 @@
       "level": "WARN",
       "where": "DOMAIN.K.OA Domain",
       "rule": "sampled",
-      "msg": "\"Subtraction - take away (How many left )\" (K_Subtraction_take_away_How_many_left, W26) has no item: the exam samples the lessons"
+      "msg": "\"Subtraction - take away (How many left)\" (K_Subtraction_take_away_How_many_left, W26) has no item: the exam samples the lessons"
      },
      {
       "level": "WARN",
@@ -879,7 +879,7 @@
        "image": "/lessons/tests/domain-k-oa/img/DOMAIN_K_OA-domain-pre-8.png",
        "source_lesson": {
         "id": "K_Subtraction_take_away_cross_out",
-        "title": "Subtraction - take away cross out (How many left )",
+        "title": "Subtraction - take away cross out (How many left)",
         "url": "/lessons/k-subtraction-take-away-cross-out-how-many-left/",
         "week": "W25",
         "problem": "You Do 1",
@@ -1428,7 +1428,7 @@
        "image": "/lessons/tests/domain-k-oa/img/DOMAIN_K_OA-domain-post-8.png",
        "source_lesson": {
         "id": "K_Subtraction_take_away_cross_out",
-        "title": "Subtraction - take away cross out (How many left )",
+        "title": "Subtraction - take away cross out (How many left)",
         "url": "/lessons/k-subtraction-take-away-cross-out-how-many-left/",
         "week": "W25",
         "problem": "You Do 1",

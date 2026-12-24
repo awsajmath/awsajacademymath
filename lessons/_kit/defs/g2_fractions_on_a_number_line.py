@@ -239,7 +239,7 @@ close_gaps(L, {
         S(["Fold a strip into 6. Lay it on the line.", "Count 5 gaps from 0: that is A."], ["Draw 5 lines inside. Count 5 gaps from 0."], "“5 sixths is 5 gaps from 0.”", [NLF(1, 6, marks=[0.8333]), FBAR(6, 5)]),
         S(["Put a finger in each gap and count: 5.", "Count the marks: 6. The gaps are the parts."], ["Number the gaps. Ring the marks."], "“Count the gaps, not the marks.”", [NLF(1, 5), FBAR(5, 1)]),
     ],
-    "exit": [_gaps(4, "“4 gaps: each one is 1 quarter.”"), _lines(5)],
+    "exit": [_gaps(4, "“4 gaps: each one is 1 fourth.”"), _lines(5)],
 }, [
     dict(intro="In this box we find 2 × 8.", steps=["2 groups of 8.", "Double 8: 16."], point="2 × 8 is double 8.",
          ell="Frame: “2 groups of 8 is ___.”", tier2="Use 2 towers of 8.", watch="Writing 10 (adds). Response: “2 groups of 8.”", tools=[EQG(2, 8)],
@@ -248,7 +248,7 @@ close_gaps(L, {
          ell="Frame: “64 + 29 = ___.”", tier2="Build with base 10.", watch="Writing 83. Response: “Add the exchanged ten.”", tools=[COL("+", 64, 29)],
          support=S(["Build 64 and 29. Swap 10 cubes for a rod: 93."], ["Draw sticks and dots. Ring 10 dots."], "“10 ones make 1 ten.”", [BUN(93), COL("+", 64, 29)])),
     dict(intro="In this box we read the time.", steps=["The short hand is between 7 and 8: 7.", "The long hand is on 9: 45 minutes.", "Write 7:45."], point="Count the minutes in 5s to the long hand.",
-         ell="Frame: “It is ___.”", tier2="Count in 5s round a clock.", watch="Writing 8:45. Response: “The short hand has not reached 8.”", tools=[CLK("7:45")],
+         ell="Frame: “It is ___.”", tier2="Count in 5s around a clock.", watch="Writing 8:45. Response: “The short hand has not reached 8.”", tools=[CLK("7:45")],
          support=S(["Set a clock to 7:00. Move the long hand to 9, counting in 5s."], ["Draw the clock. Write 5, 10, 15 ... by the numbers."], "“Long hand on 9: 45 minutes.”", [CLK("7:45")])),
     dict(intro="In this box we count the money.", steps=["25, 50.", "60.", "65."], point="Count the biggest coins first, then count on.",
          ell="Frame: “There are ___ dirhams.”", tier2="Use play coins.", watch="Writing 4. Response: “What is each coin worth?”", tools=[{"k": "coins", "coins": [25, 25, 10, 5]}],
@@ -275,7 +275,7 @@ set_nopencil(L, {
         dict(mode='tap', card='picture', prompt='Point to the right fraction.', choices=['4 eighths', '5 eighths', '6 eighths'], answer='5 eighths', correct_when='Points to or taps 5 eighths: 5 eighths', tool={'k': 'fractionbar', 'den': 8, 'shaded': 3}),
     ],
     "ido": [
-        dict(mode='tap', card='picture', prompt='Point to the right fraction.', choices=['1 quarter', '2 quarters', '3 quarters'], answer='1 quarter', correct_when='Points to or taps 1 quarter: 1 quarter (4 equal parts)', tool={'k': 'numberline', 'from': 0, 'to': 1, 'den': 4, 'labels': 'ends', 'marks': []}),
+        dict(mode='tap', card='picture', prompt='Point to the right fraction.', choices=['1 fourth', '2 fourths', '3 fourths'], answer='1 fourth', correct_when='Points to or taps 1 fourth: 1 fourth (4 equal parts)', tool={'k': 'numberline', 'from': 0, 'to': 1, 'den': 4, 'labels': 'ends', 'marks': []}),
         dict(mode='tap', card='picture', prompt='Point to the right fraction.', choices=['1 fifth', '2 fifths', '3 fifths'], answer='1 fifth', correct_when='Points to or taps 1 fifth: 1 fifth (5 equal parts)', tool={'k': 'numberline', 'from': 0, 'to': 1, 'den': 5, 'labels': 'ends', 'marks': []}),
         dict(mode='hold_up', card='fingers', prompt='Show how many lines go inside 0 and 1 on your fingers or a card.', choices=[2, 3, 4], answer=3, correct_when='Shows 3 lines (fingers or the 3 card): 3 lines', tool={'k': 'numberline', 'from': 0, 'to': 1, 'den': 4, 'labels': 'ends', 'marks': []}),
     ],
@@ -283,7 +283,7 @@ set_nopencil(L, {
         dict(mode='say', prompt='Tell me your answer.', frame='My answer is ___.', correct_when='Says it (or points while the adult says it): 1 third over each interval', tool={'k': 'numberline', 'from': 0, 'to': 1, 'den': 3, 'labels': 'ends', 'marks': []}),
         dict(mode='tap', card='picture', prompt='Point to the right fraction.', choices=['1 eighth', '2 eighths', '3 eighths'], answer='1 eighth', correct_when='Points to or taps 1 eighth: 1 eighth (8 equal parts)', tool={'k': 'numberline', 'from': 0, 'to': 1, 'den': 8, 'labels': 'ends', 'marks': []}),
         dict(mode='point', prompt='Point to the one: which letter shows 1 sixth?', correct_when='Points to A', tool={'k': 'numberline', 'from': 0, 'to': 1, 'den': 6, 'labels': 'ends', 'marks': [0.1667]}),
-        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is each interval 1 quarter?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. The parts are not equal.', tool={'k': 'numberline', 'from': 0, 'to': 1, 'den': 4}),
+        dict(mode='hold_up', card='yesno', prompt='Show yes or no: is each interval 1 fourth?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. The parts are not equal.', tool={'k': 'numberline', 'from': 0, 'to': 1, 'den': 4}),
     ],
     "youdo": [
         dict(mode='tap', card='picture', prompt='Point to the right fraction.', choices=['1 sixth', '2 sixths', '3 sixths'], answer='1 sixth', correct_when='Points to or taps 1 sixth: 1 sixth (6 equal parts)', tool={'k': 'numberline', 'from': 0, 'to': 1, 'den': 6, 'labels': 'ends', 'marks': []}),
@@ -296,7 +296,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='yesno', prompt='Show yes or no: is Tariq right?', choices=['yes', 'no'], answer='no', correct_when='Shows no: No. 5 equal gaps, so 1 fifth. Tariq counted the 6 marks.', tool={'k': 'numberline', 'from': 0, 'to': 1, 'den': 5, 'labels': 'ends', 'marks': []}),
     ],
     "exit": [
-        dict(mode='tap', card='picture', prompt='Point to the right fraction.', choices=['1 quarter', '2 quarters', '3 quarters'], answer='1 quarter', correct_when='Points to or taps 1 quarter: 1 quarter (4 equal parts)'),
+        dict(mode='tap', card='picture', prompt='Point to the right fraction.', choices=['1 fourth', '2 fourths', '3 fourths'], answer='1 fourth', correct_when='Points to or taps 1 fourth: 1 fourth (4 equal parts)'),
         dict(mode='hold_up', card='fingers', prompt='Show the answer on your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 lines (fingers or the 4 card): 4 lines'),
     ],
 })

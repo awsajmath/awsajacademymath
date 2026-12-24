@@ -360,7 +360,7 @@
    "steps": 6,
    "built": 6,
    "step_titles": [
-    "Build numbers beyond 10 (10 -13)",
+    "Build numbers beyond 10 (10-13)",
     "Continue patterns beyond 10 (10-13)",
     "Build numbers beyond 10 (14-20)",
     "Continue patterns beyond 10 (14-20)",
@@ -1005,8 +1005,8 @@
     "Find a part",
     "Fact families - the eight facts",
     "Subtraction - find a part",
-    "Subtraction - take away cross out (How many left )",
-    "Subtraction - take away (How many left )",
+    "Subtraction - take away cross out (How many left)",
+    "Subtraction - take away (How many left)",
     "Subtraction on a number line",
     "Add or subtract 1 or 2"
    ],

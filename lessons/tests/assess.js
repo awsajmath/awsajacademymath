@@ -37,7 +37,7 @@
       fetch(root + T0 + 'forms-manifest.json').then(r => (r.ok ? r.json() : {})).catch(() => ({})),
       fetch(root + T0 + 'weekly-quizzes.json').then(r => (r.ok ? r.json() : {})).catch(() => ({})),
       fetch(root + T0 + 'domain-exams.json').then(r => (r.ok ? r.json() : {})).catch(() => ({}))
-    ]).then(([T, IU, F, W, D]) => { paperDirs(T); ROOT = root; return { T, IU, F, W, D }; });
+    ]).then(([T, IU, F, W, D]) => { paperDirs([T, W, D]); ROOT = root; return { T, IU, F, W, D }; });
     return P;
   }
   let ROOT = '';
@@ -198,10 +198,10 @@
         else if (v && typeof v === 'object') walk(v); }
     })(T);
   }
-  // the player link for one paper PDF, or '' (the first pilot's pre.pdf / post.pdf have no question list)
+  // the player link for one paper PDF, or '' (the first pilot's pre.pdf / post.pdf have no question list; a domain assessment's have)
   function slidesHref(h) {
     const m = /^lessons\/tests\/(.+\/)([^/]+\.pdf)$/i.exec(h || '');
-    return m && DIRS.has(m[1]) && !/^(pre|post)(-key)?\.pdf$/i.test(m[2]) ? 'lessons/paper/?pdf=' + encodeURIComponent(h).replace(/%2F/g, '/') : '';
+    return m && DIRS.has(m[1]) && (/^domain-/.test(m[1]) || !/^(pre|post)(-key)?\.pdf$/i.test(m[2])) ? 'lessons/paper/?pdf=' + encodeURIComponent(h).replace(/%2F/g, '/') : '';
   }
   const slidesBtn = (h, isKey) => { const s = slidesHref(h); return s ? `<a class="as-b as-sl" href="${esc(url(s))}" target="_blank" rel="noreferrer" title="${isKey ? 'Go over the key one question at a time (Show answer, step by step)' : 'Show the questions one at a time, with no answers'}">${isKey ? 'Key slides' : 'Slides'}</a>` : ''; };
   const btn = (label, h, cls) => h ? `<a class="as-b${cls ? ' ' + cls : ''}" href="${esc(url(h))}" target="_blank" rel="noreferrer">${esc(label)}</a>` + slidesBtn(h, /as-key/.test(cls || '')) : '';
@@ -330,9 +330,9 @@
       : `<span class="ab3-p ab3-${kind} ab3-off" aria-disabled="true" title="${esc(label)}: not ready yet" data-ab3-part="${kind}">${inner}</span>`;
   }
   function block3Inner(f) {
-    const sl = slidesHref(f[1]), ks = slidesHref(f[2]);
-    return `<span class="ab3-blk">${part3('paper', 'Print', 'Paper', f[1], 'The paper (PDF) to print for each student')}` +
-      `${part3('board', 'Show', 'On the board', sl, 'The questions on the board, one at a time, no answers')}${part3('key', 'Check', 'Key', f[2], 'The answer key (PDF)')}</span>` +
+    const sl = slidesHref(f[1]), ks = slidesHref(f[2]), AS = window.AwsajAssign, at = AS && AS.testOf(f[1]), as = at && AS.on(at);   // Assign: lessons/student/assign.js
+    return `<span class="ab3-blk${as ? ' ab3-4' : ''}">${part3('paper', 'Print', 'Paper', f[1], 'The paper (PDF) to print for each student')}` +
+      `${part3('board', 'Show', 'On the board', sl, 'The questions on the board, one at a time, no answers')}${part3('key', 'Check', 'Key', f[2], 'The answer key (PDF)')}${as ? `<button type="button" class="ab3-p ab3-assign" data-assign-test="${esc(at)}" title="Assign: send it to Seesaw or Google Classroom"><small>Send</small><b>Assign</b></button>` : ''}</span>` +
       `<span class="ab3-x">${f[1] ? `<button type="button" class="ab3-xb" data-print-pdf="${esc(url(f[1]))}" title="Print the paper without leaving the page">Print</button>` : ''}` +
       `${ks ? `<a class="ab3-xb ab3-ks" href="${esc(url(ks))}" target="_blank" rel="noreferrer" title="Go over the key one question at a time (Show answer, step by step)">Key on the board</a>` : ''}</span>`;
   }

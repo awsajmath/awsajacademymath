@@ -1,0 +1,168 @@
+{
+ "id": "K_Subtraction_find_a_part",
+ "module": "k_subtraction_find_a_part",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 4,
+   "item": "dict(prompt=\"7 cars. 2 are blue. How many are not blue?\", svg=pgrid([(\"car\", RED), (\"car\", BLU), (\"car\", RED), (\"car\", RED), (\"car\", RED), (\"car\", RED), (\"car\", BLU)], per=4, s=70), work=sub(7, 2), a=\"5. 7 − 2 = 5\", notes=\"ASK: “What is the whole? 7 cars. Which part do we know? 2 blue.” Point to the cars that are not blue. Say: “7 minus 2 is 5.”\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 7, &quot;parts&quot;: [2, 5]}, {&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 7}]\"></div><h4>Introduce</h4><p>In this problem we find the cars that are not blue.</p><h4>Teaching point</h4><p>“Not blue” is the other part.</p><h4>How to do it</h4><ol><li>Count all the cars: 7.</li><li>Count the blue cars: 2.</li><li>7 is 2 and 5.</li><li>Write 7 − 2 = 5.</li></ol><h4>Teacher words</h4><p>“What is the whole? Which part do we know?”</p><h4>Students say</h4><p>“Not blue is the other part. 7 is 2 and 5. 7 − 2 = 5.”</p><h4>ELL access</h4><p>Students say: “*Not blue* / is the other part. | 7 is 2 and [5]. / 7 − 2 = [5].”</p><h4>Tier 2-3 access</h4><p>Smaller: 3 cars, 2 blue first. Then 7 and 2.</p><h4>Watch for</h4><p>Writing 2 (copies the blue part). Response: “2 are blue. How many are not blue?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 7, &quot;parts&quot;: [2, &quot;?&quot;], &quot;answer&quot;: 5}, {&quot;k&quot;: &quot;dotcards&quot;, &quot;n&quot;: 7, &quot;layout&quot;: &quot;frame&quot;, &quot;parts&quot;: [2, 5]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Take a cube for each car, the same color as the car.</li><li>Hide the blue cubes.</li><li>Count the rest.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [2, 5]}]\"></div><h5>Visual</h5><ol><li>Point to the 7 cars on the slide.</li><li>Point to the 2 blue cars.</li><li>Count the ones not blue.</li><li>Write the number in the box.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;objects&quot;, &quot;items&quot;: [{&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 2, &quot;color&quot;: &quot;blue&quot;}, {&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 5, &quot;color&quot;: &quot;red&quot;}]}]\"></div><h5>Teacher words</h5><p>“Not blue is the other part: 7 take away 2 is 5.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 7, &quot;parts&quot;: [2, &quot;?&quot;], &quot;answer&quot;: 5}, {&quot;k&quot;: &quot;partmat&quot;, &quot;whole&quot;: 7, &quot;parts&quot;: [2, 5], &quot;start&quot;: &quot;whole&quot;}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 2, &quot;count2&quot;: 5}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show the number with your fingers or a card.&quot;, &quot;choices&quot;: [4, 5, 6], &quot;answer&quot;: 5, &quot;correct_when&quot;: &quot;Shows 5 (fingers or the 5 card): 5. 7 \\u2212 2 = 5&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 7, &quot;parts&quot;: [2, &quot;?&quot;], &quot;answer&quot;: 5}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how many cars are not blue.",
+    "steps": [
+     "Read it two times. Teacher reads, class says it back.",
+     "Circle 7 and 2.",
+     "Draw a Put together bar. The whole is 7. One part is 2. The other part is the ? box.",
+     "Take the part from the whole: 7 − 2.",
+     "So 7 − 2 = 5. 5 cars are not blue."
+    ],
+    "why": "A part is missing. We take the part we know from the whole. Check: 2 + 5 = 7.",
+    "say": [
+     "A part is missing.",
+     "7 − 2 = 5.",
+     "5 cars are not blue."
+    ],
+    "answer": "5 cars are not blue.",
+    "keep": [
+     0,
+     1,
+     2,
+     3,
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           2,
+           "2",
+           "b"
+          ],
+          [
+           5,
+           "5",
+           "g"
+          ]
+         ],
+         "top": "7"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "7 − 2 = 5"
+       ]
+      }
+     ]
+    ],
+    "seePics": [
+     {
+      "k": "gk",
+      "p": [
+       "t",
+       "Find how many cars are not blue.",
+       "k",
+       26
+      ]
+     },
+     {
+      "k": "story",
+      "nums": [
+       "7",
+       "2"
+      ],
+      "q": "Find how many cars are not blue."
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          2,
+          "2",
+          "b"
+         ],
+         [
+          5,
+          "?",
+          "o",
+          "d"
+         ]
+        ],
+        "top": "7"
+       }
+      ]
+     },
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           2,
+           "2",
+           "b"
+          ],
+          [
+           5,
+           "?",
+           "o",
+           "d"
+          ]
+         ],
+         "top": "7"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "7 − 2 = ?"
+       ]
+      }
+     ],
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           2,
+           "2",
+           "b"
+          ],
+          [
+           5,
+           "?",
+           "o",
+           "d"
+          ]
+         ],
+         "top": "7"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "7 − 2 = ?"
+       ]
+      }
+     ]
+    ]
+   },
+   "g3": {
+    "say": "Let's find the cars that are not blue.",
+    "ask": "How many are not blue?",
+    "right": "5. 7 − 2 = 5",
+    "mistake": "Writes 2: copies the blue part."
+   },
+   "materials": "7 linking cubes"
+  }
+ ]
+}

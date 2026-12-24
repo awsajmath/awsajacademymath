@@ -15,19 +15,21 @@
   const T2 = () => window.AwsajTools2 || {};
   const SETS = () => T2().PSETS || { shapes: [['circle', 'red'], ['square', 'blue'], ['triangle', 'yellow'], ['star', 'green'], ['heart', 'purple']] };
   const letters = p => String(p || 'AB').toUpperCase().replace(/[^A-E]/g, '').split('').map(ch => ch.charCodeAt(0) - 65);
-  const shape = (s, v, c, x, y, sz) => { if (s.th && s.th[v] && !c) return thing(s.th[v], x, y, sz * .86); const it = SETS()[s.set][v % SETS()[s.set].length]; return T2().pshape ? T2().pshape(it[0], c || it[1], x, y, sz) : `<circle cx="${x}" cy="${y}" r="${sz * 0.4}" fill="${c || '#e5484d'}"/>`; };
+  let COL = {};      // the colors of the problem's own picture: { circle: 'yellow' } (set-up field cols), used in every drawing
+  const shape = (s, v, c, x, y, sz) => { COL = s.cols || {}; if (s.th && s.th[v] && !c) return thing(s.th[v], x, y, sz * .86); const it = SETS()[s.set][v % SETS()[s.set].length]; return T2().pshape ? T2().pshape(it[0], c || it[1], x, y, sz) : `<circle cx="${x}" cy="${y}" r="${sz * 0.4}" fill="${c || '#e5484d'}"/>`; };
   const NAME = (s, v) => { if (s.th && s.th[v]) return s.th[v] + (HEX[s.th[v]] && s.th[v] !== 'orange' ? ' one' : ''); const it = SETS()[s.set][v % SETS()[s.set].length]; return s.set === 'colors' || s.set === 'shape' ? (s.set === 'colors' ? it[1] + ' cube' : it[0]) : it[1] + ' ' + it[0]; };
   /* ------------------------------------------------------------- the things a pattern problem names, drawn by name: "red cube", "big acorn", "cuboid",
      "stone", "clap", "up". Shared with the action pattern: window.AwsajThing = { svg(name, x, y, size), parse(words) } */
   const SM = window.AwsajSM, INK = '#22303c', BLUE = '#1857b8', HEX = { red: '#e5484d', blue: '#3b7dd8', green: '#2fb36b', yellow: '#f5c518', orange: '#f28c28', purple: '#9b59b6', pink: '#ec7fb0', brown: '#a9713d', white: '#fff', black: '#444' };
-  const ST = `stroke="${INK}" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"`, SH = { circle: 'red', square: 'blue', triangle: 'yellow', rectangle: 'green', star: 'yellow', heart: 'purple', pentagon: 'orange', hexagon: 'purple' };
+  const ST = `stroke="${INK}" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"`, SH = { circle: 'red', square: 'blue', triangle: 'yellow', rectangle: 'green', star: 'yellow', heart: 'red', pentagon: 'orange', hexagon: 'purple' };
   const SOLID = ['cube', 'cuboid', 'rectangular prism', 'sphere', 'cylinder', 'cone', 'pyramid', 'square pyramid', 'triangular prism'], ACTS = ['clap', 'stamp', 'tap', 'jump', 'drum', 'bell', 'tap head'];
   const OWN = {
     feather: `<path d="M22 88C24 50 48 14 84 10C88 44 66 74 34 78Z" fill="#9fd3f0" ${ST}/><path d="M12 96L70 26" ${ST}/>`, palm: `<path d="M46 94Q44 60 54 38" stroke="#a9713d" stroke-width="12" fill="none"/><path d="M54 38Q30 14 8 36Q32 30 54 38Q36 44 26 66Q46 50 54 38Q66 48 78 66Q74 44 54 38Q78 26 94 40Q80 14 54 38Q50 18 40 10Q58 14 54 38" fill="#2fb36b" ${ST}/>`,
     ring: `<circle cx="50" cy="50" r="36" fill="#fff" stroke="#e5484d" stroke-width="9"/>`, up: `<path d="M50 8L86 48H64V92H36V48H14Z" fill="#f28c28" ${ST}/>`, down: `<path d="M50 92L86 52H64V8H36V52H14Z" fill="#3b7dd8" ${ST}/>`, arrow: `<path d="M92 50L56 14V36H8V64H56V86Z" fill="#f28c28" ${ST}/>`,
+    moon: `<path d="M62 10A42 42 0 1 0 90 66A34 34 0 1 1 62 10Z" fill="#f5c518" ${ST}/>`,
     block: `<rect x="10" y="10" width="80" height="80" rx="5" fill="#2fb36b" ${ST}/>`, stone: `<path d="M10 66C10 44 28 28 50 28S92 46 90 68C88 82 14 84 10 66Z" fill="#9aa4ae" ${ST}/>` };
   const SIZE = /^(big|small|large|long|short)$/, ALI = { dot: 'red circle', tin: 'cylinder', bead: 'circle', 'up arrow': 'up', stomp: 'stamp', hop: 'jump', head: 'tap head', foot: 'stamp', 'palm tree': 'palm', cuboid: 'cuboid' };
-  const PK = 'apple banana pear orange strawberry date fish duck cat dog cow frog sheep camel bird car ball teddy star flower leaf shell stone stick feather acorn pinecone palm button cup spoon cookie counter bun sock shoe key block bell drum clap stamp jump tap head arrow up down ring dot heart hexagon pentagon'.split(' ').concat(Object.keys(SH), SOLID.filter(k => !/ /.test(k)), ['prism']);
+  const PK = 'apple banana pear orange strawberry date fish duck cat dog cow frog sheep camel bird car ball teddy star flower leaf shell stone stick feather acorn pinecone palm button cup spoon cookie counter bun sock shoe key block bell drum clap stamp jump tap head arrow up down ring dot moon heart hexagon pentagon'.split(' ').concat(Object.keys(SH), SOLID.filter(k => !/ /.test(k)), ['prism']);
   const single = w => PK.includes(w) || HEX[w] || SIZE.test(w) ? w : w === 'leaves' ? 'leaf' : w === 'strawberries' ? 'strawberry' : /s$/.test(w) && PK.includes(w.slice(0, -1)) ? w.slice(0, -1) : '';
   // glued picture labels ("applepearapplepear") come apart into the things' names
   const glued = w => { const out = []; let r = w; while (r) { const k = PK.concat(Object.keys(HEX)).filter(q => r.startsWith(q)).sort((a, b) => b.length - a.length)[0]; if (!k) return null; out.push(k); r = r.slice(k.length); } return out.length > 1 ? out : null; };
@@ -43,16 +45,18 @@
     }); flush(); return out;
   }
   function thing(name, x, y, z) {
-    let w = String(name).toLowerCase(), size = 1, col = ''; const at = (g, vb) => `<svg x="${x - z * size / 2}" y="${y - z * size / 2}" width="${z * size}" height="${z * size}" viewBox="${vb || '0 0 100 100'}" overflow="visible">${g}</svg>`;
+    let w = String(name).toLowerCase(); const dn = / (up|down)$/.exec(w); if (dn) { const g = thing(w.slice(0, dn.index), x, y, z); return dn[1] === 'down' ? `<g transform="rotate(180 ${x} ${y})">${g}</g>` : g; }      // "triangle down"
+    const own = COL[w] && w; if (COL[w]) w = COL[w][0] === '=' ? COL[w].slice(1) : COL[w] + ' ' + w; if (w === 'ball' || w === 'big ball' || w === 'small ball') w = 'yellow ' + w;      // the balls on the slides are yellow
+    let size = 1, col = ''; const at = (g, vb) => `<svg x="${x - z * size / 2}" y="${y - z * size / 2}" width="${z * size}" height="${z * size}" viewBox="${vb || '0 0 100 100'}" overflow="visible">${g}</svg>`;
     w = w.replace(/^(big|large|small|long|short) /, (m, q) => { size = /small|short/.test(q) ? .58 : 1; return ''; }); const c = w.split(' ')[0]; if (HEX[c] && w !== 'orange') { col = c; w = w.slice(c.length).trim(); } w = w.replace(/^(big|large|small) /, (m, q) => { size = q === 'small' ? .58 : 1; return ''; });
     if (!w) return at(`<rect x="8" y="8" width="84" height="84" rx="8" fill="${HEX[col]}" ${ST}/><rect x="34" y="34" width="32" height="32" fill="rgba(255,255,255,.4)"/>`); if (ALI[w]) { const q = ALI[w].split(' '); w = q.length > 1 && HEX[q[0]] ? (col = col || q[0], q[1]) : ALI[w]; }
-    if (w === 'cube' && col) return at(`<rect x="8" y="8" width="84" height="84" rx="8" fill="${HEX[col]}" ${ST}/><rect x="34" y="34" width="32" height="32" fill="rgba(255,255,255,.4)"/>`);
-    if (OWN[w]) return at(OWN[w]); if (SOLID.includes(w) || w === 'prism' || w === 'rectangle' || w === 'pentagon' || w === 'hexagon') { const f = window.AwsajSorterArt, g = f && f(w === 'prism' ? 'cuboid' : (col || SH[w] ? (col || SH[w]) + ' ' : '') + w); if (g) return at(g); }
+    if (w === 'cube' && col && own !== 'cube') return at(`<rect x="8" y="8" width="84" height="84" rx="8" fill="${HEX[col]}" ${ST}/><rect x="34" y="34" width="32" height="32" fill="rgba(255,255,255,.4)"/>`);
+    if (OWN[w]) return at(col ? OWN[w].replace(/fill="#[0-9a-f]{6}"/, `fill="${HEX[col]}"`) : OWN[w]); if (SOLID.includes(w) || w === 'prism' || w === 'rectangle' || w === 'pentagon' || w === 'hexagon') { const f = window.AwsajSorterArt, g = f && f(w === 'prism' ? 'cuboid' : (col || SH[w] ? (col || SH[w]) + ' ' : '') + w); if (g) return at(g); }
     if (SH[w] && w !== 'star' || w === 'star') { const p = T2().pshape; if (p) return p(w, col || SH[w], x, y, z * size); }
     const A = window.AwsajActs; if (A && A.has(w)) return at(A.svg(w)); const M = window.AwsajMLPics, P1 = window.AwsajP1; if (M && M.has(w)) return M.pic(w, HEX[col], x - z * size / 2, y - z * size / 2, z * size); if (P1 && P1.hasKind(w)) return P1.pic(w, HEX[col] || P1.kindCol(w), x - z * size / 2, y - z * size / 2, z * size);
     return at(`<rect x="4" y="22" width="92" height="56" rx="10" fill="#fff3c4" ${ST}/><text x="50" y="52" font-size="${Math.min(34, 150 / Math.max(3, w.length))}" font-weight="800" fill="${INK}" text-anchor="middle" dominant-baseline="middle">${esc(w)}</text>`);
   }
-  window.AwsajThing = { svg: thing, runs, known: w => runs(w).length === 1 && runs(w)[0].length === 1 };
+  window.AwsajThing = { svg: (...q) => { COL = {}; return thing(...q); }, runs, known: w => runs(w).length === 1 && runs(w)[0].length === 1 };
 
   /* what the problem says about its pattern: { th: [name of each letter], m: things given, next: [names], sure } or null */
   function readP(cfg, I) {
@@ -69,7 +73,8 @@
   }
   /* the things of each letter: the ones the problem names, the rest from the set-up's own things */
   function things(s, I) {
-    const R = readP(s, I), kn = Object.values(R.map || {}).concat(R.nx || []), cls = !kn.length ? s.set : kn.every(w => HEX[w]) ? 'colors' : kn.every(w => SH[w.split(' ').pop()] || SOLID.includes(w)) ? 'shapes' : 'objects', base = s.names && !kn.length ? s.names : (cls === 'colors' ? ['red', 'blue', 'yellow', 'green', 'purple'] : cls === 'objects' ? ['apple', 'banana', 'star', 'flower', 'fish'] : ['circle', 'square', 'triangle', 'star', 'heart']); let m = R.map, sure = !!R.map, n0 = s.row.length, g = R.len || n0;
+    if (s.things) { const R0 = readP(s, I); return { th: s.things, g: s.len || s.row.length, sure: true, cnt: s.next || R0.cnt, own: 1, nx: null, guess: 0, named: s.things.length }; }      // the set-up says what is in the problem's own picture
+    const R = readP(s, I); if (s.len) R.len = s.len; const kn = Object.values(R.map || {}).concat(R.nx || []), cls = !kn.length ? s.set : kn.every(w => HEX[w]) ? 'colors' : kn.every(w => SH[w.split(' ').pop()] || SOLID.includes(w)) ? 'shapes' : 'objects', base = s.names && !kn.length ? s.names : (cls === 'colors' ? ['red', 'blue', 'yellow', 'green', 'purple'] : cls === 'objects' ? ['apple', 'banana', 'star', 'flower', 'fish'] : ['circle', 'square', 'triangle', 'star', 'heart']); let m = R.map, sure = !!R.map, n0 = s.row.length, g = R.len || n0;
     const nextOk = n => !R.nx || R.nx.every((w, i) => m[R.u[(n + i) % R.L]] === w);
     if (!m) { m = {}; if (R.nx) { let n = n0; const set = k => { m = {}; R.nx.forEach((w, i) => { m[R.u[(k + i) % R.L]] = w; }); if (R.last) m[R.u[(k - 1) % R.L]] = m[R.u[(k - 1) % R.L]] || R.last; const v = Object.values(m); return new Set(v).size === v.length && nextOk(k); }; if (!set(n) && !set(n = n0 + 1)) return null; g = n; sure = true; } }
     else if (R.nx && !nextOk(g)) { const c = [n0, n0 + 1, n0 + 2, n0 - 1].find(q => q >= R.L && nextOk(q)); if (c) g = c; else R.bad = 1; }
@@ -81,6 +86,7 @@
   /* ------------------------------------------------------------- Show me. S.dm: { row: [names], q: [names or null for a ? box], lit, loops: [[from, to]], bad, num, arrow, res, copy: [names] } */
   let NOW = null; const els = q => NOW ? [...NOW.querySelectorAll(q)] : [], tw = (t, z) => String(t).length * z * 0.56, TX = (x, y, t, z, c) => `<text x="${x}" y="${y}" font-size="${z}" font-weight="800" fill="${c || INK}" text-anchor="middle" dominant-baseline="middle">${esc(t)}</text>`;
   function drawDm(ctx, D) {
+    COL = ctx.s && ctx.s.cols || {};
     const rm = ctx.room ? ctx.room() : { w: 0, h: 0 }, on = rm.w > 40 && rm.h > 40, W = 900, H = on ? Math.max(380, Math.min(1050, W * rm.h / rm.w)) : 600, fz = on ? Math.max(26, Math.min(42, 17 * W / rm.w)) : 27, rh = fz * 2.5, g = [], n = Math.max(D.max || 0, D.row.length + (D.q || []).length), U = D.L || 2, nl = D.num ? fz * 1.4 : 0, rows2 = D.copy != null || D.two ? 2 : 1;
     let best = null; for (let p = Math.max(U, 2); p <= n + U; p++) { if (p < n && (p % U || rows2 > 1)) continue; const R = Math.ceil(n / p), z = Math.min((W - 30) / Math.min(p, n), (H - rh - 14) / (R * rows2) - nl - 14, 170); if (!best || z > best.z + 2) best = { p, R, z }; }
     const key = n + '|' + U + '|' + rows2 + '|' + rm.w, was = ctx._pmp; if (was && was.key === key && was.p !== best.p) { const R = Math.ceil(n / was.p), z1 = Math.min((W - 30) / Math.min(was.p, n), (H - rh - 14) / (R * rows2) - nl - 14, 170); if (z1 > best.z * .8) best = { p: was.p, R, z: z1 }; } ctx._pmp = { key, p: best.p }; // the rows stay as they are from step to step
@@ -91,6 +97,7 @@
     (D.q || []).forEach((w, k) => { const i = D.row.length + k, [x, y] = XY(i); g.push(`<rect data-qb="${k}" x="${x - z * .43}" y="${y - z * .43}" width="${z * .86}" height="${z * .86}" rx="14" fill="#fff" stroke="${BLUE}" stroke-width="6"${w ? '' : ' stroke-dasharray="12 9"'}/>${w ? `<g data-qt="${k}">${thing(w, x, y, z * .7)}</g>` : TX(x, y + 2, '?', z * .5, BLUE)}`); if (D.num) g.push(`<g data-num="${i}">${TX(x, y + z / 2 + nl * .5, i + 1, fz * 1.15)}</g>`); });
     (D.copy || []).forEach((w, i) => g.push(item(w, i, 1)));
     if (D.res) { const t = D.res, zz = Math.min(fz * 1.5, (W - 60) / Math.max(1, tw(t, 1))), bw = Math.min(W - 16, tw(t, zz) + 56); g.push(`<g data-res="1"><rect x="${W / 2 - bw / 2}" y="${H - rh + 6}" width="${bw}" height="${rh - 14}" rx="16" fill="#fff" stroke="${BLUE}" stroke-width="5"/>${TX(W / 2, H - rh / 2 + 1, t, zz, BLUE)}</g>`); }
+    ctx._cells = { XY, z };
     ctx.v.box.innerHTML = `<svg viewBox="0 0 ${W} ${H}" xmlns="${NS}" role="img" aria-label="Pattern">${g.join('')}</svg>`; NOW = ctx.v.box.querySelector('svg'); size(ctx, W, H);
   }
   const LST = L => L.join(', '), CAP = t => t.charAt(0).toUpperCase() + t.slice(1), EQT = (t, v, d) => `${TK.EQ.op(t)}${TK.EQ.op('=')}${TK.EQ.a(v, d)}`, ORD = n => n + (n % 10 === 1 && n % 100 !== 11 ? 'st' : n % 10 === 2 && n % 100 !== 12 ? 'nd' : n % 10 === 3 && n % 100 !== 13 ? 'rd' : 'th');
@@ -111,15 +118,15 @@
     }
     /* find the mistake */
     if (/mistake/.test(Q) || /is (it|this) a (repeating )?pattern/.test(Q) && s.mis != null) {
-      let k = s.mis; const pl = +(/(\d+)(?:st|nd|rd|th)|place (\d+)/.exec(near) || []).slice(1).find(Boolean); if (k == null && pl) k = pl - 1; if (k == null) return null; if (pl && pl !== k + 1 || /missing/.test(A)) return null; const all = /[A-F]{5,}/.test(I.text), lt = String.fromCharCode(65 + k); if (I.exact && /^[a-f]:/.test(A) && A[0].toUpperCase() !== lt) return null;
-      const bw = runs(I.answer).flat().find(w => w !== nm(k) && !unit.includes(w) && (!unit.every(z => HEX[z]) || HEX[w])) || (/pyramid/.test(A) && !unit.includes('pyramid') ? 'pyramid' : unit.find(w => w !== nm(k))), n = n0, row = seq(n); row[k] = bw; if (I.exact && !T.sure && runs(I.answer).length) return null; const lab = all ? Array.from({ length: n }, (_, i) => String.fromCharCode(65 + i)) : null, nmk = all ? lt : `number ${k + 1}`, isQ = /is (it|this)/.test(Q); if (isQ && !/^no|not a pattern|bottom/.test(near)) return null;
+      let k = s.mis; const pl = +(/(\d+)(?:st|nd|rd|th)|place (\d+)/.exec(near) || []).slice(1).find(Boolean); if (k == null && pl) k = pl - 1; if (k == null) return null; if (pl && pl !== k + 1 || /missing/.test(A)) return null; const all = /A\W*B\W*C\W*D\W*E/.test(I.text), lt = String.fromCharCode(65 + k); if (I.exact && /^[a-f]:/.test(A) && A[0].toUpperCase() !== lt) return null;
+      const bw = runs(I.answer).flat().find(w => w !== nm(k) && !unit.includes(w) && (!unit.every(z => HEX[z]) || HEX[w])) || (/pyramid/.test(A) && !unit.includes('pyramid') ? 'pyramid' : unit.find(w => w !== nm(k))), n = s.len || n0, row = seq(n); row[k] = bw; if (I.exact && !T.sure && runs(I.answer).length) return null; const lab = all ? Array.from({ length: n }, (_, i) => String.fromCharCode(65 + i)) : null, nmk = all ? lt : `number ${k + 1}`, isQ = /is (it|this)/.test(Q); if (isQ && !/^no|not a pattern|bottom/.test(near)) return null;
       const g0 = Math.floor(k / L); push(`Say the pattern: ${chip(LST(row.slice(0, Math.min(8, k))))} ...`, { row, L, num: 1, lab }, q => q.appear(els('[data-pi], [data-num]'), { gap: 110 })); push(`The part that repeats is ${oR}.`, { loops: loops(g0 * L) }, q => q.draw(els('[data-loop]'), { gap: 350 }));
       push(`Check the next ones. After ${row[k - 1] || 'the start'} we need ${an(nm(k)).replace(nm(k), '')}${o(nm(k))}.`, { lit: [k - 1, k].filter(i => i >= 0) }, q => ringAll(q, Array.from({ length: k - g0 * L + 1 }, (_, i) => g0 * L + i)));
       end(isQ ? `${CAP(nmk)} is ${an(bw)}, not ${an(nm(k))}. ${a('No')}, it does not repeat.` : `The mistake is ${a(nmk)}. It is ${an(bw)}, not ${an(nm(k))}.`, 'It breaks the part that repeats.', `It should be ${an(nm(k)).replace(nm(k), '')}<b>${nm(k)}</b>.`, { bad: k, lit: [], res: isQ ? 'No: the pattern breaks here' : `Mistake: ${nmk}` }, q => q.draw(els('[data-bad]'))); return fin('mistake', isQ ? ['Is it a pattern?', 'No'] : ['Mistake', all ? lt : ORD(k + 1)]);
     }
     /* what comes next */
     if (/next|comes after|keep going|continue the|\?\s*$/.test(Q) && !/rule is|find the (rule|repeat)|same rule/.test(Q) && (s.bl.length || s.names) || /, \?$/.test(Q)) {
-      if (I.exact && !T.sure || T.bad) return null; if (!T.sure && I.exact) return null; const m = T.g, c = Math.min(4, T.cnt), nx = Array.from({ length: c }, (_, i) => nm(m + i)); if (I.exact ? !T.nx || T.nx.some((w, i) => w !== nx[i]) : T.nx && T.nx.some((w, i) => i < c && w !== nx[i])) return null; const done = m % L;
+      if (I.exact && !T.sure || T.bad) return null; if (!T.sure && I.exact) return null; const m = T.g, c = Math.min(4, T.cnt), nx = Array.from({ length: c }, (_, i) => nm(m + i)); if (T.own ? 0 : I.exact ? !T.nx || T.nx.some((w, i) => w !== nx[i]) : T.nx && T.nx.some((w, i) => i < c && w !== nx[i])) return null; const done = m % L;
       say1(m, { q: Array(c).fill(null) }); say2(m); push(done ? `The repeat starts again: ${y(LST(unit.slice(0, done)))}. ${CAP(unit.slice(0, done).pop())} is number ${done} of ${L}.` : `The last repeat is full. So we start again from the first one.`, { lit: done ? Array.from({ length: done }, (_, i) => m - done + i) : [0] }, q => q.ring((done ? Array.from({ length: done }, (_, i) => m - done + i) : [0]).map(it)));
       end(`${c > 1 ? `The next ${c} are` : 'Next is'} ${nx.map(a).join(', ')}.`, `The part that repeats is ${RU}.`, c > 1 ? `Next: <b>${LST(nx)}</b>.` : `<b>${CAP(nx[0])}</b> comes next.`, { q: nx, lit: [], res: 'Next: ' + LST(nx) }, q => q.appear(els('[data-qt]'), { gap: 450 })); return fin('next', ['Next', LST(nx)]);
     }
@@ -132,7 +139,7 @@
     }
     /* the part that repeats, the rule, is it a pattern? */
     if (/repeat|rule|find the pattern|circle the pattern|is it a pattern|pattern in|sound pattern/.test(Q)) {
-      if (I.exact && !T.sure) return null; const isQ = /is it a pattern|is this a (repeating )?pattern/.test(Q); if (isQ && /^no/.test(near)) return null; const m = Math.max(2 * L, Math.min(n0 + s.bl.length, 12)), M = Math.floor(m / L) * L; if (runs(I.text).some(r => r.length === L && LST(r) !== RU && r.length > 2 && I.exact && !A.includes(LST(r)) && !A.includes(RU))) return null;
+      if (I.exact && !T.sure) return null; const isQ = /is it a pattern|is this a (repeating )?pattern/.test(Q); if (isQ && /^no/.test(near)) return null; const m = Math.max(2 * L, s.len || Math.min(n0 + s.bl.length, 12)), M = Math.floor(m / L) * L; if (runs(I.text).some(r => r.length === L && LST(r) !== RU && r.length > 2 && !T.own && I.exact && !A.includes(LST(r)) && !A.includes(RU))) return null;
       say1(M); push(`It starts with ${y(unit[0])}. Look for where it all starts again.`, { lit: [0, L] }, q => ringAll(q, [0, L])); push(`Draw a loop around each part: ${oR}.`, { lit: [], loops: loops(M) }, q => q.draw(els('[data-loop]'), { gap: 420 }));
       end(isQ ? `${a('Yes')}, it is a pattern. ${CAP(RU)} repeats.` : `The part that repeats is ${a(RU)}.`, WHY, ECH, { res: (isQ ? 'Yes: ' : 'Repeats: ') + RU }, q => q.light(els('[data-loop="0"]'))); return fin('repeat', isQ ? ['Is it a pattern?', 'Yes'] : ['Repeats', RU]);
     }
@@ -150,28 +157,29 @@
     key: 'patternmaker', title: 'Pattern maker', icon: '🔺', place: 'band', kit: 'Cards', ctrlAt: 'under', fluid: 'both', headH: 0, winId: 'p-patternmaker',
     winW: (ctx, AW) => Math.min(AW * 0.6, 900),
     init(cfg) {
-      const s = { set: SETS()[cfg.items] ? cfg.items : 'shapes', pat: String(cfg.pattern || 'AB').toUpperCase(), reps: clamp(int(cfg.repeats, 3), 1, 8), nb: clamp(int(cfg.blanks, 2), 0, 8), mistake: cfg.mistake != null ? int(cfg.mistake, 0) : 0 };
+      const s = { set: SETS()[cfg.items] ? cfg.items : 'shapes', pat: String(cfg.pattern || 'AB').toUpperCase(), reps: clamp(int(cfg.repeats, 3), 1, 8), nb: clamp(int(cfg.blanks, 2), 0, 8), mistake: cfg.mistake != null ? int(cfg.mistake, 0) : 0, cols: cfg.cols || null, len: int(cfg.len, 0), things: Array.isArray(cfg.things) ? cfg.things.map(String) : null, next: int(cfg.next, 0) };
+      if (s.next) s.nb = s.next;
       this.build(s); const I = pageI(); if (I) { try { const T = things(s, I); if (T && T.sure) s.th = T.th.map(x => x || null); } catch (e) { /* the set-up's own things */ } }
       return s;
     },
     build(s) {
       const u = letters(s.pat); if (!u.length) u.push(0, 1);
-      s.row = []; for (let r = 0; r < s.reps; r++) u.forEach(x => s.row.push(x));
-      s.bl = []; for (let i = 0; i < s.nb; i++) s.bl.push({ w: u[(s.reps * u.length + i) % u.length], g: null });
+      s.row = []; for (let r = 0; r < s.reps; r++) u.forEach(x => s.row.push(x)); if (s.len) s.row = Array.from({ length: s.len }, (_, i) => u[i % u.length]);
+      s.bl = []; for (let i = 0; i < s.nb; i++) s.bl.push({ w: u[(s.row.length + i) % u.length], g: null });
       s.mis = null;
       if (s.mistake) { const k = clamp(s.mistake - 1, 0, s.row.length - 1); s.row[k] = (s.row[k] + 1) % Math.max(2, Math.max(...u) + 1); s.mis = k; }
       return s;
     },
     read: ctx => [{ k: 'u', label: 'The pattern unit', val: unitOf(ctx.s) || 'no repeat yet', big: true }],
     controls(ctx) {
-      const s = ctx.s, re = o => { def.build(Object.assign(s, o, { mistake: 0 })); s.rev = {}; ctx.sel = null; };
+      const s = ctx.s, re = o => { def.build(Object.assign(s, o, { mistake: 0, len: 0 })); s.rev = {}; ctx.sel = null; };
       return [
         { t: 'step', k: 'nb', label: '? boxes', val: s.bl.length, min: 0, max: 8,
           inc: () => { if (s.row.length + s.bl.length >= 18) { ctx.toast('Up to 18 things'); return false; } const u = letters(s.pat); s.bl.push({ w: u[(s.row.length + s.bl.length) % u.length], g: null }); s.nb = s.bl.length; },
           dec: () => { if (!s.bl.length) return false; s.bl.pop(); s.nb = s.bl.length; delete s.rev['b' + s.bl.length]; ctx.sel = null; } },
         { t: 'step', k: 'reps', label: 'Repeats', val: s.reps, min: 1, max: 8, opt: true, inc: () => re({ reps: s.reps + 1 }), dec: () => re({ reps: s.reps - 1 }) },
-        { t: 'seg', k: 'pat', label: 'Pattern', val: s.pat, opt: true, opts: ['AB', 'AAB', 'ABB', 'ABC', 'AABB', 'ABCD'].map(x => [x, x]), pick: v => re({ pat: String(v), th: null }) },
-        { t: 'seg', k: 'set', label: 'Things', val: s.set, opt: true, opts: [['shapes', 'Shapes'], ['colors', 'Cubes'], ['shape', 'One color'], ['objects', 'Pictures']].filter(o => SETS()[o[0]]), pick: v => { s.set = v; s.th = null; } },
+        { t: 'seg', k: 'pat', label: 'Pattern', val: s.pat, opt: true, opts: ['AB', 'AAB', 'ABB', 'ABC', 'AABB', 'ABCD'].map(x => [x, x]), pick: v => re({ pat: String(v), th: null, things: null }) },
+        { t: 'seg', k: 'set', label: 'Things', val: s.set, opt: true, opts: [['shapes', 'Shapes'], ['colors', 'Cubes'], ['shape', 'One color'], ['objects', 'Pictures']].filter(o => SETS()[o[0]]), pick: v => { s.set = v; s.th = null; s.things = null; } },
         { t: 'btn', k: 'empty', label: 'Empty the boxes', ic: 'trash', opt: true, dis: !s.bl.some((b, k) => b.g != null || s.rev['b' + k]), why: 'The boxes are empty',
           run: () => { s.bl.forEach((b, k) => { b.g = null; s.rev['b' + k] = false; }); s.all = false; } },
       ];
@@ -288,6 +296,30 @@
     unitOf,
   };
   if (window.AwsajWork) window.AwsajWork.tool(def);   // the set-up field `work` (tk/cube.js)
+/*TRY*/
+  /* ---------------- Try it, one step at a time (AwsajDataTap, tk/tally.js), the same for the action pattern (tk/m_actionpattern.js): tap the part
+     that repeats, tap where it starts again, tap what comes next, put the copy in by tapping, tap the one that does not fit */
+  if (window.AwsajDataTap) window.AwsajPattern.tryIt = c => {
+    const AT = window.AwsajDataTap, { D, P, say, i, n, k: kind } = c, R = D.row || [], L = D.L || 2, m = R.length, N = [...Array(m).keys()], cand = L0 => L0.map(j => ({ id: j, q: `[data-pi="${j}"]` })), last = i === n - 1, uniq = [...new Set(R.concat((D.q || []).filter(Boolean)))], S = AT.sents(c.html.replace(/<span class="dm-whyl[\s\S]*$/, '')), done = c.m > 0;
+    const G = () => c.ctx._cells, run = (a, b, r) => { const p = [G().XY(a, r), G().XY(b, r)], z = G().z; return p[0][1] === p[1][1] ? [p[0][0] - z / 2, p[0][1] - z / 2, p[1][0] - p[0][0] + z, z] : [p[0][0] - z / 2, p[0][1] - z / 2, z, z]; };
+    if (/^(Find the part that repeats|Draw a loop around each part)/.test(say) && L < 6 && m >= 2 * L) { const ask = 'Which part repeats? Tap each thing in it, 1 time.'; return { ask, cand: cand(N), ans: N.slice(0, L), ok: pk => { const a = pk.map(Number).sort((x, y) => x - y); if (a.length !== L) return false; if (a.some((x, j) => j && x !== a[j - 1] + 1)) return false; return a[0] % L === 0; }, hint: pk => { const a = pk.map(Number).sort((x, y) => x - y); return a.some((x, j) => j && x !== a[j - 1] + 1) ? 'Tap things next to each other.' : a[0] % L ? 'Start with the first one.' : a.length < L ? 'The part is longer. Tap more.' : 'You have more than 1 part. Tap a thing again to take it off.'; }, dm: Object.assign({}, P, { lit: [] }) }; }
+    if (/^It starts with .*starts again\.$/.test(say) && (D.lit || []).length > 1) return { ask: `${S[0]} Where does it all start again? Tap it.`, cand: cand(N.slice(1)), ans: N.filter(j => j && j % L === 0), any: true, hint: 'Say the pattern. Listen for the first part to come again.' };
+    if (/^The last repeat is full\./.test(say)) return { ask: 'Look at the last part. Is it full? [[Yes|No:Yes]]' };
+    if (/^Say the pattern/.test(say) || /^The part that repeats is/.test(say) && !last || /^The repeat starts again/.test(say)) return false;
+    if (kind === 'next' && last && D.q && D.q.length) {
+      if (D.q.length === 1 && c.m < 2) { const a = N.slice(0, L), g = a.filter(j => R[j] === D.q[0]); if (g.length && g.length < L) return { ask: 'What comes next? Tap it in the first part.', cand: cand(a), ans: g, any: true, hint: 'Say the pattern to the end. What do you say next?', dm: Object.assign({}, P, { lit: [] }) }; }
+      const w = D.q.join(', '), U = R.slice(0, L), alt = [1, 2, 0].map(s => D.q.map((_, j) => U[(m + s + j) % L]).join(', ')).concat(D.q.slice().reverse().join(', ')), O = [...new Set([w].concat(alt))].slice(0, 3); if (O.length > 1) return { ask: `${D.q.length > 1 ? `The next ${D.q.length} are` : 'Next is'} [[${AT.rnd(O).map(AT.esc).join('|')}:${AT.esc(w)}]].`, dm: null };
+    }
+    if (D.bad != null && last) return { ask: 'Which one does not fit? Tap it.', cand: cand(N), ans: [D.bad], hint: 'Say the part that repeats. Point to each one.', dm: Object.assign({}, P, { lit: [] }) };
+    if (/^Check the next ones/.test(say)) { const x = /need (?:an? )?(.*?)\.$/.exec(say), O = uniq.filter(Boolean); if (x && O.includes(x[1]) && O.length > 1) return { ask: `${say.slice(0, say.length - x[1].length - 1)}[[${AT.rnd(O).map(AT.esc).join('|')}:${AT.esc(x[1])}]].`, hint: 'Look at the first part.' }; return false; }
+    if (/^Copy 1 repeat/.test(say) && L < 8) return { ask: 'Copy the part, 1 time. Tap to put in 1 thing at a time.', add: { to: L, max: L + 2, set: (E, q) => { E.copy = N.slice(0, q).map(j => R[j]); }, at: () => run(0, Math.min(m, L + 1) - 1, 1) }, dm: P, hint: 'Put in each thing of the part, 1 time.' };
+    if (/^Do it again/.test(say) && L < 8 && (P.row || []).length === L) return { ask: 'Do the part again. Tap to put in 1 thing at a time.', add: { to: L, max: L + 1, set: (E, q) => { E.row = P.row.concat(N.slice(0, q).map(j => P.row[j % L])); E.loops = q >= L ? [[0, L], [L, 2 * L]] : [[0, L]]; }, at: () => run(L, 2 * L - 1, 0) }, dm: Object.assign({}, P, { max: Math.max(P.max || 0, 2 * L + 1) }), hint: 'We need the part 2 times.' };
+    if (last && (/^(Copy it again|The part that repeats is|The pattern is|Yes, it is)/.test(say) && done)) return false;
+    if (/^Keep going/.test(say)) return null;
+    const q = AT.words(c.html, (w, a) => { if (!a) return null; const t = w.replace(/^(the|an?) /i, ''), p = w.slice(0, w.length - t.length), O = uniq.filter(Boolean); return O.includes(t) && O.length > 1 ? AT.rnd(O).slice(0, 4).map(z => p + z) : null; }); return q ? { ask: q } : null;
+  };
+  if (window.AwsajDataTap) window.AwsajDataTap.tool(def, c => window.AwsajPattern.tryIt(c));
+/*END TRY*/
   TK.define(def);
 })();
 

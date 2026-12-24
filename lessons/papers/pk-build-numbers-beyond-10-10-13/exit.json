@@ -3,7 +3,7 @@
  "paper": {
   "kind": "exit-ticket",
   "title": "Exit ticket",
-  "subtitle": "Build numbers beyond 10 (10 -13)",
+  "subtitle": "Build numbers beyond 10 (10-13)",
   "grade": "PK",
   "minutes": 4,
   "teacher": {
@@ -27,7 +27,7 @@
    "read_aloud": "Say: \"Build 13. Say: “13 has 10 and ___.”\" Point to the picture.",
    "ccss": "K.CC.B.5, K.NBT.A.1",
    "source_lesson": {
-    "title": "Build numbers beyond 10 (10 -13)",
+    "title": "Build numbers beyond 10 (10-13)",
     "url": "lessons/pk-build-numbers-beyond-10-10-13/",
     "problem": "Exit 1"
    },

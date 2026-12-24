@@ -193,9 +193,9 @@
   {
    "n": 22,
    "say": "Find how long each trip takes.",
-   "ask": "Is Faisal right?",
+   "ask": "Is Noor right?",
    "look_for": {
-    "right": "False. 4 minutes longer: 1 hour 19 minutes and 1 hour 23 minutes.",
+    "right": "False. The 08:10 train takes 2 minutes longer: 1 hour 23 minutes and 1 hour 21 minutes.",
     "mistake": "Compares only the end times."
    }
   },

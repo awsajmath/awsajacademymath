@@ -18,9 +18,12 @@
  "warm-1": {
   "goal": "We find: an estimate for 49 + 32.",
   "steps": [
-   "Round 49 to the nearest 10: 50.",
-   "Round 32 to the nearest 10: 30.",
-   "Add: 50 + 30 = 80.",
+   "49: circle the tens digit, 4. Its neighbor is 9.",
+   "9 is 5 or more. Up the score. 49 rounds to 50.",
+   "32: circle the tens digit, 3. Its neighbor is 2.",
+   "2 is 4 or less. Let it rest. 32 rounds to 30.",
+   "Check on the number line. Each number goes to its nearer end.",
+   "50 + 30 = 80.",
    "So 49 + 32 is about 80."
   ],
   "why": "49 is close to 50 and 32 is close to 30.",
@@ -163,7 +166,8 @@
    "360 ÷ 4 = 90.",
    "3,600 ÷ 4 = 900."
   ],
-  "answer": "36 ÷ 4 = 9, 360 ÷ 4 = 90, 3,600 ÷ 4 = 900."
+  "answer": "36 ÷ 4 = 9, 360 ÷ 4 = 90, 3,600 ÷ 4 = 900.",
+  "keep": [0, {"k": "gk", "p": [["bar", [["", [[9, "9 tens", "r"], [9, "9 tens", "r"], [9, "9 tens", "r"], [9, "9 tens", "r"]]]], {"top": "36 tens"}], ["eq", "360 ÷ 4 = 9 tens = {b:90}", 34]]}, {"k": "gk", "p": [["bar", [["", [[9, "9 hundreds", "r"], [9, "9 hundreds", "r"], [9, "9 hundreds", "r"], [9, "9 hundreds", "r"]]]], {"top": "36 hundreds"}], ["eq", "3,600 ÷ 4 = 9 hundreds", 34]]}, {"k": "gk", "p": [["bar", [["", [[9, "9 hundreds", "r"], [9, "9 hundreds", "r"], [9, "9 hundreds", "r"], [9, "9 hundreds", "r"]]]], {"top": "36 hundreds"}], ["eq", "9 hundreds = {b:900}", 34]]}, {"k": "gk", "p": [["eq", "36 ÷ 4 = {b:9}", 38], ["eq", "360 ÷ 4 = 9 tens = {b:90}", 38], ["eq", "3,600 ÷ 4 = 9 hundreds = {b:900}", 38]]}]
  },
  "youdo-0": {
   "goal": "We find: 80 × 7 and 800 × 7.",
@@ -181,7 +185,8 @@
    "800 × 7 is 56 hundreds.",
    "That is 5,600."
   ],
-  "answer": "80 × 7 = 560 and 800 × 7 = 5,600."
+  "answer": "80 × 7 = 560 and 800 × 7 = 5,600.",
+  "keep": [0, {"k": "gk", "p": [["row", ["col", ["arr", 8, 7], ["t", "each counter is 10", "k", 20]], ["col", ["eq", "80 × 7 = 56 tens", 32], ["eq", "56 tens = {b:560}", 32]], {"gap": 50}]]}, {"k": "gk", "p": [["row", ["col", ["arr", 8, 7], ["t", "each counter is 100", "k", 20]], ["col", ["eq", "800 × 7 = 56 hundreds", 32], ["eq", "56 hundreds = [?]", 32]], {"gap": 24}]]}, {"k": "gk", "p": [["row", ["col", ["arr", 8, 7], ["t", "each counter is 100", "k", 20]], ["col", ["eq", "800 × 7 = 56 hundreds", 32], ["eq", "56 hundreds = {b:5,600}", 32]], {"gap": 24}]]}, {"k": "gk", "p": [["eq", "8 × 7 = 56", 38], ["eq", "80 × 7 = 56 tens = {b:560}", 38], ["eq", "800 × 7 = 56 hundreds = {b:5,600}", 38]]}]
  },
  "youdo-1": {
   "goal": "We find: 21 tens ÷ 7 and 210 ÷ 7.",
@@ -197,7 +202,8 @@
    "21 tens ÷ 7 = 3 tens.",
    "210 ÷ 7 = 30."
   ],
-  "answer": "21 tens ÷ 7 = 3 tens and 210 ÷ 7 = 30."
+  "answer": "21 tens ÷ 7 = 3 tens and 210 ÷ 7 = 30.",
+  "keep": [0, {"k": "gk", "p": [["row", ["col", ["arr", 7, 3], ["t", "each counter is 10", "k", 20]], ["col", ["eq", "21 tens ÷ 7", 32], ["eq", "= {b:3} tens", 32]], {"gap": 50}]]}, {"k": "gk", "p": [["row", ["col", ["arr", 7, 3], ["t", "each counter is 10", "k", 20]], ["col", ["eq", "210 = 21 tens", 32], ["eq", "3 tens = {b:30}", 32]], {"gap": 50}]]}, {"k": "gk", "p": [["eq", "21 ÷ 7 = 3", 38], ["eq", "21 tens ÷ 7 = {b:3} tens", 38], ["eq", "210 ÷ 7 = {b:30}", 38]]}]
  },
  "youdo-2": {
   "goal": "We find: 5 × 700 = ?",
@@ -233,7 +239,8 @@
    "6 × 400 = 2,400. False.",
    "2,400 ÷ 4 = 600. True."
   ],
-  "answer": "We circle 60 × 4 = 240, 240 ÷ 6 = 40 and 2,400 ÷ 4 = 600, but 6 × 400 = 240 is false."
+  "answer": "We circle 60 × 4 = 240, 240 ÷ 6 = 40 and 2,400 ÷ 4 = 600, but 6 × 400 = 240 is false.",
+  "keep": [{"k": "gk", "p": [["row", ["col", ["arr", 4, 6], ["t", "each counter is 10", "k", 20]], ["col", ["eq", "60 × 4 = 24 tens", 32], ["eq", "24 tens = {b:240}", 32]], {"gap": 50}]]}, {"k": "gk", "p": [["row", ["col", ["arr", 6, 4], ["t", "each counter is 10", "k", 20]], ["col", ["eq", "24 tens ÷ 6 = 4 tens", 32], ["eq", "4 tens = {b:40}", 32]], {"gap": 50}]]}, {"k": "gk", "p": [["row", ["col", ["arr", 6, 4], ["t", "each counter is 100", "k", 20]], ["col", ["eq", "6 × 400 = 24 hundreds", 32], ["eq", "= {b:2,400}, not 240", 32]], {"gap": 24}]]}, {"k": "gk", "p": [["row", ["col", ["arr", 4, 6], ["t", "each counter is 100", "k", 20]], ["col", ["eq", "24 hundreds ÷ 4", 32], ["eq", "= 6 hundreds = {b:600}", 32]], {"gap": 24}]]}, {"k": "cards", "items": [["60 × 4 = 240", "24 tens: true"], ["240 ÷ 6 = 40", "4 tens: true"], ["6 × 400 = 240", "2,400, not 240: false"], ["2,400 ÷ 4 = 600", "6 hundreds: true"]], "now": [], "w": 2}]
  },
  "youdo-4": {
   "goal": "We decide: true or false, for each one.",
@@ -340,7 +347,16 @@
    "420 ÷ 6 = 70."
   ],
   "answer": "420 ÷ 6 = 70.",
-  "keep": [[{"k": "grp", "n": 6, "each": 7}, {"k": "gk", "p": [["eq", "42 ÷ 6 = 7", 36]]}], [{"k": "pv", "cols": "H T O", "rows": ["420"], "hl": ["H", "T"]}, {"k": "gk", "p": [["eq", "420 = 42 tens", 32]]}], [{"k": "grp", "n": 6, "each": 1, "as": "txt", "t": "7 tens"}, {"k": "gk", "p": [["eq", "42 tens ÷ 6 = 7 tens", 32]]}], [{"k": "grp", "n": 6, "each": 1, "as": "txt", "t": "70"}, {"k": "gk", "p": [["eq", "420 ÷ 6 = {b:70}", 36]]}]]
+  "keep": [[{"k": "grp", "n": 6, "each": 7}, {"k": "gk", "p": [["eq", "42 ÷ 6 = 7", 36]]}], [{"k": "pv", "cols": "H T O", "rows": ["420"], "hl": ["H", "T"]}, {"k": "gk", "p": [["eq", "420 = 42 tens", 32]]}], [{"k": "grp", "n": 6, "each": 1, "as": "txt", "t": "7 tens"}, {"k": "gk", "p": [["eq", "42 tens ÷ 6 = 7 tens", 32]]}], [{"k": "grp", "n": 6, "each": 1, "as": "txt", "t": "70"}, {"k": "gk", "p": [["eq", "420 ÷ 6 = {b:70}", 36]]}]],
+  "pic": {"fp": "1766vrp", "make": [
+    ["Make 6 rows of 7 counters. 42 ÷ 6 = 7.", [{"k": "arr", "r": 6, "c": 7, "top": "7", "side": "42"}, {"k": "eq", "rows": ["42 ÷ 6 = 7"]}]],
+    ["Change each counter to a ten. Now you have 42 tens: 420.", {"k": "gk", "p": [["trk", ["10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10"], {"per": 7, "z": 20}]]}],
+    ["Look at 1 row. How many tens? What number is that?", [{"k": "gk", "p": [["trk", ["10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10"], {"per": 7, "z": 20, "now": [0, 1, 2, 3, 4, 5, 6]}]]}, {"k": "eq", "rows": ["42 tens ÷ 6 = ? tens"]}]]], "see": [
+    ["We know 42 ÷ 6 = 7. 6 rows have 7 in each row.", [{"k": "arr", "r": 6, "c": 7, "top": "7", "side": "42"}, {"k": "eq", "rows": ["42 ÷ 6 = 7"]}]],
+    ["Now look at 420. How many tens is that?", [{"k": "pv", "cols": "H T O", "rows": ["420"], "hl": ["H", "T"]}, {"k": "eq", "rows": ["420 = ? tens"]}]],
+    ["420 is 42 tens. Share 42 tens into 6 rows. How many in each row?", [{"k": "gk", "p": [["trk", ["10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10", "10"], {"per": 7, "z": 20}]]}, {"k": "eq", "rows": ["42 tens ÷ 6 = ? tens"]}]],
+    ["Each row has 7 tens. Count 1 row in 10s. Where do you land?", [{"k": "gk", "p": [["trk", ["10", "10", "10", "10", "10", "10", "10"]]]}, {"k": "line", "lo": 0, "hi": 80, "step": 10, "ask": [70], "lab": [0, 10, 20, 30], "jumps": [[0, 10, "10"], [10, 20, "10"], [20, 30, "10"], [30, 40, "10"], [40, 50, "10"], [50, 60, "10"], [60, 70, "10"]]}]],
+    ["So write 7 tens as a number.", {"k": "eq", "rows": ["42 ÷ 6 = 7", "420 ÷ 6 = ?"]}]]}
  },
  "pre-1": {
   "goal": "We find: how many hundreds are in 300.",

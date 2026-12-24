@@ -262,7 +262,7 @@ _sup26(L, {
            "“Stars again and again make a star pattern.”", [_STAR]),
         _S(["Clap, jump, clap, jump with the class.", "Say each word as you do it."], ["Point to each picture and do it.", "Say what comes next: clap."],
            "“Clap, jump goes again and again: a pattern.”", [{"k": "patternmaker", "pattern": "AB", "repeats": 3, "blanks": 1, "items": "colors", "label": "AB, like clap, jump"}]),
-        _S(["Walk round the room with a child.", "Touch a pattern on a rug, a shirt or the wall.", "Ask: “What goes again and again?”"], ["Point to each T-shirt and name its pattern.", "Find one like it in the room."],
+        _S(["Walk around the room with a child.", "Touch a pattern on a rug, a shirt or the wall.", "Ask: “What goes again and again?”"], ["Point to each T-shirt and name its pattern.", "Find one like it in the room."],
            "“If it happens again and again, it is a pattern.”", [_SP, _ST, _STAR]),
     ],
     "youdo": [

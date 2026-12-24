@@ -348,7 +348,8 @@
    "5 + 5 = 10.",
    "50 + 50 = 100."
   ],
-  "answer": "The missing numbers are 5 and 50."
+  "answer": "The missing numbers are 5 and 50.",
+  "keep": [{"k": "gk", "p": [["tf", 5, 5], ["eq", "5 + {b:5} = 10", 38]]}, {"k": "gk", "p": [["b10", 0, 5, 0, {"a": [0, 5, 0]}], ["eq", "5 tens + 5 tens = 10 tens", 30]]}, {"k": "gk", "p": [["row", ["col", ["tf", 5, 5], ["eq", "5 + {b:5} = 10", 34]], ["col", ["b10", 0, 5, 0, {"a": [0, 5, 0]}], ["eq", "50 + {b:50} = 100", 34]], {"gap": 60}]]}]
  },
  "youdo-3": {
   "goal": "We find: ? + 10 = 100, 100 = 40 + ?, ? + 20 = 100",
@@ -364,7 +365,8 @@
    "Then I write tens.",
    "90, 60, 80."
   ],
-  "answer": "The missing numbers are 90, 60 and 80."
+  "answer": "The missing numbers are 90, 60 and 80.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 9, 0, {"a": [0, 1, 0]}], ["eq", "{b:90} + 10 = 100", 38]]}, {"k": "gk", "p": [["b10", 0, 4, 0, {"a": [0, 6, 0]}], ["eq", "100 = 40 + {b:60}", 38]]}, {"k": "gk", "p": [["b10", 0, 8, 0, {"a": [0, 2, 0]}], ["eq", "{b:80} + 20 = 100", 38]]}, {"k": "gk", "p": [["eq", "{b:90} + 10 = 100", 38], ["eq", "100 = 40 + {b:60}", 38], ["eq", "{b:80} + 20 = 100", 38]]}]
  },
  "youdo-4": {
   "goal": "We decide: true or false, for each one.",
@@ -481,6 +483,43 @@
    "Both must be tens.",
    "30 + 70 = 100."
   ],
-  "answer": "Ebtisam only made one number into tens. 30 + 70 = 100."
+  "answer": "Ebtisam only made one number into tens. 30 + 70 = 100.",
+  "keep": [0, {"k": "gk", "p": [["b10", 0, 3, 0, {"a": [0, 0, 7]}], ["eq", "30 + 7 = 37", 38]]}, {"k": "gk", "p": [["b10", 0, 3, 0, {"a": [0, 7, 0]}], ["eq", "3 tens + 7 tens = 10 tens", 30]]}, {"k": "gk", "p": [["b10", 0, 3, 0, {"a": [0, 7, 0]}], ["eq", "30 + {b:70} = 100", 38]]}]
+ },
+ "youdo-8": {
+  "goal": "We decide: which is NOT a bond to 100.",
+  "steps": [
+   "Check 80 + 20. 8 tens + 2 tens = 10 tens.",
+   "Check 50 + 60. 5 tens + 6 tens = 11 tens.",
+   "Check 10 + 90. 1 ten + 9 tens = 10 tens.",
+   "So 50 + 60 is NOT a bond to 100. Circle it."
+  ],
+  "why": "5 + 6 is 11, so 50 + 60 is 110, not 100.",
+  "say": [
+   "I check each bond to 10.",
+   "5 + 6 = 11, not 10.",
+   "50 + 60 is not 100."
+  ],
+  "answer": "50 + 60 is not a bond to 100.",
+  "pic": {"fp": "bydfat", "first": true, "write": [{"k": "gk", "p": [["opt", [["80 + 20", "now"], "50 + 60", "10 + 90"]], ["b10", 0, 8, 0, {"a": [0, 2, 0]}], ["eq", "8 tens + 2 tens = {b:10} tens", 32]]}, {"k": "gk", "p": [["opt", [["80 + 20", "dim"], ["50 + 60", "now"], "10 + 90"]], ["b10", 0, 5, 0, {"a": [0, 6, 0]}], ["eq", "5 tens + 6 tens = {b:11} tens", 32]]}, {"k": "gk", "p": [["opt", [["80 + 20", "dim"], ["50 + 60", "dim"], ["10 + 90", "now"]]], ["b10", 0, 1, 0, {"a": [0, 9, 0]}], ["eq", "1 ten + 9 tens = {b:10} tens", 32]]}, {"k": "gk", "p": [["opt", ["80 + 20", ["50 + 60", "now"], "10 + 90"]], ["b10", 0, 5, 0, {"a": [0, 6, 0]}], ["eq", "5 tens + 6 tens = {b:11} tens", 32]]}], "see": [["Read the 3 bonds. 100 is 10 tens.", {"k": "gk", "p": [["opt", ["80 + 20", "50 + 60", "10 + 90"]], ["b10", 0, 10, 0, {"lab": "100"}]]}], ["Draw 8 tens and 2 tens. Is it 10 tens?", {"k": "gk", "p": [["opt", [["80 + 20", "now"], "50 + 60", "10 + 90"]], ["b10", 0, 8, 0, {"a": [0, 2, 0]}], ["eq", "8 tens + 2 tens = [?] tens", 32]]}], ["Draw 5 tens and 6 tens. Is it 10 tens?", {"k": "gk", "p": [["opt", ["80 + 20", ["50 + 60", "now"], "10 + 90"]], ["b10", 0, 5, 0, {"a": [0, 6, 0]}], ["eq", "5 tens + 6 tens = [?] tens", 32]]}], ["Draw 1 ten and 9 tens. Is it 10 tens?", {"k": "gk", "p": [["opt", ["80 + 20", "50 + 60", ["10 + 90", "now"]]], ["b10", 0, 1, 0, {"a": [0, 9, 0]}], ["eq", "1 ten + 9 tens = [?] tens", 32]]}], ["So circle the one that does not make 10 tens.", {"k": "gk", "p": [["opt", ["80 + 20", "50 + 60", "10 + 90"]], ["b10", 0, 10, 0, {"lab": "100"}]]}]], "make": [["Make 80 + 20: 8 rods and 2 rods. How many tens?", {"k": "gk", "p": [["opt", ["80 + 20"]], ["b10", 0, 8, 0, {"a": [0, 2, 0]}], ["eq", "8 tens + 2 tens = [?] tens", 32]]}], ["Make 50 + 60: 5 rods and 6 rods. How many tens?", {"k": "gk", "p": [["opt", ["50 + 60"]], ["b10", 0, 5, 0, {"a": [0, 6, 0]}], ["eq", "5 tens + 6 tens = [?] tens", 32]]}], ["Make 10 + 90: 1 rod and 9 rods. How many tens?", {"k": "gk", "p": [["opt", ["10 + 90"]], ["b10", 0, 1, 0, {"a": [0, 9, 0]}], ["eq", "1 ten + 9 tens = [?] tens", 32]]}]]},
+  "ask": "Which is NOT a bond to 100? Circle it. {80 + 20|*50 + 60|10 + 90}"
+ },
+ "youdo-9": {
+  "goal": "We find: Lulwa's mistake.",
+  "steps": [
+   "2 + 8 = 10 is right.",
+   "20 is 2 tens, but 8 is only 8 ones. 20 + 8 = 28.",
+   "Both numbers must be tens: 2 tens + 8 tens = 10 tens.",
+   "So the mistake is 8. It must be 8 tens: 20 + 80 = 100."
+  ],
+  "why": "To make 100, both parts must be tens.",
+  "say": [
+   "20 + 8 is only 28.",
+   "Both must be tens.",
+   "20 + 80 = 100."
+  ],
+  "answer": "Lulwa only made one number into tens. 20 + 80 = 100.",
+  "pic": {"fp": "4w6jcu", "first": true, "write": [{"k": "gk", "p": [["tf", 2, 8], ["eq", "2 + 8 = 10", 38]]}, {"k": "gk", "p": [["b10", 0, 2, 0, {"a": [0, 0, 8]}], ["eq", "20 + 8 = 28", 38]]}, {"k": "gk", "p": [["b10", 0, 2, 0, {"a": [0, 8, 0]}], ["eq", "2 tens + 8 tens = 10 tens", 30]]}, {"k": "gk", "p": [["b10", 0, 2, 0, {"a": [0, 8, 0]}], ["eq", "20 + {b:80} = 100", 38]]}], "see": [["Read what Lulwa says. Is it right?", {"k": "gk", "p": [["eq", "2 + 8 = 10", 38], ["eq", "20 + 8 = 100", 38]]}], ["Draw 2 tens and 8 ones. Is it 100?", {"k": "gk", "p": [["b10", 0, 2, 0, {"a": [0, 0, 8]}], ["eq", "20 + 8 = [?]", 38]]}], ["100 is 10 tens. 2 tens and how many tens?", {"k": "gk", "p": [["b10", 0, 2, 0, {"a": [0, 8, 0]}], ["eq", "2 tens + [?] tens = 10 tens", 30]]}], ["So write the number that makes 100 with 20.", {"k": "gk", "p": [["b10", 0, 2, 0, {"a": [0, 8, 0]}], ["eq", "20 + [?] = 100", 38]]}]], "make": [["Build 20 + 8: 2 rods and 8 cubes.", {"k": "gk", "p": [["b10", 0, 2, 0, {"a": [0, 0, 8]}]]}], ["Build 100: 10 rods.", {"k": "gk", "p": [["b10", 0, 10, 0, {"lab": "100"}]]}], ["Take 2 rods for 20. The other rods are blue.", {"k": "gk", "p": [["b10", 0, 2, 0, {"a": [0, 8, 0]}]]}], ["Count the blue rods in 10s. How much is it?", {"k": "gk", "p": [["b10", 0, 2, 0, {"a": [0, 8, 0]}], ["eq", "20 + [?] = 100", 38]]}]]},
+  "ask": "Lulwa says: “2 + 8 = 10, so 20 + 8 = 100.” Find the mistake. // 20 + [80] = 100"
  }
 }

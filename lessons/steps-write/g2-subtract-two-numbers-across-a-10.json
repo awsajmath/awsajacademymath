@@ -296,11 +296,10 @@
  "youdo-7": {
   "goal": "We find: the total for both classes.",
   "steps": [
-   "3B, ones: exchange a ten. 16 − 8 = 8.",
-   "3B: 426 − 118 = 308.",
-   "Both: 426 + 308. Ones: 6 + 8 = 14.",
-   "426 + 308 = 734.",
-   "So both classes collect 734 riyals."
+   "Class 3A collects 426. Class 3B collects 118 less.",
+   "Find 3B: 426 − 118 = 308.",
+   "Put both classes together: 426 + 308.",
+   "So 3B collects 308 riyals, and both classes collect 734 riyals."
   ],
   "why": "3B is 118 less than 3A, and both means put together.",
   "say": [
@@ -308,7 +307,8 @@
    "426 + 308 = 734.",
    "734 riyals in total."
   ],
-  "answer": "Class 3B collects 308 riyals. Both classes collect 734 riyals."
+  "answer": "Class 3B collects 308 riyals. Both classes collect 734 riyals.",
+  "keep": [1, {"k": "gk", "p": [["bar", [["3A", [[426, "426", "r"]]], ["3B", [[308, "308", "b"], [118, "118 less", "e"]]]], {}], ["eq", "426 − 118 = {b:308}", 38]]}, {"k": "gk", "p": [["bar", [["", [[426, "3A: 426", "r"], [308, "3B: 308", "b"]]]], {"top": "?"}], ["eq", "426 + 308 = [?]", 38]]}, {"k": "gk", "p": [["bar", [["", [[426, "3A: 426", "r"], [308, "3B: 308", "b"]]]], {"top": "734"}], ["eq", "426 + 308 = {b:734}", 38]]}]
  },
  "ido-1": {
   "goal": "We decide: which one needs an exchange? Then we find 234 − 125.",
@@ -345,9 +345,16 @@
     ["14 ones. 14 − 5 = ?", {"k": "own", "marks": [["line", 438, 106, 464, 80, "r"], ["t", 451, 52, "2", "r", 24], ["line", 492, 106, 518, 80, "r"], ["t", 505, 52, "14", "r", 24], ["path", "M480,34 h50 v189 h-50 Z", "o"], ["t", 505, 198, "?", "r", 26]]}],
     ["14 − 5 = 9. Write 9 in the ones.", {"k": "own", "marks": [["line", 438, 106, 464, 80, "r"], ["t", 451, 52, "2", "r", 24], ["line", 492, 106, 518, 80, "r"], ["t", 505, 52, "14", "r", 24], ["path", "M480,34 h50 v189 h-50 Z", "o"], ["t", 505, 198, "9", "b", 30]]}],
     ["So take the tens and the hundreds. Write 234 − 125.", {"k": "own", "marks": [["line", 438, 106, 464, 80, "r"], ["t", 451, 52, "2", "r", 24], ["line", 492, 106, 518, 80, "r"], ["t", 505, 52, "14", "r", 24], ["t", 505, 198, "9", "b", 30], ["t", 451, 198, "?", "r", 26], ["t", 397, 198, "?", "r", 26]]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M150,34 h50 v189 h-50 Z", "o"]]},
+    {"k": "own", "marks": [["line", 438, 106, 464, 80, "r"], ["t", 451, 52, "2", "r", 24], ["line", 492, 106, 518, 80, "r"], ["t", 505, 52, "14", "r", 24]]},
+    {"k": "own", "marks": [["line", 438, 106, 464, 80, "r"], ["t", 451, 52, "2", "r", 24], ["line", 492, 106, 518, 80, "r"], ["t", 505, 52, "14", "r", 24], ["path", "M480,34 h50 v189 h-50 Z", "o"], ["t", 505, 198, "9", "b", 30]]},
+    {"k": "own", "marks": [["line", 438, 106, 464, 80, "r"], ["t", 451, 52, "2", "r", 24], ["line", 492, 106, 518, 80, "r"], ["t", 505, 52, "14", "r", 24], ["t", 505, 198, "9", "b", 30], ["t", 451, 198, "?", "r", 26], ["t", 451, 198, "0", "b", 30]]},
+    {"k": "own", "marks": [["line", 438, 106, 464, 80, "r"], ["t", 451, 52, "2", "r", 24], ["line", 492, 106, 518, 80, "r"], ["t", 505, 52, "14", "r", 24], ["t", 505, 198, "9", "b", 30], ["t", 451, 198, "?", "r", 26], ["t", 451, 198, "0", "b", 30], ["t", 397, 198, "1", "b", 30]]},
+    {"k": "own", "marks": [["t", 67, 198, "1", "b", 30], ["t", 121, 198, "1", "b", 30], ["t", 175, 198, "1", "b", 30], ["line", 438, 106, 464, 80, "r"], ["t", 451, 52, "2", "r", 24], ["line", 492, 106, 518, 80, "r"], ["t", 505, 52, "14", "r", 24], ["t", 505, 198, "9", "b", 30], ["t", 451, 198, "?", "r", 26], ["t", 451, 198, "0", "b", 30], ["t", 397, 198, "1", "b", 30], ["path", "M326,-8 h214 v240 h-214 Z", "b"]], "crop": [-10, -14, 562, 256]}
    ]
-  },
-  "fill": ["0", "1"]
+  }
  },
  "wedo-3": {
   "goal": "We find: the 2 missing digits.",
@@ -454,7 +461,8 @@
     ["So write the top tens digit. Then work out the hundreds, 6 − 1.", {"k": "own", "marks": [["t", 121, 60, "?", "r", 26], ["t", 67, 168, "?", "r", 26], ["line", 163, 73, 183, 51, "r"], ["t", 188, 42, "12", "r", 18], ["t", 292, 60, "8 + 1 = ?", "n", 34], ["t", 292, 114, "6 − 1 = ?", "n", 34]], "crop": [0, -4, 380, 207]}]
    ]
   },
-  "fill": ["9", "5", "9", "5"]
+  "fill": ["9", "5", "9", "5"],
+  "mid": {"4": ["5", "5", null, null]}
  },
  "youdo-4": {
   "goal": "We decide: is Yousef correct that 453 − 218 is 245?",
@@ -493,5 +501,30 @@
    ]
   },
   "fill": ["3"]
+ },
+ "youdo-8": {
+  "goal": "We find: the 2 missing digits.",
+  "steps": [
+   "Ones: 5 + 8 = 13. The top ones digit is 3.",
+   "13 ones means 1 ten was exchanged.",
+   "Tens: 6 − 1 = 5.",
+   "5 − 4 = 1. The bottom tens digit is 4.",
+   "So the digits are 3 and 4: 763 − 348 = 415."
+  ],
+  "why": "When the answer has more ones than the top number, a ten was exchanged.",
+  "say": [
+   "13 − 8 = 5.",
+   "1 ten was exchanged.",
+   "5 − 4 = 1.",
+   "The missing digits are 3 and 4."
+  ],
+  "answer": "The missing digits are 3 and 4: 763 − 348 = 415.",
+  "pic": {"fp": "39wv4m", "make": [["Look at the ones. 5 are left. Put down 5 counters.", [{"k": "own", "marks": [["ring", 155, 148, 40, 40]], "h": 170}, {"k": "gk", "p": [["cu", [[5, "r"]], {"per": 8}]]}]], ["Put back the 8 that were taken. How many ones were there?", [{"k": "own", "marks": [["ring", 155, 94, 40, 40]], "h": 170}, {"k": "gk", "p": [["cu", [[5, "r"], [8, "b"]], {"per": 15, "lab": "5 + 8 = ?"}]]}]], ["13 counters. Make 1 ten. How many ones are over?", [{"k": "own", "marks": [["ring", 155, 40, 40, 40]], "h": 170}, {"k": "gk", "p": [["cu", [[5, "r"], [8, "b"]], {"per": 15, "lab": "13"}]]}]], ["Now the tens. There are 6 rods. 1 rod was exchanged. How many rods are left?", [{"k": "own", "marks": [["ring", 101, 40, 40, 40]], "h": 170}, {"k": "gk", "p": [["b10", 0, 6, 0, {"x": [0, 1, 0], "lab": "6 − 1 = ?"}]]}]], ["5 rods. Take rods until 1 is left. How many did you take?", [{"k": "own", "marks": [["ring", 101, 94, 40, 40], ["ring", 101, 148, 40, 40]], "h": 170}, {"k": "gk", "p": [["b10", 0, 5, 0, {"lab": "5 − ? = 1"}]]}]]], "see": [["Look at the chart. 2 digits are missing.", {"k": "own", "marks": [["ring", 155, 40, 40, 40], ["ring", 101, 94, 40, 40]], "crop": [0, -4, 380, 207]}], ["Ones: something take away 8 leaves 5. Add back: 5 + 8 = ?", {"k": "own", "marks": [["path", "M150,34 h50 v159 h-50 Z", "o"], ["t", 292, 60, "? − 8 = 5", "n", 34], ["t", 292, 114, "5 + 8 = ?", "n", 34]], "crop": [0, -4, 380, 207]}], ["5 + 8 = 13. There were 13 ones. 1 ten was exchanged.", {"k": "own", "marks": [["path", "M150,34 h50 v159 h-50 Z", "o"], ["t", 292, 60, "13 − 8 = 5", "n", 34]], "crop": [0, -4, 380, 207]}], ["Tens: there were 6. 1 ten was exchanged. 6 − 1 = ?", {"k": "own", "marks": [["path", "M96,34 h50 v159 h-50 Z", "o"], ["t", 292, 60, "13 − 8 = 5", "n", 34], ["t", 292, 114, "6 − 1 = ?", "n", 34]], "crop": [0, -4, 380, 207]}], ["6 − 1 = 5. Think: 5 take away what leaves 1?", {"k": "own", "marks": [["line", 109, 73, 129, 51, "r"], ["t", 139, 42, "5", "r", 18], ["path", "M96,34 h50 v159 h-50 Z", "o"], ["t", 292, 60, "13 − 8 = 5", "n", 34], ["t", 292, 114, "5 − ? = 1", "n", 34]], "crop": [0, -4, 380, 207]}], ["So write the 2 missing digits. Add to check.", [{"k": "own", "marks": [["t", 175, 60, "?", "r", 26], ["t", 121, 114, "?", "r", 26], ["line", 109, 73, 129, 51, "r"], ["t", 139, 42, "5", "r", 18]], "h": 180}, {"k": "eq", "rows": ["415 + 3?8 = 76?"]}]]]},
+  "fill": [
+   "3",
+   "4",
+   "4",
+   "3"
+  ]
  }
 }

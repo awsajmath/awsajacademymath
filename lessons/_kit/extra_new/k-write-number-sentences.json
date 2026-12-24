@@ -1,0 +1,411 @@
+{
+ "id": "K_Write_number_sentences",
+ "module": "k_write_number_sentences",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Find 2 ways to make 6.\", svg=crow(0, 0, 6, write=True),\n             work='<p class=\"frame\"><span class=\"box\" data-an=\"5\"></span> + <span class=\"box\" data-an=\"1\"></span> = 6</p><p class=\"frame\"><span class=\"box\" data-an=\"3\"></span> + <span class=\"box\" data-an=\"3\"></span> = 6</p>', a=\"Any 2, e.g. 5 + 1 = 6, 3 + 3 = 6, 6 + 0 = 6\",\n             notes=\"Color some red, the rest yellow. Write the sentence. Then find another way.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 6}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 6, &quot;parts&quot;: [&quot;?&quot;, &quot;?&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we find 2 ways to make 6.</p><h4>Teaching point</h4><p>One whole can split into parts in many ways. The whole stays 6 every time.</p><h4>How to do it</h4><ol><li>Color some counters red.</li><li>Color the rest yellow.</li><li>Write ___ + ___ = 6.</li><li>Color a new way. Write it.</li></ol><h4>Teacher words</h4><p>“How many red? How many yellow? Find another way.”</p><h4>ELL access</h4><p>Students say: “6 splits into parts / *many ways*. / The whole stays 6. | [5] + [1] = 6. / [3] + [3] = 6.”</p><h4>Tier 2-3 access</h4><p>Fewer: find 1 way only. Give 5 + 1 = 6 as a start.</p><h4>Watch for</h4><p>Writing the same sentence twice. Response: “Turn over one more counter. What is it now?”</p><h4>If stuck</h4><p>Use real counters: turn some over.</p><h4>This shows</h4><p>Finds more than one way to make 6.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 6}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 6, &quot;parts&quot;: [&quot;?&quot;, &quot;?&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Drop 6 two-color counters on the table.</li><li>Count the red and the yellow.</li><li>Write the number sentence.</li><li>Drop them again for a new way.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 6, &quot;rows&quot;: 6}]\"></div><h5>Visual</h5><ol><li>Color some circles red and the rest yellow.</li><li>Write the number sentence.</li><li>Draw 6 circles and color them a new way.</li><li>Write the new number sentence.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 6, &quot;rows&quot;: 6}]\"></div><h5>Teacher words</h5><p>“There are 6 every time. 5 + 1 = 6. 3 + 3 = 6.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 6, &quot;parts&quot;: [&quot;?&quot;, &quot;?&quot;], &quot;answers&quot;: [5, 1]}, {&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 6, &quot;rows&quot;: 6}, {&quot;k&quot;: &quot;partmat&quot;, &quot;whole&quot;: 6, &quot;parts&quot;: [5, 1], &quot;start&quot;: &quot;whole&quot;}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me 2 ways to make 6.&quot;, &quot;frame&quot;: &quot;___ and ___ make 4.&quot;, &quot;correct_when&quot;: &quot;Says it (or points while the adult says it): Any 2, e.g. 5 + 1 = 6, 3 + 3 = 6, 6 + 0 = 6&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 6, &quot;parts&quot;: [&quot;?&quot;, &quot;?&quot;], &quot;answers&quot;: [5, 1]}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: 2 ways to make 6.",
+    "steps": [
+     "Color some red and the rest yellow.",
+     "Count: 1 red and 5 yellow.",
+     "Now color a new way: 3 red and 3 yellow.",
+     "So 1 + 5 = 6 and 3 + 3 = 6 are 2 ways."
+    ],
+    "why": "We can split 6 in many ways. The whole stays 6.",
+    "say": [
+     "The whole is 6.",
+     "The parts can change.",
+     "3 plus 3 is equal to 6."
+    ],
+    "answer": "Any 2 ways. For example, 1 + 5 = 6 and 3 + 3 = 6.",
+    "note": "Many answers are right: 0 + 6, 1 + 5, 2 + 4, 3 + 3, 4 + 2, 5 + 1, 6 + 0. The colors in the pictures are only one example.",
+    "pic": {
+     "fp": "hmvlgq",
+     "make": [
+      [
+       "Take 6 two-color counters.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Shake them. Drop them.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            1,
+            "r"
+           ],
+           [
+            1,
+            "y"
+           ],
+           [
+            1,
+            "r"
+           ],
+           [
+            1,
+            "y"
+           ],
+           [
+            1,
+            "r"
+           ],
+           [
+            1,
+            "y"
+           ]
+          ],
+          {
+           "per": 11,
+           "d": 44
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Count the red. Count the yellow. Write the numbers.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            1,
+            "r"
+           ],
+           [
+            1,
+            "y"
+           ],
+           [
+            1,
+            "r"
+           ],
+           [
+            1,
+            "y"
+           ],
+           [
+            1,
+            "r"
+           ],
+           [
+            1,
+            "y"
+           ]
+          ],
+          {
+           "per": 11,
+           "d": 44
+          }
+         ],
+         [
+          "eq",
+          "[?] + [?] = 6",
+          44
+         ]
+        ]
+       }
+      ],
+      [
+       "Drop them again. Find a new way.",
+       [
+        {
+         "k": "own",
+         "h": 130
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "eq",
+           "[?] + [?] = 6",
+           44
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Look at the circles. The whole is 6.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Color some circles red.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            1,
+            "r"
+           ],
+           [
+            5,
+            "e"
+           ]
+          ],
+          {
+           "per": 11,
+           "d": 44
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Color the rest yellow.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            1,
+            "r"
+           ],
+           [
+            5,
+            "y"
+           ]
+          ],
+          {
+           "per": 11,
+           "d": 44
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Count the red. Count the yellow. Write the 2 parts.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cu",
+          [
+           [
+            1,
+            "r"
+           ],
+           [
+            5,
+            "y"
+           ]
+          ],
+          {
+           "per": 11,
+           "d": 44
+          }
+         ],
+         [
+          "eq",
+          "[?] + [?] = 6",
+          44
+         ]
+        ]
+       }
+      ],
+      [
+       "So color the circles a new way. Write a new sentence.",
+       [
+        {
+         "k": "own",
+         "h": 130
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "eq",
+           "[?] + [?] = 6",
+           44
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "cu",
+         [
+          [
+           1,
+           "r"
+          ],
+          [
+           5,
+           "y"
+          ]
+         ],
+         {
+          "per": 11,
+          "d": 44
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "cu",
+         [
+          [
+           1,
+           "r"
+          ],
+          [
+           5,
+           "y"
+          ]
+         ],
+         {
+          "per": 11,
+          "d": 44
+         }
+        ],
+        [
+         "eq",
+         "1 + 5 = [?]",
+         40
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "cu",
+         [
+          [
+           1,
+           "r"
+          ],
+          [
+           5,
+           "y"
+          ]
+         ],
+         {
+          "per": 11,
+          "d": 44
+         }
+        ],
+        [
+         "eq",
+         "1 + 5 = [?]",
+         40
+        ],
+        [
+         "cu",
+         [
+          [
+           3,
+           "r"
+          ],
+          [
+           3,
+           "y"
+          ]
+         ],
+         {
+          "per": 11,
+          "d": 44
+         }
+        ],
+        [
+         "eq",
+         "3 + 3 = [?]",
+         40
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "cu",
+         [
+          [
+           1,
+           "r"
+          ],
+          [
+           5,
+           "y"
+          ]
+         ],
+         {
+          "per": 11,
+          "d": 44
+         }
+        ],
+        [
+         "eq",
+         "{b:1} + {b:5} = 6",
+         40
+        ],
+        [
+         "cu",
+         [
+          [
+           3,
+           "r"
+          ],
+          [
+           3,
+           "y"
+          ]
+         ],
+         {
+          "per": 11,
+          "d": 44
+         }
+        ],
+        [
+         "eq",
+         "{b:3} + {b:3} = 6",
+         40
+        ]
+       ]
+      }
+     ],
+     "first": true
+    },
+    "ask": "Find 2 ways to make 6. // [1] + [5] = 6  [3] + [3] = 6"
+   },
+   "g3": {
+    "say": "Let's find 2 ways to make 6.",
+    "ask": "What are 2 ways to make 6?",
+    "right": "Any 2, e.g. 5 + 1 = 6, 3 + 3 = 6, 6 + 0 = 6",
+    "mistake": "Writes 5 + 1 = 6 twice: does not find a new way."
+   },
+   "materials": "6 two-color counters"
+  }
+ ]
+}

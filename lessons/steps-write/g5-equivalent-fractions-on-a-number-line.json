@@ -647,18 +647,18 @@
  "exit-0": {
   "goal": "We find: 2 fractions for the same point.",
   "steps": [
-   "Line A: count the equal parts from 0 to 1. There are 6: sixths.",
-   "Count from 0 to the point: 4 parts. Write 4 over 6.",
+   "Line A: count the equal parts from 0 to 1. There are 9: ninths.",
+   "Count from 0 to the point: 6 parts. Write 6 over 9.",
    "Line B: there are 3 equal parts. The point is at 2. Write 2 over 3.",
-   "So 4/6 = 2/3. The point is at the same place on both lines."
+   "So 6/9 = 2/3. The point is at the same place on both lines."
   ],
   "why": "The 2 points are the same distance from 0, so the fractions are equal.",
   "say": [
-   "Line A: 4 out of 6.",
+   "Line A: 6 out of 9.",
    "Line B: 2 out of 3.",
-   "4/6 = 2/3."
+   "6/9 = 2/3."
   ],
-  "answer": "4/6 = 2/3",
-  "keep": [{"k": "own", "marks": [["path", "M70 20 q17.5 -26 35 0", "r"], ["path", "M105 20 q17.5 -26 35 0", "r"], ["path", "M140 20 q17.5 -26 35 0", "r"], ["path", "M175 20 q17.5 -26 35 0", "r"], ["path", "M210 20 q17.5 -26 35 0", "r"], ["path", "M245 20 q17.5 -26 35 0", "r"], ["t", 210, 120.5, "6", "b", 32]]}, {"k": "own", "marks": [["path", "M70 20 q17.5 -26 35 0", "r"], ["path", "M105 20 q17.5 -26 35 0", "r"], ["path", "M140 20 q17.5 -26 35 0", "r"], ["path", "M175 20 q17.5 -26 35 0", "r"], ["t", 210, 75, "4", "b", 32], ["t", 210, 120.5, "6", "b", 32]]}, {"k": "own", "marks": [["path", "M70 180 q35.0 -26 70 0", "r"], ["path", "M140 180 q35.0 -26 70 0", "r"], ["t", 210, 75, "4", "b", 32], ["t", 210, 120.5, "6", "b", 32], ["t", 210, 235, "2", "b", 32], ["t", 210, 280.5, "3", "b", 32]]}, [{"k": "own", "marks": [["t", 210, 75, "4", "b", 32], ["t", 210, 120.5, "6", "b", 32], ["t", 210, 235, "2", "b", 32], ["t", 210, 280.5, "3", "b", 32]], "h": 280}, {"k": "gk", "p": [["eq", "{b:4/6} = {b:2/3}", 36]]}]]
+  "answer": "6/9 = 2/3",
+  "keep": [{"k": "gk", "p": [["fr", [[6, 9, "6/9"]]]]}, {"k": "gk", "p": [["fr", [[6, 9, "6/9"]]]]}, {"k": "gk", "p": [["fr", [[6, 9, "6/9"], [2, 3, "2/3", "g"]]]]}, [{"k": "gk", "p": [["fr", [[6, 9, "6/9"], [2, 3, "2/3", "g"]]]]}, {"k": "eq", "rows": ["6/9 = 2/3"]}]]
  }
 }

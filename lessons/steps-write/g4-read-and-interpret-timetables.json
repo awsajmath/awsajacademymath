@@ -2,13 +2,13 @@
  "pre-0": {
   "goal": "We find: the minutes in 1 hour.",
   "steps": [
-   "The long hand goes round once in 1 hour.",
-   "Count in 5s round the clock: 5, 10, 15 ... 60.",
+   "The long hand goes around once in 1 hour.",
+   "Count in 5s around the clock: 5, 10, 15 ... 60.",
    "So 1 hour = 60 minutes."
   ],
-  "why": "12 jumps of 5 minutes take the long hand all the way round: 60.",
+  "why": "12 jumps of 5 minutes take the long hand all the way around: 60.",
   "say": [
-   "The long hand goes round once.",
+   "The long hand goes around once.",
    "Count in 5s.",
    "1 hour is 60 minutes."
   ],
@@ -111,12 +111,108 @@
   "pic": {
    "fp": "l69yxs",
    "see": [
-    ["Draw the time after noon. 12:00 is noon. After noon is p.m.", {"k": "dline", "top": ["24-hour", "12:00", "13:00", "14:00", "15:00", "15:40"], "bot": ["12-hour", "noon", "", "", "", "?"], "at": [0, 60, 120, 180, 220]}],
-    ["Count on from noon: 13:00 is 1 p.m. 14:00 is 2 p.m.", {"k": "dline", "top": ["24-hour", "12:00", "13:00", "14:00", "15:00", "15:40"], "bot": ["12-hour", "noon", "1 p.m.", "2 p.m.", "", "?"], "at": [0, 60, 120, 180, 220]}],
-    ["So count 1 more hour. Keep the 40 minutes. Write the time.", [{"k": "dline", "top": ["24-hour", "12:00", "13:00", "14:00", "15:00", "15:40"], "bot": ["12-hour", "noon", "1 p.m.", "2 p.m.", "?", "?"], "at": [0, 60, 120, 180, 220]}, {"k": "eq", "rows": ["15:40 = ? p.m."]}]]
+    [
+     "Draw the time after noon. 12:00 is noon. After noon is p.m.",
+     {
+      "k": "dline",
+      "top": [
+       "24-hour",
+       "12:00",
+       "13:00",
+       "14:00",
+       "15:00",
+       "15:40"
+      ],
+      "bot": [
+       "12-hour",
+       "noon",
+       "",
+       "",
+       "",
+       "?"
+      ],
+      "at": [
+       0,
+       60,
+       120,
+       180,
+       220
+      ]
+     }
+    ],
+    [
+     "Count on from noon: 13:00 is 1 p.m. 14:00 is 2 p.m.",
+     {
+      "k": "dline",
+      "top": [
+       "24-hour",
+       "12:00",
+       "13:00",
+       "14:00",
+       "15:00",
+       "15:40"
+      ],
+      "bot": [
+       "12-hour",
+       "noon",
+       "1 p.m.",
+       "2 p.m.",
+       "",
+       "?"
+      ],
+      "at": [
+       0,
+       60,
+       120,
+       180,
+       220
+      ]
+     }
+    ],
+    [
+     "So count 1 more hour. Keep the 40 minutes. Write the time.",
+     [
+      {
+       "k": "dline",
+       "top": [
+        "24-hour",
+        "12:00",
+        "13:00",
+        "14:00",
+        "15:00",
+        "15:40"
+       ],
+       "bot": [
+        "12-hour",
+        "noon",
+        "1 p.m.",
+        "2 p.m.",
+        "?",
+        "?"
+       ],
+       "at": [
+        0,
+        60,
+        120,
+        180,
+        220
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "15:40 = ? p.m."
+       ]
+      }
+     ]
+    ]
    ]
   },
-  "fill": ["3 p.m.", "3:40", "3:40"]
+  "fill": [
+   "3 p.m.",
+   "3:40",
+   "3:40"
+  ]
  },
  "pre-2": {
   "goal": "We find: what starts at 09:40.",
@@ -135,9 +231,80 @@
   "pic": {
    "fp": "p3aagd",
    "see": [
-    ["Look at the timetable. The times are on the left. The lessons are on the right.", {"k": "own", "marks": [["ring", 8.0, 8.0, 142.0, 44.0], ["ring", 158.0, 8.0, 192.0, 44.0]]}],
-    ["Find 09:40 in the Time column. Put your finger on it.", {"k": "own", "marks": [["ring", 8.0, 8.0, 142.0, 44.0], ["ring", 8.0, 164.0, 142.0, 44.0]]}],
-    ["So slide across the row to the Lesson column. Write what you read.", {"k": "own", "marks": [["ring", 158.0, 8.0, 192.0, 44.0], ["ring", 8.0, 164.0, 142.0, 44.0], ["arrow", 156, 186, 200, 186, "r"]]}]
+    [
+     "Look at the timetable. The times are on the left. The lessons are on the right.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        8.0,
+        8.0,
+        142.0,
+        44.0
+       ],
+       [
+        "ring",
+        158.0,
+        8.0,
+        192.0,
+        44.0
+       ]
+      ]
+     }
+    ],
+    [
+     "Find 09:40 in the Time column. Put your finger on it.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        8.0,
+        8.0,
+        142.0,
+        44.0
+       ],
+       [
+        "ring",
+        8.0,
+        164.0,
+        142.0,
+        44.0
+       ]
+      ]
+     }
+    ],
+    [
+     "So slide across the row to the Lesson column. Write what you read.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        158.0,
+        8.0,
+        192.0,
+        44.0
+       ],
+       [
+        "ring",
+        8.0,
+        164.0,
+        142.0,
+        44.0
+       ],
+       [
+        "arrow",
+        156,
+        186,
+        200,
+        186,
+        "r"
+       ]
+      ]
+     }
+    ]
    ]
   }
  },
@@ -158,15 +325,219 @@
   "pic": {
    "fp": "5fdkto",
    "make": [
-    ["Put paper over the other columns. Now we see only the 12:30 bus.", {"k": "own", "marks": [["fill", 433.6, 4.0, 249.6, 270.0, "w"], ["path", "M433.6,4.0 L683.2,4.0 L683.2,274.0 L433.6,274.0 Z", "n"], ["t", 558.4, 139.0, "paper", "n", 26]]}],
-    ["Put your finger on 12:30. This is the start, the bus station.", {"k": "own", "marks": [["fill", 433.6, 4.0, 249.6, 270.0, "w"], ["path", "M433.6,4.0 L683.2,4.0 L683.2,274.0 L433.6,274.0 Z", "n"], ["t", 558.4, 139.0, "paper", "n", 26], ["ring", 312.8, 8.0, 116.8, 46.0], ["ring", 8.0, 8.0, 296.8, 46.0]]}],
-    ["Move your finger down the column. Stop at the Pool row. Read the time.", {"k": "own", "marks": [["fill", 433.6, 4.0, 249.6, 270.0, "w"], ["path", "M433.6,4.0 L683.2,4.0 L683.2,274.0 L433.6,274.0 Z", "n"], ["t", 558.4, 139.0, "paper", "n", 26], ["arrow", 427.6, 60.0, 427.6, 132.0, "r"], ["ring", 8.0, 116.0, 296.8, 46.0]]}]
+    [
+     "Put paper over the other columns. Now we see only the 12:30 bus.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        433.6,
+        4.0,
+        249.6,
+        270.0,
+        "w"
+       ],
+       [
+        "path",
+        "M433.6,4.0 L683.2,4.0 L683.2,274.0 L433.6,274.0 Z",
+        "n"
+       ],
+       [
+        "t",
+        558.4,
+        139.0,
+        "paper",
+        "n",
+        26
+       ]
+      ]
+     }
+    ],
+    [
+     "Put your finger on 12:30. This is the start, the bus station.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        433.6,
+        4.0,
+        249.6,
+        270.0,
+        "w"
+       ],
+       [
+        "path",
+        "M433.6,4.0 L683.2,4.0 L683.2,274.0 L433.6,274.0 Z",
+        "n"
+       ],
+       [
+        "t",
+        558.4,
+        139.0,
+        "paper",
+        "n",
+        26
+       ],
+       [
+        "ring",
+        312.8,
+        8.0,
+        116.8,
+        46.0
+       ],
+       [
+        "ring",
+        8.0,
+        8.0,
+        296.8,
+        46.0
+       ]
+      ]
+     }
+    ],
+    [
+     "Move your finger down the column. Stop at the Pool row. Read the time.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        433.6,
+        4.0,
+        249.6,
+        270.0,
+        "w"
+       ],
+       [
+        "path",
+        "M433.6,4.0 L683.2,4.0 L683.2,274.0 L433.6,274.0 Z",
+        "n"
+       ],
+       [
+        "t",
+        558.4,
+        139.0,
+        "paper",
+        "n",
+        26
+       ],
+       [
+        "arrow",
+        427.6,
+        60.0,
+        427.6,
+        132.0,
+        "r"
+       ],
+       [
+        "ring",
+        8.0,
+        116.0,
+        296.8,
+        46.0
+       ]
+      ]
+     }
+    ]
    ],
    "see": [
-    ["Look at the timetable. The bus stops are on the left. Find the bus station.", {"k": "own", "marks": [["ring", 8.0, 8.0, 296.8, 46.0]]}],
-    ["Find the 12:30 bus at the bus station. This column is 1 bus.", {"k": "own", "marks": [["path", "M308.8,4.0 L433.6,4.0 L433.6,274.0 L308.8,274.0 Z", "o"], ["ring", 312.8, 8.0, 116.8, 46.0], ["ring", 8.0, 8.0, 296.8, 46.0]]}],
-    ["Stay in this column. Go down. Look for the Pool row.", {"k": "own", "marks": [["path", "M308.8,4.0 L433.6,4.0 L433.6,274.0 L308.8,274.0 Z", "o"], ["ring", 312.8, 8.0, 116.8, 46.0], ["ring", 8.0, 116.0, 296.8, 46.0], ["arrow", 427.6, 60.0, 427.6, 132.0, "r"]]}],
-    ["So stop where the column and the Pool row meet. Write that time.", {"k": "own", "marks": [["path", "M308.8,4.0 L433.6,4.0 L433.6,274.0 L308.8,274.0 Z", "o"], ["path", "M4.0,112.0 L683.2,112.0 L683.2,166.0 L4.0,166.0 Z", "r"]]}]
+    [
+     "Look at the timetable. The bus stops are on the left. Find the bus station.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        8.0,
+        8.0,
+        296.8,
+        46.0
+       ]
+      ]
+     }
+    ],
+    [
+     "Find the 12:30 bus at the bus station. This column is 1 bus.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M308.8,4.0 L433.6,4.0 L433.6,274.0 L308.8,274.0 Z",
+        "o"
+       ],
+       [
+        "ring",
+        312.8,
+        8.0,
+        116.8,
+        46.0
+       ],
+       [
+        "ring",
+        8.0,
+        8.0,
+        296.8,
+        46.0
+       ]
+      ]
+     }
+    ],
+    [
+     "Stay in this column. Go down. Look for the Pool row.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M308.8,4.0 L433.6,4.0 L433.6,274.0 L308.8,274.0 Z",
+        "o"
+       ],
+       [
+        "ring",
+        312.8,
+        8.0,
+        116.8,
+        46.0
+       ],
+       [
+        "ring",
+        8.0,
+        116.0,
+        296.8,
+        46.0
+       ],
+       [
+        "arrow",
+        427.6,
+        60.0,
+        427.6,
+        132.0,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "So stop where the column and the Pool row meet. Write that time.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M308.8,4.0 L433.6,4.0 L433.6,274.0 L308.8,274.0 Z",
+        "o"
+       ],
+       [
+        "path",
+        "M4.0,112.0 L683.2,112.0 L683.2,166.0 L4.0,166.0 Z",
+        "r"
+       ]
+      ]
+     }
+    ]
    ]
   }
  },
@@ -187,15 +558,219 @@
   "pic": {
    "fp": "wqmbj4",
    "make": [
-    ["Put paper over the other columns. Now we see only the 10:01 train.", {"k": "own", "marks": [["fill", 265.6, 4.0, 374.4, 270.0, "w"], ["path", "M265.6,4.0 L640.0,4.0 L640.0,274.0 L265.6,274.0 Z", "n"], ["t", 452.8, 139.0, "paper", "n", 26]]}],
-    ["Put your finger on 10:01. This is the start, Souq Road.", {"k": "own", "marks": [["fill", 265.6, 4.0, 374.4, 270.0, "w"], ["path", "M265.6,4.0 L640.0,4.0 L640.0,274.0 L265.6,274.0 Z", "n"], ["t", 452.8, 139.0, "paper", "n", 26], ["ring", 644.0, 62.0, 116.8, 46.0], ["ring", 8.0, 62.0, 253.6, 46.0]]}],
-    ["Move your finger down the column. Stop at the Museum row. Read the time.", {"k": "own", "marks": [["fill", 265.6, 4.0, 374.4, 270.0, "w"], ["path", "M265.6,4.0 L640.0,4.0 L640.0,274.0 L265.6,274.0 Z", "n"], ["t", 452.8, 139.0, "paper", "n", 26], ["arrow", 758.8, 114.0, 758.8, 186.0, "r"], ["ring", 8.0, 170.0, 253.6, 46.0]]}]
+    [
+     "Put paper over the other columns. Now we see only the 10:01 train.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        265.6,
+        4.0,
+        374.4,
+        270.0,
+        "w"
+       ],
+       [
+        "path",
+        "M265.6,4.0 L640.0,4.0 L640.0,274.0 L265.6,274.0 Z",
+        "n"
+       ],
+       [
+        "t",
+        452.8,
+        139.0,
+        "paper",
+        "n",
+        26
+       ]
+      ]
+     }
+    ],
+    [
+     "Put your finger on 10:01. This is the start, Souq Road.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        265.6,
+        4.0,
+        374.4,
+        270.0,
+        "w"
+       ],
+       [
+        "path",
+        "M265.6,4.0 L640.0,4.0 L640.0,274.0 L265.6,274.0 Z",
+        "n"
+       ],
+       [
+        "t",
+        452.8,
+        139.0,
+        "paper",
+        "n",
+        26
+       ],
+       [
+        "ring",
+        644.0,
+        62.0,
+        116.8,
+        46.0
+       ],
+       [
+        "ring",
+        8.0,
+        62.0,
+        253.6,
+        46.0
+       ]
+      ]
+     }
+    ],
+    [
+     "Move your finger down the column. Stop at the Museum row. Read the time.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        265.6,
+        4.0,
+        374.4,
+        270.0,
+        "w"
+       ],
+       [
+        "path",
+        "M265.6,4.0 L640.0,4.0 L640.0,274.0 L265.6,274.0 Z",
+        "n"
+       ],
+       [
+        "t",
+        452.8,
+        139.0,
+        "paper",
+        "n",
+        26
+       ],
+       [
+        "arrow",
+        758.8,
+        114.0,
+        758.8,
+        186.0,
+        "r"
+       ],
+       [
+        "ring",
+        8.0,
+        170.0,
+        253.6,
+        46.0
+       ]
+      ]
+     }
+    ]
    ],
    "see": [
-    ["Look at the timetable. The stations are on the left. Omar is at Souq Road.", {"k": "own", "marks": [["ring", 8.0, 62.0, 253.6, 46.0]]}],
-    ["Find the 10:01 train at Souq Road. This column is 1 train.", {"k": "own", "marks": [["path", "M640.0,4.0 L764.8,4.0 L764.8,274.0 L640.0,274.0 Z", "o"], ["ring", 644.0, 62.0, 116.8, 46.0], ["ring", 8.0, 62.0, 253.6, 46.0]]}],
-    ["Stay in this column. Go down. Look for the Museum row.", {"k": "own", "marks": [["path", "M640.0,4.0 L764.8,4.0 L764.8,274.0 L640.0,274.0 Z", "o"], ["ring", 644.0, 62.0, 116.8, 46.0], ["ring", 8.0, 170.0, 253.6, 46.0], ["arrow", 758.8, 114.0, 758.8, 186.0, "r"]]}],
-    ["So stop where the column and the Museum row meet. Write that time.", {"k": "own", "marks": [["path", "M640.0,4.0 L764.8,4.0 L764.8,274.0 L640.0,274.0 Z", "o"], ["path", "M4.0,166.0 L764.8,166.0 L764.8,220.0 L4.0,220.0 Z", "r"]]}]
+    [
+     "Look at the timetable. The stations are on the left. Omar is at Souq Road.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        8.0,
+        62.0,
+        253.6,
+        46.0
+       ]
+      ]
+     }
+    ],
+    [
+     "Find the 10:01 train at Souq Road. This column is 1 train.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M640.0,4.0 L764.8,4.0 L764.8,274.0 L640.0,274.0 Z",
+        "o"
+       ],
+       [
+        "ring",
+        644.0,
+        62.0,
+        116.8,
+        46.0
+       ],
+       [
+        "ring",
+        8.0,
+        62.0,
+        253.6,
+        46.0
+       ]
+      ]
+     }
+    ],
+    [
+     "Stay in this column. Go down. Look for the Museum row.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M640.0,4.0 L764.8,4.0 L764.8,274.0 L640.0,274.0 Z",
+        "o"
+       ],
+       [
+        "ring",
+        644.0,
+        62.0,
+        116.8,
+        46.0
+       ],
+       [
+        "ring",
+        8.0,
+        170.0,
+        253.6,
+        46.0
+       ],
+       [
+        "arrow",
+        758.8,
+        114.0,
+        758.8,
+        186.0,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "So stop where the column and the Museum row meet. Write that time.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M640.0,4.0 L764.8,4.0 L764.8,274.0 L640.0,274.0 Z",
+        "o"
+       ],
+       [
+        "path",
+        "M4.0,166.0 L764.8,166.0 L764.8,220.0 L4.0,220.0 Z",
+        "r"
+       ]
+      ]
+     }
+    ]
    ]
   }
  },
@@ -216,15 +791,282 @@
   "pic": {
    "fp": "ascerj",
    "make": [
-    ["Put paper over the other columns. Now we see only the 07:00 bus.", {"k": "own", "marks": [["fill", 278.8, 4.0, 130.4, 232.0, "w"], ["path", "M278.8,4.0 L409.2,4.0 L409.2,236.0 L278.8,236.0 Z", "n"], ["t", 344.0, 120.0, "paper", "n", 26], ["fill", 539.6, 4.0, 130.4, 232.0, "w"], ["path", "M539.6,4.0 L670.0,4.0 L670.0,236.0 L539.6,236.0 Z", "n"], ["t", 604.8, 120.0, "paper", "n", 26]]}],
-    ["Put your finger on 07:00. This is the start, Palm Street.", {"k": "own", "marks": [["fill", 278.8, 4.0, 130.4, 232.0, "w"], ["path", "M278.8,4.0 L409.2,4.0 L409.2,236.0 L278.8,236.0 Z", "n"], ["t", 344.0, 120.0, "paper", "n", 26], ["fill", 539.6, 4.0, 130.4, 232.0, "w"], ["path", "M539.6,4.0 L670.0,4.0 L670.0,236.0 L539.6,236.0 Z", "n"], ["t", 604.8, 120.0, "paper", "n", 26], ["ring", 413.2, 8.0, 122.4, 50.0], ["ring", 8.0, 8.0, 266.8, 50.0]]}],
-    ["Move your finger down the column. Stop at the School row. Read the time.", {"k": "own", "marks": [["fill", 278.8, 4.0, 130.4, 232.0, "w"], ["path", "M278.8,4.0 L409.2,4.0 L409.2,236.0 L278.8,236.0 Z", "n"], ["t", 344.0, 120.0, "paper", "n", 26], ["fill", 539.6, 4.0, 130.4, 232.0, "w"], ["path", "M539.6,4.0 L670.0,4.0 L670.0,236.0 L539.6,236.0 Z", "n"], ["t", 604.8, 120.0, "paper", "n", 26], ["arrow", 533.6, 64.0, 533.6, 198.0, "r"], ["ring", 8.0, 182.0, 266.8, 50.0]]}]
+    [
+     "Put paper over the other columns. Now we see only the 07:00 bus.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        278.8,
+        4.0,
+        130.4,
+        232.0,
+        "w"
+       ],
+       [
+        "path",
+        "M278.8,4.0 L409.2,4.0 L409.2,236.0 L278.8,236.0 Z",
+        "n"
+       ],
+       [
+        "t",
+        344.0,
+        120.0,
+        "paper",
+        "n",
+        26
+       ],
+       [
+        "fill",
+        539.6,
+        4.0,
+        130.4,
+        232.0,
+        "w"
+       ],
+       [
+        "path",
+        "M539.6,4.0 L670.0,4.0 L670.0,236.0 L539.6,236.0 Z",
+        "n"
+       ],
+       [
+        "t",
+        604.8,
+        120.0,
+        "paper",
+        "n",
+        26
+       ]
+      ]
+     }
+    ],
+    [
+     "Put your finger on 07:00. This is the start, Palm Street.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        278.8,
+        4.0,
+        130.4,
+        232.0,
+        "w"
+       ],
+       [
+        "path",
+        "M278.8,4.0 L409.2,4.0 L409.2,236.0 L278.8,236.0 Z",
+        "n"
+       ],
+       [
+        "t",
+        344.0,
+        120.0,
+        "paper",
+        "n",
+        26
+       ],
+       [
+        "fill",
+        539.6,
+        4.0,
+        130.4,
+        232.0,
+        "w"
+       ],
+       [
+        "path",
+        "M539.6,4.0 L670.0,4.0 L670.0,236.0 L539.6,236.0 Z",
+        "n"
+       ],
+       [
+        "t",
+        604.8,
+        120.0,
+        "paper",
+        "n",
+        26
+       ],
+       [
+        "ring",
+        413.2,
+        8.0,
+        122.4,
+        50.0
+       ],
+       [
+        "ring",
+        8.0,
+        8.0,
+        266.8,
+        50.0
+       ]
+      ]
+     }
+    ],
+    [
+     "Move your finger down the column. Stop at the School row. Read the time.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        278.8,
+        4.0,
+        130.4,
+        232.0,
+        "w"
+       ],
+       [
+        "path",
+        "M278.8,4.0 L409.2,4.0 L409.2,236.0 L278.8,236.0 Z",
+        "n"
+       ],
+       [
+        "t",
+        344.0,
+        120.0,
+        "paper",
+        "n",
+        26
+       ],
+       [
+        "fill",
+        539.6,
+        4.0,
+        130.4,
+        232.0,
+        "w"
+       ],
+       [
+        "path",
+        "M539.6,4.0 L670.0,4.0 L670.0,236.0 L539.6,236.0 Z",
+        "n"
+       ],
+       [
+        "t",
+        604.8,
+        120.0,
+        "paper",
+        "n",
+        26
+       ],
+       [
+        "arrow",
+        533.6,
+        64.0,
+        533.6,
+        198.0,
+        "r"
+       ],
+       [
+        "ring",
+        8.0,
+        182.0,
+        266.8,
+        50.0
+       ]
+      ]
+     }
+    ]
    ],
    "see": [
-    ["Look at the timetable. The bus stops are on the left. Find Palm Street.", {"k": "own", "marks": [["ring", 8.0, 8.0, 266.8, 50.0]]}],
-    ["Find the 07:00 bus at Palm Street. This column is 1 bus.", {"k": "own", "marks": [["path", "M409.2,4.0 L539.6,4.0 L539.6,236.0 L409.2,236.0 Z", "o"], ["ring", 413.2, 8.0, 122.4, 50.0], ["ring", 8.0, 8.0, 266.8, 50.0]]}],
-    ["Stay in this column. Go down. Look for the School row.", {"k": "own", "marks": [["path", "M409.2,4.0 L539.6,4.0 L539.6,236.0 L409.2,236.0 Z", "o"], ["ring", 413.2, 8.0, 122.4, 50.0], ["ring", 8.0, 182.0, 266.8, 50.0], ["arrow", 533.6, 64.0, 533.6, 198.0, "r"]]}],
-    ["So stop where the column and the School row meet. Write that time.", {"k": "own", "marks": [["path", "M409.2,4.0 L539.6,4.0 L539.6,236.0 L409.2,236.0 Z", "o"], ["path", "M4.0,178.0 L670.0,178.0 L670.0,236.0 L4.0,236.0 Z", "r"]]}]
+    [
+     "Look at the timetable. The bus stops are on the left. Find Palm Street.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        8.0,
+        8.0,
+        266.8,
+        50.0
+       ]
+      ]
+     }
+    ],
+    [
+     "Find the 07:00 bus at Palm Street. This column is 1 bus.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M409.2,4.0 L539.6,4.0 L539.6,236.0 L409.2,236.0 Z",
+        "o"
+       ],
+       [
+        "ring",
+        413.2,
+        8.0,
+        122.4,
+        50.0
+       ],
+       [
+        "ring",
+        8.0,
+        8.0,
+        266.8,
+        50.0
+       ]
+      ]
+     }
+    ],
+    [
+     "Stay in this column. Go down. Look for the School row.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M409.2,4.0 L539.6,4.0 L539.6,236.0 L409.2,236.0 Z",
+        "o"
+       ],
+       [
+        "ring",
+        413.2,
+        8.0,
+        122.4,
+        50.0
+       ],
+       [
+        "ring",
+        8.0,
+        182.0,
+        266.8,
+        50.0
+       ],
+       [
+        "arrow",
+        533.6,
+        64.0,
+        533.6,
+        198.0,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "So stop where the column and the School row meet. Write that time.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M409.2,4.0 L539.6,4.0 L539.6,236.0 L409.2,236.0 Z",
+        "o"
+       ],
+       [
+        "path",
+        "M4.0,178.0 L670.0,178.0 L670.0,236.0 L4.0,236.0 Z",
+        "r"
+       ]
+      ]
+     }
+    ]
    ]
   }
  },
@@ -245,15 +1087,232 @@
   "pic": {
    "fp": "3cdnr",
    "make": [
-    ["Put paper over the other columns. Now we see only the 06:40 bus.", {"k": "own", "marks": [["fill", 409.2, 4.0, 260.8, 232.0, "w"], ["path", "M409.2,4.0 L670.0,4.0 L670.0,236.0 L409.2,236.0 Z", "n"], ["t", 539.6, 120.0, "paper", "n", 26]]}],
-    ["Put your finger on 06:40. This is the start, Palm Street.", {"k": "own", "marks": [["fill", 409.2, 4.0, 260.8, 232.0, "w"], ["path", "M409.2,4.0 L670.0,4.0 L670.0,236.0 L409.2,236.0 Z", "n"], ["t", 539.6, 120.0, "paper", "n", 26], ["ring", 282.8, 8.0, 122.4, 50.0], ["ring", 8.0, 8.0, 266.8, 50.0]]}],
-    ["Move your finger down the column. Stop at the Market row. Read the time.", {"k": "own", "marks": [["fill", 409.2, 4.0, 260.8, 232.0, "w"], ["path", "M409.2,4.0 L670.0,4.0 L670.0,236.0 L409.2,236.0 Z", "n"], ["t", 539.6, 120.0, "paper", "n", 26], ["arrow", 403.2, 64.0, 403.2, 140.0, "r"], ["ring", 8.0, 124.0, 266.8, 50.0]]}]
+    [
+     "Put paper over the other columns. Now we see only the 06:40 bus.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        409.2,
+        4.0,
+        260.8,
+        232.0,
+        "w"
+       ],
+       [
+        "path",
+        "M409.2,4.0 L670.0,4.0 L670.0,236.0 L409.2,236.0 Z",
+        "n"
+       ],
+       [
+        "t",
+        539.6,
+        120.0,
+        "paper",
+        "n",
+        26
+       ]
+      ]
+     }
+    ],
+    [
+     "Put your finger on 06:40. This is the start, Palm Street.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        409.2,
+        4.0,
+        260.8,
+        232.0,
+        "w"
+       ],
+       [
+        "path",
+        "M409.2,4.0 L670.0,4.0 L670.0,236.0 L409.2,236.0 Z",
+        "n"
+       ],
+       [
+        "t",
+        539.6,
+        120.0,
+        "paper",
+        "n",
+        26
+       ],
+       [
+        "ring",
+        282.8,
+        8.0,
+        122.4,
+        50.0
+       ],
+       [
+        "ring",
+        8.0,
+        8.0,
+        266.8,
+        50.0
+       ]
+      ]
+     }
+    ],
+    [
+     "Move your finger down the column. Stop at the Market row. Read the time.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        409.2,
+        4.0,
+        260.8,
+        232.0,
+        "w"
+       ],
+       [
+        "path",
+        "M409.2,4.0 L670.0,4.0 L670.0,236.0 L409.2,236.0 Z",
+        "n"
+       ],
+       [
+        "t",
+        539.6,
+        120.0,
+        "paper",
+        "n",
+        26
+       ],
+       [
+        "arrow",
+        403.2,
+        64.0,
+        403.2,
+        140.0,
+        "r"
+       ],
+       [
+        "ring",
+        8.0,
+        124.0,
+        266.8,
+        50.0
+       ]
+      ]
+     }
+    ]
    ],
    "see": [
-    ["Look at the timetable. The bus stops are on the left. Find Palm Street.", {"k": "own", "marks": [["ring", 8.0, 8.0, 266.8, 50.0]]}],
-    ["Find the 06:40 bus at Palm Street. This column is 1 bus.", {"k": "own", "marks": [["path", "M278.8,4.0 L409.2,4.0 L409.2,236.0 L278.8,236.0 Z", "o"], ["ring", 282.8, 8.0, 122.4, 50.0], ["ring", 8.0, 8.0, 266.8, 50.0]]}],
-    ["Stay in this column. Go down. Look for the Market row.", {"k": "own", "marks": [["path", "M278.8,4.0 L409.2,4.0 L409.2,236.0 L278.8,236.0 Z", "o"], ["ring", 282.8, 8.0, 122.4, 50.0], ["ring", 8.0, 124.0, 266.8, 50.0], ["arrow", 403.2, 64.0, 403.2, 140.0, "r"]]}],
-    ["So stop where the column and the Market row meet. Circle that time.", [{"k": "own", "marks": [["path", "M278.8,4.0 L409.2,4.0 L409.2,236.0 L278.8,236.0 Z", "o"], ["path", "M4.0,120.0 L670.0,120.0 L670.0,178.0 L4.0,178.0 Z", "r"]], "h": 170}, {"k": "cards", "items": ["a) 06:52", "b) 07:05", "c) 07:15", "d) 07:25"], "w": 4}]]
+    [
+     "Look at the timetable. The bus stops are on the left. Find Palm Street.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        8.0,
+        8.0,
+        266.8,
+        50.0
+       ]
+      ]
+     }
+    ],
+    [
+     "Find the 06:40 bus at Palm Street. This column is 1 bus.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M278.8,4.0 L409.2,4.0 L409.2,236.0 L278.8,236.0 Z",
+        "o"
+       ],
+       [
+        "ring",
+        282.8,
+        8.0,
+        122.4,
+        50.0
+       ],
+       [
+        "ring",
+        8.0,
+        8.0,
+        266.8,
+        50.0
+       ]
+      ]
+     }
+    ],
+    [
+     "Stay in this column. Go down. Look for the Market row.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M278.8,4.0 L409.2,4.0 L409.2,236.0 L278.8,236.0 Z",
+        "o"
+       ],
+       [
+        "ring",
+        282.8,
+        8.0,
+        122.4,
+        50.0
+       ],
+       [
+        "ring",
+        8.0,
+        124.0,
+        266.8,
+        50.0
+       ],
+       [
+        "arrow",
+        403.2,
+        64.0,
+        403.2,
+        140.0,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "So stop where the column and the Market row meet. Circle that time.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M278.8,4.0 L409.2,4.0 L409.2,236.0 L278.8,236.0 Z",
+         "o"
+        ],
+        [
+         "path",
+         "M4.0,120.0 L670.0,120.0 L670.0,178.0 L4.0,178.0 Z",
+         "r"
+        ]
+       ],
+       "h": 170
+      },
+      {
+       "k": "cards",
+       "items": [
+        "a) 06:52",
+        "b) 07:05",
+        "c) 07:15",
+        "d) 07:25"
+       ],
+       "w": 4
+      }
+     ]
+    ]
    ]
   }
  },
@@ -275,23 +1334,426 @@
   "pic": {
    "fp": "ezxfdk",
    "make": [
-    ["Set a clock to 13:55. Huda is at the Health center now.", {"k": "gk", "p": [["clk", 1, 55, {"lab": "13:55"}]]}],
-    ["Write the Health center bus times on cards. Put them in order.", [{"k": "own", "marks": [["path", "M4.0,166.0 L683.2,166.0 L683.2,220.0 L4.0,220.0 Z", "r"]], "h": 170}, {"k": "cards", "items": ["13:20", "14:20", "15:20"]}]],
-    ["Compare each card with 13:55. Turn over a card that is before 13:55.", [{"k": "gk", "p": [["clk", 1, 55, {"lab": "13:55"}]]}, {"k": "cards", "items": ["13:20", "14:20", "15:20"], "now": [0]}]],
-    ["The first card you did not turn over is the next bus. Read down its column to the Library.", [{"k": "own", "marks": [["path", "M4.0,166.0 L683.2,166.0 L683.2,220.0 L4.0,220.0 Z", "r"], ["path", "M4.0,220.0 L683.2,220.0 L683.2,274.0 L4.0,274.0 Z", "g"]], "h": 170}, {"k": "cards", "items": ["13:20", "14:20", "15:20"], "dim": [0]}]]
+    [
+     "Set a clock to 13:55. Huda is at the Health center now.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "clk",
+        1,
+        55,
+        {
+         "lab": "13:55"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Write the Health center bus times on cards. Put them in order.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M4.0,166.0 L683.2,166.0 L683.2,220.0 L4.0,220.0 Z",
+         "r"
+        ]
+       ],
+       "h": 170
+      },
+      {
+       "k": "cards",
+       "items": [
+        "13:20",
+        "14:20",
+        "15:20"
+       ]
+      }
+     ]
+    ],
+    [
+     "Compare each card with 13:55. Turn over a card that is before 13:55.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "clk",
+         1,
+         55,
+         {
+          "lab": "13:55"
+         }
+        ]
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "13:20",
+        "14:20",
+        "15:20"
+       ],
+       "now": [
+        0
+       ]
+      }
+     ]
+    ],
+    [
+     "The first card you did not turn over is the next bus. Read down its column to the Library.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M4.0,166.0 L683.2,166.0 L683.2,220.0 L4.0,220.0 Z",
+         "r"
+        ],
+        [
+         "path",
+         "M4.0,220.0 L683.2,220.0 L683.2,274.0 L4.0,274.0 Z",
+         "g"
+        ]
+       ],
+       "h": 170
+      },
+      {
+       "k": "cards",
+       "items": [
+        "13:20",
+        "14:20",
+        "15:20"
+       ],
+       "dim": [
+        0
+       ]
+      }
+     ]
+    ]
    ],
    "see": [
-    ["Look at the timetable. Huda is at the Health center. We use this row.", {"k": "own", "marks": [["path", "M4.0,166.0 L683.2,166.0 L683.2,220.0 L4.0,220.0 Z", "r"]]}],
-    ["Put the 3 bus times and 13:55 on a time line.", [{"k": "own", "marks": [["path", "M4.0,166.0 L683.2,166.0 L683.2,220.0 L4.0,220.0 Z", "r"]], "h": 165}, {"k": "line", "lo": 780, "hi": 930, "step": 10, "fmt": "t", "lab": [780, 810, 840, 870, 900, 930], "pts": [[800, "13:20", "b"], [860, "14:20", "b"], [920, "15:20", "b"], [835, "now 13:55", "r"]]}]],
-    ["Which bus is gone? Look to the left of 13:55.", [{"k": "own", "marks": [["path", "M4.0,166.0 L683.2,166.0 L683.2,220.0 L4.0,220.0 Z", "r"]], "h": 165}, {"k": "line", "lo": 780, "hi": 930, "step": 10, "fmt": "t", "lab": [780, 810, 840, 870, 900, 930], "pts": [[800, "13:20", "b"], [860, "14:20", "b"], [920, "15:20", "b"], [835, "now 13:55", "r"]], "shade": [[780, 835, "o"]]}]],
-    ["The 13:20 bus is gone. Look to the right of 13:55. Which bus is first?", [{"k": "own", "marks": [["path", "M4.0,166.0 L683.2,166.0 L683.2,220.0 L4.0,220.0 Z", "r"]], "h": 165}, {"k": "line", "lo": 780, "hi": 930, "step": 10, "fmt": "t", "lab": [780, 810, 840, 870, 900, 930], "pts": [[800, "gone", "n"], [860, "14:20", "b"], [920, "15:20", "b"], [835, "now 13:55", "r"]], "shade": [[835, 930, "g"]]}]],
-    ["So write the next bus. Then read down the same column to the Library.", {"k": "own", "marks": [["path", "M4.0,166.0 L683.2,166.0 L683.2,220.0 L4.0,220.0 Z", "r"], ["ring", 8.0, 224.0, 296.8, 46.0], ["path", "M4.0,220.0 L683.2,220.0 L683.2,274.0 L4.0,274.0 Z", "g"]]}]
+    [
+     "Look at the timetable. Huda is at the Health center. We use this row.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M4.0,166.0 L683.2,166.0 L683.2,220.0 L4.0,220.0 Z",
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "Put the 3 bus times and 13:55 on a time line.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M4.0,166.0 L683.2,166.0 L683.2,220.0 L4.0,220.0 Z",
+         "r"
+        ]
+       ],
+       "h": 165
+      },
+      {
+       "k": "line",
+       "lo": 780,
+       "hi": 930,
+       "step": 10,
+       "fmt": "t",
+       "lab": [
+        780,
+        810,
+        840,
+        870,
+        900,
+        930
+       ],
+       "pts": [
+        [
+         800,
+         "13:20",
+         "b"
+        ],
+        [
+         860,
+         "14:20",
+         "b"
+        ],
+        [
+         920,
+         "15:20",
+         "b"
+        ],
+        [
+         835,
+         "now 13:55",
+         "r"
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "Which bus is gone? Look to the left of 13:55.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M4.0,166.0 L683.2,166.0 L683.2,220.0 L4.0,220.0 Z",
+         "r"
+        ]
+       ],
+       "h": 165
+      },
+      {
+       "k": "line",
+       "lo": 780,
+       "hi": 930,
+       "step": 10,
+       "fmt": "t",
+       "lab": [
+        780,
+        810,
+        840,
+        870,
+        900,
+        930
+       ],
+       "pts": [
+        [
+         800,
+         "13:20",
+         "b"
+        ],
+        [
+         860,
+         "14:20",
+         "b"
+        ],
+        [
+         920,
+         "15:20",
+         "b"
+        ],
+        [
+         835,
+         "now 13:55",
+         "r"
+        ]
+       ],
+       "shade": [
+        [
+         780,
+         835,
+         "o"
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "The 13:20 bus is gone. Look to the right of 13:55. Which bus is first?",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M4.0,166.0 L683.2,166.0 L683.2,220.0 L4.0,220.0 Z",
+         "r"
+        ]
+       ],
+       "h": 165
+      },
+      {
+       "k": "line",
+       "lo": 780,
+       "hi": 930,
+       "step": 10,
+       "fmt": "t",
+       "lab": [
+        780,
+        810,
+        840,
+        870,
+        900,
+        930
+       ],
+       "pts": [
+        [
+         800,
+         "gone",
+         "n"
+        ],
+        [
+         860,
+         "14:20",
+         "b"
+        ],
+        [
+         920,
+         "15:20",
+         "b"
+        ],
+        [
+         835,
+         "now 13:55",
+         "r"
+        ]
+       ],
+       "shade": [
+        [
+         835,
+         930,
+         "g"
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "So write the next bus. Then read down the same column to the Library.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M4.0,166.0 L683.2,166.0 L683.2,220.0 L4.0,220.0 Z",
+        "r"
+       ],
+       [
+        "ring",
+        8.0,
+        224.0,
+        296.8,
+        46.0
+       ],
+       [
+        "path",
+        "M4.0,220.0 L683.2,220.0 L683.2,274.0 L4.0,274.0 Z",
+        "g"
+       ]
+      ]
+     }
+    ]
    ],
    "write": [
-    {"k": "own", "marks": [["path", "M4.0,166.0 L683.2,166.0 L683.2,220.0 L4.0,220.0 Z", "r"]]},
-    [{"k": "own", "marks": [["path", "M4.0,166.0 L683.2,166.0 L683.2,220.0 L4.0,220.0 Z", "r"]], "h": 165}, {"k": "line", "lo": 780, "hi": 930, "step": 10, "fmt": "t", "lab": [780, 810, 840, 870, 900, 930], "pts": [[800, "gone", "n"], [860, "14:20", "b"], [920, "15:20", "b"], [835, "now 13:55", "r"]], "shade": [[835, 930, "g"]]}],
-    {"k": "own", "marks": [["path", "M4.0,166.0 L683.2,166.0 L683.2,220.0 L4.0,220.0 Z", "r"], ["ring", 8.0, 224.0, 296.8, 46.0], ["path", "M4.0,220.0 L683.2,220.0 L683.2,274.0 L4.0,274.0 Z", "g"]]},
-    {"k": "own", "marks": [["path", "M433.6 166h124.8v54h-124.8z", "b"], ["path", "M433.6 220h124.8v54h-124.8z", "b"]]}
+    {
+     "k": "own",
+     "marks": [
+      [
+       "path",
+       "M4.0,166.0 L683.2,166.0 L683.2,220.0 L4.0,220.0 Z",
+       "r"
+      ]
+     ]
+    },
+    [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M4.0,166.0 L683.2,166.0 L683.2,220.0 L4.0,220.0 Z",
+        "r"
+       ]
+      ],
+      "h": 165
+     },
+     {
+      "k": "line",
+      "lo": 780,
+      "hi": 930,
+      "step": 10,
+      "fmt": "t",
+      "lab": [
+       780,
+       810,
+       840,
+       870,
+       900,
+       930
+      ],
+      "pts": [
+       [
+        800,
+        "gone",
+        "n"
+       ],
+       [
+        860,
+        "14:20",
+        "b"
+       ],
+       [
+        920,
+        "15:20",
+        "b"
+       ],
+       [
+        835,
+        "now 13:55",
+        "r"
+       ]
+      ],
+      "shade": [
+       [
+        835,
+        930,
+        "g"
+       ]
+      ]
+     }
+    ],
+    {
+     "k": "own",
+     "marks": [
+      [
+       "path",
+       "M4.0,166.0 L683.2,166.0 L683.2,220.0 L4.0,220.0 Z",
+       "r"
+      ],
+      [
+       "ring",
+       8.0,
+       224.0,
+       296.8,
+       46.0
+      ],
+      [
+       "path",
+       "M4.0,220.0 L683.2,220.0 L683.2,274.0 L4.0,274.0 Z",
+       "g"
+      ]
+     ]
+    },
+    {
+     "k": "own",
+     "marks": [
+      [
+       "path",
+       "M433.6 166h124.8v54h-124.8z",
+       "b"
+      ],
+      [
+       "path",
+       "M433.6 220h124.8v54h-124.8z",
+       "b"
+      ]
+     ]
+    }
    ]
   }
  },
@@ -313,18 +1775,338 @@
   "pic": {
    "fp": "18b5smb",
    "make": [
-    ["Set a clock to 14:37. The bus leaves School.", {"k": "gk", "p": [["clk", 2, 37, {"lab": "14:37"}]]}],
-    ["Turn the minute hand to the o'clock, 15:00. How many minutes?", [{"k": "gk", "p": [["row", ["clk", 2, 37, {"a": [37, 60], "lab": "14:37"}], ["clk", 3, 0, {"lab": "15:00"}]]]}, {"k": "eq", "rows": ["37 + ? = 60"], "size": 30}]],
-    ["37 + 23 = 60. That is 23 minutes.", [{"k": "gk", "p": [["row", ["clk", 2, 37, {"a": [37, 60], "lab": "14:37"}], ["clk", 3, 0, {"lab": "15:00"}]]]}, {"k": "eq", "rows": ["37 + 23 = 60"], "size": 30}]],
-    ["Turn on from 15:00 to 15:35. Count the minutes. Add them to 23.", [{"k": "gk", "p": [["row", ["clk", 3, 0, {"lab": "15:00"}], ["clk", 3, 35, {"a": [0, 35], "lab": "15:35"}]]]}, {"k": "eq", "rows": ["23 + ? = _"], "size": 30}]]
+    [
+     "Set a clock to 14:37. The bus leaves School.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "clk",
+        2,
+        37,
+        {
+         "lab": "14:37"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Turn the minute hand to the o'clock, 15:00. How many minutes?",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "clk",
+          2,
+          37,
+          {
+           "a": [
+            37,
+            60
+           ],
+           "lab": "14:37"
+          }
+         ],
+         [
+          "clk",
+          3,
+          0,
+          {
+           "lab": "15:00"
+          }
+         ]
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "37 + ? = 60"
+       ],
+       "size": 30
+      }
+     ]
+    ],
+    [
+     "37 + 23 = 60. That is 23 minutes.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "clk",
+          2,
+          37,
+          {
+           "a": [
+            37,
+            60
+           ],
+           "lab": "14:37"
+          }
+         ],
+         [
+          "clk",
+          3,
+          0,
+          {
+           "lab": "15:00"
+          }
+         ]
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "37 + 23 = 60"
+       ],
+       "size": 30
+      }
+     ]
+    ],
+    [
+     "Turn on from 15:00 to 15:35. Count the minutes. Add them to 23.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "clk",
+          3,
+          0,
+          {
+           "lab": "15:00"
+          }
+         ],
+         [
+          "clk",
+          3,
+          35,
+          {
+           "a": [
+            0,
+            35
+           ],
+           "lab": "15:35"
+          }
+         ]
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "23 + ? = _"
+       ],
+       "size": 30
+      }
+     ]
+    ]
    ],
    "see": [
-    ["Look at the time line. The bus leaves School at 14:37. It is at the Library at 15:35.", {"k": "own", "marks": [["fill", 126.0, 16.0, 116, 38, "w"], ["t", 184.0, 34.0, "?", "r", 28], ["fill", 406.0, 16.0, 116, 38, "w"], ["t", 464.0, 34.0, "?", "r", 28], ["ring", 26.0, 135.6, 92, 42], ["ring", 586.0, 135.6, 92, 42]]}],
-    ["First jump to the o'clock: 14:37 to 15:00. 37 + ? = 60", {"k": "own", "marks": [["fill", 126.0, 16.0, 116, 38, "w"], ["t", 184.0, 34.0, "?", "r", 28], ["fill", 406.0, 16.0, 116, 38, "w"], ["t", 464.0, 34.0, "?", "r", 28], ["ring", 122.0, 12.0, 124, 46]]}],
-    ["37 + 23 = 60. The first jump is 23 minutes.", {"k": "own", "marks": [["fill", 406.0, 16.0, 116, 38, "w"], ["t", 464.0, 34.0, "?", "r", 28], ["ring", 122.0, 12.0, 124, 46]]}],
-    ["Now jump from 15:00 to 15:35. How many minutes?", {"k": "own", "marks": [["fill", 406.0, 16.0, 116, 38, "w"], ["t", 464.0, 34.0, "?", "r", 28], ["ring", 402.0, 12.0, 124, 46]]}],
-    ["This jump is 35 minutes.", {"k": "own", "marks": [["ring", 402.0, 12.0, 124, 46]]}],
-    ["So add the 2 jumps. Write the minutes.", [{"k": "own", "marks": []}, {"k": "eq", "rows": ["23 + 35 = ?"], "size": 32}]]
+    [
+     "Look at the time line. The bus leaves School at 14:37. It is at the Library at 15:35.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        126.0,
+        16.0,
+        116,
+        38,
+        "w"
+       ],
+       [
+        "t",
+        184.0,
+        34.0,
+        "?",
+        "r",
+        28
+       ],
+       [
+        "fill",
+        406.0,
+        16.0,
+        116,
+        38,
+        "w"
+       ],
+       [
+        "t",
+        464.0,
+        34.0,
+        "?",
+        "r",
+        28
+       ],
+       [
+        "ring",
+        26.0,
+        135.6,
+        92,
+        42
+       ],
+       [
+        "ring",
+        586.0,
+        135.6,
+        92,
+        42
+       ]
+      ]
+     }
+    ],
+    [
+     "First jump to the o'clock: 14:37 to 15:00. 37 + ? = 60",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        126.0,
+        16.0,
+        116,
+        38,
+        "w"
+       ],
+       [
+        "t",
+        184.0,
+        34.0,
+        "?",
+        "r",
+        28
+       ],
+       [
+        "fill",
+        406.0,
+        16.0,
+        116,
+        38,
+        "w"
+       ],
+       [
+        "t",
+        464.0,
+        34.0,
+        "?",
+        "r",
+        28
+       ],
+       [
+        "ring",
+        122.0,
+        12.0,
+        124,
+        46
+       ]
+      ]
+     }
+    ],
+    [
+     "37 + 23 = 60. The first jump is 23 minutes.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        406.0,
+        16.0,
+        116,
+        38,
+        "w"
+       ],
+       [
+        "t",
+        464.0,
+        34.0,
+        "?",
+        "r",
+        28
+       ],
+       [
+        "ring",
+        122.0,
+        12.0,
+        124,
+        46
+       ]
+      ]
+     }
+    ],
+    [
+     "Now jump from 15:00 to 15:35. How many minutes?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        406.0,
+        16.0,
+        116,
+        38,
+        "w"
+       ],
+       [
+        "t",
+        464.0,
+        34.0,
+        "?",
+        "r",
+        28
+       ],
+       [
+        "ring",
+        402.0,
+        12.0,
+        124,
+        46
+       ]
+      ]
+     }
+    ],
+    [
+     "This jump is 35 minutes.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        402.0,
+        12.0,
+        124,
+        46
+       ]
+      ]
+     }
+    ],
+    [
+     "So add the 2 jumps. Write the minutes.",
+     [
+      {
+       "k": "own",
+       "marks": []
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "23 + 35 = ?"
+       ],
+       "size": 32
+      }
+     ]
+    ]
    ]
   }
  },
@@ -345,16 +2127,236 @@
   "pic": {
    "fp": "18h3x",
    "make": [
-    ["Put a ruler under the Souq Road row.", {"k": "own", "marks": [["fill", 4.0, 112.0, 760.8, 54.0, "w"], ["path", "M4.0,112.0 L764.8,112.0 L764.8,166.0 L4.0,166.0 Z", "o"], ["t", 384.4, 139.0, "ruler", "o", 28], ["ring", 8.0, 62.0, 253.6, 46.0]]}],
-    ["Put a string ring on 08:41. This train stops at Souq Road. It has a time.", {"k": "own", "marks": [["fill", 4.0, 112.0, 760.8, 54.0, "w"], ["path", "M4.0,112.0 L764.8,112.0 L764.8,166.0 L4.0,166.0 Z", "o"], ["t", 384.4, 139.0, "ruler", "o", 28], ["ring", 269.6, 62.0, 116.8, 46.0], ["ring", 8.0, 62.0, 253.6, 46.0]]}],
-    ["Slide along the ruler. Put a string ring on each time. Which column has no time?", {"k": "own", "marks": [["fill", 4.0, 112.0, 760.8, 54.0, "w"], ["path", "M4.0,112.0 L764.8,112.0 L764.8,166.0 L4.0,166.0 Z", "o"], ["t", 384.4, 147, "ruler", "o", 28], ["ring", 269.6, 62.0, 116.8, 46.0], ["arrow", 285.6, 122, 750.0, 122, "r"]]}]
+    [
+     "Put a ruler under the Souq Road row.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        4.0,
+        112.0,
+        760.8,
+        54.0,
+        "w"
+       ],
+       [
+        "path",
+        "M4.0,112.0 L764.8,112.0 L764.8,166.0 L4.0,166.0 Z",
+        "o"
+       ],
+       [
+        "t",
+        384.4,
+        139.0,
+        "ruler",
+        "o",
+        28
+       ],
+       [
+        "ring",
+        8.0,
+        62.0,
+        253.6,
+        46.0
+       ]
+      ]
+     }
+    ],
+    [
+     "Put a string ring on 08:41. This train stops at Souq Road. It has a time.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        4.0,
+        112.0,
+        760.8,
+        54.0,
+        "w"
+       ],
+       [
+        "path",
+        "M4.0,112.0 L764.8,112.0 L764.8,166.0 L4.0,166.0 Z",
+        "o"
+       ],
+       [
+        "t",
+        384.4,
+        139.0,
+        "ruler",
+        "o",
+        28
+       ],
+       [
+        "ring",
+        269.6,
+        62.0,
+        116.8,
+        46.0
+       ],
+       [
+        "ring",
+        8.0,
+        62.0,
+        253.6,
+        46.0
+       ]
+      ]
+     }
+    ],
+    [
+     "Slide along the ruler. Put a string ring on each time. Which column has no time?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        4.0,
+        112.0,
+        760.8,
+        54.0,
+        "w"
+       ],
+       [
+        "path",
+        "M4.0,112.0 L764.8,112.0 L764.8,166.0 L4.0,166.0 Z",
+        "o"
+       ],
+       [
+        "t",
+        384.4,
+        147,
+        "ruler",
+        "o",
+        28
+       ],
+       [
+        "ring",
+        269.6,
+        62.0,
+        116.8,
+        46.0
+       ],
+       [
+        "arrow",
+        285.6,
+        122,
+        750.0,
+        122,
+        "r"
+       ]
+      ]
+     }
+    ]
    ],
    "see": [
-    ["Look at the timetable. Each column is 1 train. Find Souq Road.", {"k": "own", "marks": [["ring", 8.0, 62.0, 253.6, 46.0]]}],
-    ["Look at 08:41. A time means the train stops here.", {"k": "own", "marks": [["ring", 8.0, 62.0, 253.6, 46.0], ["ring", 269.6, 62.0, 116.8, 46.0]]}],
-    ["Look at the Museum row. This dash means the 09:10 train does not stop there.", {"k": "own", "marks": [["ring", 8.0, 170.0, 253.6, 46.0], ["ring", 519.2, 170.0, 116.8, 46.0], ["ring", 519.2, 8.0, 116.8, 46.0]]}],
-    ["Go back to the Souq Road row. Look for a dash.", {"k": "own", "marks": [["path", "M4.0,58.0 L764.8,58.0 L764.8,112.0 L4.0,112.0 Z", "r"]]}],
-    ["So go up from the dash to the first row. Circle that train.", [{"k": "own", "marks": [["path", "M4.0,58.0 L764.8,58.0 L764.8,112.0 L4.0,112.0 Z", "r"]], "h": 170}, {"k": "cards", "items": ["a) 08:10", "b) 08:30", "c) 09:10", "d) 09:30"], "w": 4}]]
+    [
+     "Look at the timetable. Each column is 1 train. Find Souq Road.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        8.0,
+        62.0,
+        253.6,
+        46.0
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at 08:41. A time means the train stops here.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        8.0,
+        62.0,
+        253.6,
+        46.0
+       ],
+       [
+        "ring",
+        269.6,
+        62.0,
+        116.8,
+        46.0
+       ]
+      ]
+     }
+    ],
+    [
+     "Look at the Museum row. This dash means the 09:10 train does not stop there.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        8.0,
+        170.0,
+        253.6,
+        46.0
+       ],
+       [
+        "ring",
+        519.2,
+        170.0,
+        116.8,
+        46.0
+       ],
+       [
+        "ring",
+        519.2,
+        8.0,
+        116.8,
+        46.0
+       ]
+      ]
+     }
+    ],
+    [
+     "Go back to the Souq Road row. Look for a dash.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M4.0,58.0 L764.8,58.0 L764.8,112.0 L4.0,112.0 Z",
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "So go up from the dash to the first row. Circle that train.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M4.0,58.0 L764.8,58.0 L764.8,112.0 L4.0,112.0 Z",
+         "r"
+        ]
+       ],
+       "h": 170
+      },
+      {
+       "k": "cards",
+       "items": [
+        "a) 08:10",
+        "b) 08:30",
+        "c) 09:10",
+        "d) 09:30"
+       ],
+       "w": 4
+      }
+     ]
+    ]
    ]
   }
  },
@@ -376,20 +2378,276 @@
   "pic": {
    "fp": "a5l4qx",
    "make": [
-    ["Set a clock to 08:10.", {"k": "gk", "p": [["clk", 8, 10, {"lab": "08:10"}]]}],
-    ["Turn the minute hand all the way round once. What time is it now?", {"k": "gk", "p": [["clk", 8, 10, {"a": [10, 69.9], "lab": "start 08:10"}]]}],
-    ["It is 09:10. That is 1 hour.", {"k": "gk", "p": [["row", ["clk", 8, 10, {"lab": "08:10"}], ["clk", 9, 10, {"lab": "09:10"}]]]}],
-    ["Keep turning to 09:16. Count the minutes from 09:10.", {"k": "gk", "p": [["row", ["clk", 9, 10, {"lab": "09:10"}], ["clk", 9, 16, {"a": [10, 16], "lab": "09:16"}]]]}]
+    [
+     "Set a clock to 08:10.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "clk",
+        8,
+        10,
+        {
+         "lab": "08:10"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Turn the minute hand all the way around once. What time is it now?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "clk",
+        8,
+        10,
+        {
+         "a": [
+          10,
+          69.9
+         ],
+         "lab": "start 08:10"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "It is 09:10. That is 1 hour.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "clk",
+         8,
+         10,
+         {
+          "lab": "08:10"
+         }
+        ],
+        [
+         "clk",
+         9,
+         10,
+         {
+          "lab": "09:10"
+         }
+        ]
+       ]
+      ]
+     }
+    ],
+    [
+     "Keep turning to 09:16. Count the minutes from 09:10.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "clk",
+         9,
+         10,
+         {
+          "lab": "09:10"
+         }
+        ],
+        [
+         "clk",
+         9,
+         16,
+         {
+          "a": [
+           10,
+           16
+          ],
+          "lab": "09:16"
+         }
+        ]
+       ]
+      ]
+     }
+    ]
    ],
    "see": [
-    ["Look at the time line. The train leaves Al Bahar at 08:10. It is at the Museum at 09:16.", {"k": "own", "marks": [["ring", 26.0, 135.6, 92, 42], ["ring", 586.0, 135.6, 92, 42]]}],
-    ["Jump 1 hour from 08:10. What time is it?", {"k": "own", "marks": [["t", 282.0, 25.1, "1 h", "r", 30], ["t", 492.0, 166.0, "?", "r", 30], ["ring", 424.0, 136.0, 136.0, 60.0]]}],
-    ["1 hour after 08:10 is 09:10.", {"k": "own", "marks": [["t", 282.0, 25.1, "1 h", "r", 30], ["t", 492.0, 166.0, "09:10", "r", 30], ["ring", 424.0, 136.0, 136.0, 60.0]]}],
-    ["Now jump from 09:10 to 09:16. How many minutes?", {"k": "own", "marks": [["t", 282.0, 25.1, "1 h", "r", 30], ["t", 492.0, 166.0, "09:10", "r", 30], ["t", 562.0, 25.1, "?", "r", 30], ["ring", 506.0, -0.40000000000000036, 112.0, 51.0]]}],
-    ["So write the hour jump and the minute jump together.", {"k": "own", "marks": [["t", 282.0, 25.1, "1 h", "r", 30], ["t", 492.0, 166.0, "09:10", "r", 30], ["t", 562.0, 25.1, "?", "r", 30], ["ring", 226.0, -0.40000000000000036, 112.0, 51.0], ["ring", 506.0, -0.40000000000000036, 112.0, 51.0]]}]
+    [
+     "Look at the time line. The train leaves Al Bahar at 08:10. It is at the Museum at 09:16.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        26.0,
+        135.6,
+        92,
+        42
+       ],
+       [
+        "ring",
+        586.0,
+        135.6,
+        92,
+        42
+       ]
+      ]
+     }
+    ],
+    [
+     "Jump 1 hour from 08:10. What time is it?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        282.0,
+        25.1,
+        "1 h",
+        "r",
+        30
+       ],
+       [
+        "t",
+        492.0,
+        166.0,
+        "?",
+        "r",
+        30
+       ],
+       [
+        "ring",
+        424.0,
+        136.0,
+        136.0,
+        60.0
+       ]
+      ]
+     }
+    ],
+    [
+     "1 hour after 08:10 is 09:10.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        282.0,
+        25.1,
+        "1 h",
+        "r",
+        30
+       ],
+       [
+        "t",
+        492.0,
+        166.0,
+        "09:10",
+        "r",
+        30
+       ],
+       [
+        "ring",
+        424.0,
+        136.0,
+        136.0,
+        60.0
+       ]
+      ]
+     }
+    ],
+    [
+     "Now jump from 09:10 to 09:16. How many minutes?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        282.0,
+        25.1,
+        "1 h",
+        "r",
+        30
+       ],
+       [
+        "t",
+        492.0,
+        166.0,
+        "09:10",
+        "r",
+        30
+       ],
+       [
+        "t",
+        562.0,
+        25.1,
+        "?",
+        "r",
+        30
+       ],
+       [
+        "ring",
+        506.0,
+        -0.40000000000000036,
+        112.0,
+        51.0
+       ]
+      ]
+     }
+    ],
+    [
+     "So write the hour jump and the minute jump together.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "t",
+        282.0,
+        25.1,
+        "1 h",
+        "r",
+        30
+       ],
+       [
+        "t",
+        492.0,
+        166.0,
+        "09:10",
+        "r",
+        30
+       ],
+       [
+        "t",
+        562.0,
+        25.1,
+        "?",
+        "r",
+        30
+       ],
+       [
+        "ring",
+        226.0,
+        -0.40000000000000036,
+        112.0,
+        51.0
+       ],
+       [
+        "ring",
+        506.0,
+        -0.40000000000000036,
+        112.0,
+        51.0
+       ]
+      ]
+     }
+    ]
    ]
   },
-  "fill": ["6 min"]
+  "fill": [
+   "6 min"
+  ]
  },
  "youdo-6": {
   "goal": "We find: how long the trip to City Center takes.",
@@ -409,20 +2667,344 @@
   "pic": {
    "fp": "hz0p6z",
    "make": [
-    ["Set a clock to 09:10.", {"k": "gk", "p": [["clk", 9, 10, {"lab": "09:10"}]]}],
-    ["Turn the minute hand all the way round once. What time is it now?", {"k": "gk", "p": [["clk", 9, 10, {"a": [10, 69.9], "lab": "start 09:10"}]]}],
-    ["It is 10:10. That is 1 hour.", {"k": "gk", "p": [["row", ["clk", 9, 10, {"lab": "09:10"}], ["clk", 10, 10, {"lab": "10:10"}]]]}],
-    ["Keep turning to 10:31. Count the minutes from 10:10.", {"k": "gk", "p": [["row", ["clk", 10, 10, {"lab": "10:10"}], ["clk", 10, 31, {"a": [10, 31], "lab": "10:31"}]]]}]
+    [
+     "Set a clock to 09:10.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "clk",
+        9,
+        10,
+        {
+         "lab": "09:10"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Turn the minute hand all the way around once. What time is it now?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "clk",
+        9,
+        10,
+        {
+         "a": [
+          10,
+          69.9
+         ],
+         "lab": "start 09:10"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "It is 10:10. That is 1 hour.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "clk",
+         9,
+         10,
+         {
+          "lab": "09:10"
+         }
+        ],
+        [
+         "clk",
+         10,
+         10,
+         {
+          "lab": "10:10"
+         }
+        ]
+       ]
+      ]
+     }
+    ],
+    [
+     "Keep turning to 10:31. Count the minutes from 10:10.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "row",
+        [
+         "clk",
+         10,
+         10,
+         {
+          "lab": "10:10"
+         }
+        ],
+        [
+         "clk",
+         10,
+         31,
+         {
+          "a": [
+           10,
+           31
+          ],
+          "lab": "10:31"
+         }
+        ]
+       ]
+      ]
+     }
+    ]
    ],
    "see": [
-    ["Look at the 09:10 train. Find Al Bahar and City Center in its column.", {"k": "own", "marks": [["path", "M515.2,4.0 L640.0,4.0 L640.0,274.0 L515.2,274.0 Z", "o"], ["ring", 519.2, 8.0, 116.8, 46.0], ["ring", 519.2, 224.0, 116.8, 46.0]]}],
-    ["Jump 1 hour from 09:10. What time is it?", [{"k": "own", "marks": [["path", "M515.2,4.0 L640.0,4.0 L640.0,274.0 L515.2,274.0 Z", "o"], ["ring", 519.2, 8.0, 116.8, 46.0], ["ring", 519.2, 224.0, 116.8, 46.0]], "h": 170}, {"k": "open", "stops": ["09:10", "?", "10:31"], "jumps": [[0, 1, "1 hour"]], "at": [0, 60, 81]}]],
-    ["1 hour after 09:10 is 10:10.", [{"k": "own", "marks": [["path", "M515.2,4.0 L640.0,4.0 L640.0,274.0 L515.2,274.0 Z", "o"], ["ring", 519.2, 8.0, 116.8, 46.0], ["ring", 519.2, 224.0, 116.8, 46.0]], "h": 170}, {"k": "open", "stops": ["09:10", "10:10", "10:31"], "jumps": [[0, 1, "1 hour"]], "at": [0, 60, 81]}]],
-    ["Now jump from 10:10 to 10:31. How many minutes?", [{"k": "own", "marks": [["path", "M515.2,4.0 L640.0,4.0 L640.0,274.0 L515.2,274.0 Z", "o"], ["ring", 519.2, 8.0, 116.8, 46.0], ["ring", 519.2, 224.0, 116.8, 46.0]], "h": 170}, {"k": "open", "stops": ["09:10", "10:10", "10:31"], "jumps": [[0, 1, "1 hour"], [1, 2, "? min"]], "at": [0, 60, 81]}]],
-    ["So write the hour jump and the minute jump together.", [{"k": "own", "marks": [["path", "M515.2,4.0 L640.0,4.0 L640.0,274.0 L515.2,274.0 Z", "o"], ["ring", 519.2, 8.0, 116.8, 46.0], ["ring", 519.2, 224.0, 116.8, 46.0]], "h": 170}, {"k": "open", "stops": ["09:10", "10:10", "10:31"], "jumps": [[0, 1, "1 hour"], [1, 2, "? min"]], "at": [0, 60, 81]}]]
+    [
+     "Look at the 09:10 train. Find Al Bahar and City Center in its column.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M515.2,4.0 L640.0,4.0 L640.0,274.0 L515.2,274.0 Z",
+        "o"
+       ],
+       [
+        "ring",
+        519.2,
+        8.0,
+        116.8,
+        46.0
+       ],
+       [
+        "ring",
+        519.2,
+        224.0,
+        116.8,
+        46.0
+       ]
+      ]
+     }
+    ],
+    [
+     "Jump 1 hour from 09:10. What time is it?",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M515.2,4.0 L640.0,4.0 L640.0,274.0 L515.2,274.0 Z",
+         "o"
+        ],
+        [
+         "ring",
+         519.2,
+         8.0,
+         116.8,
+         46.0
+        ],
+        [
+         "ring",
+         519.2,
+         224.0,
+         116.8,
+         46.0
+        ]
+       ],
+       "h": 170
+      },
+      {
+       "k": "open",
+       "stops": [
+        "09:10",
+        "?",
+        "10:31"
+       ],
+       "jumps": [
+        [
+         0,
+         1,
+         "1 hour"
+        ]
+       ],
+       "at": [
+        0,
+        60,
+        81
+       ]
+      }
+     ]
+    ],
+    [
+     "1 hour after 09:10 is 10:10.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M515.2,4.0 L640.0,4.0 L640.0,274.0 L515.2,274.0 Z",
+         "o"
+        ],
+        [
+         "ring",
+         519.2,
+         8.0,
+         116.8,
+         46.0
+        ],
+        [
+         "ring",
+         519.2,
+         224.0,
+         116.8,
+         46.0
+        ]
+       ],
+       "h": 170
+      },
+      {
+       "k": "open",
+       "stops": [
+        "09:10",
+        "10:10",
+        "10:31"
+       ],
+       "jumps": [
+        [
+         0,
+         1,
+         "1 hour"
+        ]
+       ],
+       "at": [
+        0,
+        60,
+        81
+       ]
+      }
+     ]
+    ],
+    [
+     "Now jump from 10:10 to 10:31. How many minutes?",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M515.2,4.0 L640.0,4.0 L640.0,274.0 L515.2,274.0 Z",
+         "o"
+        ],
+        [
+         "ring",
+         519.2,
+         8.0,
+         116.8,
+         46.0
+        ],
+        [
+         "ring",
+         519.2,
+         224.0,
+         116.8,
+         46.0
+        ]
+       ],
+       "h": 170
+      },
+      {
+       "k": "open",
+       "stops": [
+        "09:10",
+        "10:10",
+        "10:31"
+       ],
+       "jumps": [
+        [
+         0,
+         1,
+         "1 hour"
+        ],
+        [
+         1,
+         2,
+         "? min"
+        ]
+       ],
+       "at": [
+        0,
+        60,
+        81
+       ]
+      }
+     ]
+    ],
+    [
+     "So write the hour jump and the minute jump together.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M515.2,4.0 L640.0,4.0 L640.0,274.0 L515.2,274.0 Z",
+         "o"
+        ],
+        [
+         "ring",
+         519.2,
+         8.0,
+         116.8,
+         46.0
+        ],
+        [
+         "ring",
+         519.2,
+         224.0,
+         116.8,
+         46.0
+        ]
+       ],
+       "h": 170
+      },
+      {
+       "k": "open",
+       "stops": [
+        "09:10",
+        "10:10",
+        "10:31"
+       ],
+       "jumps": [
+        [
+         0,
+         1,
+         "1 hour"
+        ],
+        [
+         1,
+         2,
+         "? min"
+        ]
+       ],
+       "at": [
+        0,
+        60,
+        81
+       ]
+      }
+     ]
+    ]
    ]
   },
-  "fill": ["21"]
+  "fill": [
+   "21"
+  ]
  },
  "youdo-2": {
   "goal": "We find: how long the trip from Palm Street to School takes.",
@@ -441,18 +3023,418 @@
   "pic": {
    "fp": "1jrgop6",
    "make": [
-    ["Set a clock to 07:20.", {"k": "gk", "p": [["clk", 7, 20, {"lab": "07:20"}]]}],
-    ["Turn the minute hand to 07:30. How many minutes?", [{"k": "gk", "p": [["row", ["clk", 7, 20, {"a": [20, 30], "lab": "07:20"}], ["clk", 7, 30, {"lab": "07:30"}]]]}, {"k": "eq", "rows": ["20 + ? = 30"], "size": 30}]],
-    ["20 + 10 = 30. That is 10 minutes.", [{"k": "gk", "p": [["row", ["clk", 7, 20, {"a": [20, 30], "lab": "07:20"}], ["clk", 7, 30, {"lab": "07:30"}]]]}, {"k": "eq", "rows": ["20 + 10 = 30"], "size": 30}]],
-    ["Keep turning to 07:55. Count the minutes. Add them to 10.", [{"k": "gk", "p": [["row", ["clk", 7, 30, {"lab": "07:30"}], ["clk", 7, 55, {"a": [30, 55], "lab": "07:55"}]]]}, {"k": "eq", "rows": ["10 + ? = _"], "size": 30}]]
+    [
+     "Set a clock to 07:20.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "clk",
+        7,
+        20,
+        {
+         "lab": "07:20"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Turn the minute hand to 07:30. How many minutes?",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "clk",
+          7,
+          20,
+          {
+           "a": [
+            20,
+            30
+           ],
+           "lab": "07:20"
+          }
+         ],
+         [
+          "clk",
+          7,
+          30,
+          {
+           "lab": "07:30"
+          }
+         ]
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "20 + ? = 30"
+       ],
+       "size": 30
+      }
+     ]
+    ],
+    [
+     "20 + 10 = 30. That is 10 minutes.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "clk",
+          7,
+          20,
+          {
+           "a": [
+            20,
+            30
+           ],
+           "lab": "07:20"
+          }
+         ],
+         [
+          "clk",
+          7,
+          30,
+          {
+           "lab": "07:30"
+          }
+         ]
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "20 + 10 = 30"
+       ],
+       "size": 30
+      }
+     ]
+    ],
+    [
+     "Keep turning to 07:55. Count the minutes. Add them to 10.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "clk",
+          7,
+          30,
+          {
+           "lab": "07:30"
+          }
+         ],
+         [
+          "clk",
+          7,
+          55,
+          {
+           "a": [
+            30,
+            55
+           ],
+           "lab": "07:55"
+          }
+         ]
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "10 + ? = _"
+       ],
+       "size": 30
+      }
+     ]
+    ]
    ],
    "see": [
-    ["Look at the 07:20 bus. Find Palm Street and School in its column.", {"k": "own", "marks": [["path", "M539.6,4.0 L670.0,4.0 L670.0,236.0 L539.6,236.0 Z", "o"], ["ring", 543.6, 8.0, 122.4, 50.0], ["ring", 543.6, 182.0, 122.4, 50.0]]}],
-    ["Jump from 07:20 to 07:30. 20 + ? = 30", [{"k": "own", "marks": [["path", "M539.6,4.0 L670.0,4.0 L670.0,236.0 L539.6,236.0 Z", "o"], ["ring", 543.6, 8.0, 122.4, 50.0], ["ring", 543.6, 182.0, 122.4, 50.0]], "h": 170}, {"k": "open", "stops": ["07:20", "07:30", "07:55"], "jumps": [[0, 1, "? min"]], "at": [0, 10, 35]}]],
-    ["20 + 10 = 30. This jump is 10 minutes.", [{"k": "own", "marks": [["path", "M539.6,4.0 L670.0,4.0 L670.0,236.0 L539.6,236.0 Z", "o"], ["ring", 543.6, 8.0, 122.4, 50.0], ["ring", 543.6, 182.0, 122.4, 50.0]], "h": 170}, {"k": "open", "stops": ["07:20", "07:30", "07:55"], "jumps": [[0, 1, "10 min"]], "at": [0, 10, 35]}]],
-    ["Now jump from 07:30 to 07:55. 30 + ? = 55", [{"k": "own", "marks": [["path", "M539.6,4.0 L670.0,4.0 L670.0,236.0 L539.6,236.0 Z", "o"], ["ring", 543.6, 8.0, 122.4, 50.0], ["ring", 543.6, 182.0, 122.4, 50.0]], "h": 170}, {"k": "open", "stops": ["07:20", "07:30", "07:55"], "jumps": [[0, 1, "10 min"], [1, 2, "? min"]], "at": [0, 10, 35]}]],
-    ["30 + 25 = 55. This jump is 25 minutes.", [{"k": "own", "marks": [["path", "M539.6,4.0 L670.0,4.0 L670.0,236.0 L539.6,236.0 Z", "o"], ["ring", 543.6, 8.0, 122.4, 50.0], ["ring", 543.6, 182.0, 122.4, 50.0]], "h": 170}, {"k": "open", "stops": ["07:20", "07:30", "07:55"], "jumps": [[0, 1, "10 min"], [1, 2, "25 min"]], "at": [0, 10, 35]}]],
-    ["So add the 2 jumps. Write the minutes.", [{"k": "open", "stops": ["07:20", "07:30", "07:55"], "jumps": [[0, 1, "10 min"], [1, 2, "25 min"]], "at": [0, 10, 35]}, {"k": "eq", "rows": ["10 + 25 = ?"], "size": 32}]]
+    [
+     "Look at the 07:20 bus. Find Palm Street and School in its column.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M539.6,4.0 L670.0,4.0 L670.0,236.0 L539.6,236.0 Z",
+        "o"
+       ],
+       [
+        "ring",
+        543.6,
+        8.0,
+        122.4,
+        50.0
+       ],
+       [
+        "ring",
+        543.6,
+        182.0,
+        122.4,
+        50.0
+       ]
+      ]
+     }
+    ],
+    [
+     "Jump from 07:20 to 07:30. 20 + ? = 30",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M539.6,4.0 L670.0,4.0 L670.0,236.0 L539.6,236.0 Z",
+         "o"
+        ],
+        [
+         "ring",
+         543.6,
+         8.0,
+         122.4,
+         50.0
+        ],
+        [
+         "ring",
+         543.6,
+         182.0,
+         122.4,
+         50.0
+        ]
+       ],
+       "h": 170
+      },
+      {
+       "k": "open",
+       "stops": [
+        "07:20",
+        "07:30",
+        "07:55"
+       ],
+       "jumps": [
+        [
+         0,
+         1,
+         "? min"
+        ]
+       ],
+       "at": [
+        0,
+        10,
+        35
+       ]
+      }
+     ]
+    ],
+    [
+     "20 + 10 = 30. This jump is 10 minutes.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M539.6,4.0 L670.0,4.0 L670.0,236.0 L539.6,236.0 Z",
+         "o"
+        ],
+        [
+         "ring",
+         543.6,
+         8.0,
+         122.4,
+         50.0
+        ],
+        [
+         "ring",
+         543.6,
+         182.0,
+         122.4,
+         50.0
+        ]
+       ],
+       "h": 170
+      },
+      {
+       "k": "open",
+       "stops": [
+        "07:20",
+        "07:30",
+        "07:55"
+       ],
+       "jumps": [
+        [
+         0,
+         1,
+         "10 min"
+        ]
+       ],
+       "at": [
+        0,
+        10,
+        35
+       ]
+      }
+     ]
+    ],
+    [
+     "Now jump from 07:30 to 07:55. 30 + ? = 55",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M539.6,4.0 L670.0,4.0 L670.0,236.0 L539.6,236.0 Z",
+         "o"
+        ],
+        [
+         "ring",
+         543.6,
+         8.0,
+         122.4,
+         50.0
+        ],
+        [
+         "ring",
+         543.6,
+         182.0,
+         122.4,
+         50.0
+        ]
+       ],
+       "h": 170
+      },
+      {
+       "k": "open",
+       "stops": [
+        "07:20",
+        "07:30",
+        "07:55"
+       ],
+       "jumps": [
+        [
+         0,
+         1,
+         "10 min"
+        ],
+        [
+         1,
+         2,
+         "? min"
+        ]
+       ],
+       "at": [
+        0,
+        10,
+        35
+       ]
+      }
+     ]
+    ],
+    [
+     "30 + 25 = 55. This jump is 25 minutes.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M539.6,4.0 L670.0,4.0 L670.0,236.0 L539.6,236.0 Z",
+         "o"
+        ],
+        [
+         "ring",
+         543.6,
+         8.0,
+         122.4,
+         50.0
+        ],
+        [
+         "ring",
+         543.6,
+         182.0,
+         122.4,
+         50.0
+        ]
+       ],
+       "h": 170
+      },
+      {
+       "k": "open",
+       "stops": [
+        "07:20",
+        "07:30",
+        "07:55"
+       ],
+       "jumps": [
+        [
+         0,
+         1,
+         "10 min"
+        ],
+        [
+         1,
+         2,
+         "25 min"
+        ]
+       ],
+       "at": [
+        0,
+        10,
+        35
+       ]
+      }
+     ]
+    ],
+    [
+     "So add the 2 jumps. Write the minutes.",
+     [
+      {
+       "k": "open",
+       "stops": [
+        "07:20",
+        "07:30",
+        "07:55"
+       ],
+       "jumps": [
+        [
+         0,
+         1,
+         "10 min"
+        ],
+        [
+         1,
+         2,
+         "25 min"
+        ]
+       ],
+       "at": [
+        0,
+        10,
+        35
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "10 + 25 = ?"
+       ],
+       "size": 32
+      }
+     ]
+    ]
    ]
   }
  },
@@ -473,18 +3455,418 @@
   "pic": {
    "fp": "efrese",
    "make": [
-    ["Set a clock to 10:22.", {"k": "gk", "p": [["clk", 10, 22, {"lab": "10:22"}]]}],
-    ["Turn the minute hand to 10:30. How many minutes?", [{"k": "gk", "p": [["row", ["clk", 10, 22, {"a": [22, 30], "lab": "10:22"}], ["clk", 10, 30, {"lab": "10:30"}]]]}, {"k": "eq", "rows": ["22 + ? = 30"], "size": 30}]],
-    ["22 + 8 = 30. That is 8 minutes.", [{"k": "gk", "p": [["row", ["clk", 10, 22, {"a": [22, 30], "lab": "10:22"}], ["clk", 10, 30, {"lab": "10:30"}]]]}, {"k": "eq", "rows": ["22 + 8 = 30"], "size": 30}]],
-    ["Keep turning to 10:53. Count the minutes. Add them to 8.", [{"k": "gk", "p": [["row", ["clk", 10, 30, {"lab": "10:30"}], ["clk", 10, 53, {"a": [30, 53], "lab": "10:53"}]]]}, {"k": "eq", "rows": ["8 + ? = _"], "size": 30}]]
+    [
+     "Set a clock to 10:22.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "clk",
+        10,
+        22,
+        {
+         "lab": "10:22"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Turn the minute hand to 10:30. How many minutes?",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "clk",
+          10,
+          22,
+          {
+           "a": [
+            22,
+            30
+           ],
+           "lab": "10:22"
+          }
+         ],
+         [
+          "clk",
+          10,
+          30,
+          {
+           "lab": "10:30"
+          }
+         ]
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "22 + ? = 30"
+       ],
+       "size": 30
+      }
+     ]
+    ],
+    [
+     "22 + 8 = 30. That is 8 minutes.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "clk",
+          10,
+          22,
+          {
+           "a": [
+            22,
+            30
+           ],
+           "lab": "10:22"
+          }
+         ],
+         [
+          "clk",
+          10,
+          30,
+          {
+           "lab": "10:30"
+          }
+         ]
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "22 + 8 = 30"
+       ],
+       "size": 30
+      }
+     ]
+    ],
+    [
+     "Keep turning to 10:53. Count the minutes. Add them to 8.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "clk",
+          10,
+          30,
+          {
+           "lab": "10:30"
+          }
+         ],
+         [
+          "clk",
+          10,
+          53,
+          {
+           "a": [
+            30,
+            53
+           ],
+           "lab": "10:53"
+          }
+         ]
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "8 + ? = _"
+       ],
+       "size": 30
+      }
+     ]
+    ]
    ],
    "see": [
-    ["Look at the 09:30 train. Find the Park and City Center in its column.", {"k": "own", "marks": [["path", "M640.0,4.0 L764.8,4.0 L764.8,274.0 L640.0,274.0 Z", "o"], ["ring", 644.0, 116.0, 116.8, 46.0], ["ring", 644.0, 224.0, 116.8, 46.0]]}],
-    ["Jump from 10:22 to 10:30. 22 + ? = 30", [{"k": "own", "marks": [["path", "M640.0,4.0 L764.8,4.0 L764.8,274.0 L640.0,274.0 Z", "o"], ["ring", 644.0, 116.0, 116.8, 46.0], ["ring", 644.0, 224.0, 116.8, 46.0]], "h": 170}, {"k": "open", "stops": ["10:22", "10:30", "10:53"], "jumps": [[0, 1, "? min"]], "at": [0, 8, 31]}]],
-    ["22 + 8 = 30. This jump is 8 minutes.", [{"k": "own", "marks": [["path", "M640.0,4.0 L764.8,4.0 L764.8,274.0 L640.0,274.0 Z", "o"], ["ring", 644.0, 116.0, 116.8, 46.0], ["ring", 644.0, 224.0, 116.8, 46.0]], "h": 170}, {"k": "open", "stops": ["10:22", "10:30", "10:53"], "jumps": [[0, 1, "8 min"]], "at": [0, 8, 31]}]],
-    ["Now jump from 10:30 to 10:53. 30 + ? = 53", [{"k": "own", "marks": [["path", "M640.0,4.0 L764.8,4.0 L764.8,274.0 L640.0,274.0 Z", "o"], ["ring", 644.0, 116.0, 116.8, 46.0], ["ring", 644.0, 224.0, 116.8, 46.0]], "h": 170}, {"k": "open", "stops": ["10:22", "10:30", "10:53"], "jumps": [[0, 1, "8 min"], [1, 2, "? min"]], "at": [0, 8, 31]}]],
-    ["30 + 23 = 53. This jump is 23 minutes.", [{"k": "own", "marks": [["path", "M640.0,4.0 L764.8,4.0 L764.8,274.0 L640.0,274.0 Z", "o"], ["ring", 644.0, 116.0, 116.8, 46.0], ["ring", 644.0, 224.0, 116.8, 46.0]], "h": 170}, {"k": "open", "stops": ["10:22", "10:30", "10:53"], "jumps": [[0, 1, "8 min"], [1, 2, "23 min"]], "at": [0, 8, 31]}]],
-    ["So add the 2 jumps. Write the minutes.", [{"k": "open", "stops": ["10:22", "10:30", "10:53"], "jumps": [[0, 1, "8 min"], [1, 2, "23 min"]], "at": [0, 8, 31]}, {"k": "eq", "rows": ["8 + 23 = ?"], "size": 32}]]
+    [
+     "Look at the 09:30 train. Find the Park and City Center in its column.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M640.0,4.0 L764.8,4.0 L764.8,274.0 L640.0,274.0 Z",
+        "o"
+       ],
+       [
+        "ring",
+        644.0,
+        116.0,
+        116.8,
+        46.0
+       ],
+       [
+        "ring",
+        644.0,
+        224.0,
+        116.8,
+        46.0
+       ]
+      ]
+     }
+    ],
+    [
+     "Jump from 10:22 to 10:30. 22 + ? = 30",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M640.0,4.0 L764.8,4.0 L764.8,274.0 L640.0,274.0 Z",
+         "o"
+        ],
+        [
+         "ring",
+         644.0,
+         116.0,
+         116.8,
+         46.0
+        ],
+        [
+         "ring",
+         644.0,
+         224.0,
+         116.8,
+         46.0
+        ]
+       ],
+       "h": 170
+      },
+      {
+       "k": "open",
+       "stops": [
+        "10:22",
+        "10:30",
+        "10:53"
+       ],
+       "jumps": [
+        [
+         0,
+         1,
+         "? min"
+        ]
+       ],
+       "at": [
+        0,
+        8,
+        31
+       ]
+      }
+     ]
+    ],
+    [
+     "22 + 8 = 30. This jump is 8 minutes.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M640.0,4.0 L764.8,4.0 L764.8,274.0 L640.0,274.0 Z",
+         "o"
+        ],
+        [
+         "ring",
+         644.0,
+         116.0,
+         116.8,
+         46.0
+        ],
+        [
+         "ring",
+         644.0,
+         224.0,
+         116.8,
+         46.0
+        ]
+       ],
+       "h": 170
+      },
+      {
+       "k": "open",
+       "stops": [
+        "10:22",
+        "10:30",
+        "10:53"
+       ],
+       "jumps": [
+        [
+         0,
+         1,
+         "8 min"
+        ]
+       ],
+       "at": [
+        0,
+        8,
+        31
+       ]
+      }
+     ]
+    ],
+    [
+     "Now jump from 10:30 to 10:53. 30 + ? = 53",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M640.0,4.0 L764.8,4.0 L764.8,274.0 L640.0,274.0 Z",
+         "o"
+        ],
+        [
+         "ring",
+         644.0,
+         116.0,
+         116.8,
+         46.0
+        ],
+        [
+         "ring",
+         644.0,
+         224.0,
+         116.8,
+         46.0
+        ]
+       ],
+       "h": 170
+      },
+      {
+       "k": "open",
+       "stops": [
+        "10:22",
+        "10:30",
+        "10:53"
+       ],
+       "jumps": [
+        [
+         0,
+         1,
+         "8 min"
+        ],
+        [
+         1,
+         2,
+         "? min"
+        ]
+       ],
+       "at": [
+        0,
+        8,
+        31
+       ]
+      }
+     ]
+    ],
+    [
+     "30 + 23 = 53. This jump is 23 minutes.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M640.0,4.0 L764.8,4.0 L764.8,274.0 L640.0,274.0 Z",
+         "o"
+        ],
+        [
+         "ring",
+         644.0,
+         116.0,
+         116.8,
+         46.0
+        ],
+        [
+         "ring",
+         644.0,
+         224.0,
+         116.8,
+         46.0
+        ]
+       ],
+       "h": 170
+      },
+      {
+       "k": "open",
+       "stops": [
+        "10:22",
+        "10:30",
+        "10:53"
+       ],
+       "jumps": [
+        [
+         0,
+         1,
+         "8 min"
+        ],
+        [
+         1,
+         2,
+         "23 min"
+        ]
+       ],
+       "at": [
+        0,
+        8,
+        31
+       ]
+      }
+     ]
+    ],
+    [
+     "So add the 2 jumps. Write the minutes.",
+     [
+      {
+       "k": "open",
+       "stops": [
+        "10:22",
+        "10:30",
+        "10:53"
+       ],
+       "jumps": [
+        [
+         0,
+         1,
+         "8 min"
+        ],
+        [
+         1,
+         2,
+         "23 min"
+        ]
+       ],
+       "at": [
+        0,
+        8,
+        31
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "8 + 23 = ?"
+       ],
+       "size": 32
+      }
+     ]
+    ]
    ]
   }
  },
@@ -506,23 +3888,594 @@
   "pic": {
    "fp": "1w6nd13",
    "make": [
-    ["Set a clock to 08:30. Turn 1 hour to 09:30. Turn on to 09:49. How many more minutes?", [{"k": "gk", "p": [["row", ["clk", 8, 30, {"a": [30, 89.9], "lab": "08:30", "r": 76}], ["clk", 9, 30, {"lab": "09:30", "r": 76}], ["clk", 9, 49, {"a": [30, 49], "lab": "09:49", "r": 76}]]]}, {"k": "eq", "rows": ["30 + ? = 49"], "size": 30}]],
-    ["30 + 19 = 49. This trip is 1 hour 19 minutes.", [{"k": "gk", "p": [["row", ["clk", 8, 30, {"a": [30, 89.9], "lab": "08:30", "r": 76}], ["clk", 9, 30, {"lab": "09:30", "r": 76}], ["clk", 9, 49, {"a": [30, 49], "lab": "09:49", "r": 76}]]]}, {"k": "eq", "rows": ["30 + 19 = 49"], "size": 30}]],
-    ["Now set 09:30. Turn 1 hour to 10:30. Turn on to 10:53. How many more minutes?", [{"k": "gk", "p": [["row", ["clk", 9, 30, {"a": [30, 89.9], "lab": "09:30", "r": 76}], ["clk", 10, 30, {"lab": "10:30", "r": 76}], ["clk", 10, 53, {"a": [30, 53], "lab": "10:53", "r": 76}]]]}, {"k": "eq", "rows": ["30 + ? = 53"], "size": 30}]],
-    ["30 + 23 = 53. This trip is 1 hour 23 minutes.", [{"k": "gk", "p": [["row", ["clk", 9, 30, {"a": [30, 89.9], "lab": "09:30", "r": 76}], ["clk", 10, 30, {"lab": "10:30", "r": 76}], ["clk", 10, 53, {"a": [30, 53], "lab": "10:53", "r": 76}]]]}, {"k": "eq", "rows": ["30 + 23 = 53"], "size": 30}]],
-    ["Put 2 paper strips side by side. Each trip has 1 hour. Compare the minutes.", {"k": "bar", "rows": [{"lab": "08:30", "parts": [[60, "1 hour", "y"], [19, "19", "o"]]}, {"lab": "09:30", "parts": [[60, "1 hour", "y"], [23, "23", "g"]]}]}]
+    [
+     "Set a clock to 08:30. Turn 1 hour to 09:30. Turn on to 09:49. How many more minutes?",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "clk",
+          8,
+          30,
+          {
+           "a": [
+            30,
+            89.9
+           ],
+           "lab": "08:30",
+           "r": 76
+          }
+         ],
+         [
+          "clk",
+          9,
+          30,
+          {
+           "lab": "09:30",
+           "r": 76
+          }
+         ],
+         [
+          "clk",
+          9,
+          49,
+          {
+           "a": [
+            30,
+            49
+           ],
+           "lab": "09:49",
+           "r": 76
+          }
+         ]
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "30 + ? = 49"
+       ],
+       "size": 30
+      }
+     ]
+    ],
+    [
+     "30 + 19 = 49. This trip is 1 hour 19 minutes.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "clk",
+          8,
+          30,
+          {
+           "a": [
+            30,
+            89.9
+           ],
+           "lab": "08:30",
+           "r": 76
+          }
+         ],
+         [
+          "clk",
+          9,
+          30,
+          {
+           "lab": "09:30",
+           "r": 76
+          }
+         ],
+         [
+          "clk",
+          9,
+          49,
+          {
+           "a": [
+            30,
+            49
+           ],
+           "lab": "09:49",
+           "r": 76
+          }
+         ]
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "30 + 19 = 49"
+       ],
+       "size": 30
+      }
+     ]
+    ],
+    [
+     "Now set 09:30. Turn 1 hour to 10:30. Turn on to 10:53. How many more minutes?",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "clk",
+          9,
+          30,
+          {
+           "a": [
+            30,
+            89.9
+           ],
+           "lab": "09:30",
+           "r": 76
+          }
+         ],
+         [
+          "clk",
+          10,
+          30,
+          {
+           "lab": "10:30",
+           "r": 76
+          }
+         ],
+         [
+          "clk",
+          10,
+          53,
+          {
+           "a": [
+            30,
+            53
+           ],
+           "lab": "10:53",
+           "r": 76
+          }
+         ]
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "30 + ? = 53"
+       ],
+       "size": 30
+      }
+     ]
+    ],
+    [
+     "30 + 23 = 53. This trip is 1 hour 23 minutes.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "clk",
+          9,
+          30,
+          {
+           "a": [
+            30,
+            89.9
+           ],
+           "lab": "09:30",
+           "r": 76
+          }
+         ],
+         [
+          "clk",
+          10,
+          30,
+          {
+           "lab": "10:30",
+           "r": 76
+          }
+         ],
+         [
+          "clk",
+          10,
+          53,
+          {
+           "a": [
+            30,
+            53
+           ],
+           "lab": "10:53",
+           "r": 76
+          }
+         ]
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "30 + 23 = 53"
+       ],
+       "size": 30
+      }
+     ]
+    ],
+    [
+     "Put 2 paper strips side by side. Each trip has 1 hour. Compare the minutes.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "08:30",
+        "parts": [
+         [
+          60,
+          "1 hour",
+          "y"
+         ],
+         [
+          19,
+          "19",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "09:30",
+        "parts": [
+         [
+          60,
+          "1 hour",
+          "y"
+         ],
+         [
+          23,
+          "23",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
    ],
    "see": [
-    ["Look at the 2 trains. Find Al Bahar and City Center for each one.", {"k": "own", "marks": [["path", "M390.4,4.0 L515.2,4.0 L515.2,274.0 L390.4,274.0 Z", "o"], ["path", "M640.0,4.0 L764.8,4.0 L764.8,274.0 L640.0,274.0 Z", "g"], ["ring", 394.4, 8.0, 116.8, 46.0], ["ring", 394.4, 224.0, 116.8, 46.0], ["ring", 644.0, 8.0, 116.8, 46.0], ["ring", 644.0, 224.0, 116.8, 46.0]]}],
-    ["The 08:30 train: jump 1 hour to 09:30. Then how many minutes to 09:49?", [{"k": "own", "marks": [["path", "M390.4,4.0 L515.2,4.0 L515.2,274.0 L390.4,274.0 Z", "o"], ["ring", 394.4, 8.0, 116.8, 46.0], ["ring", 394.4, 224.0, 116.8, 46.0]], "h": 165}, {"k": "open", "stops": ["08:30", "09:30", "09:49"], "jumps": [[0, 1, "1 hour"], [1, 2, "? min"]], "at": [0, 60, 79]}]],
-    ["49 − 30 = 19. This trip is 1 hour 19 minutes.", [{"k": "own", "marks": [["path", "M390.4,4.0 L515.2,4.0 L515.2,274.0 L390.4,274.0 Z", "o"], ["ring", 394.4, 8.0, 116.8, 46.0], ["ring", 394.4, 224.0, 116.8, 46.0]], "h": 165}, {"k": "open", "stops": ["08:30", "09:30", "09:49"], "jumps": [[0, 1, "1 hour"], [1, 2, "19 min"]], "at": [0, 60, 79]}]],
-    ["The 09:30 train: jump 1 hour to 10:30. Then how many minutes to 10:53?", [{"k": "own", "marks": [["path", "M640.0,4.0 L764.8,4.0 L764.8,274.0 L640.0,274.0 Z", "o"], ["ring", 644.0, 8.0, 116.8, 46.0], ["ring", 644.0, 224.0, 116.8, 46.0]], "h": 165}, {"k": "open", "stops": ["09:30", "10:30", "10:53"], "jumps": [[0, 1, "1 hour"], [1, 2, "? min"]], "at": [0, 60, 83]}]],
-    ["53 − 30 = 23. This trip is 1 hour 23 minutes.", [{"k": "own", "marks": [["path", "M640.0,4.0 L764.8,4.0 L764.8,274.0 L640.0,274.0 Z", "o"], ["ring", 644.0, 8.0, 116.8, 46.0], ["ring", 644.0, 224.0, 116.8, 46.0]], "h": 165}, {"k": "open", "stops": ["09:30", "10:30", "10:53"], "jumps": [[0, 1, "1 hour"], [1, 2, "23 min"]], "at": [0, 60, 83]}]],
-    ["Put the 2 trips one above the other. Are they the same length?", {"k": "bar", "rows": [{"lab": "08:30", "parts": [[60, "1 hour", "y"], [19, "19 min", "o"]]}, {"lab": "09:30", "parts": [[60, "1 hour", "y"], [23, "23 min", "g"]]}]}],
-    ["So circle True or False. Subtract to find how many minutes longer.", [{"k": "eq", "rows": ["23 − 19 = ?"], "size": 32}, {"k": "cards", "items": ["True", "False"]}]]
+    [
+     "Look at the 2 trains. Find Al Bahar and City Center for each one.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M390.4,4.0 L515.2,4.0 L515.2,274.0 L390.4,274.0 Z",
+        "o"
+       ],
+       [
+        "path",
+        "M640.0,4.0 L764.8,4.0 L764.8,274.0 L640.0,274.0 Z",
+        "g"
+       ],
+       [
+        "ring",
+        394.4,
+        8.0,
+        116.8,
+        46.0
+       ],
+       [
+        "ring",
+        394.4,
+        224.0,
+        116.8,
+        46.0
+       ],
+       [
+        "ring",
+        644.0,
+        8.0,
+        116.8,
+        46.0
+       ],
+       [
+        "ring",
+        644.0,
+        224.0,
+        116.8,
+        46.0
+       ]
+      ]
+     }
+    ],
+    [
+     "The 08:30 train: jump 1 hour to 09:30. Then how many minutes to 09:49?",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M390.4,4.0 L515.2,4.0 L515.2,274.0 L390.4,274.0 Z",
+         "o"
+        ],
+        [
+         "ring",
+         394.4,
+         8.0,
+         116.8,
+         46.0
+        ],
+        [
+         "ring",
+         394.4,
+         224.0,
+         116.8,
+         46.0
+        ]
+       ],
+       "h": 165
+      },
+      {
+       "k": "open",
+       "stops": [
+        "08:30",
+        "09:30",
+        "09:49"
+       ],
+       "jumps": [
+        [
+         0,
+         1,
+         "1 hour"
+        ],
+        [
+         1,
+         2,
+         "? min"
+        ]
+       ],
+       "at": [
+        0,
+        60,
+        79
+       ]
+      }
+     ]
+    ],
+    [
+     "49 − 30 = 19. This trip is 1 hour 19 minutes.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M390.4,4.0 L515.2,4.0 L515.2,274.0 L390.4,274.0 Z",
+         "o"
+        ],
+        [
+         "ring",
+         394.4,
+         8.0,
+         116.8,
+         46.0
+        ],
+        [
+         "ring",
+         394.4,
+         224.0,
+         116.8,
+         46.0
+        ]
+       ],
+       "h": 165
+      },
+      {
+       "k": "open",
+       "stops": [
+        "08:30",
+        "09:30",
+        "09:49"
+       ],
+       "jumps": [
+        [
+         0,
+         1,
+         "1 hour"
+        ],
+        [
+         1,
+         2,
+         "19 min"
+        ]
+       ],
+       "at": [
+        0,
+        60,
+        79
+       ]
+      }
+     ]
+    ],
+    [
+     "The 09:30 train: jump 1 hour to 10:30. Then how many minutes to 10:53?",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M640.0,4.0 L764.8,4.0 L764.8,274.0 L640.0,274.0 Z",
+         "o"
+        ],
+        [
+         "ring",
+         644.0,
+         8.0,
+         116.8,
+         46.0
+        ],
+        [
+         "ring",
+         644.0,
+         224.0,
+         116.8,
+         46.0
+        ]
+       ],
+       "h": 165
+      },
+      {
+       "k": "open",
+       "stops": [
+        "09:30",
+        "10:30",
+        "10:53"
+       ],
+       "jumps": [
+        [
+         0,
+         1,
+         "1 hour"
+        ],
+        [
+         1,
+         2,
+         "? min"
+        ]
+       ],
+       "at": [
+        0,
+        60,
+        83
+       ]
+      }
+     ]
+    ],
+    [
+     "53 − 30 = 23. This trip is 1 hour 23 minutes.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M640.0,4.0 L764.8,4.0 L764.8,274.0 L640.0,274.0 Z",
+         "o"
+        ],
+        [
+         "ring",
+         644.0,
+         8.0,
+         116.8,
+         46.0
+        ],
+        [
+         "ring",
+         644.0,
+         224.0,
+         116.8,
+         46.0
+        ]
+       ],
+       "h": 165
+      },
+      {
+       "k": "open",
+       "stops": [
+        "09:30",
+        "10:30",
+        "10:53"
+       ],
+       "jumps": [
+        [
+         0,
+         1,
+         "1 hour"
+        ],
+        [
+         1,
+         2,
+         "23 min"
+        ]
+       ],
+       "at": [
+        0,
+        60,
+        83
+       ]
+      }
+     ]
+    ],
+    [
+     "Put the 2 trips one above the other. Are they the same length?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "08:30",
+        "parts": [
+         [
+          60,
+          "1 hour",
+          "y"
+         ],
+         [
+          19,
+          "19 min",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "09:30",
+        "parts": [
+         [
+          60,
+          "1 hour",
+          "y"
+         ],
+         [
+          23,
+          "23 min",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So circle True or False. Subtract to find how many minutes longer.",
+     [
+      {
+       "k": "eq",
+       "rows": [
+        "23 − 19 = ?"
+       ],
+       "size": 32
+      },
+      {
+       "k": "cards",
+       "items": [
+        "True",
+        "False"
+       ]
+      }
+     ]
+    ]
    ]
   },
-  "fill": ["4"]
+  "fill": [
+   "4"
+  ]
  },
  "youdo-3": {
   "goal": "We find: the latest bus Sara can take.",
@@ -542,23 +4495,407 @@
   "pic": {
    "fp": "227iid",
    "make": [
-    ["Write the 3 School times on cards. Put them in order.", [{"k": "own", "marks": [["path", "M4.0,178.0 L670.0,178.0 L670.0,236.0 L4.0,236.0 Z", "r"]], "h": 170}, {"k": "cards", "items": ["07:15", "07:35", "07:55"]}]],
-    ["Set a clock to 07:40. Sara must be at School by this time.", [{"k": "gk", "p": [["clk", 7, 40, {"lab": "07:40"}]]}, {"k": "cards", "items": ["07:15", "07:35", "07:55"]}]],
-    ["Turn over a card that is after 07:40. Is 07:55 too late?", [{"k": "gk", "p": [["clk", 7, 40, {"lab": "07:40"}]]}, {"k": "cards", "items": ["07:15", "07:35", "07:55"], "now": [2]}]],
-    ["Take the latest card that is left. Find its bus. Go up to the Sports Club.", [{"k": "own", "marks": [["path", "M4.0,178.0 L670.0,178.0 L670.0,236.0 L4.0,236.0 Z", "r"], ["path", "M4.0,62.0 L670.0,62.0 L670.0,120.0 L4.0,120.0 Z", "g"]], "h": 170}, {"k": "cards", "items": ["07:15", "07:35", "07:55"], "dim": [2]}]]
+    [
+     "Write the 3 School times on cards. Put them in order.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M4.0,178.0 L670.0,178.0 L670.0,236.0 L4.0,236.0 Z",
+         "r"
+        ]
+       ],
+       "h": 170
+      },
+      {
+       "k": "cards",
+       "items": [
+        "07:15",
+        "07:35",
+        "07:55"
+       ]
+      }
+     ]
+    ],
+    [
+     "Set a clock to 07:40. Sara must be at School by this time.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "clk",
+         7,
+         40,
+         {
+          "lab": "07:40"
+         }
+        ]
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "07:15",
+        "07:35",
+        "07:55"
+       ]
+      }
+     ]
+    ],
+    [
+     "Turn over a card that is after 07:40. Is 07:55 too late?",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "clk",
+         7,
+         40,
+         {
+          "lab": "07:40"
+         }
+        ]
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "07:15",
+        "07:35",
+        "07:55"
+       ],
+       "now": [
+        2
+       ]
+      }
+     ]
+    ],
+    [
+     "Take the latest card that is left. Find its bus. Go up to the Sports Club.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M4.0,178.0 L670.0,178.0 L670.0,236.0 L4.0,236.0 Z",
+         "r"
+        ],
+        [
+         "path",
+         "M4.0,62.0 L670.0,62.0 L670.0,120.0 L4.0,120.0 Z",
+         "g"
+        ]
+       ],
+       "h": 170
+      },
+      {
+       "k": "cards",
+       "items": [
+        "07:15",
+        "07:35",
+        "07:55"
+       ],
+       "dim": [
+        2
+       ]
+      }
+     ]
+    ]
    ],
    "see": [
-    ["Look at the timetable. Sara gets on at the Sports Club. Sara must be at School by 07:40.", {"k": "own", "marks": [["ring", 8.0, 66.0, 266.8, 50.0], ["ring", 8.0, 182.0, 266.8, 50.0]]}],
-    ["Put the 3 School times and 07:40 on a time line. Which one is too late?", [{"k": "own", "marks": [["path", "M4.0,178.0 L670.0,178.0 L670.0,236.0 L4.0,236.0 Z", "r"]], "h": 165}, {"k": "line", "lo": 430, "hi": 480, "step": 5, "fmt": "t", "lab": [], "pts": [[435, "07:15", "b"], [455, "07:35", "b"], [475, "07:55", "b"], [460, "by 07:40", "r"]]}]],
-    ["07:55 is after 07:40. It is too late.", [{"k": "own", "marks": [["path", "M4.0,178.0 L670.0,178.0 L670.0,236.0 L4.0,236.0 Z", "r"]], "h": 165}, {"k": "line", "lo": 430, "hi": 480, "step": 5, "fmt": "t", "lab": [], "pts": [[435, "07:15", "b"], [455, "07:35", "b"], [475, "07:55 too late", "n"], [460, "by 07:40", "r"]], "shade": [[460, 480, "o"]]}]],
-    ["2 buses are in time. Which one is the latest?", [{"k": "own", "marks": [["path", "M4.0,178.0 L670.0,178.0 L670.0,236.0 L4.0,236.0 Z", "r"]], "h": 165}, {"k": "line", "lo": 430, "hi": 480, "step": 5, "fmt": "t", "lab": [], "pts": [[435, "07:15", "b"], [455, "07:35", "b"], [460, "by 07:40", "r"]], "shade": [[430, 460, "g"]]}]],
-    ["So take that bus. Go up its column to the Sports Club. Write the time.", {"k": "own", "marks": [["path", "M4.0,178.0 L670.0,178.0 L670.0,236.0 L4.0,236.0 Z", "r"], ["path", "M4.0,62.0 L670.0,62.0 L670.0,120.0 L4.0,120.0 Z", "g"]]}]
+    [
+     "Look at the timetable. Sara gets on at the Sports Club. Sara must be at School by 07:40.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        8.0,
+        66.0,
+        266.8,
+        50.0
+       ],
+       [
+        "ring",
+        8.0,
+        182.0,
+        266.8,
+        50.0
+       ]
+      ]
+     }
+    ],
+    [
+     "Put the 3 School times and 07:40 on a time line. Which one is too late?",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M4.0,178.0 L670.0,178.0 L670.0,236.0 L4.0,236.0 Z",
+         "r"
+        ]
+       ],
+       "h": 165
+      },
+      {
+       "k": "line",
+       "lo": 430,
+       "hi": 480,
+       "step": 5,
+       "fmt": "t",
+       "lab": [],
+       "pts": [
+        [
+         435,
+         "07:15",
+         "b"
+        ],
+        [
+         455,
+         "07:35",
+         "b"
+        ],
+        [
+         475,
+         "07:55",
+         "b"
+        ],
+        [
+         460,
+         "by 07:40",
+         "r"
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "07:55 is after 07:40. It is too late.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M4.0,178.0 L670.0,178.0 L670.0,236.0 L4.0,236.0 Z",
+         "r"
+        ]
+       ],
+       "h": 165
+      },
+      {
+       "k": "line",
+       "lo": 430,
+       "hi": 480,
+       "step": 5,
+       "fmt": "t",
+       "lab": [],
+       "pts": [
+        [
+         435,
+         "07:15",
+         "b"
+        ],
+        [
+         455,
+         "07:35",
+         "b"
+        ],
+        [
+         475,
+         "07:55 too late",
+         "n"
+        ],
+        [
+         460,
+         "by 07:40",
+         "r"
+        ]
+       ],
+       "shade": [
+        [
+         460,
+         480,
+         "o"
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "2 buses are in time. Which one is the latest?",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M4.0,178.0 L670.0,178.0 L670.0,236.0 L4.0,236.0 Z",
+         "r"
+        ]
+       ],
+       "h": 165
+      },
+      {
+       "k": "line",
+       "lo": 430,
+       "hi": 480,
+       "step": 5,
+       "fmt": "t",
+       "lab": [],
+       "pts": [
+        [
+         435,
+         "07:15",
+         "b"
+        ],
+        [
+         455,
+         "07:35",
+         "b"
+        ],
+        [
+         460,
+         "by 07:40",
+         "r"
+        ]
+       ],
+       "shade": [
+        [
+         430,
+         460,
+         "g"
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "So take that bus. Go up its column to the Sports Club. Write the time.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M4.0,178.0 L670.0,178.0 L670.0,236.0 L4.0,236.0 Z",
+        "r"
+       ],
+       [
+        "path",
+        "M4.0,62.0 L670.0,62.0 L670.0,120.0 L4.0,120.0 Z",
+        "g"
+       ]
+      ]
+     }
+    ]
    ],
    "write": [
-    {"k": "own", "marks": [["ring", 8.0, 66.0, 266.8, 50.0], ["ring", 8.0, 182.0, 266.8, 50.0]]},
-    [{"k": "own", "marks": [["path", "M4.0,178.0 L670.0,178.0 L670.0,236.0 L4.0,236.0 Z", "r"]], "h": 165}, {"k": "line", "lo": 430, "hi": 480, "step": 5, "fmt": "t", "lab": [], "pts": [[435, "07:15", "b"], [455, "07:35", "b"], [475, "07:55 too late", "n"], [460, "by 07:40", "r"]], "shade": [[460, 480, "o"]]}],
-    {"k": "own", "marks": [["path", "M4.0,178.0 L670.0,178.0 L670.0,236.0 L4.0,236.0 Z", "r"], ["path", "M4.0,62.0 L670.0,62.0 L670.0,120.0 L4.0,120.0 Z", "g"]]},
-    {"k": "own", "marks": [["path", "M409.2 62h130.4v58h-130.4z", "b"], ["path", "M409.2 178h130.4v58h-130.4z", "r"]]}
+    {
+     "k": "own",
+     "marks": [
+      [
+       "ring",
+       8.0,
+       66.0,
+       266.8,
+       50.0
+      ],
+      [
+       "ring",
+       8.0,
+       182.0,
+       266.8,
+       50.0
+      ]
+     ]
+    },
+    [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M4.0,178.0 L670.0,178.0 L670.0,236.0 L4.0,236.0 Z",
+        "r"
+       ]
+      ],
+      "h": 165
+     },
+     {
+      "k": "line",
+      "lo": 430,
+      "hi": 480,
+      "step": 5,
+      "fmt": "t",
+      "lab": [],
+      "pts": [
+       [
+        435,
+        "07:15",
+        "b"
+       ],
+       [
+        455,
+        "07:35",
+        "b"
+       ],
+       [
+        475,
+        "07:55 too late",
+        "n"
+       ],
+       [
+        460,
+        "by 07:40",
+        "r"
+       ]
+      ],
+      "shade": [
+       [
+        460,
+        480,
+        "o"
+       ]
+      ]
+     }
+    ],
+    {
+     "k": "own",
+     "marks": [
+      [
+       "path",
+       "M4.0,178.0 L670.0,178.0 L670.0,236.0 L4.0,236.0 Z",
+       "r"
+      ],
+      [
+       "path",
+       "M4.0,62.0 L670.0,62.0 L670.0,120.0 L4.0,120.0 Z",
+       "g"
+      ]
+     ]
+    },
+    {
+     "k": "own",
+     "marks": [
+      [
+       "path",
+       "M409.2 62h130.4v58h-130.4z",
+       "b"
+      ],
+      [
+       "path",
+       "M409.2 178h130.4v58h-130.4z",
+       "r"
+      ]
+     ]
+    }
    ]
   }
  },
@@ -579,16 +4916,337 @@
   "pic": {
    "fp": "1m6coi8",
    "make": [
-    ["Sentence 1: put paper over the other columns. Now we see only the 08:30 train.", {"k": "own", "marks": [["fill", 265.6, 4.0, 124.8, 270.0, "w"], ["path", "M265.6,4.0 L390.4,4.0 L390.4,274.0 L265.6,274.0 Z", "n"], ["t", 328.0, 139.0, "paper", "n", 26], ["fill", 515.2, 4.0, 249.6, 270.0, "w"], ["path", "M515.2,4.0 L764.8,4.0 L764.8,274.0 L515.2,274.0 Z", "n"], ["t", 640.0, 139.0, "paper", "n", 26]]}],
-    ["Go down to the Museum row. Is there a time or a dash?", {"k": "own", "marks": [["fill", 265.6, 4.0, 124.8, 270.0, "w"], ["path", "M265.6,4.0 L390.4,4.0 L390.4,274.0 L265.6,274.0 Z", "n"], ["t", 328.0, 139.0, "paper", "n", 26], ["fill", 515.2, 4.0, 249.6, 270.0, "w"], ["path", "M515.2,4.0 L764.8,4.0 L764.8,274.0 L515.2,274.0 Z", "n"], ["t", 640.0, 139.0, "paper", "n", 26], ["arrow", 509.2, 60.0, 509.2, 186.0, "r"], ["ring", 8.0, 170.0, 253.6, 46.0]]}],
-    ["Sentence 2: now move the paper. We see only the 09:10 train.", {"k": "own", "marks": [["fill", 265.6, 4.0, 249.6, 270.0, "w"], ["path", "M265.6,4.0 L515.2,4.0 L515.2,274.0 L265.6,274.0 Z", "n"], ["t", 390.4, 139.0, "paper", "n", 26], ["fill", 640.0, 4.0, 124.8, 270.0, "w"], ["path", "M640.0,4.0 L764.8,4.0 L764.8,274.0 L640.0,274.0 Z", "n"], ["t", 702.4, 139.0, "paper", "n", 26]]}],
-    ["Go down to the City Center row. Is the time 10:31?", {"k": "own", "marks": [["fill", 265.6, 4.0, 249.6, 270.0, "w"], ["path", "M265.6,4.0 L515.2,4.0 L515.2,274.0 L265.6,274.0 Z", "n"], ["t", 390.4, 139.0, "paper", "n", 26], ["fill", 640.0, 4.0, 124.8, 270.0, "w"], ["path", "M640.0,4.0 L764.8,4.0 L764.8,274.0 L640.0,274.0 Z", "n"], ["t", 702.4, 139.0, "paper", "n", 26], ["arrow", 634.0, 60.0, 634.0, 240.0, "r"], ["ring", 8.0, 224.0, 253.6, 46.0]]}]
+    [
+     "Sentence 1: put paper over the other columns. Now we see only the 08:30 train.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        265.6,
+        4.0,
+        124.8,
+        270.0,
+        "w"
+       ],
+       [
+        "path",
+        "M265.6,4.0 L390.4,4.0 L390.4,274.0 L265.6,274.0 Z",
+        "n"
+       ],
+       [
+        "t",
+        328.0,
+        139.0,
+        "paper",
+        "n",
+        26
+       ],
+       [
+        "fill",
+        515.2,
+        4.0,
+        249.6,
+        270.0,
+        "w"
+       ],
+       [
+        "path",
+        "M515.2,4.0 L764.8,4.0 L764.8,274.0 L515.2,274.0 Z",
+        "n"
+       ],
+       [
+        "t",
+        640.0,
+        139.0,
+        "paper",
+        "n",
+        26
+       ]
+      ]
+     }
+    ],
+    [
+     "Go down to the Museum row. Is there a time or a dash?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        265.6,
+        4.0,
+        124.8,
+        270.0,
+        "w"
+       ],
+       [
+        "path",
+        "M265.6,4.0 L390.4,4.0 L390.4,274.0 L265.6,274.0 Z",
+        "n"
+       ],
+       [
+        "t",
+        328.0,
+        139.0,
+        "paper",
+        "n",
+        26
+       ],
+       [
+        "fill",
+        515.2,
+        4.0,
+        249.6,
+        270.0,
+        "w"
+       ],
+       [
+        "path",
+        "M515.2,4.0 L764.8,4.0 L764.8,274.0 L515.2,274.0 Z",
+        "n"
+       ],
+       [
+        "t",
+        640.0,
+        139.0,
+        "paper",
+        "n",
+        26
+       ],
+       [
+        "arrow",
+        509.2,
+        60.0,
+        509.2,
+        186.0,
+        "r"
+       ],
+       [
+        "ring",
+        8.0,
+        170.0,
+        253.6,
+        46.0
+       ]
+      ]
+     }
+    ],
+    [
+     "Sentence 2: now move the paper. We see only the 09:10 train.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        265.6,
+        4.0,
+        249.6,
+        270.0,
+        "w"
+       ],
+       [
+        "path",
+        "M265.6,4.0 L515.2,4.0 L515.2,274.0 L265.6,274.0 Z",
+        "n"
+       ],
+       [
+        "t",
+        390.4,
+        139.0,
+        "paper",
+        "n",
+        26
+       ],
+       [
+        "fill",
+        640.0,
+        4.0,
+        124.8,
+        270.0,
+        "w"
+       ],
+       [
+        "path",
+        "M640.0,4.0 L764.8,4.0 L764.8,274.0 L640.0,274.0 Z",
+        "n"
+       ],
+       [
+        "t",
+        702.4,
+        139.0,
+        "paper",
+        "n",
+        26
+       ]
+      ]
+     }
+    ],
+    [
+     "Go down to the City Center row. Is the time 10:31?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        265.6,
+        4.0,
+        249.6,
+        270.0,
+        "w"
+       ],
+       [
+        "path",
+        "M265.6,4.0 L515.2,4.0 L515.2,274.0 L265.6,274.0 Z",
+        "n"
+       ],
+       [
+        "t",
+        390.4,
+        139.0,
+        "paper",
+        "n",
+        26
+       ],
+       [
+        "fill",
+        640.0,
+        4.0,
+        124.8,
+        270.0,
+        "w"
+       ],
+       [
+        "path",
+        "M640.0,4.0 L764.8,4.0 L764.8,274.0 L640.0,274.0 Z",
+        "n"
+       ],
+       [
+        "t",
+        702.4,
+        139.0,
+        "paper",
+        "n",
+        26
+       ],
+       [
+        "arrow",
+        634.0,
+        60.0,
+        634.0,
+        240.0,
+        "r"
+       ],
+       [
+        "ring",
+        8.0,
+        224.0,
+        253.6,
+        46.0
+       ]
+      ]
+     }
+    ]
    ],
    "see": [
-    ["Look at the timetable. A time means the train stops. A dash means no stop.", {"k": "own", "marks": [["ring", 269.6, 62.0, 116.8, 46.0], ["ring", 394.4, 62.0, 116.8, 46.0]]}],
-    ["Sentence 1: find the 08:30 column and the Museum row. Look where they meet.", {"k": "own", "marks": [["path", "M390.4,4.0 L515.2,4.0 L515.2,274.0 L390.4,274.0 Z", "o"], ["ring", 394.4, 8.0, 116.8, 46.0], ["path", "M4.0,166.0 L764.8,166.0 L764.8,220.0 L4.0,220.0 Z", "r"]]}],
-    ["Sentence 2: find the 09:10 column and the City Center row. Look where they meet.", {"k": "own", "marks": [["path", "M515.2,4.0 L640.0,4.0 L640.0,274.0 L515.2,274.0 Z", "o"], ["ring", 519.2, 8.0, 116.8, 46.0], ["path", "M4.0,220.0 L764.8,220.0 L764.8,274.0 L4.0,274.0 Z", "r"]]}],
-    ["So circle True or False for each sentence.", [{"k": "own", "marks": [], "h": 170}, {"k": "tab", "head": ["Sentence", "Circle"], "rows": [["The 08:30 train stops at the Museum.", "True   False"], ["The 09:10 train arrives at City Center at 10:31.", "True   False"]]}]]
+    [
+     "Look at the timetable. A time means the train stops. A dash means no stop.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        269.6,
+        62.0,
+        116.8,
+        46.0
+       ],
+       [
+        "ring",
+        394.4,
+        62.0,
+        116.8,
+        46.0
+       ]
+      ]
+     }
+    ],
+    [
+     "Sentence 1: find the 08:30 column and the Museum row. Look where they meet.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M390.4,4.0 L515.2,4.0 L515.2,274.0 L390.4,274.0 Z",
+        "o"
+       ],
+       [
+        "ring",
+        394.4,
+        8.0,
+        116.8,
+        46.0
+       ],
+       [
+        "path",
+        "M4.0,166.0 L764.8,166.0 L764.8,220.0 L4.0,220.0 Z",
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "Sentence 2: find the 09:10 column and the City Center row. Look where they meet.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M515.2,4.0 L640.0,4.0 L640.0,274.0 L515.2,274.0 Z",
+        "o"
+       ],
+       [
+        "ring",
+        519.2,
+        8.0,
+        116.8,
+        46.0
+       ],
+       [
+        "path",
+        "M4.0,220.0 L764.8,220.0 L764.8,274.0 L4.0,274.0 Z",
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "So circle True or False for each sentence.",
+     [
+      {
+       "k": "own",
+       "marks": [],
+       "h": 170
+      },
+      {
+       "k": "tab",
+       "head": [
+        "Sentence",
+        "Circle"
+       ],
+       "rows": [
+        [
+         "The 08:30 train stops at the Museum.",
+         "True   False"
+        ],
+        [
+         "The 09:10 train arrives at City Center at 10:31.",
+         "True   False"
+        ]
+       ]
+      }
+     ]
+    ]
    ]
   }
  },
@@ -610,18 +5268,426 @@
   "pic": {
    "fp": "1lmjyaq",
    "make": [
-    ["Put a string ring on each time of the 08:10 train. It stops at every station.", {"k": "own", "marks": [["path", "M265.6,4.0 L390.4,4.0 L390.4,274.0 L265.6,274.0 Z", "o"], ["ring", 273.6, 12.0, 108.8, 38.0], ["ring", 273.6, 66.0, 108.8, 38.0], ["ring", 273.6, 120.0, 108.8, 38.0], ["ring", 273.6, 174.0, 108.8, 38.0], ["ring", 273.6, 228.0, 108.8, 38.0]]}],
-    ["Now the 08:30 train. Put a string ring on each time. The first one is on 08:30.", {"k": "own", "marks": [["path", "M390.4,4.0 L515.2,4.0 L515.2,274.0 L390.4,274.0 Z", "o"], ["ring", 273.6, 12.0, 108.8, 38.0], ["ring", 273.6, 66.0, 108.8, 38.0], ["ring", 273.6, 120.0, 108.8, 38.0], ["ring", 273.6, 174.0, 108.8, 38.0], ["ring", 273.6, 228.0, 108.8, 38.0], ["ring", 398.4, 12.0, 108.8, 38.0]]}],
-    ["Look for the places with no time. The train does not stop there.", {"k": "own", "marks": [["path", "M390.4,4.0 L515.2,4.0 L515.2,274.0 L390.4,274.0 Z", "o"], ["ring", 394.4, 8.0, 116.8, 46.0], ["arrow", 509.2, 60.0, 509.2, 240.0, "r"]]}]
+    [
+     "Put a string ring on each time of the 08:10 train. It stops at every station.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M265.6,4.0 L390.4,4.0 L390.4,274.0 L265.6,274.0 Z",
+        "o"
+       ],
+       [
+        "ring",
+        273.6,
+        12.0,
+        108.8,
+        38.0
+       ],
+       [
+        "ring",
+        273.6,
+        66.0,
+        108.8,
+        38.0
+       ],
+       [
+        "ring",
+        273.6,
+        120.0,
+        108.8,
+        38.0
+       ],
+       [
+        "ring",
+        273.6,
+        174.0,
+        108.8,
+        38.0
+       ],
+       [
+        "ring",
+        273.6,
+        228.0,
+        108.8,
+        38.0
+       ]
+      ]
+     }
+    ],
+    [
+     "Now the 08:30 train. Put a string ring on each time. The first one is on 08:30.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M390.4,4.0 L515.2,4.0 L515.2,274.0 L390.4,274.0 Z",
+        "o"
+       ],
+       [
+        "ring",
+        273.6,
+        12.0,
+        108.8,
+        38.0
+       ],
+       [
+        "ring",
+        273.6,
+        66.0,
+        108.8,
+        38.0
+       ],
+       [
+        "ring",
+        273.6,
+        120.0,
+        108.8,
+        38.0
+       ],
+       [
+        "ring",
+        273.6,
+        174.0,
+        108.8,
+        38.0
+       ],
+       [
+        "ring",
+        273.6,
+        228.0,
+        108.8,
+        38.0
+       ],
+       [
+        "ring",
+        398.4,
+        12.0,
+        108.8,
+        38.0
+       ]
+      ]
+     }
+    ],
+    [
+     "Look for the places with no time. The train does not stop there.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M390.4,4.0 L515.2,4.0 L515.2,274.0 L390.4,274.0 Z",
+        "o"
+       ],
+       [
+        "ring",
+        394.4,
+        8.0,
+        116.8,
+        46.0
+       ],
+       [
+        "arrow",
+        509.2,
+        60.0,
+        509.2,
+        240.0,
+        "r"
+       ]
+      ]
+     }
+    ]
    ],
    "see": [
-    ["Look at the 2 trains. Both go from Al Bahar to City Center.", {"k": "own", "marks": [["path", "M265.6,4.0 L390.4,4.0 L390.4,274.0 L265.6,274.0 Z", "o"], ["path", "M390.4,4.0 L515.2,4.0 L515.2,274.0 L390.4,274.0 Z", "g"], ["ring", 8.0, 8.0, 253.6, 46.0], ["ring", 8.0, 224.0, 253.6, 46.0]]}],
-    ["How many stations does the 08:10 train have a time for?", {"k": "own", "marks": [["path", "M265.6,4.0 L390.4,4.0 L390.4,274.0 L265.6,274.0 Z", "o"]]}],
-    ["The 08:10 train has a time at all 5 stations.", {"k": "own", "marks": [["path", "M265.6,4.0 L390.4,4.0 L390.4,274.0 L265.6,274.0 Z", "o"], ["ring", 273.6, 12.0, 108.8, 38.0], ["ring", 273.6, 66.0, 108.8, 38.0], ["ring", 273.6, 120.0, 108.8, 38.0], ["ring", 273.6, 174.0, 108.8, 38.0], ["ring", 273.6, 228.0, 108.8, 38.0]]}],
-    ["How long is each trip? Count on from 08:10 to 09:33 and from 08:30 to 09:49.", [{"k": "own", "marks": [["path", "M265.6,4.0 L390.4,4.0 L390.4,274.0 L265.6,274.0 Z", "o"], ["path", "M390.4,4.0 L515.2,4.0 L515.2,274.0 L390.4,274.0 Z", "g"], ["ring", 269.6, 224, 116.8, 46], ["ring", 394.4, 224, 116.8, 46], ["ring", 269.6, 8, 116.8, 46], ["ring", 394.4, 8, 116.8, 46]], "h": 165}, {"k": "bar", "rows": [{"lab": "08:10", "parts": [[60, "1 hour", "y"], [23, "? min", "o"]]}, {"lab": "08:30", "parts": [[60, "1 hour", "y"], [19, "? min", "g"]]}]}]],
-    ["The 08:10 train takes 1 hour 23 minutes. The 08:30 train takes 1 hour 19 minutes.", [{"k": "own", "marks": [["path", "M265.6,4.0 L390.4,4.0 L390.4,274.0 L265.6,274.0 Z", "o"], ["path", "M390.4,4.0 L515.2,4.0 L515.2,274.0 L390.4,274.0 Z", "g"], ["ring", 269.6, 224, 116.8, 46], ["ring", 394.4, 224, 116.8, 46], ["ring", 269.6, 8, 116.8, 46], ["ring", 394.4, 8, 116.8, 46]], "h": 165}, {"k": "bar", "rows": [{"lab": "08:10", "parts": [[60, "1 hour", "y"], [23, "23 min", "o"]]}, {"lab": "08:30", "parts": [[60, "1 hour", "y"], [19, "19 min", "g"]]}]}]],
-    ["A stop takes time. Look down the 08:30 column. A dash means no stop.", {"k": "own", "marks": [["path", "M390.4,4.0 L515.2,4.0 L515.2,274.0 L390.4,274.0 Z", "g"]]}],
-    ["So count the dashes in the 08:30 column. Write how many stations.", {"k": "own", "marks": [["path", "M390.4,4.0 L515.2,4.0 L515.2,274.0 L390.4,274.0 Z", "g"]]}]
+    [
+     "Look at the 2 trains. Both go from Al Bahar to City Center.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M265.6,4.0 L390.4,4.0 L390.4,274.0 L265.6,274.0 Z",
+        "o"
+       ],
+       [
+        "path",
+        "M390.4,4.0 L515.2,4.0 L515.2,274.0 L390.4,274.0 Z",
+        "g"
+       ],
+       [
+        "ring",
+        8.0,
+        8.0,
+        253.6,
+        46.0
+       ],
+       [
+        "ring",
+        8.0,
+        224.0,
+        253.6,
+        46.0
+       ]
+      ]
+     }
+    ],
+    [
+     "How many stations does the 08:10 train have a time for?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M265.6,4.0 L390.4,4.0 L390.4,274.0 L265.6,274.0 Z",
+        "o"
+       ]
+      ]
+     }
+    ],
+    [
+     "The 08:10 train has a time at all 5 stations.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M265.6,4.0 L390.4,4.0 L390.4,274.0 L265.6,274.0 Z",
+        "o"
+       ],
+       [
+        "ring",
+        273.6,
+        12.0,
+        108.8,
+        38.0
+       ],
+       [
+        "ring",
+        273.6,
+        66.0,
+        108.8,
+        38.0
+       ],
+       [
+        "ring",
+        273.6,
+        120.0,
+        108.8,
+        38.0
+       ],
+       [
+        "ring",
+        273.6,
+        174.0,
+        108.8,
+        38.0
+       ],
+       [
+        "ring",
+        273.6,
+        228.0,
+        108.8,
+        38.0
+       ]
+      ]
+     }
+    ],
+    [
+     "How long is each trip? Count on from 08:10 to 09:33 and from 08:30 to 09:49.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M265.6,4.0 L390.4,4.0 L390.4,274.0 L265.6,274.0 Z",
+         "o"
+        ],
+        [
+         "path",
+         "M390.4,4.0 L515.2,4.0 L515.2,274.0 L390.4,274.0 Z",
+         "g"
+        ],
+        [
+         "ring",
+         269.6,
+         224,
+         116.8,
+         46
+        ],
+        [
+         "ring",
+         394.4,
+         224,
+         116.8,
+         46
+        ],
+        [
+         "ring",
+         269.6,
+         8,
+         116.8,
+         46
+        ],
+        [
+         "ring",
+         394.4,
+         8,
+         116.8,
+         46
+        ]
+       ],
+       "h": 165
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "08:10",
+         "parts": [
+          [
+           60,
+           "1 hour",
+           "y"
+          ],
+          [
+           23,
+           "? min",
+           "o"
+          ]
+         ]
+        },
+        {
+         "lab": "08:30",
+         "parts": [
+          [
+           60,
+           "1 hour",
+           "y"
+          ],
+          [
+           19,
+           "? min",
+           "g"
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "The 08:10 train takes 1 hour 23 minutes. The 08:30 train takes 1 hour 19 minutes.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M265.6,4.0 L390.4,4.0 L390.4,274.0 L265.6,274.0 Z",
+         "o"
+        ],
+        [
+         "path",
+         "M390.4,4.0 L515.2,4.0 L515.2,274.0 L390.4,274.0 Z",
+         "g"
+        ],
+        [
+         "ring",
+         269.6,
+         224,
+         116.8,
+         46
+        ],
+        [
+         "ring",
+         394.4,
+         224,
+         116.8,
+         46
+        ],
+        [
+         "ring",
+         269.6,
+         8,
+         116.8,
+         46
+        ],
+        [
+         "ring",
+         394.4,
+         8,
+         116.8,
+         46
+        ]
+       ],
+       "h": 165
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "08:10",
+         "parts": [
+          [
+           60,
+           "1 hour",
+           "y"
+          ],
+          [
+           23,
+           "23 min",
+           "o"
+          ]
+         ]
+        },
+        {
+         "lab": "08:30",
+         "parts": [
+          [
+           60,
+           "1 hour",
+           "y"
+          ],
+          [
+           19,
+           "19 min",
+           "g"
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "A stop takes time. Look down the 08:30 column. A dash means no stop.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M390.4,4.0 L515.2,4.0 L515.2,274.0 L390.4,274.0 Z",
+        "g"
+       ]
+      ]
+     }
+    ],
+    [
+     "So count the dashes in the 08:30 column. Write how many stations.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M390.4,4.0 L515.2,4.0 L515.2,274.0 L390.4,274.0 Z",
+        "g"
+       ]
+      ]
+     }
+    ]
    ]
   }
  },
@@ -640,6 +5706,1083 @@
    "Stop at the Health center: 14:20."
   ],
   "answer": "14:20",
-  "keep": [{"k": "own", "marks": [["ring", 8, 8, 296, 46], ["ring", 438, 8, 116, 46]]}, {"k": "own", "marks": [["ring", 437, 7, 118, 264]]}, {"k": "own", "marks": [["ring", 437, 7, 118, 264], ["ring", 8, 170, 296, 46], ["arrow", 312, 216, 432, 216, "r"]]}, {"k": "own", "marks": [["ring", 437, 7, 118, 264], ["ring", 441, 171, 110, 44], ["ring", 8, 170, 296, 46]]}]
+  "keep": [
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      8,
+      8,
+      296,
+      46
+     ],
+     [
+      "ring",
+      438,
+      8,
+      116,
+      46
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      437,
+      7,
+      118,
+      264
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      437,
+      7,
+      118,
+      264
+     ],
+     [
+      "ring",
+      8,
+      170,
+      296,
+      46
+     ],
+     [
+      "arrow",
+      312,
+      216,
+      432,
+      216,
+      "r"
+     ]
+    ]
+   },
+   {
+    "k": "own",
+    "marks": [
+     [
+      "ring",
+      437,
+      7,
+      118,
+      264
+     ],
+     [
+      "ring",
+      441,
+      171,
+      110,
+      44
+     ],
+     [
+      "ring",
+      8,
+      170,
+      296,
+      46
+     ]
+    ]
+   }
+  ],
+  "pic": {
+   "fp": "6fmjo4",
+   "make": [
+    [
+     "Put a finger on Bus station. Slide it across to 13:30.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        8,
+        8,
+        296,
+        46
+       ],
+       [
+        "ring",
+        438,
+        8,
+        116,
+        46
+       ],
+       [
+        "arrow",
+        308,
+        58,
+        436,
+        58,
+        "r"
+       ]
+      ]
+     }
+    ],
+    [
+     "This is our bus. Cover the other 2 buses with paper strips.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        310,
+        2,
+        122,
+        276,
+        "y"
+       ],
+       [
+        "fill",
+        560,
+        2,
+        122,
+        276,
+        "y"
+       ],
+       [
+        "ring",
+        438,
+        8,
+        116,
+        46
+       ]
+      ]
+     }
+    ],
+    [
+     "Slide your finger down. Stop at Health center. What time is there?",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        310,
+        2,
+        122,
+        276,
+        "y"
+       ],
+       [
+        "fill",
+        560,
+        2,
+        122,
+        276,
+        "y"
+       ],
+       [
+        "ring",
+        438,
+        8,
+        116,
+        46
+       ],
+       [
+        "ring",
+        8,
+        170,
+        296,
+        46
+       ],
+       [
+        "arrow",
+        558,
+        58,
+        558,
+        192,
+        "r"
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the timetable. Each column is 1 bus.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Find the Bus station row. Find 13:30 in this row.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        8,
+        8,
+        296,
+        46
+       ],
+       [
+        "ring",
+        438,
+        8,
+        116,
+        46
+       ]
+      ]
+     }
+    ],
+    [
+     "This is our bus. Stay in its column.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        437,
+        7,
+        118,
+        264
+       ]
+      ]
+     }
+    ],
+    [
+     "Where does the bus go? Find the Health center row.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        437,
+        7,
+        118,
+        264
+       ],
+       [
+        "ring",
+        8,
+        170,
+        296,
+        46
+       ]
+      ]
+     }
+    ],
+    [
+     "So go across to our column. Write the time.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "ring",
+        437,
+        7,
+        118,
+        264
+       ],
+       [
+        "ring",
+        8,
+        170,
+        296,
+        46
+       ],
+       [
+        "arrow",
+        310,
+        220,
+        436,
+        220,
+        "r"
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ },
+ "youdo-8": {
+  "goal": "We decide: do the 2 trains take the same time?",
+  "steps": [
+   "08:10 to 09:10 is 1 hour. 09:10 to 09:33: 33 − 10 = 23 minutes.",
+   "09:10 to 10:10 is 1 hour. 10:10 to 10:31: 31 − 10 = 21 minutes.",
+   "Both trips have 1 hour. Compare 23 and 21 minutes.",
+   "So the answer is False. 23 − 21 = 2 minutes longer."
+  ],
+  "why": "Find how long each trip takes. Then compare.",
+  "say": [
+   "One trip is 1 hour 23 minutes.",
+   "The other is 1 hour 21 minutes."
+  ],
+  "answer": "False. 2 minutes longer.",
+  "pic": {
+   "fp": "nftuxh",
+   "make": [
+    [
+     "Set a clock to 08:10. Turn 1 hour to 09:10. Turn on to 09:33. How many more minutes?",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "clk",
+          8,
+          10,
+          {
+           "a": [
+            10,
+            69.9
+           ],
+           "lab": "08:10",
+           "r": 76
+          }
+         ],
+         [
+          "clk",
+          9,
+          10,
+          {
+           "lab": "09:10",
+           "r": 76
+          }
+         ],
+         [
+          "clk",
+          9,
+          33,
+          {
+           "a": [
+            10,
+            33
+           ],
+           "lab": "09:33",
+           "r": 76
+          }
+         ]
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "10 + ? = 33"
+       ],
+       "size": 30
+      }
+     ]
+    ],
+    [
+     "10 + 23 = 33. This trip is 1 hour 23 minutes.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "clk",
+          8,
+          10,
+          {
+           "a": [
+            10,
+            69.9
+           ],
+           "lab": "08:10",
+           "r": 76
+          }
+         ],
+         [
+          "clk",
+          9,
+          10,
+          {
+           "lab": "09:10",
+           "r": 76
+          }
+         ],
+         [
+          "clk",
+          9,
+          33,
+          {
+           "a": [
+            10,
+            33
+           ],
+           "lab": "09:33",
+           "r": 76
+          }
+         ]
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "10 + 23 = 33"
+       ],
+       "size": 30
+      }
+     ]
+    ],
+    [
+     "Now set 09:10. Turn 1 hour to 10:10. Turn on to 10:31. How many more minutes?",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "clk",
+          9,
+          10,
+          {
+           "a": [
+            10,
+            69.9
+           ],
+           "lab": "09:10",
+           "r": 76
+          }
+         ],
+         [
+          "clk",
+          10,
+          10,
+          {
+           "lab": "10:10",
+           "r": 76
+          }
+         ],
+         [
+          "clk",
+          10,
+          31,
+          {
+           "a": [
+            10,
+            31
+           ],
+           "lab": "10:31",
+           "r": 76
+          }
+         ]
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "10 + ? = 31"
+       ],
+       "size": 30
+      }
+     ]
+    ],
+    [
+     "10 + 21 = 31. This trip is 1 hour 21 minutes.",
+     [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "clk",
+          9,
+          10,
+          {
+           "a": [
+            10,
+            69.9
+           ],
+           "lab": "09:10",
+           "r": 76
+          }
+         ],
+         [
+          "clk",
+          10,
+          10,
+          {
+           "lab": "10:10",
+           "r": 76
+          }
+         ],
+         [
+          "clk",
+          10,
+          31,
+          {
+           "a": [
+            10,
+            31
+           ],
+           "lab": "10:31",
+           "r": 76
+          }
+         ]
+        ]
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "10 + 21 = 31"
+       ],
+       "size": 30
+      }
+     ]
+    ],
+    [
+     "Put 2 paper strips side by side. Each trip has 1 hour. Compare the minutes.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "08:10",
+        "parts": [
+         [
+          60,
+          "1 hour",
+          "y"
+         ],
+         [
+          23,
+          "23",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "09:10",
+        "parts": [
+         [
+          60,
+          "1 hour",
+          "y"
+         ],
+         [
+          21,
+          "21",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the 2 trains. Find Al Bahar and City Center for each one.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M265.6,4.0 L390.4,4.0 L390.4,274.0 L265.6,274.0 Z",
+        "o"
+       ],
+       [
+        "path",
+        "M515.2,4.0 L640.0,4.0 L640.0,274.0 L515.2,274.0 Z",
+        "g"
+       ],
+       [
+        "ring",
+        269.6,
+        8.0,
+        116.8,
+        46.0
+       ],
+       [
+        "ring",
+        269.6,
+        224.0,
+        116.8,
+        46.0
+       ],
+       [
+        "ring",
+        519.2,
+        8.0,
+        116.8,
+        46.0
+       ],
+       [
+        "ring",
+        519.2,
+        224.0,
+        116.8,
+        46.0
+       ]
+      ]
+     }
+    ],
+    [
+     "The 08:10 train: jump 1 hour to 09:10. Then how many minutes to 09:33?",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M265.6,4.0 L390.4,4.0 L390.4,274.0 L265.6,274.0 Z",
+         "o"
+        ],
+        [
+         "ring",
+         269.6,
+         8.0,
+         116.8,
+         46.0
+        ],
+        [
+         "ring",
+         269.6,
+         224.0,
+         116.8,
+         46.0
+        ]
+       ],
+       "h": 165
+      },
+      {
+       "k": "open",
+       "stops": [
+        "08:10",
+        "09:10",
+        "09:33"
+       ],
+       "jumps": [
+        [
+         0,
+         1,
+         "1 hour"
+        ],
+        [
+         1,
+         2,
+         "? min"
+        ]
+       ],
+       "at": [
+        0,
+        60,
+        83
+       ]
+      }
+     ]
+    ],
+    [
+     "33 − 10 = 23. This trip is 1 hour 23 minutes.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M265.6,4.0 L390.4,4.0 L390.4,274.0 L265.6,274.0 Z",
+         "o"
+        ],
+        [
+         "ring",
+         269.6,
+         8.0,
+         116.8,
+         46.0
+        ],
+        [
+         "ring",
+         269.6,
+         224.0,
+         116.8,
+         46.0
+        ]
+       ],
+       "h": 165
+      },
+      {
+       "k": "open",
+       "stops": [
+        "08:10",
+        "09:10",
+        "09:33"
+       ],
+       "jumps": [
+        [
+         0,
+         1,
+         "1 hour"
+        ],
+        [
+         1,
+         2,
+         "23 min"
+        ]
+       ],
+       "at": [
+        0,
+        60,
+        83
+       ]
+      }
+     ]
+    ],
+    [
+     "The 09:10 train: jump 1 hour to 10:10. Then how many minutes to 10:31?",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M515.2,4.0 L640.0,4.0 L640.0,274.0 L515.2,274.0 Z",
+         "o"
+        ],
+        [
+         "ring",
+         519.2,
+         8.0,
+         116.8,
+         46.0
+        ],
+        [
+         "ring",
+         519.2,
+         224.0,
+         116.8,
+         46.0
+        ]
+       ],
+       "h": 165
+      },
+      {
+       "k": "open",
+       "stops": [
+        "09:10",
+        "10:10",
+        "10:31"
+       ],
+       "jumps": [
+        [
+         0,
+         1,
+         "1 hour"
+        ],
+        [
+         1,
+         2,
+         "? min"
+        ]
+       ],
+       "at": [
+        0,
+        60,
+        81
+       ]
+      }
+     ]
+    ],
+    [
+     "31 − 10 = 21. This trip is 1 hour 21 minutes.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M515.2,4.0 L640.0,4.0 L640.0,274.0 L515.2,274.0 Z",
+         "o"
+        ],
+        [
+         "ring",
+         519.2,
+         8.0,
+         116.8,
+         46.0
+        ],
+        [
+         "ring",
+         519.2,
+         224.0,
+         116.8,
+         46.0
+        ]
+       ],
+       "h": 165
+      },
+      {
+       "k": "open",
+       "stops": [
+        "09:10",
+        "10:10",
+        "10:31"
+       ],
+       "jumps": [
+        [
+         0,
+         1,
+         "1 hour"
+        ],
+        [
+         1,
+         2,
+         "21 min"
+        ]
+       ],
+       "at": [
+        0,
+        60,
+        81
+       ]
+      }
+     ]
+    ],
+    [
+     "Put the 2 trips one above the other. Are they the same length?",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "08:10",
+        "parts": [
+         [
+          60,
+          "1 hour",
+          "y"
+         ],
+         [
+          23,
+          "23 min",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "09:10",
+        "parts": [
+         [
+          60,
+          "1 hour",
+          "y"
+         ],
+         [
+          21,
+          "21 min",
+          "g"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So circle True or False. Subtract to find how many minutes longer.",
+     [
+      {
+       "k": "eq",
+       "rows": [
+        "23 − 21 = ?"
+       ],
+       "size": 32
+      },
+      {
+       "k": "cards",
+       "items": [
+        "True",
+        "False"
+       ]
+      }
+     ]
+    ]
+   ],
+   "write": [
+    [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M265.6,4.0 L390.4,4.0 L390.4,274.0 L265.6,274.0 Z",
+        "o"
+       ],
+       [
+        "ring",
+        269.6,
+        8.0,
+        116.8,
+        46.0
+       ],
+       [
+        "ring",
+        269.6,
+        224.0,
+        116.8,
+        46.0
+       ]
+      ],
+      "h": 165
+     },
+     {
+      "k": "open",
+      "stops": [
+       "08:10",
+       "09:10",
+       "09:33"
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "1 hour"
+       ],
+       [
+        1,
+        2,
+        "23 min"
+       ]
+      ],
+      "at": [
+       0,
+       60,
+       83
+      ]
+     }
+    ],
+    [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M515.2,4.0 L640.0,4.0 L640.0,274.0 L515.2,274.0 Z",
+        "o"
+       ],
+       [
+        "ring",
+        519.2,
+        8.0,
+        116.8,
+        46.0
+       ],
+       [
+        "ring",
+        519.2,
+        224.0,
+        116.8,
+        46.0
+       ]
+      ],
+      "h": 165
+     },
+     {
+      "k": "open",
+      "stops": [
+       "09:10",
+       "10:10",
+       "10:31"
+      ],
+      "jumps": [
+       [
+        0,
+        1,
+        "1 hour"
+       ],
+       [
+        1,
+        2,
+        "21 min"
+       ]
+      ],
+      "at": [
+       0,
+       60,
+       81
+      ]
+     }
+    ],
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "lab": "08:10",
+       "parts": [
+        [
+         60,
+         "1 hour",
+         "y"
+        ],
+        [
+         23,
+         "23 min",
+         "o"
+        ]
+       ]
+      },
+      {
+       "lab": "09:10",
+       "parts": [
+        [
+         60,
+         "1 hour",
+         "y"
+        ],
+        [
+         21,
+         "21 min",
+         "g"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "lab": "08:10",
+       "parts": [
+        [
+         60,
+         "1 hour",
+         "y"
+        ],
+        [
+         23,
+         "23 min",
+         "o"
+        ]
+       ]
+      },
+      {
+       "lab": "09:10",
+       "parts": [
+        [
+         60,
+         "1 hour",
+         "y"
+        ],
+        [
+         21,
+         "21 min",
+         "g"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "fill": [
+   "2"
+  ],
+  "ask": "Noor says: “The 08:10 train and the 09:10 train take the same time to City Center.” {True|*False} // The 08:10 train takes [2] minutes longer."
  }
 }

@@ -192,11 +192,11 @@
   },
   {
    "n": 22,
-   "say": "We check what Rashid says.",
-   "ask": "Is Rashid right?",
+   "say": "We check what Yousef says.",
+   "ask": "Is Yousef right?",
    "look_for": {
-    "right": "No. 4.9 + 0.1 = 5.0 (10 tenths = 1 one).",
-    "mistake": "Agreeing because 9 + 1 = 10."
+    "right": "No. 6.8 + 0.2 = 7.0 (10 tenths = 1 one).",
+    "mistake": "Agreeing because 8 + 2 = 10."
    }
   },
   {

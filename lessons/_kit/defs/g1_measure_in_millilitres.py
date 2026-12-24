@@ -137,7 +137,7 @@ attach(L, {
         N("In this problem each line is worth 5.", "20, then 1 more line: 25.", ["Find 20.", "Count 1 line: 25.", "Write 25 mL."],
           "Frame: “Each line is worth 5.”", "Count in 5s.", "Writing 21. Response: “Count in 5s.”", tools=[JG(25, 5)]),
         N("In this problem we draw the level.", "Count up in 10s to 70 and draw the water line there.", ["Count 10, 20 ... 70.", "Find the 70 line.", "Draw a line across."],
-          "Frame: “I drew the line at 70.”", "Pour real water to 70 mL.", "Drawing at 7 cm or at 60. Response: “Count up again.”", tools=[JG(70)]),
+          "Frame: “I drew the line at 70.”", "Pour real water to 70 mL.", "Drawing at 7 mL or at 60. Response: “Count up again.”", tools=[JG(70)]),
         N("In this problem we count spoons.", "Each spoon is 5 mL, so count in 5s: 5, 10, 15.", ["Say 5 for spoon 1.", "Count in 5s.", "Write 15 mL."],
           "Frame: “3 spoons is 15 mL.”", "Pour 3 real teaspoons into a beaker.", "Writing 3. Response: “Each spoon is 5 mL.”", tools=[{"k": "numberline", "from": 0, "to": 20, "step": 5, "labels": "all", "jumps": [[0, 5, "+5"], [5, 10, "+5"], [10, 15, "+5"]]}]),
     ],

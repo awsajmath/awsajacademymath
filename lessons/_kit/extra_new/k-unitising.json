@@ -1,0 +1,631 @@
+{
+ "id": "K_Unitising",
+ "module": "k_unitising",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Dana says: “The total is 6.” Circle True or False.\", svg=counters([2, 2, 2, 2, 2, 2], r=46, per=3),\n             work='<p class=\"frame\"><span class=\"pick\">True</span> <span class=\"pick\">False</span></p>' + fr(\"The total is {B}.\"), a=\"False. The total value is 12.\",\n             notes=\"Dana counted the counters. Each has a value of 2. Count in 2s: 2, 4, 6, 8, 10, 12.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;hundred&quot;, &quot;multiples&quot;: 2}]\"></div><h4>Introduce</h4><p>In this problem we check Dana's idea.</p><h4>Teaching point</h4><p>Dana counted the counters. Each is worth 2, so the total is 12.</p><h4>How to do it</h4><ol><li>Each counter: value 2.</li><li>Count 2, 4, 6, 8, 10, 12.</li><li>Dana said 6: False.</li><li>Write 12.</li></ol><h4>ELL access</h4><p>Students say: “Each counter / is *worth 2*. / I count in 2s. | 2, 4, 6, 8, 10, [12]. / Dana is [not right]. / The total is [12].”</p><h4>Tier 2-3 access</h4><p>Fewer: 2 counters first: 2, 4. Then ask, is the total 6?</p><h4>Watch for</h4><p>Circling True. Response: “What is each counter worth?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;hundred&quot;, &quot;multiples&quot;: 2, &quot;window&quot;: [1, 50]}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 6, &quot;each&quot;: 2}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make 6 cube towers of 2, one for each counter.</li><li>Touch each tower and count in 2s.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;cubes&quot;, &quot;towers&quot;: [2, 2, 2, 2, 2, 2]}]\"></div><h5>Visual</h5><ol><li>Write 2 under each counter.</li><li>Count in 2s along a number line.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 14, &quot;step&quot;: 2, &quot;labels&quot;: &quot;all&quot;}]\"></div><h5>Teacher words</h5><p>“Each counter is worth 2. Count in 2s: 12.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 6, &quot;each&quot;: 2, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 12}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 14, &quot;step&quot;: 2, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[0, 2, &quot;+2&quot;], [2, 4, &quot;+2&quot;], [4, 6, &quot;+2&quot;], [6, 8, &quot;+2&quot;], [8, 10, &quot;+2&quot;], [10, 12, &quot;+2&quot;]], &quot;marks&quot;: [{&quot;at&quot;: 12, &quot;show&quot;: &quot;?&quot;, &quot;answer&quot;: 12}]}, {&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 12, &quot;rows&quot;: 2}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is Dana right?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;no&quot;, &quot;correct_when&quot;: &quot;Shows no (card or thumb down): False. The total value is 12.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 6, &quot;each&quot;: 2, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 12}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: Dana says the total is 6. True or False?",
+    "steps": [
+     "Dana counted the counters, not the dots.",
+     "Each counter is worth 2.",
+     "Count the 6 counters in 2s.",
+     "So 2, 4, 6, 8, 10, 12. Circle False. The total is 12."
+    ],
+    "why": "Each counter is worth 2, so we count in 2s.",
+    "say": [
+     "Each counter is worth 2.",
+     "Count in 2s.",
+     "The total is 12."
+    ],
+    "answer": "False. The total value is 12.",
+    "pic": {
+     "fp": "1dy41tm",
+     "make": [
+      [
+       "Take 2 cubes for each counter.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -10,
+          -40,
+          350,
+          296
+         ],
+         "h": 180
+        },
+        {
+         "k": "grp",
+         "n": 6,
+         "each": 2,
+         "as": "cube"
+        }
+       ]
+      ],
+      [
+       "Count in 2s: 2, 4, 6 ...",
+       {
+        "k": "grp",
+        "n": 6,
+        "each": 2,
+        "names": [
+         "2",
+         "4",
+         "6",
+         "?",
+         "?",
+         "?"
+        ],
+        "as": "cube"
+       }
+      ],
+      [
+       "Count to the last 2 cubes. Is the total 6?",
+       [
+        {
+         "k": "grp",
+         "n": 6,
+         "each": 2,
+         "names": [
+          "2",
+          "4",
+          "6",
+          "?",
+          "?",
+          "?"
+         ],
+         "as": "cube"
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "opt",
+           [
+            "True",
+            "False"
+           ]
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Dana says the total is 6. Look at the counters.",
+       {
+        "k": "own",
+        "crop": [
+         -10,
+         -40,
+         350,
+         296
+        ],
+        "h": 300
+       }
+      ],
+      [
+       "Dana counted the counters: 1, 2, 3, 4, 5, 6.",
+       {
+        "k": "own",
+        "crop": [
+         -10,
+         -40,
+         350,
+         296
+        ],
+        "h": 300,
+        "marks": [
+         [
+          "t",
+          50,
+          -18,
+          "1",
+          "r",
+          28
+         ],
+         [
+          "t",
+          164,
+          -18,
+          "2",
+          "r",
+          28
+         ],
+         [
+          "t",
+          278,
+          -18,
+          "3",
+          "r",
+          28
+         ],
+         [
+          "t",
+          50,
+          234,
+          "4",
+          "r",
+          28
+         ],
+         [
+          "t",
+          164,
+          234,
+          "5",
+          "r",
+          28
+         ],
+         [
+          "t",
+          278,
+          234,
+          "6",
+          "r",
+          28
+         ]
+        ]
+       }
+      ],
+      [
+       "But look at the dots. What is 1 counter worth?",
+       {
+        "k": "own",
+        "crop": [
+         -10,
+         -40,
+         350,
+         296
+        ],
+        "h": 300,
+        "marks": [
+         [
+          "path",
+          "M2,50 a48,48 0 1,0 96,0 a48,48 0 1,0 -96,0",
+          "b"
+         ],
+         [
+          "t",
+          50,
+          -18,
+          "?",
+          "b",
+          28
+         ]
+        ]
+       }
+      ],
+      [
+       "It has 2 dots. It is worth 2.",
+       {
+        "k": "own",
+        "crop": [
+         -10,
+         -40,
+         350,
+         296
+        ],
+        "h": 300,
+        "marks": [
+         [
+          "path",
+          "M2,50 a48,48 0 1,0 96,0 a48,48 0 1,0 -96,0",
+          "b"
+         ],
+         [
+          "t",
+          50,
+          -18,
+          "2",
+          "b",
+          28
+         ]
+        ]
+       }
+      ],
+      [
+       "Count all the counters in 2s: 2, 4, 6 ...",
+       {
+        "k": "own",
+        "crop": [
+         -10,
+         -40,
+         350,
+         296
+        ],
+        "h": 300,
+        "marks": [
+         [
+          "t",
+          50,
+          -18,
+          "2",
+          "b",
+          28
+         ],
+         [
+          "t",
+          164,
+          -18,
+          "4",
+          "b",
+          28
+         ],
+         [
+          "t",
+          278,
+          -18,
+          "6",
+          "b",
+          28
+         ],
+         [
+          "t",
+          50,
+          234,
+          "?",
+          "b",
+          28
+         ],
+         [
+          "t",
+          164,
+          234,
+          "?",
+          "b",
+          28
+         ],
+         [
+          "t",
+          278,
+          234,
+          "?",
+          "b",
+          28
+         ]
+        ]
+       }
+      ],
+      [
+       "So circle True or False. Write the total.",
+       [
+        {
+         "k": "own",
+         "h": 250,
+         "crop": [
+          -10,
+          -40,
+          350,
+          296
+         ],
+         "marks": [
+          [
+           "t",
+           50,
+           -18,
+           "2",
+           "b",
+           28
+          ],
+          [
+           "t",
+           164,
+           -18,
+           "4",
+           "b",
+           28
+          ],
+          [
+           "t",
+           278,
+           -18,
+           "6",
+           "b",
+           28
+          ],
+          [
+           "t",
+           50,
+           234,
+           "?",
+           "b",
+           28
+          ],
+          [
+           "t",
+           164,
+           234,
+           "?",
+           "b",
+           28
+          ],
+          [
+           "t",
+           278,
+           234,
+           "?",
+           "b",
+           28
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "opt",
+            [
+             "True",
+             "False"
+            ]
+           ],
+           [
+            "eq",
+            "Total = [?]",
+            32
+           ],
+           {
+            "gap": 24
+           }
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "first": true,
+     "write": [
+      {
+       "k": "own",
+       "h": 300,
+       "crop": [
+        -10,
+        -40,
+        350,
+        296
+       ],
+       "marks": [
+        [
+         "t",
+         50,
+         -18,
+         "1",
+         "r",
+         28
+        ],
+        [
+         "t",
+         164,
+         -18,
+         "2",
+         "r",
+         28
+        ],
+        [
+         "t",
+         278,
+         -18,
+         "3",
+         "r",
+         28
+        ],
+        [
+         "t",
+         50,
+         234,
+         "4",
+         "r",
+         28
+        ],
+        [
+         "t",
+         164,
+         234,
+         "5",
+         "r",
+         28
+        ],
+        [
+         "t",
+         278,
+         234,
+         "6",
+         "r",
+         28
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -10,
+        -40,
+        350,
+        296
+       ],
+       "h": 300,
+       "marks": [
+        [
+         "path",
+         "M2,50 a48,48 0 1,0 96,0 a48,48 0 1,0 -96,0",
+         "b"
+        ],
+        [
+         "t",
+         50,
+         -18,
+         "2",
+         "b",
+         28
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -10,
+        -40,
+        350,
+        296
+       ],
+       "h": 300,
+       "marks": [
+        [
+         "t",
+         50,
+         -18,
+         "2",
+         "b",
+         28
+        ],
+        [
+         "t",
+         164,
+         -18,
+         "4",
+         "b",
+         28
+        ],
+        [
+         "t",
+         278,
+         -18,
+         "6",
+         "b",
+         28
+        ],
+        [
+         "t",
+         50,
+         234,
+         "?",
+         "b",
+         28
+        ],
+        [
+         "t",
+         164,
+         234,
+         "?",
+         "b",
+         28
+        ],
+        [
+         "t",
+         278,
+         234,
+         "?",
+         "b",
+         28
+        ]
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "h": 250,
+        "crop": [
+         -10,
+         -40,
+         350,
+         296
+        ],
+        "marks": [
+         [
+          "t",
+          50,
+          -18,
+          "2",
+          "b",
+          28
+         ],
+         [
+          "t",
+          164,
+          -18,
+          "4",
+          "b",
+          28
+         ],
+         [
+          "t",
+          278,
+          -18,
+          "6",
+          "b",
+          28
+         ],
+         [
+          "t",
+          50,
+          234,
+          "8",
+          "b",
+          28
+         ],
+         [
+          "t",
+          164,
+          234,
+          "10",
+          "b",
+          28
+         ],
+         [
+          "t",
+          278,
+          234,
+          "12",
+          "b",
+          28
+         ]
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "opt",
+           [
+            "True",
+            [
+             "False",
+             "now"
+            ]
+           ]
+          ],
+          [
+           "eq",
+           "Total = {b:12}",
+           32
+          ],
+          {
+           "gap": 24
+          }
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    "ask": "Dana says: “The total is 6.” Circle True or False. {True|*False} // The total is [12]."
+   },
+   "g3": {
+    "say": "Dana says the total is 6.",
+    "ask": "Is Dana right?",
+    "right": "False. The total value is 12.",
+    "mistake": "Circles True: counts the counters, not the value."
+   },
+   "materials": "12 linking cubes, 6 big counters"
+  }
+ ]
+}

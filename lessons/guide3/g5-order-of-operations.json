@@ -142,7 +142,7 @@
    "ask": "What is your answer?",
    "look_for": {
     "right": "(35 − 27) ÷ 2 = 4 · (3 + 2) × 4 = 20",
-    "mistake": "Brackets round 27 ÷ 2 (not a whole number)."
+    "mistake": "Brackets around 27 ÷ 2 (not a whole number)."
    }
   },
   {
@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "+ and − are on the same level.",
-   "ask": "What is 10 − 3 + 4?",
+   "ask": "What is 12 − 5 + 3?",
    "look_for": {
-    "right": "Step 1: 10 − 3 = 7. Step 2: 7 + 4 = 11.",
-    "mistake": "Writing 3 by adding first."
+    "right": "Step 1: 12 − 5 = 7. Step 2: 7 + 3 = 10.",
+    "mistake": "Writing 4 by adding first."
    }
   },
   {

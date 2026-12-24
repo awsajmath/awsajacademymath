@@ -2,16 +2,17 @@
  "pre-0": {
   "goal": "We find: 728 rounded to the nearest 10.",
   "steps": [
-   "728 is between 720 and 730.",
-   "Mark halfway: 725.",
-   "728 is after halfway.",
-   "728 is nearer 730 than 720.",
+   "Circle the tens digit: 2.",
+   "Underline its neighbor: 8. The neighbor decides.",
+   "Look at 8. Is it 4 or less, or 5 or more? || 8 is 5 or more. Up the score.",
+   "2 tens and 1 more is how many? || 3 tens.",
+   "The digit to the right of the tens becomes 0.",
    "So 728 rounds to 730."
   ],
   "why": "728 is after halfway, 725, so it is nearer 730.",
   "say": [
-   "728 is between 720 and 730.",
-   "It is after halfway.",
+   "8 is 5 or more.",
+   "Up the score.",
    "728 rounds to 730."
   ],
   "answer": "728 rounds to 730."
@@ -19,32 +20,34 @@
  "ido-0": {
   "goal": "We find: 62 rounded to the nearest 10 and 100.",
   "steps": [
-   "Nearest 10: 62 is between 60 and 70, before 65. It is nearer 60.",
-   "Nearest 100: 62 is between 0 and 100, after 50. It is nearer 100.",
+   "Nearest 10: circle the tens digit, 6. Its neighbor is 2.",
+   "2 is 4 or less. Let it rest. The digit to the right becomes 0: 60.",
+   "Nearest 100: there are no hundreds, so circle 0. Its neighbor is 6.",
+   "6 is 5 or more. Up the score. The digits to the right become 0: 100.",
+   "Check on the number line. 62 goes to the nearer end each time.",
    "So 62 rounds to 60 (nearest 10) and 100 (nearest 100)."
   ],
   "why": "62 is before halfway for the nearest 10; after halfway for the nearest 100.",
   "say": [
-   "Find the numbers before and after.",
-   "Mark halfway.",
-   "Go to the nearer one."
+   "Circle the place.",
+   "The neighbor decides."
   ],
   "answer": "62 rounds to 60 (nearest 10) and 100 (nearest 100)."
  },
  "ido-2": {
   "goal": "We find: 3,500 rounded to the nearest 1,000.",
   "steps": [
-   "3,500 is between 3,000 and 4,000.",
-   "Mark halfway: 3,500.",
-   "3,500 is exactly halfway.",
-   "Halfway rounds up to 4,000.",
+   "Circle the thousands digit: 3.",
+   "Underline its neighbor: 5. The neighbor decides.",
+   "Look at 5. Is it 4 or less, or 5 or more? || 5 is 5 or more. Up the score.",
+   "3 thousands and 1 more is how many? || 4 thousands.",
+   "Every digit to the right of the thousands becomes 0.",
    "So 3,500 rounds to 4,000."
   ],
   "why": "3,500 is exactly halfway between 3,000 and 4,000, and halfway rounds up.",
   "say": [
-   "3,500 is between 3,000 and 4,000.",
-   "It is exactly halfway.",
-   "Halfway rounds up.",
+   "5 is 5 or more.",
+   "Up the score.",
    "3,500 rounds to 4,000."
   ],
   "answer": "3,500 rounds to 4,000."
@@ -52,33 +55,35 @@
  "wedo-0": {
   "goal": "We find: 86 rounded to the nearest 10, then to the nearest 100.",
   "steps": [
-   "Nearest 10: 86 is after halfway, 85. It is nearer 90.",
+   "Nearest 10: circle the tens digit, 8. Its neighbor is 6.",
+   "6 is 5 or more. Up the score. The digit to the right becomes 0: 90.",
    "Nearest 100: start from 86, not 90.",
-   "86 is between 0 and 100. Mark halfway: 50.",
-   "86 is after halfway, so it is nearer 100.",
-   "To the nearest 10, 86 rounds to 90.",
-   "So to the nearest 100, 86 rounds to 100."
+   "Nearest 100: there are no hundreds, so circle 0. Its neighbor is 8.",
+   "8 is 5 or more. Up the score. The digits to the right become 0: 100.",
+   "Check on the number line. 86 goes to the nearer end each time.",
+   "So 86 rounds to 90 (nearest 10) and 100 (nearest 100)."
   ],
   "why": "86 is after 50, so to the nearest 100 it is nearer 100 than 0.",
   "say": [
-   "86 is after 50.",
-   "It rounds to 100."
+   "Circle the place.",
+   "The neighbor decides."
   ],
   "answer": "86 rounds to 90 to the nearest 10 and to 100 to the nearest 100."
  },
  "wedo-1": {
   "goal": "We find: 6,143 rounded to the nearest 100.",
   "steps": [
-   "6,143 is between 6,100 and 6,200.",
-   "Mark halfway: 6,150.",
-   "6,143 is before halfway.",
-   "6,143 is nearer 6,100 than 6,200.",
+   "Circle the hundreds digit: 1.",
+   "Underline its neighbor: 4. The neighbor decides.",
+   "Look at 4. Is it 4 or less, or 5 or more? || 4 is 4 or less. Let it rest.",
+   "The hundreds digit stays the same: 1.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 6,143 rounds to 6,100."
   ],
   "why": "6,143 is before halfway, 6,150, so it is nearer 6,100.",
   "say": [
-   "6,143 is between 6,100 and 6,200.",
-   "It is before halfway.",
+   "4 is 4 or less.",
+   "Let it rest.",
    "6,143 rounds to 6,100."
   ],
   "answer": "6,143 rounds to 6,100."
@@ -87,8 +92,13 @@
   "goal": "We find: the numbers that round to 650.",
   "steps": [
    "Round each number to the nearest 10.",
-   "653 → 650, 655 → 660, 645 → 650.",
-   "545 → 550, 648 → 650, 641 → 640.",
+   "653: look at the digit next to the tens. Up the score, or let it rest? || 3 is 4 or less. Let it rest: 650. Yes.",
+   "655: look at the digit next to the tens. Up the score, or let it rest? || 5 is 5 or more. Up the score: 660. No.",
+   "645: look at the digit next to the tens. Up the score, or let it rest? || 5 is 5 or more. Up the score: 650. Yes.",
+   "545: look at the digit next to the tens. Up the score, or let it rest? || 5 is 5 or more. Up the score: 550. No.",
+   "648: look at the digit next to the tens. Up the score, or let it rest? || 8 is 5 or more. Up the score: 650. Yes.",
+   "641: look at the digit next to the tens. Up the score, or let it rest? || 1 is 4 or less. Let it rest: 640. No.",
+   "Check on the number line. Each number goes to its nearer end. Halfway goes up.",
    "So circle 653, 645 and 648."
   ],
   "why": "Only the numbers whose nearer ten is 650 round to it.",
@@ -98,82 +108,61 @@
    "Circle the ones that are."
   ],
   "answer": "The numbers that round to 650: 653, 645, 648.",
-  "pic": {
-   "fp": "18j6pm1",
-   "make": [
-    ["Lay a paper strip from 640 to 660. Put a card on 650.", {"k": "line", "lo": 640, "hi": 660, "step": 1, "lab": [640, 650, 660], "ring": [650]}],
-    ["Fold each side in half to find the 2 halfway points. Put a counter on each fold.", {"+": 1, "pts": [[645, "fold"], [655, "fold"]]}],
-    ["Halfway rounds up. Color from 645 to just before 655. These numbers round to 650.", {"+": 1, "shade": [[645, 654.4]]}],
-    ["Place each number card. Is it in the colored part?", [{"k": "cards", "items": ["653", "655", "645", "545", "648", "641"]}, {"k": "line", "lo": 640, "hi": 660, "step": 1, "lab": [640, 650, 660], "shade": [[645, 654.4]]}]]
-   ],
-   "see": [
-    ["Mark halfway on each side of 650. Halfway rounds up.", {"k": "line", "lo": 640, "hi": 660, "step": 1, "lab": [640, 650, 660], "ring": [650], "pts": [[645, "645"], [655, "655"]]}],
-    ["645 rounds up to 650. Shade from 645 to just before 655, because 655 rounds up to 660.", {"+": 1, "shade": [[645, 654.4]]}],
-    ["Mark 641, 648 and 653. Which ones are inside the shaded part?", {"+": 1, "pts": [[641, "641"], [648, "648"], [653, "653"]]}],
-    ["545 has only 5 hundreds. Is it near 650?", {"k": "line", "lo": 500, "hi": 700, "step": 10, "lab": 50, "shade": [[645, 654.4]], "pts": [[545, "545"]]}],
-    ["So circle every number that is in the shaded part.", [{"k": "cards", "items": ["653", "655", "645", "545", "648", "641"]}, {"k": "line", "lo": 640, "hi": 660, "step": 1, "lab": [640, 650, 660], "shade": [[645, 654.4]]}]]
-   ]
-  }
+  "pic": {"fp": "18j6pm1", "make": [["Lay a paper strip from 640 to 660. Put a card on 650.", {"k": "line", "lo": 640, "hi": 660, "step": 1, "lab": [640, 650, 660], "ring": [650]}], ["Fold each side in half to find the 2 halfway points. Put a counter on each fold.", {"+": 1, "pts": [[645, "fold"], [655, "fold"]]}], ["Halfway rounds up. Color from 645 to just before 655. These numbers round to 650.", {"+": 1, "shade": [[645, 654.4]]}], ["Place each number card. Is it in the colored part?", [{"k": "cards", "items": ["653", "655", "645", "545", "648", "641"]}, {"k": "line", "lo": 640, "hi": 660, "step": 1, "lab": [640, 650, 660], "shade": [[645, 654.4]]}]]], "see": [["Mark halfway on each side of 650. Halfway rounds up.", {"k": "line", "lo": 640, "hi": 660, "step": 1, "lab": [640, 650, 660], "ring": [650], "pts": [[645, "645"], [655, "655"]]}], ["645 rounds up to 650. Shade from 645 to just before 655, because 655 rounds up to 660.", {"+": 1, "shade": [[645, 654.4]]}], ["Mark 641, 648 and 653. Which ones are inside the shaded part?", {"+": 1, "pts": [[641, "641"], [648, "648"], [653, "653"]]}], ["545 has only 5 hundreds. Is it near 650?", {"k": "line", "lo": 500, "hi": 700, "step": 10, "lab": 50, "shade": [[645, 654.4]], "pts": [[545, "545"]]}], ["So circle every number that is in the shaded part.", [{"k": "cards", "items": ["653", "655", "645", "545", "648", "641"]}, {"k": "line", "lo": 640, "hi": 660, "step": 1, "lab": [640, 650, 660], "shade": [[645, 654.4]]}]]], "write": [{"k": "rnd", "rd": {"kind": "list", "it": [["653", 1], ["655", 1], ["645", 1], ["545", 1], ["648", 1], ["641", 1]], "target": "650"}, "at": "start"}, {"k": "rnd", "rd": {"kind": "list", "it": [["653", 1], ["655", 1], ["645", 1], ["545", 1], ["648", 1], ["641", 1]], "target": "650"}, "at": 0}, {"k": "rnd", "rd": {"kind": "list", "it": [["653", 1], ["655", 1], ["645", 1], ["545", 1], ["648", 1], ["641", 1]], "target": "650"}, "at": 1}, {"k": "rnd", "rd": {"kind": "list", "it": [["653", 1], ["655", 1], ["645", 1], ["545", 1], ["648", 1], ["641", 1]], "target": "650"}, "at": 2}, {"k": "rnd", "rd": {"kind": "list", "it": [["653", 1], ["655", 1], ["645", 1], ["545", 1], ["648", 1], ["641", 1]], "target": "650"}, "at": 3}, {"k": "rnd", "rd": {"kind": "list", "it": [["653", 1], ["655", 1], ["645", 1], ["545", 1], ["648", 1], ["641", 1]], "target": "650"}, "at": 4}, {"k": "rnd", "rd": {"kind": "list", "it": [["653", 1], ["655", 1], ["645", 1], ["545", 1], ["648", 1], ["641", 1]], "target": "650"}, "at": 5}, {"k": "rnd", "rd": {"kind": "list", "it": [["653", 1], ["655", 1], ["645", 1], ["545", 1], ["648", 1], ["641", 1]], "target": "650"}, "at": 6}, {"k": "rnd", "rd": {"kind": "list", "it": [["653", 1], ["655", 1], ["645", 1], ["545", 1], ["648", 1], ["641", 1]], "target": "650"}, "at": "end"}]}
  },
  "wedo-3": {
   "goal": "We decide: is Fatima right that 4,725 rounds to 5,025?",
   "steps": [
    "To the nearest 1,000, the answer ends in 000.",
-   "4,725 is between 4,000 and 5,000.",
-   "Mark halfway: 4,500. 4,725 is after halfway.",
+   "Circle the thousands digit: 4.",
+   "Underline its neighbor: 7. The neighbor decides.",
+   "Look at 7. Is it 4 or less, or 5 or more? || 7 is 5 or more. Up the score.",
+   "4 thousands and 1 more is how many? || 5 thousands.",
+   "Every digit to the right of the thousands becomes 0.",
    "So circle False. 4,725 rounds to 5,000."
   ],
   "why": "A multiple of 1,000 ends in 000, and 4,725 is nearer 5,000.",
   "say": [
-   "4,725 is after halfway.",
-   "It rounds to 5,000.",
+   "7 is 5 or more.",
+   "Up the score.",
    "5,025 is not a thousand."
   ],
   "answer": "False. 4,725 rounds to 5,000.",
-  "pic": {
-   "fp": "18ovhk2",
-   "make": [
-    ["Make 4,725 with counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 7, "T": 2, "O": 5}]}],
-    ["Lay a paper strip from 4,000 to 5,000. Fold it in half: 4,500.", {"k": "line", "lo": 4000, "hi": 5000, "step": 100, "lab": [4000, 4500, 5000], "half": 4500}],
-    ["Put a counter on 4,725. Which end is closer?", {"+": 1, "pts": [[4725, "4,725"]]}]
-   ],
-   "see": [
-    ["4,725 is between two thousands. Mark it on a line.", {"k": "line", "lo": 4000, "hi": 5100, "step": 100, "lab": [4000, 4500, 5000], "pts": [[4725, "4,725"]]}],
-    ["Mark halfway: 4,500. Is 4,725 before or after halfway?", {"+": 1, "half": 4500}],
-    ["Mark Fatima's 5,025. Multiples of 1,000 end in 000. Is 5,025 a multiple of 1,000?", {"k": "line", "lo": 4000, "hi": 5100, "step": 100, "lab": [4000, 4500, 5000], "pts": [[4725, "4,725"], [5025, "5,025", "p"]]}],
-    ["So circle True or False. Write the closer thousand.", {"k": "line", "lo": 4000, "hi": 5100, "step": 100, "lab": [4000, 4500, 5000], "half": 4500, "pts": [[4725, "4,725"]]}]
-   ]
-  }
+  "pic": {"fp": "18ovhk2", "make": [["Make 4,725 with counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 7, "T": 2, "O": 5}]}], ["Lay a paper strip from 4,000 to 5,000. Fold it in half: 4,500.", {"k": "line", "lo": 4000, "hi": 5000, "step": 100, "lab": [4000, 4500, 5000], "half": 4500}], ["Put a counter on 4,725. Which end is closer?", {"+": 1, "pts": [[4725, "4,725"]]}]], "see": [["4,725 is between two thousands. Mark it on a line.", {"k": "line", "lo": 4000, "hi": 5100, "step": 100, "lab": [4000, 4500, 5000], "pts": [[4725, "4,725"]]}], ["Mark halfway: 4,500. Is 4,725 before or after halfway?", {"+": 1, "half": 4500}], ["Mark Fatima's 5,025. Multiples of 1,000 end in 000. Is 5,025 a multiple of 1,000?", {"k": "line", "lo": 4000, "hi": 5100, "step": 100, "lab": [4000, 4500, 5000], "pts": [[4725, "4,725"], [5025, "5,025", "p"]]}], ["So circle True or False. Write the closer thousand.", {"k": "line", "lo": 4000, "hi": 5100, "step": 100, "lab": [4000, 4500, 5000], "half": 4500, "pts": [[4725, "4,725"]]}]], "write": [{"k": "rnd", "rd": {"kind": "one", "it": [["4,725", 3]]}, "at": "start"}, {"k": "rnd", "rd": {"kind": "one", "it": [["4,725", 3]]}, "at": 0}, {"k": "rnd", "rd": {"kind": "one", "it": [["4,725", 3]]}, "at": 1}, {"k": "rnd", "rd": {"kind": "one", "it": [["4,725", 3]]}, "at": 2}, {"k": "rnd", "rd": {"kind": "one", "it": [["4,725", 3]]}, "at": 3}, {"k": "rnd", "rd": {"kind": "one", "it": [["4,725", 3]]}, "at": 4}, {"k": "rnd", "rd": {"kind": "one", "it": [["4,725", 3]]}, "at": "end"}]}
  },
  "wedo-4": {
   "goal": "We find: 547,639 rounded to the nearest 10, 100 and 1,000.",
   "steps": [
-   "Nearest 10: 547,639 is between 547,630 and 547,640, after 547,635. It is nearer 547,640.",
-   "Nearest 100: 547,639 is between 547,600 and 547,700, before 547,650. It is nearer 547,600.",
-   "Nearest 1,000: 547,639 is between 547,000 and 548,000, after 547,500. It is nearer 548,000.",
+   "Nearest 10: circle the tens digit, 3. Its neighbor is 9.",
+   "9 is 5 or more. Up the score. The digit to the right becomes 0: 547,640.",
+   "Nearest 100: circle the hundreds digit, 6. Its neighbor is 3.",
+   "3 is 4 or less. Let it rest. The digits to the right become 0: 547,600.",
+   "Nearest 1,000: circle the thousands digit, 7. Its neighbor is 6.",
+   "6 is 5 or more. Up the score. The digits to the right become 0: 548,000.",
+   "Check on the number line. 547,639 goes to the nearer end each time.",
    "So 547,639 rounds to 547,640 (nearest 10), 547,600 (nearest 100) and 548,000 (nearest 1,000)."
   ],
   "why": "547,639 is after halfway for the nearest 10 and 1,000; before halfway for the nearest 100.",
   "say": [
-   "Find the numbers before and after.",
-   "Mark halfway.",
-   "Go to the nearer one."
+   "Circle the place.",
+   "The neighbor decides."
   ],
   "answer": "547,639 rounds to 547,640 (nearest 10), 547,600 (nearest 100) and 548,000 (nearest 1,000)."
  },
  "youdo-0": {
   "goal": "We find: 74 rounded to the nearest 10.",
   "steps": [
-   "74 is between 70 and 80.",
-   "Mark halfway: 75.",
-   "74 is before halfway.",
-   "74 is nearer 70 than 80.",
+   "Circle the tens digit: 7.",
+   "Underline its neighbor: 4. The neighbor decides.",
+   "Look at 4. Is it 4 or less, or 5 or more? || 4 is 4 or less. Let it rest.",
+   "The tens digit stays the same: 7.",
+   "The digit to the right of the tens becomes 0.",
    "So 74 rounds to 70."
   ],
   "why": "74 is before halfway, 75, so it is nearer 70.",
   "say": [
-   "74 is between 70 and 80.",
-   "It is before halfway.",
+   "4 is 4 or less.",
+   "Let it rest.",
    "74 rounds to 70."
   ],
   "answer": "74 rounds to 70."
@@ -181,16 +170,17 @@
  "youdo-1": {
   "goal": "We find: 1,552 rounded to the nearest 100.",
   "steps": [
-   "1,552 is between 1,500 and 1,600.",
-   "Mark halfway: 1,550.",
-   "1,552 is after halfway.",
-   "1,552 is nearer 1,600 than 1,500.",
+   "Circle the hundreds digit: 5.",
+   "Underline its neighbor: 5. The neighbor decides.",
+   "Look at 5. Is it 4 or less, or 5 or more? || 5 is 5 or more. Up the score.",
+   "5 hundreds and 1 more is how many? || 6 hundreds.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 1,552 rounds to 1,600."
   ],
   "why": "1,552 is after halfway, 1,550, so it is nearer 1,600.",
   "say": [
-   "1,552 is between 1,500 and 1,600.",
-   "It is after halfway.",
+   "5 is 5 or more.",
+   "Up the score.",
    "1,552 rounds to 1,600."
   ],
   "answer": "1,552 rounds to 1,600."
@@ -216,16 +206,19 @@
  "youdo-3": {
   "goal": "We find: 9,867 rounded to the nearest 10, 100 and 1,000.",
   "steps": [
-   "Nearest 10: 9,867 is between 9,860 and 9,870, after 9,865. It is nearer 9,870.",
-   "Nearest 100: 9,867 is between 9,800 and 9,900, after 9,850. It is nearer 9,900.",
-   "Nearest 1,000: 9,867 is between 9,000 and 10,000, after 9,500. It is nearer 10,000.",
+   "Nearest 10: circle the tens digit, 6. Its neighbor is 7.",
+   "7 is 5 or more. Up the score. The digit to the right becomes 0: 9,870.",
+   "Nearest 100: circle the hundreds digit, 8. Its neighbor is 6.",
+   "6 is 5 or more. Up the score. The digits to the right become 0: 9,900.",
+   "Nearest 1,000: circle the thousands digit, 9. Its neighbor is 8.",
+   "8 is 5 or more. Up the score. The digits to the right become 0: 10,000.",
+   "Check on the number line. 9,867 goes to the nearer end each time.",
    "So 9,867 rounds to 9,870 (nearest 10), 9,900 (nearest 100) and 10,000 (nearest 1,000)."
   ],
   "why": "9,867 is after halfway for the nearest 10 and 100 and 1,000.",
   "say": [
-   "Find the numbers before and after.",
-   "Mark halfway.",
-   "Go to the nearer one."
+   "Circle the place.",
+   "The neighbor decides."
   ],
   "answer": "9,867 rounds to 9,870 (nearest 10), 9,900 (nearest 100) and 10,000 (nearest 1,000)."
  },
@@ -233,8 +226,13 @@
   "goal": "We find: the numbers that round to 5,400.",
   "steps": [
    "Round each number to the nearest 100.",
-   "5,430 → 5,400, 5,450 → 5,500, 5,380 → 5,400.",
-   "5,340 → 5,300, 5,425 → 5,400, 5,325 → 5,300.",
+   "5,430: look at the digit next to the hundreds. Up the score, or let it rest? || 3 is 4 or less. Let it rest: 5,400. Yes.",
+   "5,450: look at the digit next to the hundreds. Up the score, or let it rest? || 5 is 5 or more. Up the score: 5,500. No.",
+   "5,380: look at the digit next to the hundreds. Up the score, or let it rest? || 8 is 5 or more. Up the score: 5,400. Yes.",
+   "5,340: look at the digit next to the hundreds. Up the score, or let it rest? || 4 is 4 or less. Let it rest: 5,300. No.",
+   "5,425: look at the digit next to the hundreds. Up the score, or let it rest? || 2 is 4 or less. Let it rest: 5,400. Yes.",
+   "5,325: look at the digit next to the hundreds. Up the score, or let it rest? || 2 is 4 or less. Let it rest: 5,300. No.",
+   "Check on the number line. Each number goes to its nearer end. Halfway goes up.",
    "So circle 5,430, 5,380 and 5,425."
   ],
   "why": "Only the numbers whose nearer hundred is 5,400 round to it.",
@@ -244,36 +242,22 @@
    "Circle the ones that are."
   ],
   "answer": "The numbers that round to 5,400: 5,430, 5,380, 5,425.",
-  "pic": {
-   "fp": "p39b9e",
-   "make": [
-    ["Lay a paper strip from 5,300 to 5,500. Put a card on 5,400.", {"k": "line", "lo": 5300, "hi": 5500, "step": 10, "lab": [5300, 5400, 5500], "ring": [5400]}],
-    ["Fold each side in half to find the 2 halfway points. Put a counter on each fold.", {"+": 1, "pts": [[5350, "fold"], [5450, "fold"]]}],
-    ["Halfway rounds up. Color from 5,350 to just before 5,450. These numbers round to 5,400.", {"+": 1, "shade": [[5350, 5446]]}],
-    ["Place each number card. Is it in the colored part?", [{"k": "cards", "items": ["5,430", "5,450", "5,380", "5,340", "5,425", "5,325"]}, {"k": "line", "lo": 5300, "hi": 5500, "step": 10, "lab": [5300, 5400, 5500], "shade": [[5350, 5446]]}]]
-   ],
-   "see": [
-    ["Mark halfway on each side of 5,400. Halfway rounds up.", {"k": "line", "lo": 5300, "hi": 5500, "step": 10, "lab": [5300, 5400, 5500], "ring": [5400], "pts": [[5350, "5,350"], [5450, "5,450"]]}],
-    ["5,350 rounds up to 5,400. Shade from there to just before 5,450. 5,450 rounds up to 5,500.", {"+": 1, "shade": [[5350, 5446]]}],
-    ["Mark 5,325, 5,340 and 5,380. Which ones are inside the shaded part?", {"+": 1, "pts": [[5325, "5,325"], [5340, "5,340"], [5380, "5,380"]]}],
-    ["Look closely near the end of the shading. Mark 5,425, 5,430 and 5,450. Which ones are inside?", {"k": "line", "lo": 5420, "hi": 5455, "step": 5, "lab": [5420, 5440, 5455], "pts": [[5425, "5,425"], [5430, "5,430"], [5450, "5,450"]], "shade": [[5420, 5449]]}],
-    ["So circle every number that is in the shaded part.", [{"k": "cards", "items": ["5,430", "5,450", "5,380", "5,340", "5,425", "5,325"]}, {"k": "line", "lo": 5300, "hi": 5500, "step": 10, "lab": [5300, 5400, 5500], "shade": [[5350, 5446]]}]]
-   ]
-  }
+  "pic": {"fp": "p39b9e", "make": [["Lay a paper strip from 5,300 to 5,500. Put a card on 5,400.", {"k": "line", "lo": 5300, "hi": 5500, "step": 10, "lab": [5300, 5400, 5500], "ring": [5400]}], ["Fold each side in half to find the 2 halfway points. Put a counter on each fold.", {"+": 1, "pts": [[5350, "fold"], [5450, "fold"]]}], ["Halfway rounds up. Color from 5,350 to just before 5,450. These numbers round to 5,400.", {"+": 1, "shade": [[5350, 5446]]}], ["Place each number card. Is it in the colored part?", [{"k": "cards", "items": ["5,430", "5,450", "5,380", "5,340", "5,425", "5,325"]}, {"k": "line", "lo": 5300, "hi": 5500, "step": 10, "lab": [5300, 5400, 5500], "shade": [[5350, 5446]]}]]], "see": [["Mark halfway on each side of 5,400. Halfway rounds up.", {"k": "line", "lo": 5300, "hi": 5500, "step": 10, "lab": [5300, 5400, 5500], "ring": [5400], "pts": [[5350, "5,350"], [5450, "5,450"]]}], ["5,350 rounds up to 5,400. Shade from there to just before 5,450. 5,450 rounds up to 5,500.", {"+": 1, "shade": [[5350, 5446]]}], ["Mark 5,325, 5,340 and 5,380. Which ones are inside the shaded part?", {"+": 1, "pts": [[5325, "5,325"], [5340, "5,340"], [5380, "5,380"]]}], ["Look closely near the end of the shading. Mark 5,425, 5,430 and 5,450. Which ones are inside?", {"k": "line", "lo": 5420, "hi": 5455, "step": 5, "lab": [5420, 5440, 5455], "pts": [[5425, "5,425"], [5430, "5,430"], [5450, "5,450"]], "shade": [[5420, 5449]]}], ["So circle every number that is in the shaded part.", [{"k": "cards", "items": ["5,430", "5,450", "5,380", "5,340", "5,425", "5,325"]}, {"k": "line", "lo": 5300, "hi": 5500, "step": 10, "lab": [5300, 5400, 5500], "shade": [[5350, 5446]]}]]], "write": [{"k": "rnd", "rd": {"kind": "list", "it": [["5,430", 2], ["5,450", 2], ["5,380", 2], ["5,340", 2], ["5,425", 2], ["5,325", 2]], "target": "5,400"}, "at": "start"}, {"k": "rnd", "rd": {"kind": "list", "it": [["5,430", 2], ["5,450", 2], ["5,380", 2], ["5,340", 2], ["5,425", 2], ["5,325", 2]], "target": "5,400"}, "at": 0}, {"k": "rnd", "rd": {"kind": "list", "it": [["5,430", 2], ["5,450", 2], ["5,380", 2], ["5,340", 2], ["5,425", 2], ["5,325", 2]], "target": "5,400"}, "at": 1}, {"k": "rnd", "rd": {"kind": "list", "it": [["5,430", 2], ["5,450", 2], ["5,380", 2], ["5,340", 2], ["5,425", 2], ["5,325", 2]], "target": "5,400"}, "at": 2}, {"k": "rnd", "rd": {"kind": "list", "it": [["5,430", 2], ["5,450", 2], ["5,380", 2], ["5,340", 2], ["5,425", 2], ["5,325", 2]], "target": "5,400"}, "at": 3}, {"k": "rnd", "rd": {"kind": "list", "it": [["5,430", 2], ["5,450", 2], ["5,380", 2], ["5,340", 2], ["5,425", 2], ["5,325", 2]], "target": "5,400"}, "at": 4}, {"k": "rnd", "rd": {"kind": "list", "it": [["5,430", 2], ["5,450", 2], ["5,380", 2], ["5,340", 2], ["5,425", 2], ["5,325", 2]], "target": "5,400"}, "at": 5}, {"k": "rnd", "rd": {"kind": "list", "it": [["5,430", 2], ["5,450", 2], ["5,380", 2], ["5,340", 2], ["5,425", 2], ["5,325", 2]], "target": "5,400"}, "at": 6}, {"k": "rnd", "rd": {"kind": "list", "it": [["5,430", 2], ["5,450", 2], ["5,380", 2], ["5,340", 2], ["5,425", 2], ["5,325", 2]], "target": "5,400"}, "at": "end"}]}
  },
  "youdo-5": {
   "goal": "We find: 21,075 rounded to the nearest 1,000.",
   "steps": [
-   "21,075 is between 21,000 and 22,000.",
-   "Mark halfway: 21,500.",
-   "21,075 is before halfway.",
-   "21,075 is nearer 21,000 than 22,000.",
+   "Circle the thousands digit: 1.",
+   "Underline its neighbor: 0. The neighbor decides.",
+   "Look at 0. Is it 4 or less, or 5 or more? || 0 is 4 or less. Let it rest.",
+   "The thousands digit stays the same: 1.",
+   "Every digit to the right of the thousands becomes 0.",
    "So 21,075 rounds to 21,000. Circle b) 21,000."
   ],
   "why": "21,075 is before halfway, 21,500, so it is nearer 21,000.",
   "say": [
-   "21,075 is between 21,000 and 22,000.",
-   "It is before halfway.",
+   "0 is 4 or less.",
+   "Let it rest.",
    "21,075 rounds to 21,000."
   ],
   "answer": "21,075 rounds to 21,000. Circle b) 21,000."
@@ -281,15 +265,17 @@
  "youdo-6": {
   "goal": "We find: 36,482 people rounded to the nearest 1,000.",
   "steps": [
-   "36,482 is between 36,000 and 37,000.",
-   "Mark halfway: 36,500.",
-   "36,482 is before halfway. It is nearer 36,000.",
+   "Circle the thousands digit: 6.",
+   "Underline its neighbor: 4. The neighbor decides.",
+   "Look at 4. Is it 4 or less, or 5 or more? || 4 is 4 or less. Let it rest.",
+   "The thousands digit stays the same: 6.",
+   "Every digit to the right of the thousands becomes 0.",
    "So about 36,000 people come to the match."
   ],
   "why": "36,482 is before halfway 36,500, so it is nearer 36,000.",
   "say": [
-   "36,482 is between 36,000 and 37,000.",
-   "It is before halfway.",
+   "4 is 4 or less.",
+   "Let it rest.",
    "About 36,000 people."
   ],
   "answer": "About 36,000 people come to the match."
@@ -297,32 +283,22 @@
  "youdo-7": {
   "goal": "We decide: is Omar right that 37 rounds to 0 to the nearest 100?",
   "steps": [
-   "37 is between 0 and 100.",
-   "Mark halfway: 50. 37 is before halfway.",
+   "There are no hundreds. Write 0 there and circle it.",
+   "Underline its neighbor: 3. The neighbor decides.",
+   "Look at 3. Is it 4 or less, or 5 or more? || 3 is 4 or less. Let it rest.",
+   "The hundreds digit stays the same: 0.",
+   "Every digit to the right of the hundreds becomes 0.",
    "37 to 0 is 37. 37 to 100 is 63.",
    "So circle True. 37 is closer to 0."
   ],
   "why": "37 is before 50, so it is closer to 0 than 100.",
   "say": [
-   "37 is between 0 and 100.",
-   "It is before halfway.",
+   "3 is 4 or less.",
+   "Let it rest.",
    "37 rounds to 0."
   ],
   "answer": "True. 37 is closer to 0, so it rounds to 0.",
-  "pic": {
-   "fp": "1rkggxe",
-   "make": [
-    ["Make 37 with counters: 3 tens and 7 ones. There are no hundreds.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 3, "O": 7}]}],
-    ["Lay a paper strip from 0 to 100. Fold it in half: 50.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 50, 100], "half": 50}],
-    ["Put a counter on 37. Which end is closer?", {"+": 1, "pts": [[37, "37"]]}]
-   ],
-   "see": [
-    ["37 is less than 100. It is between 0 and 100. Both are multiples of 100.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 50, 100], "pts": [[37, "37"]]}],
-    ["Mark halfway: 50. Is 37 before or after halfway?", {"+": 1, "half": 50}],
-    ["Measure the jump to each end. It is 37 to 0 and 63 to 100.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 50, 100], "pts": [[37, null]], "jumps": [[37, 0, "37"], [37, 100, "63"]]}],
-    ["So circle True or False. Write the closer hundred.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 50, 100], "half": 50, "pts": [[37, "37"]]}]
-   ]
-  }
+  "pic": {"fp": "1rkggxe", "make": [["Make 37 with counters: 3 tens and 7 ones. There are no hundreds.", {"k": "pv", "cols": "H T O", "cnt": [{"T": 3, "O": 7}]}], ["Lay a paper strip from 0 to 100. Fold it in half: 50.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 50, 100], "half": 50}], ["Put a counter on 37. Which end is closer?", {"+": 1, "pts": [[37, "37"]]}]], "see": [["37 is less than 100. It is between 0 and 100. Both are multiples of 100.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 50, 100], "pts": [[37, "37"]]}], ["Mark halfway: 50. Is 37 before or after halfway?", {"+": 1, "half": 50}], ["Measure the jump to each end. It is 37 to 0 and 63 to 100.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 50, 100], "pts": [[37, null]], "jumps": [[37, 0, "37"], [37, 100, "63"]]}], ["So circle True or False. Write the closer hundred.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": [0, 50, 100], "half": 50, "pts": [[37, "37"]]}]], "write": [{"k": "rnd", "rd": {"kind": "one", "it": [["37", 2]]}, "at": 0}, {"k": "rnd", "rd": {"kind": "one", "it": [["37", 2]]}, "at": 1}, {"k": "rnd", "rd": {"kind": "one", "it": [["37", 2]]}, "at": 2}, {"k": "rnd", "rd": {"kind": "one", "it": [["37", 2]]}, "at": 3}, {"k": "rnd", "rd": {"kind": "one", "it": [["37", 2]]}, "at": 4}, {"k": "rnd", "rd": {"kind": "one", "it": [["37", 2]]}, "at": 4}, {"k": "rnd", "rd": {"kind": "one", "it": [["37", 2]]}, "at": "end"}]}
  },
  "youdo-8": {
   "goal": "We find: the smallest and greatest whole numbers that round to 370.",
@@ -358,17 +334,17 @@
  "exit-1": {
   "goal": "We find: 8,500 rounded to the nearest 1,000.",
   "steps": [
-   "8,500 is between 8,000 and 9,000.",
-   "Mark halfway: 8,500.",
-   "8,500 is exactly halfway.",
-   "Halfway rounds up to 9,000.",
+   "Circle the thousands digit: 8.",
+   "Underline its neighbor: 5. The neighbor decides.",
+   "Look at 5. Is it 4 or less, or 5 or more? || 5 is 5 or more. Up the score.",
+   "8 thousands and 1 more is how many? || 9 thousands.",
+   "Every digit to the right of the thousands becomes 0.",
    "So 8,500 rounds to 9,000. Circle c) 9,000."
   ],
   "why": "8,500 is exactly halfway between 8,000 and 9,000, and halfway rounds up.",
   "say": [
-   "8,500 is between 8,000 and 9,000.",
-   "It is exactly halfway.",
-   "Halfway rounds up.",
+   "5 is 5 or more.",
+   "Up the score.",
    "8,500 rounds to 9,000."
   ],
   "answer": "8,500 rounds to 9,000. Circle c) 9,000."
@@ -405,16 +381,17 @@
  "youdo-2": {
   "goal": "We find: 4,630 rounded to the nearest 1,000.",
   "steps": [
-   "4,630 is between 4,000 and 5,000.",
-   "Mark halfway: 4,500.",
-   "4,630 is after halfway.",
-   "4,630 is nearer 5,000 than 4,000.",
+   "Circle the thousands digit: 4.",
+   "Underline its neighbor: 6. The neighbor decides.",
+   "Look at 6. Is it 4 or less, or 5 or more? || 6 is 5 or more. Up the score.",
+   "4 thousands and 1 more is how many? || 5 thousands.",
+   "Every digit to the right of the thousands becomes 0.",
    "So 4,630 rounds to 5,000."
   ],
   "why": "4,630 is after halfway, 4,500, so it is nearer 5,000.",
   "say": [
-   "4,630 is between 4,000 and 5,000.",
-   "It is after halfway.",
+   "6 is 5 or more.",
+   "Up the score.",
    "4,630 rounds to 5,000."
   ],
   "answer": "4,630 rounds to 5,000."
@@ -422,17 +399,19 @@
  "ido-1": {
   "goal": "We find: 2,755 rounded to the nearest 10, 100 and 1,000.",
   "steps": [
-   "Nearest 10: 2,755 is halfway between 2,750 and 2,760. Halfway rounds up to 2,760.",
-   "Nearest 100: 2,755 is between 2,700 and 2,800, after 2,750. It is nearer 2,800.",
-   "Nearest 1,000: 2,755 is between 2,000 and 3,000, after 2,500. It is nearer 3,000.",
+   "Nearest 10: circle the tens digit, 5. Its neighbor is 5.",
+   "5 is 5 or more. Up the score. The digit to the right becomes 0: 2,760.",
+   "Nearest 100: circle the hundreds digit, 7. Its neighbor is 5.",
+   "5 is 5 or more. Up the score. The digits to the right become 0: 2,800.",
+   "Nearest 1,000: circle the thousands digit, 2. Its neighbor is 7.",
+   "7 is 5 or more. Up the score. The digits to the right become 0: 3,000.",
+   "Check on the number line. 2,755 goes to the nearer end each time. Halfway goes up.",
    "So 2,755 rounds to 2,760 (nearest 10), 2,800 (nearest 100) and 3,000 (nearest 1,000)."
   ],
   "why": "2,755 is exactly halfway for the nearest 10, so it rounds up; it is after halfway for the nearest 100 and 1,000.",
   "say": [
-   "Find the numbers before and after.",
-   "Mark halfway.",
-   "Go to the nearer one.",
-   "Halfway rounds up."
+   "Circle the place.",
+   "The neighbor decides."
   ],
   "answer": "2,755 rounds to 2,760 (nearest 10), 2,800 (nearest 100) and 3,000 (nearest 1,000)."
  },
@@ -520,5 +499,55 @@
     2
    ]
   }
+ },
+ "youdo-9": {
+  "goal": "We find: the numbers that round to 830.",
+  "steps": [
+   "Round each number to the nearest 10.",
+   "835 → 840, 828 → 830, 725 → 730.",
+   "825 → 830, 831 → 830, 823 → 820.",
+   "So circle 828, 825 and 831."
+  ],
+  "why": "Only the numbers whose nearer ten is 830 round to it.",
+  "say": [
+   "Round each number.",
+   "Is it 830?",
+   "Circle the ones that are."
+  ],
+  "answer": "The numbers that round to 830: 828, 825, 831.",
+  "pic": {"fp": "7owimg", "make": [["Lay a paper strip from 820 to 840. Put a card on 830.", {"k": "line", "lo": 820, "hi": 840, "step": 1, "lab": [820, 830, 840], "ring": [830]}], ["Fold each side in half to find the 2 halfway points. Put a counter on each fold.", {"+": 1, "pts": [[825, "fold"], [835, "fold"]]}], ["Halfway rounds up. Color from 825 to just before 835. These numbers round to 830.", {"+": 1, "shade": [[825, 834.4]]}], ["Place each number card. Is it in the colored part?", [{"k": "cards", "items": ["835", "828", "725", "825", "831", "823"]}, {"k": "line", "lo": 820, "hi": 840, "step": 1, "lab": [820, 830, 840], "shade": [[825, 834.4]]}]]], "see": [["Mark halfway on each side of 830. Halfway rounds up.", {"k": "line", "lo": 820, "hi": 840, "step": 1, "lab": [820, 830, 840], "ring": [830], "pts": [[825, "825"], [835, "835"]]}], ["825 rounds up to 830. Shade from 825 to just before 835, because 835 rounds up to 840.", {"+": 1, "shade": [[825, 834.4]]}], ["Mark 823, 828 and 831. Which ones are inside the shaded part?", {"+": 1, "pts": [[823, "823"], [828, "828"], [831, "831"]]}], ["725 has only 7 hundreds. Is it near 830?", {"k": "line", "lo": 700, "hi": 900, "step": 10, "lab": 50, "shade": [[825, 834.4]], "pts": [[725, "725"]]}], ["So circle every number that is in the shaded part.", [{"k": "cards", "items": ["835", "828", "725", "825", "831", "823"]}, {"k": "line", "lo": 820, "hi": 840, "step": 1, "lab": [820, 830, 840], "shade": [[825, 834.4]]}]]]}
+ },
+ "youdo-10": {
+  "goal": "We decide: is Khalid right that 7,638 rounds to 8,038?",
+  "steps": [
+   "To the nearest 1,000, the answer ends in 000.",
+   "7,638 is between 7,000 and 8,000.",
+   "Mark halfway: 7,500. 7,638 is after halfway.",
+   "So circle False. 7,638 rounds to 8,000."
+  ],
+  "why": "A multiple of 1,000 ends in 000, and 7,638 is nearer 8,000.",
+  "say": [
+   "7,638 is after halfway.",
+   "It rounds to 8,000.",
+   "8,038 is not a thousand."
+  ],
+  "answer": "False. 7,638 rounds to 8,000.",
+  "pic": {"fp": "1w8g17w", "make": [["Make 7,638 with counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 7, "H": 6, "T": 3, "O": 8}]}], ["Lay a paper strip from 7,000 to 8,000. Fold it in half: 7,500.", {"k": "line", "lo": 7000, "hi": 8000, "step": 100, "lab": [7000, 7500, 8000], "half": 7500}], ["Put a counter on 7,638. Which end is closer?", {"+": 1, "pts": [[7638, "7,638"]]}]], "see": [["7,638 is between two thousands. Mark it on a line.", {"k": "line", "lo": 7000, "hi": 8100, "step": 100, "lab": [7000, 7500, 8000], "pts": [[7638, "7,638"]]}], ["Mark halfway: 7,500. Is 7,638 before or after halfway?", {"+": 1, "half": 7500}], ["Mark Khalid's 8,038. Multiples of 1,000 end in 000. Is 8,038 a multiple of 1,000?", {"k": "line", "lo": 7000, "hi": 8100, "step": 100, "lab": [7000, 7500, 8000], "pts": [[7638, "7,638"], [8038, "8,038", "p"]]}], ["So circle True or False. Write the closer thousand.", {"k": "line", "lo": 7000, "hi": 8100, "step": 100, "lab": [7000, 7500, 8000], "half": 7500, "pts": [[7638, "7,638"]]}]]}
+ },
+ "youdo-11": {
+  "goal": "We find: 326,482 rounded to the nearest 10, 100 and 1,000.",
+  "steps": [
+   "Nearest 10: 326,482 is between 326,480 and 326,490, before 326,485. It is nearer 326,480.",
+   "Nearest 100: 326,482 is between 326,400 and 326,500, after 326,450. It is nearer 326,500.",
+   "Nearest 1,000: 326,482 is between 326,000 and 327,000, before 326,500. It is nearer 326,000.",
+   "So 326,482 rounds to 326,480 (nearest 10), 326,500 (nearest 100) and 326,000 (nearest 1,000)."
+  ],
+  "why": "326,482 is before halfway for the nearest 10 and 1,000; after halfway for the nearest 100.",
+  "say": [
+   "Find the numbers before and after.",
+   "Mark halfway.",
+   "Go to the nearer one."
+  ],
+  "answer": "326,482 rounds to 326,480 (nearest 10), 326,500 (nearest 100) and 326,000 (nearest 1,000)."
  }
 }

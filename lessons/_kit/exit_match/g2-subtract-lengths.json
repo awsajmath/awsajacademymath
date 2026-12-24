@@ -1,0 +1,14 @@
+{
+ "id": "G2_Subtract_lengths",
+ "module": "g2_subtract_lengths",
+ "swap": [
+  [
+   "youdo-3",
+   "youdo-4"
+  ]
+ ],
+ "answers3": {
+  "ask": "What is 30 mm in cm?",
+  "mistake": "Writes 22 for 2: takes 30 from 8 and does not convert first."
+ }
+}

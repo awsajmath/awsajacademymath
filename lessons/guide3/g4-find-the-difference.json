@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Both numbers are below 0, so do not jump to 0.",
-   "ask": "What is the difference between −11 and −7?",
+   "ask": "What is the difference between −14 and −8?",
    "look_for": {
-    "right": "a) 4",
-    "mistake": "Picks b) 18: adds 11 + 7."
+    "right": "b) 6",
+    "mistake": "Picks a) 22: adds 14 + 8."
    }
   },
   {

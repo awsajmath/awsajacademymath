@@ -24,6 +24,7 @@
   "2e7bd4484b": "*Equal groups* have / the same number / in each group. | [A] and [C] / are equal.",
   "62931725cd": "[Same total], / different groups. | 10 + 10 = [20]. / 4 groups of 5 = [20]. / It is [true].",
   "85a7e55eae": "1 hand / for each group. / I *count in 5s*. | 5, 10, 15, 20, 25, 30, [35]. / 7 groups of 5 / is [35].",
-  "0b2b75cc10": "1 hand is 5. / I *count in 5s*. | 5, 10, 15, [20]. / 4 groups of 5 / is [20]."
+  "0b2b75cc10": "1 hand is 5. / I *count in 5s*. | 5, 10, 15, [20]. / 4 groups of 5 / is [20].",
+  "f8b5f6d21d": "*Equal groups* have / the same number / in each group. | One plate has 2. / It is [false]. / The total is [8], not 9."
  }
 }

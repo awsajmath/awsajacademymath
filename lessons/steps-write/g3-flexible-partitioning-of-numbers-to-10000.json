@@ -131,22 +131,21 @@
   "answer": "The missing part is 60. 3,472 = 3,000 + 400 + 60 + 12."
  },
  "youdo-1": {
-  "goal": "We find: the missing part in 5,263 = 5,000 + 100 + ? + 13.",
+  "goal": "We decide: true or false for each one.",
   "steps": [
-   "5,263 is 5 thousands, 2 hundreds, 6 tens and 3 ones.",
-   "100 uses 1 hundred. Exchange the other for 10 tens: 16 tens.",
-   "13 needs 13 ones. There are only 3.",
-   "Exchange 1 ten for 10 ones.",
-   "16 tens take away 1 ten leaves 15 tens.",
-   "So 5,263 = 5,000 + 100 + 150 + 13."
+   "20 hundreds = 2,000: True.",
+   "32 tens = 320, not 32: False.",
+   "6,000 + 1,500 = 7,500: True.",
+   "So True, False, True."
   ],
-  "why": "We exchange 1 hundred for 10 tens and 1 ten for 10 ones. The whole stays the same.",
+  "why": "Find the value of each side; the same value is True.",
   "say": [
-   "Exchange, then count the tens.",
-   "Now 15 tens.",
-   "The whole stays 5,263."
+   "Find each value.",
+   "Same value is True.",
+   "True, False, True."
   ],
-  "answer": "The missing part is 150. 5,263 = 5,000 + 100 + 150 + 13."
+  "answer": "True. False (32 tens = 320). True.",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[10, "10 hundreds", "r"], [10, "10 hundreds", "r"]]]], {"top": "2,000"}], ["eq", "20 hundreds = 2,000"]]}, {"k": "gk", "p": [["bar", [["", [[10, "10 tens", "r"], [10, "10 tens", "r"], [10, "10 tens", "r"], [2, "2", "b"]]]], {"top": "320"}], ["eq", "32 tens = 320"]]}, {"k": "gk", "p": [["bar", [["", [[6000, "6,000", "r"], [1500, "1,500", "b"]]]], {"top": "7,500"}], ["eq", "7,500 = 6,000 + 1,500"]]}, {"k": "tab", "head": ["number sentence", "True or False"], "rows": [["20 hundreds = 2,000", "True"], ["32 tens = 32", "False"], ["7,500 = 6,000 + 1,500", "True"]]}]
  },
  "youdo-3": {
   "goal": "We find: the missing part in 4,136 = 3,000 + ? + 30 + 6.",
@@ -271,7 +270,7 @@
    "4,000 + 600 = 4,600: yes.",
    "3 thousands and 16 hundreds = 3,000 + 1,600 = 4,600: yes.",
    "460 ones = 460: no.",
-   "So circle the first 3 cards."
+   "So circle 46 hundreds, 4,000 + 600, and 3 thousands and 16 hundreds."
   ],
   "why": "Find the value of each card, then match it to 4,600.",
   "say": [
@@ -280,24 +279,26 @@
    "460 ones is 460."
   ],
   "answer": "46 hundreds, 4,000 + 600, 3 thousands and 16 hundreds (460 ones is only 460).",
-  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+  "note": "The card's number list runs together in the lesson text; read with the key and guide.",
+  "keep": [{"k": "gk", "p": [["opt", [["46 hundreds", "now"], "4,000 + 600", "3 thousands and 16 hundreds", "460 ones"], {"w": 700}], ["bar", [["", [[1000, "1,000", "r"], [1000, "1,000", "r"], [1000, "1,000", "r"], [1000, "1,000", "r"], [600, "600", "b"]]]], {"top": "4,600"}]]}, {"k": "gk", "p": [["opt", ["46 hundreds", ["4,000 + 600", "now"], "3 thousands and 16 hundreds", "460 ones"], {"w": 700}], ["bar", [["", [[4000, "4,000", "r"], [600, "600", "b"]]]], {"top": "4,600"}]]}, {"k": "gk", "p": [["opt", ["46 hundreds", "4,000 + 600", ["3 thousands and 16 hundreds", "now"], "460 ones"], {"w": 700}], ["bar", [["", [[3000, "3,000", "r"], [1600, "1,600", "b"]]]], {"top": "4,600"}]]}, 3, {"k": "gk", "p": [["opt", [["46 hundreds", "now"], ["4,000 + 600", "now"], ["3 thousands and 16 hundreds", "now"], ["460 ones", "dim"]], {"w": 700}], ["eq", "46 hundreds = {b:4,600}", 28], ["eq", "4,000 + 600 = {b:4,600}", 28], ["eq", "3,000 + 1,600 = {b:4,600}", 28]]}]
  },
  "youdo-5": {
-  "goal": "We decide: true or false for each one.",
+  "goal": "We find: the missing part in 5,263 = 5,000 + 100 + ? + 13.",
   "steps": [
-   "20 hundreds = 2,000: True.",
-   "32 tens = 320, not 32: False.",
-   "6,000 + 1,500 = 7,500: True.",
-   "So True, False, True."
+   "5,263 is 5 thousands, 2 hundreds, 6 tens and 3 ones.",
+   "100 uses 1 hundred. Exchange the other for 10 tens: 16 tens.",
+   "13 needs 13 ones. There are only 3.",
+   "Exchange 1 ten for 10 ones.",
+   "16 tens take away 1 ten leaves 15 tens.",
+   "So 5,263 = 5,000 + 100 + 150 + 13."
   ],
-  "why": "Find the value of each side; the same value is True.",
+  "why": "We exchange 1 hundred for 10 tens and 1 ten for 10 ones. The whole stays the same.",
   "say": [
-   "Find each value.",
-   "Same value is True.",
-   "True, False, True."
+   "Exchange, then count the tens.",
+   "Now 15 tens.",
+   "The whole stays 5,263."
   ],
-  "answer": "True. False (32 tens = 320). True.",
-  "keep": [{"k": "gk", "p": [["bar", [["", [[10, "10 hundreds", "r"], [10, "10 hundreds", "r"]]]], {"top": "2,000"}], ["eq", "20 hundreds = 2,000"]]}, {"k": "gk", "p": [["bar", [["", [[10, "10 tens", "r"], [10, "10 tens", "r"], [10, "10 tens", "r"], [2, "2", "b"]]]], {"top": "320"}], ["eq", "32 tens = 320"]]}, {"k": "gk", "p": [["bar", [["", [[6000, "6,000", "r"], [1500, "1,500", "b"]]]], {"top": "7,500"}], ["eq", "7,500 = 6,000 + 1,500"]]}, {"k": "tab", "head": ["number sentence", "True or False"], "rows": [["20 hundreds = 2,000", "True"], ["32 tens = 32", "False"], ["7,500 = 6,000 + 1,500", "True"]]}]
+  "answer": "The missing part is 150. 5,263 = 5,000 + 100 + 150 + 13."
  },
  "youdo-6": {
   "goal": "We find: 2 new ways to partition 3,472.",
@@ -382,7 +383,8 @@
    "12 + 3 = 15.",
    "15:45."
   ],
-  "answer": "3:45 pm is 15:45."
+  "answer": "3:45 pm is 15:45.",
+  "keep": [{"k": "gk", "p": [["nl", 0, 24, 1, {"m": {"12": "r"}, "j": [], "l": [0, 6, 12, 18, 24], "n": {"12": "noon"}}], ["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]]]]}, {"k": "gk", "p": [["nl", 0, 24, 1, {"m": {"12": "r", "15": "b"}, "j": [[12, 15, "+3", 1]], "l": [0, 6, 12, 18, 24], "n": {}}], ["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]]], ["eq", "12 + 3 = {b:15}", 36]]}, 1, {"k": "gk", "p": [["row", ["clk", 3, 45, {"lab": "3:45 pm"}], ["dig", "15:45"], {"gap": 70}], ["eq", "3:45 pm = {b:15:45}", 36]]}]
  },
  "warm-1": {
   "goal": "We decide: is this a right angle?",

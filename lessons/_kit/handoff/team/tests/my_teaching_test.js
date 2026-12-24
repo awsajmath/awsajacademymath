@@ -88,10 +88,10 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m)
   ok(await p.locator(card + ' [data-mt-pop]').count() === 0, 'moving away closes a hover pop-up');
   const dom = card + ' [data-mt-popat^="a:exam:"]', pop = card + ' [data-mt-pop]';
   await p.click(dom); await p.mouse.move(2, 2); await p.waitForTimeout(450);
-  ok(await p.locator(pop).count() === 1 && /Sun 10 Jan/i.test(await p.locator(pop).innerText()), 'click the domain assessment: the pop-up stays open; its day comes from the calendar (Sun 10 Jan)');
+  ok(await p.locator(pop).count() === 1 && /Wed 6 Jan/i.test(await p.locator(pop).innerText()), 'click the domain assessment: the pop-up stays open; its day comes from the calendar (Wed 6 Jan)');
   ok(await p.locator(pop + ' .mt-3b .mt-3p').count() === 3 && await p.locator(pop + ' [data-mt-give]').count() === 1, 'assessment pop-up: Paper | On the board | Key and Mark given');
   await p.click(pop + ' .mt-link'); await p.fill(pop + ' input[type=date]', '2027-01-05'); await p.waitForSelector(pop + ' .mt-moved');
-  ok(/You moved this\. Calendar says Sun 10 Jan/i.test(await p.locator(pop).innerText()), 'a moved assessment day says so');
+  ok(/You moved this\. Calendar says Wed 6 Jan/i.test(await p.locator(pop).innerText()), 'a moved assessment day says so');
   await p.click(pop + ' .mt-moved .mt-link'); await p.waitForTimeout(200);
   ok(await p.locator(pop + ' .mt-moved').count() === 0, 'Put it back');
   await p.keyboard.press('Escape'); await p.waitForTimeout(150);
@@ -120,7 +120,7 @@ const ok = (c, m) => { if (c) passes++; else { fails++; console.log('  FAIL', m)
   ok(/follows the Grade 3 calendar/i.test(await p.locator(`[data-mt-group="${F}"]`).innerText()) && await p.locator(`[data-mt-group="${F}"] [data-mt-today] .ll-pdf`).count() === 1, 'the intervention group follows its calendar grade and has a lesson today');
   // ----- the assessment day (Sun 10 Jan: Grade 3 Operations & Algebraic Thinking's domain assessment on its own day in the
   // pacing, the school day after its last lessons). Its lessons ended on Wed 6, so the stop pop-up opens too: Keep going for now
-  await day('2027-01-10');
+  await day('2027-01-06');   // S01 B (23 Dec): the domain assessment is on the last school day of its domain
   if (await p.locator('[data-mt-dialog="stop"]').count()) { await p.click('[data-mt-keep]'); await p.waitForTimeout(300); }
   if (await p.locator('[data-mt-dialog="next"]').count()) { await p.keyboard.press('Escape'); await p.waitForTimeout(300); }   // a new domain starts too: Ask me later
   ok(await p.locator(card + ' [data-mt-due]').count() === 1, 'assessment day: the Upcoming assessment strip says it is due');

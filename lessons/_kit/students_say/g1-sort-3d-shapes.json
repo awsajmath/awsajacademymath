@@ -24,6 +24,8 @@
   "cca3ae1b4f": "A *curved surface* rolls. / Flat faces slide. | The cube [does not] roll. / I circle [No].",
   "777f97556d": "A cube and a cuboid / have *the same* / faces and vertices. | They both have [6] faces / and [8] vertices.",
   "cab368fdb0": "A *curved surface* rolls. | [B], [the cylinder], / rolls.",
-  "97d08fa671": "I count the *vertices*. / 3 at the front, / 3 at the back. | 3 + 3 = [6]. / It goes in / [6 or more]."
+  "97d08fa671": "I count the *vertices*. / 3 at the front, / 3 at the back. | 3 + 3 = [6]. / It goes in / [6 or more].",
+  "7525bb0579": "I check each shape / against the *rule*. | [C], the cylinder, / has a curved surface.",
+  "47fe497ab7": "I count the *faces*. / A cube and a cuboid / both have 6. | 6 faces: [A], [C], [D]. / Fewer than 6: [B], [E]."
  }
 }

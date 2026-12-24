@@ -148,7 +148,7 @@
   "steps": [
    "Count the rows: 3. Each row has 8.",
    "Count in 8s, 3 times: 8, 16, 24. 3 × 8 = 24.",
-   "Turn it round: 8 columns of 3. 8 × 3 = 24.",
+   "Turn it around: 8 columns of 3. 8 × 3 = 24.",
    "24 in groups of 8 makes 3 groups. 24 ÷ 8 = 3.",
    "24 in groups of 3 makes 8 groups. 24 ÷ 3 = 8.",
    "So 3 × 8 = 24, 8 × 3 = 24, 24 ÷ 8 = 3, 24 ÷ 3 = 8."
@@ -279,7 +279,8 @@
     ["So do this for each empty box: 10 back, then 2 on. Write the numbers.", {"k": "own", "marks": [["path", "M154,2 Q184.0,-50 214,2", "g"], ["path", "M203.0,-7 L214,2 L216.0,-11", "g"], ["t", 184.0, -37, "−8", "g", 20], ["path", "M214,2 Q244.0,-50 274,2", "g"], ["path", "M263.0,-7 L274,2 L276.0,-11", "g"], ["t", 244.0, -37, "−8", "g", 20], ["path", "M274,2 Q304.0,-50 334,2", "g"], ["path", "M323.0,-7 L334,2 L336.0,-11", "g"], ["t", 304.0, -37, "−8", "g", 20], ["path", "M334,2 Q364.0,-50 394,2", "g"], ["path", "M383.0,-7 L394,2 L396.0,-11", "g"], ["t", 364.0, -37, "−8", "g", 20], ["t", 214, 31, "?", "r", 26], ["t", 274, 31, "?", "r", 26], ["t", 334, 31, "?", "r", 26], ["t", 394, 31, "?", "r", 26]], "crop": [-4, -54, 436, 122]}]
    ]
   },
-  "fill": ["72", "64", "56", "48"]
+  "fill": ["72", "64", "56", "48"],
+  "mid": {"4": ["48", null]}
  },
  "youdo-1": {
   "goal": "We find: 4 × 8 = ? and 8 × 8 = ?",
@@ -367,7 +368,7 @@
   "steps": [
    "Check 9 × 8. 10 × 8 = 80. 80 − 8 = 72. True.",
    "Check 64 ÷ 8. 8 × 8 = 64, so it is 8. False.",
-   "Check 6 × 8 = 8 × 6. Same numbers turned round. True.",
+   "Check 6 × 8 = 8 × 6. Same numbers turned around. True.",
    "So 9 × 8 = 72 is true. 64 ÷ 8 = 7 is false. 6 × 8 = 8 × 6 is true."
   ],
   "why": "9 × 8 = 72, 64 ÷ 8 = 8 not 7, and turned-round facts are equal.",
@@ -430,5 +431,41 @@
   ],
   "answer": "9 × 8 = 72.",
   "keep": [[{"k": "arr", "r": 10, "c": 8, "h": 210}, {"k": "eq", "rows": ["10 × 8 = 80"]}], [{"k": "arr", "r": 10, "c": 8, "xo": 8, "h": 210}, {"k": "eq", "rows": ["9 × 8 = ?"]}], {"k": "line", "lo": 0, "hi": 80, "step": 8, "jumps": [[0, 80, "10 × 8"], [80, 72, "−8", "b"]], "ring": [72]}, [{"k": "line", "lo": 0, "hi": 80, "step": 8, "jumps": [[0, 80, "10 × 8"], [80, 72, "−8", "b"]], "ring": [72], "h": 200}, {"k": "eq", "rows": ["80 − 8 = 72", "9 × 8 = 72"]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: how many children at 9 tables with 8 at each?",
+  "steps": [
+   "There are 9 tables. Each table has 8 children.",
+   "9 groups of 8 means multiply: 9 × 8.",
+   "Count in 8s, 9 times: 8, 16, 24, 32, 40, 48, 56, 64, 72.",
+   "So there are 72 children. 9 × 8 = 72."
+  ],
+  "why": "9 tables of 8 children make 72.",
+  "say": [
+   "9 tables, 8 at each.",
+   "8, 16, 24, 32, 40, 48, 56, 64, 72.",
+   "9 × 8 = 72."
+  ],
+  "answer": "There are 72 children.",
+  "ask": "9 tables. 8 children at each table. How many children? // [72] children , 9 × 8 = [72]",
+  "pic": {"fp": "zfejp4", "first": true, "make": [["Put 8 counters in a ring. This is 1 table with 8 children.", {"k": "grp", "n": 1, "each": 8}], ["Make 9 rings. Each ring has 8 counters.", {"k": "grp", "n": 9, "each": 8}], ["Count in 8s, ring by ring. How many counters are there?", [{"k": "grp", "n": 9, "each": 8}, {"k": "eq", "rows": ["9 × 8 = ?"]}]]], "see": [["There are 9 tables. Each table has 8 children.", {"k": "grp", "n": 9, "each": 8}], ["Draw a number line. Start at 0. Jump 8 for each table. Make 9 jumps.", {"k": "line", "lo": 0, "hi": 72, "step": 8, "lab": [0], "jumps": [[0, 8, "+8"], [8, 16, ""], [16, 24, ""], [24, 32, ""], [32, 40, ""], [40, 48, ""], [48, 56, ""], [56, 64, ""], [64, 72, ""]]}], ["Count in 8s as you jump. Where is the last jump?", {"k": "line", "lo": 0, "hi": 72, "step": 8, "lab": [0, 8, 16, 24], "ask": [72], "jumps": [[0, 8, "+8"], [8, 16, ""], [16, 24, ""], [24, 32, ""], [32, 40, ""], [40, 48, ""], [48, 56, ""], [56, 64, ""], [64, 72, ""]]}], ["So write how many children there are.", [{"k": "line", "lo": 0, "hi": 72, "step": 8, "lab": [0, 8, 16, 24], "ask": [72], "jumps": [[0, 8, "+8"], [8, 16, ""], [16, 24, ""], [24, 32, ""], [32, 40, ""], [40, 48, ""], [48, 56, ""], [56, 64, ""], [64, 72, ""]]}, {"k": "eq", "rows": ["9 × 8 = ?"]}]]], "write": [{"k": "grp", "n": 9, "each": 8}, [{"k": "grp", "n": 9, "each": 8}, {"k": "eq", "rows": ["9 groups of 8 = 9 × 8"]}], {"k": "line", "lo": 0, "hi": 72, "step": 8, "lab": 8, "jumps": [[0, 8, "+8"], [8, 16, ""], [16, 24, ""], [24, 32, ""], [32, 40, ""], [40, 48, ""], [48, 56, ""], [56, 64, ""], [64, 72, ""]]}, [{"k": "line", "lo": 0, "hi": 72, "step": 8, "lab": 8, "jumps": [[0, 8, "+8"], [8, 16, ""], [16, 24, ""], [24, 32, ""], [32, 40, ""], [40, 48, ""], [48, 56, ""], [56, 64, ""], [64, 72, ""]], "ring": [72]}, {"k": "eq", "rows": ["9 × 8 = 72"]}]]}
+ },
+ "youdo-9": {
+  "goal": "We decide: is Hamad right that 40 is in the 4 and 8 times-tables?",
+  "steps": [
+   "Count in 4s to 40: 4, 8, 12, 16, 20, 24, 28, 32, 36, 40.",
+   "40 is in the 4s: 10 × 4 = 40.",
+   "Count in 8s to 40: 8, 16, 24, 32, 40.",
+   "40 is in the 8s: 5 × 8 = 40.",
+   "So Yes, Hamad is right. 40 is in both tables."
+  ],
+  "why": "10 × 4 = 40 and 5 × 8 = 40.",
+  "say": [
+   "10 × 4 = 40.",
+   "5 × 8 = 40."
+  ],
+  "answer": "Yes. 40 is in both tables.",
+  "ask": "Hamad says: “40 is in the 4 times-table and the 8 times-table.” Is Hamad right? Explain. {*Yes|No}",
+  "pic": {"fp": "1mwj94u", "first": true, "make": [["Take 40 counters. Put them in columns of 4. Are any left over?", {"k": "arr", "r": 4, "c": 10, "as": "dot", "cuts": [1, 2, 3, 4, 5, 6, 7, 8, 9]}], ["Now put the 40 counters in columns of 8. Are any left over?", {"k": "arr", "r": 8, "c": 5, "as": "dot", "cuts": [1, 2, 3, 4]}]], "see": [["Find 40 on a line of 4s. Jump in 4s from 0. Do you land on 40?", {"k": "line", "lo": 0, "hi": 40, "step": 4, "lab": [0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40], "jumps": [[0, 4, "+4"], [4, 8, ""], [8, 12, ""]], "ring": [40]}], ["Now a line of 8s. Jump in 8s from 0. Do you land on 40?", [{"k": "line", "lo": 0, "hi": 40, "step": 4, "lab": [0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40], "jumps": [[0, 4, "+4"], [4, 8, ""], [8, 12, ""], [12, 16, ""], [16, 20, ""], [20, 24, ""], [24, 28, ""], [28, 32, ""], [32, 36, ""], [36, 40, ""]], "ring": [40]}, {"k": "line", "lo": 0, "hi": 40, "step": 8, "lab": [0, 8, 16, 24, 32, 40], "jumps": [[0, 8, "+8"]], "ring": [40]}]], ["Look at 40 on both lines. How many jumps are there on each line?", [{"k": "line", "lo": 0, "hi": 40, "step": 4, "lab": [0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40], "jumps": [[0, 4, "+4"], [4, 8, ""], [8, 12, ""], [12, 16, ""], [16, 20, ""], [20, 24, ""], [24, 28, ""], [28, 32, ""], [32, 36, ""], [36, 40, ""]], "ring": [40]}, {"k": "line", "lo": 0, "hi": 40, "step": 8, "lab": [0, 8, 16, 24, 32, 40], "jumps": [[0, 8, "+8"], [8, 16, ""], [16, 24, ""], [24, 32, ""], [32, 40, ""]], "ring": [40]}]], ["So is 40 in both times-tables? Circle Yes or No. Write why.", [{"k": "line", "lo": 0, "hi": 40, "step": 4, "lab": [0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40], "jumps": [[0, 4, "+4"], [4, 8, ""], [8, 12, ""], [12, 16, ""], [16, 20, ""], [20, 24, ""], [24, 28, ""], [28, 32, ""], [32, 36, ""], [36, 40, ""]], "ring": [40]}, {"k": "line", "lo": 0, "hi": 40, "step": 8, "lab": [0, 8, 16, 24, 32, 40], "jumps": [[0, 8, "+8"], [8, 16, ""], [16, 24, ""], [24, 32, ""], [32, 40, ""]], "ring": [40]}]]], "write": [{"k": "line", "lo": 0, "hi": 40, "step": 4, "lab": [0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40], "jumps": [[0, 4, "+4"], [4, 8, ""], [8, 12, ""], [12, 16, ""], [16, 20, ""], [20, 24, ""], [24, 28, ""], [28, 32, ""], [32, 36, ""], [36, 40, ""]], "ring": [40]}, [{"k": "line", "lo": 0, "hi": 40, "step": 4, "lab": [0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40], "jumps": [[0, 4, "+4"], [4, 8, ""], [8, 12, ""], [12, 16, ""], [16, 20, ""], [20, 24, ""], [24, 28, ""], [28, 32, ""], [32, 36, ""], [36, 40, ""]], "ring": [40]}, {"k": "eq", "rows": ["10 × 4 = 40"]}], [{"k": "line", "lo": 0, "hi": 40, "step": 4, "lab": [0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40], "jumps": [[0, 4, "+4"], [4, 8, ""], [8, 12, ""], [12, 16, ""], [16, 20, ""], [20, 24, ""], [24, 28, ""], [28, 32, ""], [32, 36, ""], [36, 40, ""]], "ring": [40]}, {"k": "line", "lo": 0, "hi": 40, "step": 8, "lab": [0, 8, 16, 24, 32, 40], "jumps": [[0, 8, "+8"], [8, 16, ""], [16, 24, ""], [24, 32, ""], [32, 40, ""]], "ring": [40]}], [{"k": "line", "lo": 0, "hi": 40, "step": 8, "lab": [0, 8, 16, 24, 32, 40], "jumps": [[0, 8, "+8"], [8, 16, ""], [16, 24, ""], [24, 32, ""], [32, 40, ""]], "ring": [40]}, {"k": "eq", "rows": ["5 × 8 = 40"]}], [{"k": "line", "lo": 0, "hi": 40, "step": 4, "lab": [0, 4, 8, 12, 16, 20, 24, 28, 32, 36, 40], "jumps": [[0, 4, "+4"], [4, 8, ""], [8, 12, ""], [12, 16, ""], [16, 20, ""], [20, 24, ""], [24, 28, ""], [28, 32, ""], [32, 36, ""], [36, 40, ""]], "ring": [40]}, {"k": "line", "lo": 0, "hi": 40, "step": 8, "lab": [0, 8, 16, 24, 32, 40], "jumps": [[0, 8, "+8"], [8, 16, ""], [16, 24, ""], [24, 32, ""], [32, 40, ""]], "ring": [40]}]]}
  }
 }

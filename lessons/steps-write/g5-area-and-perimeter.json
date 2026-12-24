@@ -439,7 +439,7 @@
    "Perimeter: add the 6 sides, 7 + 3 + 4 + 3 + 3 + 6.",
    "So the area is 21 + 9 = 30 square cm. The perimeter is 26 cm."
   ],
-  "why": "Area is the space inside. Perimeter is the length round the outside. The split line is inside, and we do not count it.",
+  "why": "Area is the space inside. Perimeter is the length around the outside. The split line is inside, and we do not count it.",
   "say": [
    "Split the shape into 2 rectangles.",
    "Add the 2 areas.",
@@ -452,14 +452,14 @@
     ["Use square tiles. Each side stands for 1 cm. Make 3 rows of 7 tiles.", {"k": "arr", "r": 3, "c": 7, "as": "sq", "side": "3", "top": "7"}],
     ["Make a second rectangle: 3 rows of 3 tiles.", {"k": "arr", "r": 3, "c": 3, "as": "sq", "side": "3", "top": "3"}],
     ["Push the 7 by 3 and the 3 by 3 rectangles together. They make the shape. The area is all the tiles.", {"k": "own", "marks": [["path", "M78,42 H414 V186 H78 Z", "b"], ["path", "M78,186 H222 V330 H78 Z", "r"], ["t", 246.0, 114.0, "7 by 3", "n", 28], ["t", 150.0, 258.0, "3 by 3", "n", 28]], "crop": [-20, -4, 532, 380]}],
-    ["Lay string round the outside, along all 6 sides. The string shows the perimeter.", {"k": "own", "marks": [["line", 78, 42, 414, 42, "r"], ["line", 414, 42, 414, 186, "r"], ["line", 414, 186, 222, 186, "r"], ["line", 222, 186, 222, 330, "r"], ["line", 222, 330, 78, 330, "r"], ["line", 78, 330, 78, 42, "r"]], "crop": [-20, -4, 532, 380]}]
+    ["Lay string around the outside, along all 6 sides. The string shows the perimeter.", {"k": "own", "marks": [["line", 78, 42, 414, 42, "r"], ["line", 414, 42, 414, 186, "r"], ["line", 414, 186, 222, 186, "r"], ["line", 222, 186, 222, 330, "r"], ["line", 222, 330, 78, 330, "r"], ["line", 78, 330, 78, 42, "r"]], "crop": [-20, -4, 532, 380]}]
    ],
    "see": [
     ["Look at the shape. Draw 1 line to split it into 2 rectangles.", {"k": "own", "marks": [["line", 78, 186, 222, 186, "r"]], "crop": [-20, -4, 532, 380]}],
     ["Find the area of each rectangle: 7 × 3 = ? and 3 × 3 = ?", {"k": "own", "marks": [["line", 78, 186, 222, 186, "r"], ["t", 246.0, 114.0, "7 × 3 = ?", "n", 26], ["t", 150.0, 258.0, "3 × 3 = ?", "n", 26]], "crop": [-20, -4, 532, 380]}],
     ["7 × 3 = 21 and 3 × 3 = 9. The areas are 21 and 9 square cm.", {"k": "own", "marks": [["line", 78, 186, 222, 186, "r"], ["t", 246.0, 114.0, "7 × 3 = 21", "n", 26], ["t", 150.0, 258.0, "3 × 3 = 9", "n", 26]], "crop": [-20, -4, 532, 380]}],
     ["Put the 2 areas in one bar. The whole bar is the area.", [{"k": "own", "marks": [["line", 78, 186, 222, 186, "r"], ["t", 246.0, 114.0, "21", "n", 26], ["t", 150.0, 258.0, "9", "n", 26]], "crop": [-20, -4, 532, 380], "h": 170}, {"k": "bar", "rows": [{"parts": [[21, "21", "b"], [9, "9", "r"]], "top": "? square cm"}]}]],
-    ["Now go round the outside. Start at the top left dot. Say the length of each side once.", {"k": "own", "marks": [["line", 78, 42, 414, 42, "r"], ["line", 414, 42, 414, 186, "r"], ["line", 414, 186, 222, 186, "r"], ["line", 222, 186, 222, 330, "r"], ["line", 222, 330, 78, 330, "r"], ["line", 78, 330, 78, 42, "r"], ["dot", 78, 42, "g"]], "crop": [-20, -4, 532, 380]}],
+    ["Now go around the outside. Start at the top left dot. Say the length of each side once.", {"k": "own", "marks": [["line", 78, 42, 414, 42, "r"], ["line", 414, 42, 414, 186, "r"], ["line", 414, 186, 222, 186, "r"], ["line", 222, 186, 222, 330, "r"], ["line", 222, 330, 78, 330, "r"], ["line", 78, 330, 78, 42, "r"], ["dot", 78, 42, "g"]], "crop": [-20, -4, 532, 380]}],
     ["So add the 2 areas. Then add the 6 sides for the perimeter.", [{"k": "own", "marks": [["line", 78, 186, 222, 186, "r"], ["t", 246.0, 114.0, "21", "n", 26], ["t", 150.0, 258.0, "9", "n", 26]], "crop": [-20, -4, 532, 380], "h": 170}, {"k": "bar", "rows": [{"parts": [[21, "21", "b"], [9, "9", "r"]], "top": "Area: ? square cm"}, {"parts": [[7, "7", "y"], [3, "3", "y"], [4, "4", "y"], [3, "3", "y"], [3, "3", "y"], [6, "6", "y"]], "top": "Perimeter: ? cm"}], "fit": true}]]
    ]
   },
@@ -473,7 +473,7 @@
    "Perimeter: add the 6 sides, 4 + 3 + 4 + 3 + 8 + 6.",
    "So the area is 24 + 12 = 36 square cm. The perimeter is 28 cm."
   ],
-  "why": "Area is the space inside. Perimeter is the length round the outside. The split line is inside, and we do not count it.",
+  "why": "Area is the space inside. Perimeter is the length around the outside. The split line is inside, and we do not count it.",
   "say": [
    "Split the shape into 2 rectangles.",
    "Add the 2 areas.",
@@ -486,14 +486,14 @@
     ["Use square tiles. Each side stands for 1 cm. Make 6 rows of 4 tiles.", {"k": "arr", "r": 6, "c": 4, "as": "sq", "side": "6", "top": "4"}],
     ["Make a second rectangle: 3 rows of 4 tiles.", {"k": "arr", "r": 3, "c": 4, "as": "sq", "side": "3", "top": "4"}],
     ["Push the 4 by 6 and the 4 by 3 rectangles together. They make the shape. The area is all the tiles.", {"k": "own", "marks": [["path", "M78,42 H270 V330 H78 Z", "b"], ["path", "M270,186 H462 V330 H270 Z", "r"], ["t", 174.0, 186.0, "4 by 6", "n", 28], ["t", 366.0, 258.0, "4 by 3", "n", 28]], "crop": [-20, -4, 580, 380]}],
-    ["Lay string round the outside, along all 6 sides. The string shows the perimeter.", {"k": "own", "marks": [["line", 78, 42, 270, 42, "r"], ["line", 270, 42, 270, 186, "r"], ["line", 270, 186, 462, 186, "r"], ["line", 462, 186, 462, 330, "r"], ["line", 462, 330, 78, 330, "r"], ["line", 78, 330, 78, 42, "r"]], "crop": [-20, -4, 580, 380]}]
+    ["Lay string around the outside, along all 6 sides. The string shows the perimeter.", {"k": "own", "marks": [["line", 78, 42, 270, 42, "r"], ["line", 270, 42, 270, 186, "r"], ["line", 270, 186, 462, 186, "r"], ["line", 462, 186, 462, 330, "r"], ["line", 462, 330, 78, 330, "r"], ["line", 78, 330, 78, 42, "r"]], "crop": [-20, -4, 580, 380]}]
    ],
    "see": [
     ["Look at the shape. Draw 1 line to split it into 2 rectangles.", {"k": "own", "marks": [["line", 270, 186, 270, 330, "r"]], "crop": [-20, -4, 580, 380]}],
     ["Find the area of each rectangle: 4 × 6 = ? and 4 × 3 = ?", {"k": "own", "marks": [["line", 270, 186, 270, 330, "r"], ["t", 174.0, 186.0, "4 × 6 = ?", "n", 26], ["t", 366.0, 258.0, "4 × 3 = ?", "n", 26]], "crop": [-20, -4, 580, 380]}],
     ["4 × 6 = 24 and 4 × 3 = 12. The areas are 24 and 12 square cm.", {"k": "own", "marks": [["line", 270, 186, 270, 330, "r"], ["t", 174.0, 186.0, "4 × 6 = 24", "n", 26], ["t", 366.0, 258.0, "4 × 3 = 12", "n", 26]], "crop": [-20, -4, 580, 380]}],
     ["Put the 2 areas in one bar. The whole bar is the area.", [{"k": "own", "marks": [["line", 270, 186, 270, 330, "r"], ["t", 174.0, 186.0, "24", "n", 26], ["t", 366.0, 258.0, "12", "n", 26]], "crop": [-20, -4, 580, 380], "h": 170}, {"k": "bar", "rows": [{"parts": [[24, "24", "b"], [12, "12", "r"]], "top": "? square cm"}]}]],
-    ["Now go round the outside. Start at the top left dot. Say the length of each side once.", {"k": "own", "marks": [["line", 78, 42, 270, 42, "r"], ["line", 270, 42, 270, 186, "r"], ["line", 270, 186, 462, 186, "r"], ["line", 462, 186, 462, 330, "r"], ["line", 462, 330, 78, 330, "r"], ["line", 78, 330, 78, 42, "r"], ["dot", 78, 42, "g"]], "crop": [-20, -4, 580, 380]}],
+    ["Now go around the outside. Start at the top left dot. Say the length of each side once.", {"k": "own", "marks": [["line", 78, 42, 270, 42, "r"], ["line", 270, 42, 270, 186, "r"], ["line", 270, 186, 462, 186, "r"], ["line", 462, 186, 462, 330, "r"], ["line", 462, 330, 78, 330, "r"], ["line", 78, 330, 78, 42, "r"], ["dot", 78, 42, "g"]], "crop": [-20, -4, 580, 380]}],
     ["So add the 2 areas. Then add the 6 sides for the perimeter.", [{"k": "own", "marks": [["line", 270, 186, 270, 330, "r"], ["t", 174.0, 186.0, "24", "n", 26], ["t", 366.0, 258.0, "12", "n", 26]], "crop": [-20, -4, 580, 380], "h": 170}, {"k": "bar", "rows": [{"parts": [[24, "24", "b"], [12, "12", "r"]], "top": "Area: ? square cm"}, {"parts": [[4, "4", "y"], [3, "3", "y"], [4, "4", "y"], [3, "3", "y"], [8, "8", "y"], [6, "6", "y"]], "top": "Perimeter: ? cm"}], "fit": true}]]
    ]
   },
@@ -507,7 +507,7 @@
    "Perimeter: add the 6 sides, 9 + 3 + 4 + 3 + 5 + 6.",
    "So the area is 27 + 15 = 42 square m. The perimeter is 30 m."
   ],
-  "why": "Area is the space inside. Perimeter is the length round the outside. The split line is inside, and we do not count it.",
+  "why": "Area is the space inside. Perimeter is the length around the outside. The split line is inside, and we do not count it.",
   "say": [
    "Split the shape into 2 rectangles.",
    "Add the 2 areas.",
@@ -520,14 +520,14 @@
     ["Use square tiles. Each side stands for 1 m. Make 3 rows of 9 tiles.", {"k": "arr", "r": 3, "c": 9, "as": "sq", "side": "3", "top": "9"}],
     ["Make a second rectangle: 3 rows of 5 tiles.", {"k": "arr", "r": 3, "c": 5, "as": "sq", "side": "3", "top": "5"}],
     ["Push the 9 by 3 and the 5 by 3 rectangles together. They make the shape. The area is all the tiles.", {"k": "own", "marks": [["path", "M78,52 H510 V196 H78 Z", "b"], ["path", "M78,196 H318 V340 H78 Z", "r"], ["t", 294.0, 124.0, "9 by 3", "n", 28], ["t", 198.0, 268.0, "5 by 3", "n", 28]], "crop": [-20, -4, 628, 400]}],
-    ["Lay string round the outside, along all 6 sides. The string shows the perimeter.", {"k": "own", "marks": [["line", 78, 52, 510, 52, "r"], ["line", 510, 52, 510, 196, "r"], ["line", 510, 196, 318, 196, "r"], ["line", 318, 196, 318, 340, "r"], ["line", 318, 340, 78, 340, "r"], ["line", 78, 340, 78, 52, "r"]], "crop": [-20, -4, 628, 400]}]
+    ["Lay string around the outside, along all 6 sides. The string shows the perimeter.", {"k": "own", "marks": [["line", 78, 52, 510, 52, "r"], ["line", 510, 52, 510, 196, "r"], ["line", 510, 196, 318, 196, "r"], ["line", 318, 196, 318, 340, "r"], ["line", 318, 340, 78, 340, "r"], ["line", 78, 340, 78, 52, "r"]], "crop": [-20, -4, 628, 400]}]
    ],
    "see": [
     ["Look at the shape. Draw 1 line to split it into 2 rectangles.", {"k": "own", "marks": [["line", 78, 196, 318, 196, "r"]], "crop": [-20, -4, 628, 400]}],
     ["Find the area of each rectangle: 9 × 3 = ? and 5 × 3 = ?", {"k": "own", "marks": [["line", 78, 196, 318, 196, "r"], ["t", 294.0, 124.0, "9 × 3 = ?", "n", 26], ["t", 198.0, 268.0, "5 × 3 = ?", "n", 26]], "crop": [-20, -4, 628, 400]}],
     ["9 × 3 = 27 and 5 × 3 = 15. The areas are 27 and 15 square m.", {"k": "own", "marks": [["line", 78, 196, 318, 196, "r"], ["t", 294.0, 124.0, "9 × 3 = 27", "n", 26], ["t", 198.0, 268.0, "5 × 3 = 15", "n", 26]], "crop": [-20, -4, 628, 400]}],
     ["Put the 2 areas in one bar. The whole bar is the area.", [{"k": "own", "marks": [["line", 78, 196, 318, 196, "r"], ["t", 294.0, 124.0, "27", "n", 26], ["t", 198.0, 268.0, "15", "n", 26]], "crop": [-20, -4, 628, 400], "h": 170}, {"k": "bar", "rows": [{"parts": [[27, "27", "b"], [15, "15", "r"]], "top": "? square m"}]}]],
-    ["Now go round the outside. Start at the top left dot. Say the length of each side once.", {"k": "own", "marks": [["line", 78, 52, 510, 52, "r"], ["line", 510, 52, 510, 196, "r"], ["line", 510, 196, 318, 196, "r"], ["line", 318, 196, 318, 340, "r"], ["line", 318, 340, 78, 340, "r"], ["line", 78, 340, 78, 52, "r"], ["dot", 78, 52, "g"]], "crop": [-20, -4, 628, 400]}],
+    ["Now go around the outside. Start at the top left dot. Say the length of each side once.", {"k": "own", "marks": [["line", 78, 52, 510, 52, "r"], ["line", 510, 52, 510, 196, "r"], ["line", 510, 196, 318, 196, "r"], ["line", 318, 196, 318, 340, "r"], ["line", 318, 340, 78, 340, "r"], ["line", 78, 340, 78, 52, "r"], ["dot", 78, 52, "g"]], "crop": [-20, -4, 628, 400]}],
     ["So add the 2 areas. Then add the 6 sides for the perimeter.", [{"k": "own", "marks": [["line", 78, 196, 318, 196, "r"], ["t", 294.0, 124.0, "27", "n", 26], ["t", 198.0, 268.0, "15", "n", 26]], "crop": [-20, -4, 628, 400], "h": 170}, {"k": "bar", "rows": [{"parts": [[27, "27", "b"], [15, "15", "r"]], "top": "Area: ? square m"}, {"parts": [[9, "9", "y"], [3, "3", "y"], [4, "4", "y"], [3, "3", "y"], [5, "5", "y"], [6, "6", "y"]], "top": "Perimeter: ? m"}], "fit": true}]]
    ]
   },
@@ -541,7 +541,7 @@
    "Perimeter: add the 6 sides, 5 + 3 + 3 + 3 + 8 + 6.",
    "So the area is 30 + 9 = 39 square cm. The perimeter is 28 cm."
   ],
-  "why": "Area is the space inside. Perimeter is the length round the outside. The split line is inside, and we do not count it.",
+  "why": "Area is the space inside. Perimeter is the length around the outside. The split line is inside, and we do not count it.",
   "say": [
    "Split the shape into 2 rectangles.",
    "Add the 2 areas.",
@@ -554,17 +554,34 @@
     ["Use square tiles. Each side stands for 1 cm. Make 6 rows of 5 tiles.", {"k": "arr", "r": 6, "c": 5, "as": "sq", "side": "6", "top": "5"}],
     ["Make a second rectangle: 3 rows of 3 tiles.", {"k": "arr", "r": 3, "c": 3, "as": "sq", "side": "3", "top": "3"}],
     ["Push the 5 by 6 and the 3 by 3 rectangles together. They make the shape. The area is all the tiles.", {"k": "own", "marks": [["path", "M78,42 H318 V330 H78 Z", "b"], ["path", "M318,186 H462 V330 H318 Z", "r"], ["t", 198.0, 186.0, "5 by 6", "n", 28], ["t", 390.0, 258.0, "3 by 3", "n", 28]], "crop": [-20, -4, 580, 380]}],
-    ["Lay string round the outside, along all 6 sides. The string shows the perimeter.", {"k": "own", "marks": [["line", 78, 42, 318, 42, "r"], ["line", 318, 42, 318, 186, "r"], ["line", 318, 186, 462, 186, "r"], ["line", 462, 186, 462, 330, "r"], ["line", 462, 330, 78, 330, "r"], ["line", 78, 330, 78, 42, "r"]], "crop": [-20, -4, 580, 380]}]
+    ["Lay string around the outside, along all 6 sides. The string shows the perimeter.", {"k": "own", "marks": [["line", 78, 42, 318, 42, "r"], ["line", 318, 42, 318, 186, "r"], ["line", 318, 186, 462, 186, "r"], ["line", 462, 186, 462, 330, "r"], ["line", 462, 330, 78, 330, "r"], ["line", 78, 330, 78, 42, "r"]], "crop": [-20, -4, 580, 380]}]
    ],
    "see": [
     ["Look at the shape. Draw 1 line to split it into 2 rectangles.", {"k": "own", "marks": [["line", 318, 186, 318, 330, "r"]], "crop": [-20, -4, 580, 380]}],
     ["Find the area of each rectangle: 5 × 6 = ? and 3 × 3 = ?", {"k": "own", "marks": [["line", 318, 186, 318, 330, "r"], ["t", 198.0, 186.0, "5 × 6 = ?", "n", 26], ["t", 390.0, 258.0, "3 × 3 = ?", "n", 26]], "crop": [-20, -4, 580, 380]}],
     ["5 × 6 = 30 and 3 × 3 = 9. The areas are 30 and 9 square cm.", {"k": "own", "marks": [["line", 318, 186, 318, 330, "r"], ["t", 198.0, 186.0, "5 × 6 = 30", "n", 26], ["t", 390.0, 258.0, "3 × 3 = 9", "n", 26]], "crop": [-20, -4, 580, 380]}],
     ["Put the 2 areas in one bar. The whole bar is the area.", [{"k": "own", "marks": [["line", 318, 186, 318, 330, "r"], ["t", 198.0, 186.0, "30", "n", 26], ["t", 390.0, 258.0, "9", "n", 26]], "crop": [-20, -4, 580, 380], "h": 170}, {"k": "bar", "rows": [{"parts": [[30, "30", "b"], [9, "9", "r"]], "top": "? square cm"}]}]],
-    ["Now go round the outside. Start at the top left dot. Say the length of each side once.", {"k": "own", "marks": [["line", 78, 42, 318, 42, "r"], ["line", 318, 42, 318, 186, "r"], ["line", 318, 186, 462, 186, "r"], ["line", 462, 186, 462, 330, "r"], ["line", 462, 330, 78, 330, "r"], ["line", 78, 330, 78, 42, "r"], ["dot", 78, 42, "g"]], "crop": [-20, -4, 580, 380]}],
+    ["Now go around the outside. Start at the top left dot. Say the length of each side once.", {"k": "own", "marks": [["line", 78, 42, 318, 42, "r"], ["line", 318, 42, 318, 186, "r"], ["line", 318, 186, 462, 186, "r"], ["line", 462, 186, 462, 330, "r"], ["line", 462, 330, 78, 330, "r"], ["line", 78, 330, 78, 42, "r"], ["dot", 78, 42, "g"]], "crop": [-20, -4, 580, 380]}],
     ["So add the 2 areas. Then add the 6 sides for the perimeter.", [{"k": "own", "marks": [["line", 318, 186, 318, 330, "r"], ["t", 198.0, 186.0, "30", "n", 26], ["t", 390.0, 258.0, "9", "n", 26]], "crop": [-20, -4, 580, 380], "h": 170}, {"k": "bar", "rows": [{"parts": [[30, "30", "b"], [9, "9", "r"]], "top": "Area: ? square cm"}, {"parts": [[5, "5", "y"], [3, "3", "y"], [3, "3", "y"], [3, "3", "y"], [8, "8", "y"], [6, "6", "y"]], "top": "Perimeter: ? cm"}], "fit": true}]]
    ]
   },
   "fill": ["39", "28"]
+ },
+ "youdo-8": {
+  "goal": "We decide: is each sentence true or false?",
+  "steps": [
+   "Sentence 1: a 5 by 1 rectangle and a 4 by 2 rectangle both have a perimeter of 12 cm.",
+   "Their areas are 5 square cm and 8 square cm. They are different: False.",
+   "Sentence 2: 6 × 6 = 36 square cm: True.",
+   "So circle False, then True."
+  ],
+  "why": "The same string can go around a thin shape or a wide shape. The number of squares inside changes.",
+  "say": [
+   "The areas are different.",
+   "6 × 6 = 36."
+  ],
+  "answer": "False, then True.",
+  "pic": {"fp": "bw9i7e", "make": [["Take 5 square tiles. Put them in 1 row.", {"k": "arr", "r": 1, "c": 5, "as": "sq"}], ["Put a string around the tiles. Measure the string: 5 + 1 + 5 + 1 = 12.", {"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [5, 1], [0, 1]], "c": "o", "grid": true, "trace": [0, 1, 2, 3], "sides": ["5 cm", "1 cm", "5 cm", "1 cm"]}]}], ["Use the same string to go around 2 rows of 4. Is the number of tiles the same?", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 2], [0, 2]], "c": "g", "grid": true, "trace": [0, 1, 2, 3], "sides": ["4 cm", "2 cm", "4 cm", "2 cm"]}]}], ["Now take 36 tiles. Try to make a square with 6 tiles on each side.", {"k": "arr", "r": 6, "c": 6, "as": "sq", "top": "6", "side": "6"}]], "see": [["Draw 2 rectangles with the same perimeter: 5 by 1 and 4 by 2. Trace around each one.", {"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [5, 1], [0, 1]], "c": "o", "grid": true, "trace": [0, 1, 2, 3], "sides": ["5 cm", "", "", "1 cm"], "t": "12 cm around"}, {"p": [[0, 0], [4, 0], [4, 2], [0, 2]], "c": "g", "grid": true, "trace": [0, 1, 2, 3], "sides": ["4 cm", "2 cm", "", ""], "t": "12 cm around"}]}], ["Count the squares inside. 5 × 1 = 5 and 4 × 2 = 8.", {"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [5, 1], [0, 1]], "c": "o", "grid": true, "t": "5 squares"}, {"p": [[0, 0], [4, 0], [4, 2], [0, 2]], "c": "g", "grid": true, "t": "8 squares"}]}], ["Look at the next sentence. Draw the 6 cm square. There are 6 rows of 6 squares.", {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 6], [0, 6]], "c": "b", "grid": true, "sides": ["6 cm", "6 cm", "", ""]}]}], ["So use the pictures to circle True or False for each sentence.", {"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [5, 1], [0, 1]], "c": "o", "grid": true, "trace": [0, 1, 2, 3], "sides": [], "t": "5 squares"}, {"p": [[0, 0], [4, 0], [4, 2], [0, 2]], "c": "g", "grid": true, "trace": [0, 1, 2, 3], "sides": [], "t": "8 squares"}, {"p": [[0, 0], [6, 0], [6, 6], [0, 6]], "c": "b", "grid": true, "t": "6 rows of 6"}]}]]},
+  "ask": "Circle True or False. // Same perimeter means same area. {True|*False} // A 6 cm square: area 36 square cm. {*True|False}"
  }
 }

@@ -290,7 +290,8 @@
    "254 + 6 = 260.",
    "Not 250. False."
   ],
-  "answer": "True. Then False, because 254 + 6 = 260."
+  "answer": "True. Then False, because 254 + 6 = 260.",
+  "keep": [{"k": "gk", "p": [["nl", 365, 375, 1, {"j": [[367, 370, "+3"], [370, 372, "+2"]], "m": {"367": "r", "372": "b"}, "l": [370]}], ["eq", "367 + 5 = 372", 34]]}, {"k": "gk", "p": [["nl", 249, 262, 1, {"j": [[254, 260, "+6"]], "m": {"254": "r", "260": "b"}, "l": [250]}], ["eq", "254 + 6 = 260", 34]]}, {"k": "gk", "p": [["col", ["row", ["opt", [["True", "now"], ["False", "dim"]], {"z": 24}], ["eq", "367 + 5 = 372", 34], {"gap": 40}], ["row", ["opt", [["True", "dim"], ["False", "now"]], {"z": 24}], ["eq", "254 + 6 = 250", 34], {"gap": 40}]], ["eq", "254 + 6 = {b:260}", 30]]}]
  },
  "wedo-2": {
   "goal": "We decide: does only the ones digit change in 385 + 7?",
@@ -340,7 +341,8 @@
    "10 or more: it crosses.",
    "Circle a), c) and d)."
   ],
-  "answer": "a), c) and d) cross a 10. 62 + 3 does not."
+  "answer": "a), c) and d) cross a 10. 62 + 3 does not.",
+  "keep": [0, 1, 2, 3, 4]
  },
  "youdo-7": {
   "goal": "We find: 845 + 9, and why Luay is wrong.",
@@ -357,5 +359,24 @@
    "The hundreds stay 8."
   ],
   "answer": "850 and 854. 845 + 9 = 854, because the hundreds do not change."
+ },
+ "youdo-8": {
+  "goal": "We decide: does only the ones digit change in 467 + 8?",
+  "steps": [
+   "467 + 3 = 470.",
+   "470 + 5 = 475.",
+   "The tens digit was 6. Now it is 7.",
+   "So No. 467 + 8 = 475. The tens digit changes too."
+  ],
+  "why": "7 ones and 8 ones make a new ten.",
+  "say": [
+   "467 + 3 = 470.",
+   "470 + 5 = 475.",
+   "The tens digit changes too."
+  ],
+  "answer": "No. 467 + 8 = 475. The tens digit changes too.",
+  "mid": {"1": ["470"]},
+  "ask": "Noor says: “467 + 8. Only the ones digit changes.” // Is Noor correct? {Yes|*No}   467 + 8 = [475]   Explain.",
+  "pic": {"fp": "kz1uts", "first": true, "make": [["Build 467 with counters.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 6, "O": 7}]}], ["Add 8 ones. Are there 10 ones or more?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 6, "O": 15}], "add": {"O": 8}}], ["Exchange 10 ones for 1 ten.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 6, "O": 15}], "gone": {"O": 10}}], ["Put the new ten with the tens. Which digits changed?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 4, "T": 7, "O": 5}], "add": {"T": 1}}]], "see": [["Start at 467. Look at the tens digit: 6.", {"k": "gk", "p": [["nl", 460, 480, 1, {"l": [460, 480], "j": [], "m": {"467": "r"}}]]}], ["Jump 3 to the next ten.", {"k": "gk", "p": [["nl", 460, 480, 1, {"l": [460, 480], "j": [[467, 470, "+3", 1]], "m": {"467": "r", "470": "k"}}]]}], ["8 is 3 and 5. Jump 5 more. Where do you land?", {"k": "gk", "p": [["nl", 460, 480, 1, {"l": [460, 480], "j": [[467, 470, "+3", 0], [470, 475, "+5", 1]], "m": {"467": "r", "470": "k", "475": "?"}}]]}], ["So write the number. Did only the ones digit change?", {"k": "gk", "p": [["nl", 460, 480, 1, {"l": [460, 480], "j": [[467, 470, "+3", 0], [470, 475, "+5", 0]], "m": {"467": "r", "470": "k", "475": "?"}}], ["eq", "467 + 8 = [?]", 36]]}]], "write": [{"k": "gk", "p": [["nl", 460, 480, 1, {"l": [460, 480], "j": [[467, 470, "+3", 1]], "m": {"467": "r", "470": "?"}}]]}, {"k": "gk", "p": [["nl", 460, 480, 1, {"l": [460, 480], "j": [[467, 470, "+3", 0], [470, 475, "+5", 1]], "m": {"467": "r", "470": "k", "475": "b"}}]]}, {"k": "gk", "p": [["pv", ["H", "T", "O"], [["4", "6", "7"], ["4", "7", "5"]], {"hl": 1}]]}, {"k": "gk", "p": [["nl", 460, 480, 1, {"l": [460, 480], "j": [[467, 470, "+3", 0], [470, 475, "+5", 0]], "m": {"467": "r", "470": "k", "475": "b"}}], ["eq", "467 + 8 = [475]", 36]]}]}
  }
 }

@@ -15,6 +15,8 @@ files, which the site does not publish): after a builder changes those files, ru
 home/calendar.js (the school calendar for the stand-alone strand pages) is made from index.html by
 lessons/_kit/build_calendar.js (Node + Playwright): --write runs it when the pacing calendar changed, and --check fails
 while home/calendar.js was made from another calendar.
+home/xp_index.json (the lessons with Extra Practice) is made from the lesson folders by lessons/_kit/build_xp_index.py:
+--write refreshes it and --check fails while it is stale.
 Jekyll also skips every path part that starts with "_" or "." by itself: a RUNTIME folder whose name starts with "_"
 must be added to INCLUDE (e.g. "lessons/_pp" if a pilot folder ever goes live)."""
 import fnmatch, json, os, posixpath, re, shutil, struct, subprocess, sys, zlib
@@ -47,7 +49,10 @@ EXCLUDE = [
     '*.py', '*_test.js', 'lessons/HANDOFF.md', 'lessons/player/PROBSTEPS.md', 'lessons/tests/FORM_REPHRASED.md',
     'tracker/DEPLOY.md', 'tracker/test', 'lessons/draft-check.html', 'lessons/player/xpsheet_preview.html', 'lessons/tests/pilot.html',
     # weekly quizzes (Tim, 13 Dec): the site serves one PDF per week, student and key; HTML sources and items.json stay in git
+    # (since 23 Dec one packed file per quiz folder has both, lessons/bundles/quiz-*.z, so the quizzes open on the board)
     'lessons/tests/quiz-*/*.html', 'lessons/tests/quiz-*/items.json',
+    # the steps and tools of assessment questions (build_assess_help.py): served packed, lessons/bundles/help-*.z
+    'lessons/tests/help',
     # size (Tim, 14 Dec: GitHub Pages 1 GB): nothing on the site opens these; they stay in git (Forms and tests read them there)
     #  - assessment key HTML: Key slides rebuild from the student HTML twin and write the answers in red (lessons/paper/paper.js)
     #  - lesson answer-card HTML: the player opens cards.pdf (L.cards)
@@ -106,6 +111,36 @@ def bundle_files():
                 continue
             if GRADE_RE.match(slug):
                 out.setdefault(slug + '.z', {})[key] = json.load(open(os.path.join(ROOT, f), encoding='utf-8'))
+    # the assessments: the help of each folder's questions, and each weekly quiz folder's question list and pages (Tim, 23 Dec)
+    for f in subprocess.run(['git', 'ls-files', 'lessons/tests'], cwd=ROOT, capture_output=True, text=True, check=True).stdout.split('\n'):
+        m = re.match(r'^lessons/tests/(?:help/([^/]+)\.json|(quiz-[^/]+)/(items\.json|[^/]+\.html))$', f)
+        if not m or f.endswith('-key.html') or not os.path.isfile(os.path.join(ROOT, f)):
+            continue
+        with open(os.path.join(ROOT, f), encoding='utf-8') as h:
+            if m[1]:
+                out['help-' + m[1] + '.z'] = {'help': json.load(h)}
+            else:
+                out.setdefault(m[2] + '.z', {})[m[3]] = json.load(h) if f.endswith('.json') else h.read()
+    # the homework's quick facts come from its grade's fluency ladder (0.5 MB). A lesson shows its homework as its last part
+    # (lessons/player/homework.js), so its own level of the ladder goes in its file: no lesson downloads the whole ladder.
+    # The level is chosen as in lessons/paper/paper.js applyFluency
+    ladders = {}
+    for k, v in out.items():
+        p = (v.get('papers/homework-core') or {}).get('paper') or {}
+        g = str(p.get('grade') or '').upper()
+        if g not in ladders:
+            f = os.path.join(ROOT, 'lessons/papers/fluency', g + '.json')
+            ladders[g] = json.load(open(f, encoding='utf-8')) if g and os.path.isfile(f) else None
+        lad, slug = ladders[g], k[:-2]
+        if not lad or not lad.get('levels') or (p.get('fluency') or {}).get('ladder'):
+            continue
+        own = int((p.get('fluency') or {}).get('level') or (lad.get('lessons') or {}).get(slug) or -(-int(p.get('fluency_week') or 0) // 2))
+        if not own:
+            continue
+        n = len(lad['levels'])
+        own = max(1, min(n, own))
+        v['papers/fluency-row'] = {'grade': lad.get('grade') or g, 'max': n, 'level': own, 'swap': bool(lad.get('skill_info')),
+                                   'row': lad['levels'][own - 1]}
     # stored deflated (Tim, 14 Dec: GitHub Pages' 1 GB limit): "AWZ1", the JSON's byte length (4 bytes, little-endian),
     # then raw deflate; lessons/player/databundles.js reads it
     res = {}
@@ -257,6 +292,8 @@ def write():
         r = subprocess.run(['node', os.path.join(ROOT, 'lessons/_kit/build_calendar.js')], cwd=ROOT)
         if r.returncode:
             print(f'{CALENDAR}: could not rebuild it here (needs Node and Playwright): run node lessons/_kit/build_calendar.js')
+    import build_xp_index
+    print(f'wrote {build_xp_index.OUT}' if build_xp_index.write() else f'{build_xp_index.OUT} already up to date')
 
 
 def check():
@@ -294,6 +331,10 @@ def check():
     ok &= r
     r = calendar_fresh()
     print(f"{CALENDAR}: {'up to date' if r else 'OUT OF DATE (the pacing calendar in index.html changed): run node lessons/_kit/build_calendar.js (or publish.py --write) and commit'}")
+    ok &= r
+    import build_xp_index
+    r = build_xp_index.fresh()
+    print(f"{build_xp_index.OUT}: {'up to date' if r else 'OUT OF DATE (lessons gained or lost Extra Practice): run publish.py --write (or lessons/_kit/build_xp_index.py) and commit'}")
     ok &= r
     return ok
 

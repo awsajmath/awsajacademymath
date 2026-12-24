@@ -175,10 +175,10 @@
   {
    "n": 20,
    "say": "Work alone and show me what you learned today.",
-   "ask": "What is 1/4 as a decimal?",
+   "ask": "What is 7/20 as a decimal?",
    "look_for": {
-    "right": "0.25 and 0.6",
-    "mistake": "Writes 0.4: copies the denominator."
+    "right": "0.35 and 0.8",
+    "mistake": "Writes 0.7: copies the numerator."
    }
   },
   {
@@ -186,8 +186,8 @@
    "say": "Change each fraction to hundredths first.",
    "ask": "Which decimal matches each fraction?",
    "look_for": {
-    "right": "1/2 = 0.5, 1/4 = 0.25, 1/5 = 0.2",
-    "mistake": "Matches 1/5 with 0.5: copies the denominator."
+    "right": "3/4 = 0.75, 3/5 = 0.6, 3/10 = 0.3",
+    "mistake": "Matches 3/5 with 0.3: copies the numerator."
    }
   },
   {

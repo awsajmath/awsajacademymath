@@ -1,0 +1,42 @@
+{
+ "id": "G2_Find_change",
+ "module": "g2_find_change",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"A cap costs QR 3. You pay QR 10. How much change?\", work=fr(\"QR 10 − QR 3 = QR {B}\"), multistep=False, a=\"QR 7\")",
+   "num": {
+    "6": "3",
+    "4": "7"
+   },
+   "fix": [
+    [
+     "Writing QR 16",
+     "Writing QR 13"
+    ],
+    [
+     "Count on: 7, 8, 9, 10",
+     "Count on: 4, 5, 6, 7, 8, 9, 10"
+    ]
+   ],
+   "g3": {
+    "ask": "What is the change for the pencil?",
+    "right": "1: QR 7 · 2: QR 3 and 70 dh",
+    "mistake": "Writes QR 4 and 30 dh: takes QR 1 from QR 5, copies the 30 dh."
+   },
+   "np": {
+    "mode": "tap",
+    "card": "word",
+    "prompt": "Point to the change.",
+    "choices": [
+     "QR 3",
+     "QR 7",
+     "QR 13"
+    ],
+    "answer": "QR 7",
+    "correct_when": "Points to or taps QR 7"
+   },
+   "line": "QR 7: change in whole riyals.",
+   "materials": "1 QR 10 note, 7 QR 1 notes"
+  }
+ }
+}

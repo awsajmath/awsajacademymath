@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Now try this one on your own.",
-   "ask": "Are all rectangles squares?",
+   "say": "Look at the sides of every kind of parallelogram.",
+   "ask": "Are all parallelograms rhombuses?",
    "look_for": {
-    "right": "False: a rectangle does not always have 4 equal sides.",
-    "mistake": "Guesses without looking at the picture."
+    "right": "False: a parallelogram does not always have 4 equal sides.",
+    "mistake": "Circles True: thinks 2 pairs of parallel sides always means 4 equal sides."
    }
   },
   {
@@ -237,11 +237,11 @@
   },
   {
    "n": 27,
-   "say": "Now try this one on your own.",
-   "ask": "Which property do all parallelograms have?",
+   "say": "Check each property on the rhombus. It must be true for every rhombus.",
+   "ask": "Which property do all rhombuses have?",
    "look_for": {
-    "right": "2 pairs of parallel sides",
-    "mistake": "Guesses without looking at the picture."
+    "right": "4 equal sides",
+    "mistake": "Circles 4 right angles: thinks of a square. A slanted rhombus has no right angles."
    }
   }
  ]

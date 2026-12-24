@@ -1,0 +1,272 @@
+{
+ "id": "G4_Round_within_1000000",
+ "module": "g4_round_within_1000000",
+ "items": [
+  {
+   "for": "wedo-4",
+   "k": 6,
+   "item": "dict(prompt=\"A box has 10 markers. Dana needs 63 markers. Yousef says: “Dana needs 6 boxes.” Circle True or False.\", work=TF,\n             a=\"False. 6 boxes is only 60 markers. Dana needs 7 boxes.\")",
+   "guide": "<h4>Introduce</h4><p>In this problem we round in context.</p><h4>Teaching point</h4><p>6 boxes = 60 markers, too few; 7 boxes. False.</p><h4>How to do it</h4><ol><li>6 × 10 = 60.</li><li>Not enough.</li><li>Circle False.</li></ol><h4>Teacher words</h4><p>“Are 60 markers enough?”</p><h4>ELL access</h4><p>Students say: “6 boxes is only 60 markers. / 60 is *not enough*. | Dana needs [7] boxes. / Yousef is [not right].”</p><h4>Tier 2-3 access</h4><p>Act it out: count 6 tens: 10, 20 ... 60. Ask, is 60 enough for 63?</p><h4>Watch for</h4><p>Circling True. Response: “Are 60 markers enough?”</p><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 6, &quot;ones&quot;: 3}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 7, &quot;each&quot;: 10, &quot;total&quot;: 70, &quot;item&quot;: &quot;markers&quot;}]\"></div><h4>If stuck</h4><p>Reteach the prerequisite: multiply by 10 or 12 with equal groups, then compare with the number needed.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 6, &quot;ones&quot;: 3}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 7, &quot;each&quot;: 10, &quot;total&quot;: 70, &quot;item&quot;: &quot;markers&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make 63 with 6 bundles of 10 and 3 ones.</li><li>6 boxes hold 60. The 3 extra markers need 1 more box: 7.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 6, &quot;ones&quot;: 3}]\"></div><h5>Visual</h5><ol><li>Draw 6 boxes of 10 and 3 markers left over.</li><li>Draw 1 more box for them.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 7, &quot;each&quot;: 10, &quot;total&quot;: 70, &quot;item&quot;: &quot;markers&quot;}]\"></div><h5>Teacher words</h5><p>“The nearest 10 is 60, but 60 markers are not enough. Here we need the next 10.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 6, &quot;ones&quot;: 3}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 7, &quot;each&quot;: 10, &quot;total&quot;: 70, &quot;item&quot;: &quot;markers&quot;}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 7, &quot;each&quot;: 10, &quot;total&quot;: 70}]\"></div>",
+   "steps": {
+    "goal": "We decide: is Yousef right that Dana needs 6 boxes?",
+    "steps": [
+     "1 box has 10 markers. 6 boxes have 6 × 10 = 60 markers.",
+     "63 − 60 = 3. There are 3 markers left with no box.",
+     "The 3 markers need 1 more box.",
+     "So circle False. 6 + 1 = 7. Dana needs 7 boxes."
+    ],
+    "why": "6 boxes are not enough. The last 3 markers need a box too.",
+    "say": [
+     "6 boxes hold 60 markers.",
+     "3 markers are left.",
+     "They need 1 more box."
+    ],
+    "answer": "False. Dana needs 7 boxes.",
+    "pic": {
+     "make": [
+      [
+       "Take 63 cubes. Each cube is 1 marker. Make rows of 10.",
+       {
+        "k": "arr",
+        "r": 7,
+        "c": 10,
+        "as": "cube",
+        "on": 63
+       }
+      ],
+      [
+       "Put 10 markers in each box. Fill the 6 boxes.",
+       {
+        "k": "grp",
+        "n": 6,
+        "each": 10,
+        "left": 3
+       }
+      ],
+      [
+       "Look at the 3 markers at the end. Do they have a box?",
+       {
+        "+": 1,
+        "names": "box"
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read the story two times. Circle 10 markers, 63 markers and 6 boxes.",
+       {
+        "k": "story",
+        "nums": [
+         "10 markers",
+         "63 markers",
+         "6 boxes"
+        ],
+        "q": "Are 6 boxes enough?"
+       }
+      ],
+      [
+       "Draw a bar for the 63 markers Dana needs.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "Dana needs",
+          "parts": [
+           [
+            63,
+            "63 markers",
+            "b"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Draw 6 boxes of 10 under it. 6 × 10 = 60 markers.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "Dana needs",
+          "parts": [
+           [
+            63,
+            "63 markers",
+            "b"
+           ]
+          ]
+         },
+         {
+          "lab": "6 boxes",
+          "parts": [
+           [
+            10,
+            "10",
+            "o"
+           ],
+           [
+            10,
+            "10",
+            "o"
+           ],
+           [
+            10,
+            "10",
+            "o"
+           ],
+           [
+            10,
+            "10",
+            "o"
+           ],
+           [
+            10,
+            "10",
+            "o"
+           ],
+           [
+            10,
+            "10",
+            "o"
+           ]
+          ],
+          "under": [
+           [
+            0,
+            5,
+            "60 markers"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "The boxes bar is shorter. 63 − 60 = 3. There are 3 markers with no box.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "Dana needs",
+          "parts": [
+           [
+            60,
+            "60",
+            "b"
+           ],
+           [
+            3,
+            "3",
+            "y"
+           ]
+          ]
+         },
+         {
+          "lab": "6 boxes",
+          "parts": [
+           [
+            10,
+            "10",
+            "o"
+           ],
+           [
+            10,
+            "10",
+            "o"
+           ],
+           [
+            10,
+            "10",
+            "o"
+           ],
+           [
+            10,
+            "10",
+            "o"
+           ],
+           [
+            10,
+            "10",
+            "o"
+           ],
+           [
+            10,
+            "10",
+            "o"
+           ],
+           [
+            3,
+            "",
+            "w",
+            "d"
+           ]
+          ],
+          "under": [
+           [
+            0,
+            5,
+            "60 markers"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "So decide: are 6 boxes enough? How many boxes does Dana need?",
+       {
+        "k": "eq",
+        "rows": [
+         "6 boxes = 60 markers",
+         "63 markers need ? boxes"
+        ]
+       }
+      ]
+     ],
+     "fp": "10d9438"
+    },
+    "fill": [
+     "7"
+    ]
+   },
+   "g3": {
+    "say": "Check if 6 boxes are enough.",
+    "ask": "Is Yousef right?",
+    "right": "False. Dana needs 7 boxes.",
+    "mistake": "Circles True: rounds 63 down to 60."
+   },
+   "materials": "63 straws (6 bundles of 10 and 3)"
+  },
+  {
+   "for": "wedo-3",
+   "k": 7,
+   "item": "dict(prompt=\"Round 46,538 to the nearest 1,000. Circle the answer.\", work=mc([\"46,500\", \"46,000\", \"47,000\", \"50,000\"]), a=\"c) 47,000\")",
+   "guide": "<h4>Introduce</h4><p>In this problem we choose.</p><h4>Teaching point</h4><p>46,538: hundreds 5, so 47,000.</p><h4>How to do it</h4><ol><li>Look at the hundreds.</li></ol><h4>Teacher words</h4><p>“Look at the hundreds digit. Rounded to 1,000 ends in 000.”</p><h4>ELL access</h4><p>Students say: “Nearest 1,000: / I check the *hundreds*. / 5 is 5 or more. | 46,538 rounds to [47,000]. / I circle [c].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: show only b) 46,000 and c) 47,000. Point to the hundreds digit, 5.</p><h4>Watch for</h4><p>Circling 46,500. Response: “Rounded to 1,000 ends in 000.”</p><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 46000, &quot;to&quot;: 47000, &quot;step&quot;: 100, &quot;labels&quot;: [46000, 46500, 47000], &quot;marks&quot;: [46538], &quot;label&quot;: &quot;Number line: nearest 1,000&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;HTh&quot;, &quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 46538}]\"></div><h4>If stuck</h4><p>Reteach the prerequisite: the digit to the right. Put the number on a place value chart, cover the columns after the place and look at the next digit.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 46000, &quot;to&quot;: 47000, &quot;step&quot;: 100, &quot;labels&quot;: [46000, 46500, 47000], &quot;marks&quot;: [46538], &quot;label&quot;: &quot;Number line: nearest 1,000&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;HTh&quot;, &quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 46538}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make 46,538 with place value counters on a chart.</li><li>Cover the columns to the right of the thousands. The hundreds digit decides.</li><li>Lay a strip from 46,000 to 47,000, halfway 46,500. Put a counter on 46,538: 47,000.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 46000, &quot;to&quot;: 47000, &quot;step&quot;: 100, &quot;labels&quot;: [46000, 46500, 47000], &quot;marks&quot;: [46538], &quot;label&quot;: &quot;Number line: nearest 1,000&quot;}]\"></div><h5>Visual</h5><ol><li>Draw a number line from 46,000 to 47,000. Mark halfway: 46,500.</li><li>Mark 46,538. Write the closer multiple: 47,000.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 46000, &quot;to&quot;: 47000, &quot;step&quot;: 100, &quot;labels&quot;: [46000, 46500, 47000], &quot;marks&quot;: [46538], &quot;label&quot;: &quot;Number line: nearest 1,000&quot;}]\"></div><h5>Teacher words</h5><p>“46,538 is between 46,000 and 47,000. Halfway is 46,500. The hundreds digit tells us which side of halfway.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 46000, &quot;to&quot;: 47000, &quot;step&quot;: 100, &quot;labels&quot;: [46000, 46500, 47000], &quot;marks&quot;: [46538], &quot;label&quot;: &quot;Number line: nearest 1,000&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;HTh&quot;, &quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 46538}, {&quot;k&quot;: &quot;arrowcards&quot;, &quot;n&quot;: 46538, &quot;split&quot;: true}]\"></div>",
+   "steps": {
+    "goal": "We find: 46,538 rounded to the nearest 1,000.",
+    "steps": [
+     "46,538 is between 46,000 and 47,000.",
+     "Mark halfway: 46,500.",
+     "46,538 is after halfway.",
+     "46,538 is nearer 47,000 than 46,000.",
+     "So 46,538 rounds to 47,000. Circle c) 47,000."
+    ],
+    "why": "46,538 is after halfway, 46,500, so it is nearer 47,000.",
+    "say": [
+     "46,538 is between 46,000 and 47,000.",
+     "It is after halfway.",
+     "46,538 rounds to 47,000."
+    ],
+    "answer": "46,538 rounds to 47,000. Circle c) 47,000."
+   },
+   "g3": {
+    "say": "A number rounded to 1,000 ends in 000.",
+    "ask": "What does 46,538 round to?",
+    "right": "c) 47,000",
+    "mistake": "Circles a) 46,500: keeps the hundreds digit."
+   },
+   "materials": "26 place value counters, 1 place value chart, 1 paper strip, 1 counter"
+  }
+ ]
+}

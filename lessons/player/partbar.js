@@ -20,25 +20,37 @@
     : `<svg class="lu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${OWN[n] || ''}</svg>`;
   const PARTS = ['Warm-up', 'I Do', 'We Do', 'You Do', 'Exit'];
   const FOLD = { 'Check': 'Warm-up', 'Where we are': 'Warm-up', 'Learn': 'I Do', 'Exit ticket': 'Exit' };   // Where we are (M15) sits between the warm-up and the check
-  const COL = { 'Warm-up': '#D9731A', 'I Do': '#1F5FA8', 'We Do': '#2E7D32', 'You Do': '#C0392B', 'Exit': '#4A4F5A' };
+  const COL = { 'Warm-up': '#D9731A', 'I Do': '#1F5FA8', 'We Do': '#2E7D32', 'You Do': '#C0392B', 'Exit': '#4A4F5A', 'Homework': '#1E6B2E' };
   // (parts.json may also list the exit ticket, key "exit": a paper icon on the Exit part, like the warm-up)
   const PILLS = [['homework', 'Homework', 'house'], ['practice', 'Practice', 'copy'], ['assessment', 'Assessment', 'square-check']];
   const slug = (location.pathname.match(/\/lessons\/([^/]+)\/[^/]*$/) || [])[1] || '';
   const siteRoot = new URL('../../', location.href);
 
-  let P, el, decks = null, warmPaper = null, exitPaper = null;
+  let P, el, decks = null;
   // the lesson's slides, part by part (the title has no dot). Extra Practice is the last part, with a dot per slide
   // (Tim, 15 Dec: its slides were hidden after the exit ticket, and the "Practice: coming" pill did not open them)
   function plan() {
-    const out = PARTS.concat(['Extra Practice']).map(n => ({ name: n, idx: [], col: COL[n] || '#C0392B', xp: n === 'Extra Practice' }));
+    const out = PARTS.concat(['Extra Practice', 'Mastery Practice', 'Homework']).map(n => ({ name: n, idx: [], col: COL[n] || '#C0392B', hw: n === 'Homework', xp: n === 'Extra Practice', ms: n === 'Mastery Practice' }));
     (P.slides || []).forEach((s, i) => {
       let sec = FOLD[s.dataset.sec] || s.dataset.sec;
       if (/Extra Practice/i.test((s.querySelector('.bar') || {}).textContent || '')) sec = 'Extra Practice';
+      if (s.dataset.ms) sec = 'Mastery Practice';
       const part = out.find(p => p.name === sec); if (!part) return;
-      part.idx.push(i);
+      part.idx.push(i); if (part.hw) return;
       const bar = s.querySelector('.bar'); if (bar && part.idx.length === 1) { const c = getComputedStyle(bar).backgroundColor; if (c && !/rgba\(0, 0, 0, 0\)|transparent/.test(c)) part.col = c; }
     });
     return out.filter(p => p.idx.length);
+  }
+  // the dots a part shows: one per slide; Mastery Practice (mastery.js) has about 20 slides, so one per chart (each type of
+  // problem) and one for its exit ticket. A dot stands for the slides up to the next dot.
+  function dotsOf(p) {
+    const S = P.slides || [];
+    // Homework (homework.js): one dot for each group of questions on its paper (Facts, This year, Before)
+    if (p.hw) { const g = i => S[i].dataset.part || '', at = p.idx.filter((i, k) => !k || g(i) !== g(p.idx[k - 1]));
+      return at.map((i, k) => ({ i, to: k + 1 < at.length ? at[k + 1] - 1 : p.idx[p.idx.length - 1], name: g(i) || 'questions' })); }
+    if (!p.ms) return p.idx.map((i, k) => ({ i, to: i, name: 'slide ' + (k + 1) }));
+    const at = p.idx.filter((i, k) => S[i].dataset.ms === 'chart' || (S[i].dataset.ms === 'exit' && S[p.idx[k - 1]].dataset.ms !== 'exit'));
+    return at.map((i, k) => ({ i, to: k + 1 < at.length ? at[k + 1] - 1 : p.idx[p.idx.length - 1], name: S[i].dataset.ms === 'exit' ? 'exit ticket' : 'type ' + (k + 1) }));
   }
   // the PDF (sheet) view follows too (Tim, 6 Dec): a sheet problem's dot is the dot of its slide (the lesson's problem map,
   // AwsajNav.toc: each problem's slide and its place on the sheet; else its data-q key)
@@ -60,7 +72,7 @@
     // an Extra Practice slide: its problem on the Extra Practice pages that follow the sheet (player.js loadHtmlSheet)
     const xi = items.find(x => x.xp && x.slide === i && x.key);
     if (xi) return (P.sheetMap || []).find(m => m.xp && m.q === xi.key) || null;
-    const s = (P.slides || [])[i], pt = toc.find(p => !p.xp && (p.slides || []).includes(i));
+    const s = (P.slides || [])[i], pt = toc.find(p => !p.xp && !p.ms && (p.slides || []).includes(i));
     const b = s && pt && s.querySelector('.badge'), n = b && (b.textContent || '').trim();
     if (!n || !/^\d+$/.test(n)) return null;
     const hit = pt.items.find(x => x.sheet && !/^Extra Practice/i.test(x.label || '') && ((x.label || '').match(/(\d+)\D*$/) || [])[1] === n);
@@ -99,31 +111,31 @@
         const url = p => { const src = p.url || (p.levels && (p.levels.core || p.levels.support || Object.values(p.levels)[0])); if (!src) return '';
           return p.url ? new URL(p.url, siteRoot).href : new URL('lessons/paper/?src=' + encodeURIComponent(src) + '&back=' + encodeURIComponent(back), siteRoot).href; };
         decks = parts.filter(p => p && p.key && p.key !== 'warmup' && p.key !== 'exit').map(p => ({ key: p.key, name: p.name, url: url(p), slides: p.slides, today: !!p.today }));
-        const w = parts.find(p => p && p.key === 'warmup'); warmPaper = w ? url(w) : null;
-        const x = parts.find(p => p && p.key === 'exit'); exitPaper = x ? url(x) : null;
+        const w = parts.find(p => p && p.key === 'warmup'); L.warmPaper = w ? url(w) : '';   // Print lists these two (nav.js); no icons on the bar (Tim, 23 Dec)
+        const x = parts.find(p => p && p.key === 'exit'); L.exitPaper = x ? url(x) : '';
         L.partsNav = [{ key: 'lesson', name: 'Lesson', url: back, current: true }].concat(decks.map(d => Object.assign({ current: false }, d)));
       });
   }
 
   function render() {
     if (!el) return;
-    const c = cur(), parts = plan();
-    let h = '<div class="pb-track" role="navigation" aria-label="Lesson parts"><span class="pb-lab">Lesson</span>';
+    const H = window.AwsajHwCheck, c = cur(), parts = plan().filter(p => !(H && H.on) || p.hw);      // hwcheck.js: yesterday's homework, its frame shows the homework only
+    let h = '<div class="pb-track" role="navigation" aria-label="Lesson parts"><span class="pb-lab">Lesson</span>' + (H ? H.button() : '');
     parts.forEach(p => {
       const last = p.idx[p.idx.length - 1], at = p.idx.indexOf(c), here = at >= 0, done = (c >= 0 && c > last) || written >= last;
+      if (here && p.hw && window.AwsajHomework && window.AwsajHomework.given) window.AwsajHomework.given();      // the facts level this homework was shown at (paper.js hwGiven)
       h += `<div class="pb-part${here ? ' here' : ''}${done ? ' done' : ''}" data-part="${p.idx.join(' ')}" title="Go to ${esc(p.name)}" style="--pc:${esc(p.col)}"><div class="pb-top">` +
-        `<button type="button" class="pb-name" data-go="${p.idx[0]}" title="Go to ${esc(p.name)}">${esc(p.name)}</button>` +
-        (here ? `<span class="pb-badge">slide ${at + 1} of ${p.idx.length}</span>` : '') +
+        `<button type="button" class="pb-name" data-go="${p.idx[0]}" title="Go to ${esc(p.name)}">${p.ms ? 'Mastery' : p.xp ? 'Extra<span class="pb-nx"> Practice</span>' : esc(p.name)}</button>` +
+        (here ? `<span class="pb-badge">${p.ms ? '' : 'slide '}${at + 1} of ${p.idx.length}</span>` : '') +
         '</div><div class="pb-dots">' +
-        p.idx.map(i => `<button type="button" class="pb-dot${i < c || i <= written ? ' f' : ''}${i === c ? ' c' : ''}" data-go="${i}" aria-label="${esc(p.name)} slide ${p.idx.indexOf(i) + 1}"${i === c ? ' aria-current="step"' : ''}></button>`).join('') +
-        (p.name === 'Warm-up' && warmPaper ? `<a class="pb-paper" href="${esc(warmPaper)}" title="Paper warm-up (its own deck)" aria-label="Paper warm-up">${icon('file-text')}<span>Paper</span></a>` : '') +
-        (p.name === 'Exit' && exitPaper ? `<a class="pb-paper" href="${esc(exitPaper)}" title="Paper exit ticket (its own deck)" aria-label="Paper exit ticket">${icon('file-text')}<span>Paper</span></a>` : '') +
+        dotsOf(p).map(({ i, to, name }) => { const on = c >= i && c <= to; return `<button type="button" class="pb-dot${to < c || to <= written ? ' f' : ''}${on ? ' c' : ''}" data-go="${i}" aria-label="${esc(p.name)} ${name}"${on ? ' aria-current="step"' : ''}></button>`; }).join('') +
         '</div></div>';
     });
     h += '</div><div class="pb-pills">';
     PILLS.forEach(([k, name, ic]) => {
       const d = (decks || []).find(x => x.key === k);
       if (k === 'assessment' && !(d && d.today)) return;     // only when one is due today
+      if (k === 'homework' && parts.some(p => p.hw)) return;  // Homework is a part of the lesson (Tim, 23 Dec: "I don't know how to get back")
       if (k === 'practice' && !(d && d.url)) return;         // no Practice deck yet: no grey "coming" pill (Extra Practice is a lesson part)
       const sub = d && d.url ? (k === 'assessment' ? '<b class="pb-today">Today</b> · ' : '') + (d.slides ? d.slides + ' slides' : 'open') : (decks === null ? '...' : 'coming');
       h += d && d.url
@@ -131,11 +143,13 @@
         : `<span class="pb-pill pk-${k} soon" title="${esc(name)}: coming soon">${icon(ic)}<span class="pb-pt"><b>${esc(name)}</b><small>${sub}</small></span></span>`;
     });
     el.innerHTML = h + '</div>';
+    if (window.AwsajFitParts) window.AwsajFitParts();
   }
   // a click anywhere on a part (its name or its empty space, Tim 6 Dec) goes to its first slide; in the PDF view, to the
   // part's first problem on the sheet (its first slide that has one). A dot goes to its own slide or problem.
   function onClick(e) {
     if (e.target.closest('a')) return;                       // the Paper link opens its deck
+    if (e.target.closest('.pb-hwy, .pb-hwback')) return void window.AwsajHwCheck.click();
     const g = e.target.closest('.pb-dot'), pt = e.target.closest('.pb-part'); if (!g && !pt) return;
     let i = g ? +g.dataset.go : +pt.dataset.part.split(' ')[0];
     if (!g && sheetMode()) { const k = pt.dataset.part.split(' ').map(Number).find(x => sheetOfSlide(x)); if (k != null) i = k; }
@@ -163,6 +177,9 @@
     el.addEventListener('click', onClick);
     render();
     loadDecks().then(render);
+    // yesterday's homework: its button before Warm-up, and its own row when it is open (hwcheck.js)
+    if (window.LESSON && !L.paper && !window.AwsajHwCheck) { const at = [...document.scripts].map(x => x.src).find(x => /\/player\/partbar\.js/.test(x)) || '', dir = at.replace(/partbar\.js.*$/, '');
+      if (dir) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = dir + 'hwcheck.css'; document.head.appendChild(l); const sc = document.createElement('script'); sc.src = dir + 'hwcheck.js'; document.body.appendChild(sc); } }
     const mo = new MutationObserver(() => render());
     P.slides.forEach(s => mo.observe(s, { attributes: true, attributeFilter: ['class'] }));
     new MutationObserver(() => render()).observe(document.body, { attributes: true, attributeFilter: ['class'] });

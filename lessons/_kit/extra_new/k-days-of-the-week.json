@@ -1,0 +1,938 @@
+{
+ "id": "K_Days_of_the_week",
+ "module": "k_days_of_the_week",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 6,
+   "item": "dict(prompt=\"Start on Wednesday. How many days are in 1 week? Count.\", svg=wstrip(start=3, s=84), wide=True, work=fr(\"{B} days\"), a=\"7\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;calendar&quot;, &quot;month&quot;: &quot;November&quot;, &quot;start&quot;: &quot;Sunday&quot;, &quot;days&quot;: 30, &quot;highlight&quot;: [4, 5, 6, 7, 8, 9, 10], &quot;weekStart&quot;: &quot;Sunday&quot;, &quot;label&quot;: &quot;Calendar: 1 week from Wednesday&quot;}]\"></div><h4>Introduce</h4><p>In this problem we count the days from Wednesday.</p><h4>Teaching point</h4><p>There are 7 days in a week.</p><h4>How to do it</h4><ol><li>Touch each day. Start on Wednesday.</li><li>Count to 7.</li></ol><h4>ELL access</h4><p>Students say: “I count *each day* / once. | There are [7] days / in a week.”</p><h4>Tier 2-3 access</h4><p>Smaller: count 3 days first, Wednesday to Friday, then all 7.</p><h4>Watch for</h4><p>Writing 5. Response: “Count the pink days too.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;calendar&quot;, &quot;month&quot;: &quot;November&quot;, &quot;start&quot;: &quot;Sunday&quot;, &quot;days&quot;: 30, &quot;highlight&quot;: [4, 5, 6, 7, 8, 9, 10], &quot;weekStart&quot;: &quot;Sunday&quot;, &quot;label&quot;: &quot;Calendar: 1 week from Wednesday&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Lay the day cards in a row like the slide. Wednesday is first.</li><li>Touch each card and count.</li><li>Say the last number.</li></ol><h5>Visual</h5><ol><li>Point to each day on the slide strip.</li><li>Count the days.</li><li>Write the last number.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;days&quot;: 30, &quot;k&quot;: &quot;calendar&quot;, &quot;month&quot;: &quot;November&quot;, &quot;start&quot;: &quot;Sunday&quot;, &quot;highlight&quot;: [11, 12, 13, 14, 15, 16, 17]}]\"></div><h5>Teacher words</h5><p>“A week is always 7 days. It does not matter which day you start on.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;calendar&quot;, &quot;month&quot;: &quot;November&quot;, &quot;start&quot;: &quot;Sunday&quot;, &quot;days&quot;: 30, &quot;highlight&quot;: [4, 5, 6, 7, 8, 9, 10], &quot;weekStart&quot;: &quot;Sunday&quot;, &quot;label&quot;: &quot;Calendar: 1 week from Wednesday&quot;}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 7}, {&quot;k&quot;: &quot;sequencecards&quot;, &quot;cards&quot;: [&quot;Sunday&quot;, &quot;Monday&quot;, &quot;Tuesday&quot;, &quot;Wednesday&quot;, &quot;Thursday&quot;, &quot;Friday&quot;, &quot;Saturday&quot;], &quot;mode&quot;: &quot;week&quot;}]\" data-meta=\"{&quot;sequencecards&quot;: {&quot;name&quot;: &quot;Sequence cards (first, then, finally)&quot;, &quot;why&quot;: &quot;Picture cards of a routine or a story (wake up, eat, school; seed, sprout, flower) to drag into order under First, Then, Finally, or to sort into day and night.&quot;, &quot;planned&quot;: true}}\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show how many days with your fingers or a card.&quot;, &quot;choices&quot;: [6, 7, 8], &quot;answer&quot;: 7, &quot;correct_when&quot;: &quot;Shows 7 (fingers or the 7 card): 7&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;calendar&quot;, &quot;month&quot;: &quot;November&quot;, &quot;start&quot;: &quot;Sunday&quot;, &quot;days&quot;: 30, &quot;highlight&quot;: [4, 5, 6, 7, 8, 9, 10], &quot;weekStart&quot;: &quot;Sunday&quot;, &quot;label&quot;: &quot;Calendar: 1 week from Wednesday&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how many days are in 1 week.",
+    "steps": [
+     "Touch the first day, Wednesday. Say 1.",
+     "Touch each day once and count: Thursday 2 ... Tuesday 7.",
+     "So there are 7 days in 1 week."
+    ],
+    "why": "Wednesday to Tuesday is 7 days. We count each day once.",
+    "say": [
+     "I start on Wednesday.",
+     "I count each day once.",
+     "1 week has 7 days."
+    ],
+    "answer": "There are 7 days in 1 week.",
+    "pic": {
+     "fp": "lmhkku",
+     "first": true,
+     "make": [
+      [
+       "Put out the day cards. Start with Wednesday.",
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         -6,
+         604,
+         124
+        ]
+       }
+      ],
+      [
+       "Touch each card once and count.",
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         -6,
+         604,
+         124
+        ],
+        "marks": [
+         [
+          "t",
+          46,
+          96,
+          "1",
+          "b",
+          30
+         ],
+         [
+          "t",
+          130,
+          96,
+          "2",
+          "b",
+          30
+         ],
+         [
+          "t",
+          214,
+          96,
+          "3",
+          "b",
+          30
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the week. Find Wednesday.",
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         -6,
+         604,
+         124
+        ],
+        "marks": [
+         [
+          "ring",
+          2,
+          2,
+          88,
+          70
+         ]
+        ]
+       }
+      ],
+      [
+       "Touch Wednesday. Say 1.",
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         -6,
+         604,
+         124
+        ],
+        "marks": [
+         [
+          "ring",
+          2,
+          2,
+          88,
+          70
+         ],
+         [
+          "t",
+          46,
+          96,
+          "1",
+          "b",
+          30
+         ]
+        ]
+       }
+      ],
+      [
+       "Touch each day once. Keep counting to Tuesday.",
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         -6,
+         604,
+         124
+        ],
+        "marks": [
+         [
+          "t",
+          46,
+          96,
+          "1",
+          "b",
+          30
+         ],
+         [
+          "t",
+          130,
+          96,
+          "2",
+          "b",
+          30
+         ],
+         [
+          "t",
+          214,
+          96,
+          "3",
+          "b",
+          30
+         ],
+         [
+          "t",
+          298,
+          96,
+          "4",
+          "b",
+          30
+         ],
+         [
+          "t",
+          382,
+          96,
+          "5",
+          "b",
+          30
+         ],
+         [
+          "t",
+          466,
+          96,
+          "6",
+          "b",
+          30
+         ],
+         [
+          "t",
+          550,
+          96,
+          "?",
+          "b",
+          30
+         ]
+        ]
+       }
+      ],
+      [
+       "So write how many days.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -4,
+          -6,
+          604,
+          124
+         ],
+         "marks": [
+          [
+           "t",
+           46,
+           96,
+           "1",
+           "b",
+           30
+          ],
+          [
+           "t",
+           130,
+           96,
+           "2",
+           "b",
+           30
+          ],
+          [
+           "t",
+           214,
+           96,
+           "3",
+           "b",
+           30
+          ],
+          [
+           "t",
+           298,
+           96,
+           "4",
+           "b",
+           30
+          ],
+          [
+           "t",
+           382,
+           96,
+           "5",
+           "b",
+           30
+          ],
+          [
+           "t",
+           466,
+           96,
+           "6",
+           "b",
+           30
+          ],
+          [
+           "t",
+           550,
+           96,
+           "?",
+           "b",
+           30
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "eq",
+           "[?] days",
+           40
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "crop": [
+        -4,
+        -6,
+        604,
+        124
+       ],
+       "marks": [
+        [
+         "ring",
+         2,
+         2,
+         88,
+         70
+        ],
+        [
+         "t",
+         46,
+         96,
+         "1",
+         "b",
+         30
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -4,
+        -6,
+        604,
+        124
+       ],
+       "marks": [
+        [
+         "t",
+         46,
+         96,
+         "1",
+         "b",
+         30
+        ],
+        [
+         "t",
+         130,
+         96,
+         "2",
+         "b",
+         30
+        ],
+        [
+         "t",
+         214,
+         96,
+         "3",
+         "b",
+         30
+        ],
+        [
+         "t",
+         298,
+         96,
+         "4",
+         "b",
+         30
+        ],
+        [
+         "t",
+         382,
+         96,
+         "5",
+         "b",
+         30
+        ],
+        [
+         "t",
+         466,
+         96,
+         "6",
+         "b",
+         30
+        ],
+        [
+         "t",
+         550,
+         96,
+         "7",
+         "b",
+         30
+        ]
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         -6,
+         604,
+         124
+        ],
+        "marks": [
+         [
+          "t",
+          46,
+          96,
+          "1",
+          "b",
+          30
+         ],
+         [
+          "t",
+          130,
+          96,
+          "2",
+          "b",
+          30
+         ],
+         [
+          "t",
+          214,
+          96,
+          "3",
+          "b",
+          30
+         ],
+         [
+          "t",
+          298,
+          96,
+          "4",
+          "b",
+          30
+         ],
+         [
+          "t",
+          382,
+          96,
+          "5",
+          "b",
+          30
+         ],
+         [
+          "t",
+          466,
+          96,
+          "6",
+          "b",
+          30
+         ],
+         [
+          "t",
+          550,
+          96,
+          "7",
+          "b",
+          30
+         ]
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "eq",
+          "{b:7} days",
+          40
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    "ask": "Start on Wednesday. How many days are in 1 week? Count. // [7] days"
+   },
+   "g3": {
+    "say": "Let's count the days. Start on Wednesday.",
+    "ask": "How many days are in 1 week?",
+    "right": "7",
+    "mistake": "Writes 5: counts only the school days."
+   },
+   "materials": "7 day cards"
+  },
+  {
+   "for": "wedo-2",
+   "k": 7,
+   "item": "dict(prompt=\"Badr says: “No day comes before Sunday.” Circle True or False.\", svg=wstrip(start=5, n=5, s=96), wide=True, work=TF,\n a=\"False. Saturday comes before Sunday.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;calendar&quot;, &quot;month&quot;: &quot;November&quot;, &quot;start&quot;: &quot;Sunday&quot;, &quot;days&quot;: 30, &quot;highlight&quot;: [7, 8], &quot;weekStart&quot;: &quot;Sunday&quot;, &quot;label&quot;: &quot;Calendar: Saturday, Sunday&quot;}]\"></div><h4>Introduce</h4><p>In this problem we check Badr.</p><h4>Teaching point</h4><p>The week repeats: before each Sunday there is a Saturday.</p><h4>How to do it</h4><ol><li>Look at the strip.</li><li>What comes before Sunday?</li><li>Circle False.</li></ol><h4>ELL access</h4><p>Students say: “The week / *starts again*. | Before Sunday / comes [Saturday]. / Badr is [not right].”</p><h4>Tier 2-3 access</h4><p>Say it first: say the days twice without stopping. Ask, what came just before the second Sunday?</p><h4>Watch for</h4><p>Circling True. Response: “What day is it before Sunday?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;calendar&quot;, &quot;month&quot;: &quot;November&quot;, &quot;start&quot;: &quot;Sunday&quot;, &quot;days&quot;: 30, &quot;highlight&quot;: [7, 8], &quot;weekStart&quot;: &quot;Sunday&quot;, &quot;label&quot;: &quot;Calendar: Saturday, Sunday&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Lay the 7 day cards in a line, Sunday to Saturday.</li><li>Bend the line into a circle: Saturday touches Sunday.</li><li>Put a counter on Sunday. Move it back 1 day.</li><li>Read the card it lands on.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;calendar&quot;, &quot;month&quot;: &quot;November&quot;, &quot;start&quot;: &quot;Sunday&quot;, &quot;days&quot;: 30, &quot;highlight&quot;: [8]}]\"></div><h5>Visual</h5><ol><li>Point to Sunday on the slide's week strip.</li><li>Move your finger from Sunday to the day before.</li><li>Read the day.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;sequencecards&quot;, &quot;cards&quot;: [&quot;Sunday&quot;, &quot;Monday&quot;, &quot;Tuesday&quot;, &quot;Wednesday&quot;, &quot;Thursday&quot;, &quot;Friday&quot;, &quot;Saturday&quot;], &quot;mode&quot;: &quot;week&quot;}]\" data-meta=\"{&quot;sequencecards&quot;: {&quot;name&quot;: &quot;Sequence cards (first, then, finally)&quot;, &quot;why&quot;: &quot;Picture cards of a routine or a story (wake up, eat, school; seed, sprout, flower) to drag into order under First, Then, Finally, or to sort into day and night.&quot;, &quot;planned&quot;: true}}\"></div><h5>Teacher words</h5><p>“Sunday starts a new week, but the week before ends with Saturday.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;calendar&quot;, &quot;month&quot;: &quot;November&quot;, &quot;start&quot;: &quot;Sunday&quot;, &quot;days&quot;: 30, &quot;highlight&quot;: [7, 8], &quot;weekStart&quot;: &quot;Sunday&quot;, &quot;label&quot;: &quot;Calendar: Saturday, Sunday&quot;}, {&quot;k&quot;: &quot;sequencecards&quot;, &quot;cards&quot;: [&quot;Sunday&quot;, &quot;Monday&quot;, &quot;Tuesday&quot;, &quot;Wednesday&quot;, &quot;Thursday&quot;, &quot;Friday&quot;, &quot;Saturday&quot;], &quot;mode&quot;: &quot;week&quot;}, {&quot;k&quot;: &quot;numcards&quot;, &quot;from&quot;: 1, &quot;to&quot;: 7}]\" data-meta=\"{&quot;sequencecards&quot;: {&quot;name&quot;: &quot;Sequence cards (first, then, finally)&quot;, &quot;why&quot;: &quot;Picture cards of a routine or a story (wake up, eat, school; seed, sprout, flower) to drag into order under First, Then, Finally, or to sort into day and night.&quot;, &quot;planned&quot;: true}}\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is Badr right?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;no&quot;, &quot;correct_when&quot;: &quot;Shows no (card or thumb down): False. Saturday comes before Sunday.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;calendar&quot;, &quot;month&quot;: &quot;November&quot;, &quot;start&quot;: &quot;Sunday&quot;, &quot;days&quot;: 30, &quot;highlight&quot;: [7, 8], &quot;weekStart&quot;: &quot;Sunday&quot;, &quot;label&quot;: &quot;Calendar: Saturday, Sunday&quot;}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is Badr right that no day comes before Sunday?",
+    "steps": [
+     "Find Sunday.",
+     "Move back 1 day.",
+     "There is a day before Sunday: Saturday.",
+     "So Badr is not right. Circle False."
+    ],
+    "why": "The days go around and around. Saturday comes before Sunday.",
+    "say": [
+     "Find Sunday.",
+     "Saturday comes before Sunday.",
+     "Badr is not right."
+    ],
+    "answer": "False. Saturday comes before Sunday.",
+    "pic": {
+     "fp": "iy4elc",
+     "make": [
+      [
+       "Lay the 7 day cards in a line. Say the days.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "trk",
+          [
+           "Sun",
+           "Mon",
+           "Tue",
+           "Wed",
+           "Thu",
+           "Fri",
+           "Sat"
+          ],
+          {
+           "per": 7
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Now lay the cards in a circle. Start at Sunday.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         488,
+         300
+        ],
+        "marks": [
+         [
+          "fill",
+          -2,
+          -2,
+          492,
+          80,
+          "w"
+         ],
+         [
+          "path",
+          "M206,18 h76 v40 h-76 Z",
+          "r"
+         ],
+         [
+          "t",
+          244,
+          38,
+          "Sun",
+          "k",
+          26
+         ],
+         [
+          "path",
+          "M333,60 h76 v40 h-76 Z",
+          "k"
+         ],
+         [
+          "t",
+          371,
+          80,
+          "Mon",
+          "k",
+          26
+         ],
+         [
+          "path",
+          "M364,155 h76 v40 h-76 Z",
+          "k"
+         ],
+         [
+          "t",
+          402,
+          175,
+          "Tue",
+          "k",
+          26
+         ],
+         [
+          "path",
+          "M276,231 h76 v40 h-76 Z",
+          "k"
+         ],
+         [
+          "t",
+          314,
+          251,
+          "Wed",
+          "k",
+          26
+         ],
+         [
+          "path",
+          "M136,231 h76 v40 h-76 Z",
+          "k"
+         ],
+         [
+          "t",
+          174,
+          251,
+          "Thu",
+          "k",
+          26
+         ],
+         [
+          "path",
+          "M48,155 h76 v40 h-76 Z",
+          "k"
+         ],
+         [
+          "t",
+          86,
+          175,
+          "Fri",
+          "k",
+          26
+         ],
+         [
+          "path",
+          "M79,60 h76 v40 h-76 Z",
+          "k"
+         ],
+         [
+          "t",
+          117,
+          80,
+          "Sat",
+          "k",
+          26
+         ],
+         [
+          "arrow",
+          291,
+          43,
+          330,
+          55,
+          "g"
+         ],
+         [
+          "arrow",
+          397,
+          112,
+          406,
+          141,
+          "g"
+         ],
+         [
+          "arrow",
+          383,
+          208,
+          355,
+          232,
+          "g"
+         ],
+         [
+          "arrow",
+          264,
+          261,
+          221,
+          261,
+          "g"
+         ],
+         [
+          "arrow",
+          131,
+          230,
+          104,
+          207,
+          "g"
+         ],
+         [
+          "arrow",
+          82,
+          139,
+          92,
+          110,
+          "g"
+         ]
+        ]
+       }
+      ],
+      [
+       "Move a counter back from Sunday. Is there a day?",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         488,
+         300
+        ],
+        "marks": [
+         [
+          "fill",
+          -2,
+          -2,
+          492,
+          80,
+          "w"
+         ],
+         [
+          "path",
+          "M206,18 h76 v40 h-76 Z",
+          "r"
+         ],
+         [
+          "t",
+          244,
+          38,
+          "Sun",
+          "k",
+          26
+         ],
+         [
+          "path",
+          "M333,60 h76 v40 h-76 Z",
+          "k"
+         ],
+         [
+          "t",
+          371,
+          80,
+          "Mon",
+          "k",
+          26
+         ],
+         [
+          "path",
+          "M364,155 h76 v40 h-76 Z",
+          "k"
+         ],
+         [
+          "t",
+          402,
+          175,
+          "Tue",
+          "k",
+          26
+         ],
+         [
+          "path",
+          "M276,231 h76 v40 h-76 Z",
+          "k"
+         ],
+         [
+          "t",
+          314,
+          251,
+          "Wed",
+          "k",
+          26
+         ],
+         [
+          "path",
+          "M136,231 h76 v40 h-76 Z",
+          "k"
+         ],
+         [
+          "t",
+          174,
+          251,
+          "Thu",
+          "k",
+          26
+         ],
+         [
+          "path",
+          "M48,155 h76 v40 h-76 Z",
+          "k"
+         ],
+         [
+          "t",
+          86,
+          175,
+          "Fri",
+          "k",
+          26
+         ],
+         [
+          "path",
+          "M79,60 h76 v40 h-76 Z",
+          "k"
+         ],
+         [
+          "t",
+          117,
+          80,
+          "Sat",
+          "k",
+          26
+         ],
+         [
+          "arrow",
+          291,
+          43,
+          330,
+          55,
+          "g"
+         ],
+         [
+          "arrow",
+          397,
+          112,
+          406,
+          141,
+          "g"
+         ],
+         [
+          "arrow",
+          383,
+          208,
+          355,
+          232,
+          "g"
+         ],
+         [
+          "arrow",
+          264,
+          261,
+          221,
+          261,
+          "g"
+         ],
+         [
+          "arrow",
+          131,
+          230,
+          104,
+          207,
+          "g"
+         ],
+         [
+          "arrow",
+          82,
+          139,
+          92,
+          110,
+          "g"
+         ],
+         [
+          "arrow",
+          197,
+          43,
+          161,
+          54,
+          "b"
+         ],
+         [
+          "t",
+          244,
+          150,
+          "Before Sun?",
+          "b",
+          28
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read it two times. Teacher reads, class says it back. Point to each day.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Find Sunday.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M196,4 h96 v66 h-96 Z",
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "Move back 1 day. Is there a day before Sunday?",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         -46,
+         488,
+         124
+        ],
+        "marks": [
+         [
+          "path",
+          "M196,4 h96 v66 h-96 Z",
+          "r"
+         ],
+         [
+          "path",
+          "M244,0 Q196.0,-30 151,-3 M161,-6 L151,-3 L151,-14",
+          "g"
+         ],
+         [
+          "t",
+          196.0,
+          -30,
+          "1 day back",
+          "g",
+          22
+         ]
+        ]
+       }
+      ],
+      [
+       "So is Badr right? Circle True or False.",
+       [
+        {
+         "k": "own",
+         "h": 130
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "opt",
+           [
+            "True",
+            "False"
+           ]
+          ]
+         ]
+        }
+       ]
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Let's check Badr.",
+    "ask": "Is Badr right?",
+    "right": "False. Saturday comes before Sunday.",
+    "mistake": "Says True: thinks no day comes before the first day of the week."
+   },
+   "materials": "7 day cards, 1 counter"
+  }
+ ]
+}

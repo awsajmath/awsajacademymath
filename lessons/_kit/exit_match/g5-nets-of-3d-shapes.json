@@ -1,0 +1,256 @@
+{
+ "id": "G5_Nets_of_3D_shapes",
+ "module": "g5_nets_of_3d_shapes",
+ "new": {
+  "exit-1": {
+   "item": "dict(wide=True, prompt=\"A net has 3 rectangles and 2 triangles. Which 3D shape does it make? Circle.\", work=mc([\"cube\", \"cuboid\", \"triangular prism\"]), a=\"c) triangular prism\")",
+   "num": {
+    "4": "3",
+    "6": "5"
+   },
+   "text": [
+    [
+     "squares",
+     "triangles"
+    ]
+   ],
+   "fix": [
+    [
+     "a cuboid",
+     "a triangular prism"
+    ],
+    [
+     "the cuboid",
+     "the triangular prism"
+    ],
+    [
+     "real cuboid",
+     "real triangular prism"
+    ],
+    [
+     "[cuboid]",
+     "[triangular prism]"
+    ],
+    [
+     "[b]",
+     "[c]"
+    ],
+    [
+     "b) cuboid",
+     "c) triangular prism"
+    ],
+    [
+     "5 faces, / *not all triangles*:",
+     "5 faces, / *2 are triangles*:"
+    ],
+    [
+     "Not all triangles.",
+     "2 are triangles."
+    ]
+   ],
+   "steps_set": {
+    "goal": "We decide: the 3D shape with 3 rectangles and 2 triangles.",
+    "steps": [
+     "Count the faces: 3 + 2 = 5 faces.",
+     "A cube and a cuboid have 6 faces. They have no triangles.",
+     "So circle triangular prism. 3 rectangles and 2 triangles fold into a triangular prism."
+    ],
+    "why": "A triangular prism has 5 faces: 3 rectangles and 2 triangles.",
+    "say": [
+     "5 faces.",
+     "2 are triangles.",
+     "A triangular prism."
+    ],
+    "answer": "c) triangular prism"
+   },
+   "g3": {
+    "ask": "How many squares are in the net of a cube?",
+    "right": "1: 6 · 2: c) triangular prism",
+    "mistake": "Says 4: counts the squares around the sides and forgets the top and bottom."
+   },
+   "np": {
+    "mode": "tap",
+    "card": "word",
+    "prompt": "Point to the name of the 3D shape.",
+    "choices": [
+     "cube",
+     "cuboid",
+     "triangular prism"
+    ],
+    "answer": "triangular prism",
+    "correct_when": "Points to triangular prism"
+   },
+   "keep": [
+    [
+     {
+      "k": "shape",
+      "shapes": [
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          2,
+          0
+         ],
+         [
+          1,
+          1.7
+         ]
+        ],
+        "t": "2 triangles"
+       },
+       {
+        "p": [
+         [
+          0,
+          0
+         ],
+         [
+          3,
+          0
+         ],
+         [
+          3,
+          2
+         ],
+         [
+          0,
+          2
+         ]
+        ],
+        "t": "3 rectangles"
+       }
+      ]
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "3 + 2 = 5 faces"
+      ]
+     }
+    ],
+    {
+     "k": "gk",
+     "p": [
+      [
+       "row",
+       [
+        "sol",
+        "cube",
+        "cube: 6 faces"
+       ],
+       [
+        "sol",
+        "cuboid",
+        "cuboid: 6 faces"
+       ]
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "sol",
+       "prism",
+       "triangular prism: 5 faces"
+      ]
+     ]
+    }
+   ],
+   "line": "3 rectangles and 2 triangles: a triangular prism.",
+   "best": [
+    {
+     "k": "shapes3d",
+     "shape": "triangular prism",
+     "show": [
+      "net"
+     ]
+    },
+    {
+     "k": "datatable",
+     "cols": [
+      "Squares",
+      "Rectangles",
+      "Triangles"
+     ],
+     "rows": [
+      "cube",
+      "cuboid",
+      "triangular prism"
+     ],
+     "data": [
+      [
+       "6",
+       "0",
+       "0"
+      ],
+      [
+       "2",
+       "4",
+       "0"
+      ],
+      [
+       "0",
+       "3",
+       "2"
+      ]
+     ],
+     "corner": "3D shape",
+     "work": {
+      "do": "table",
+      "head": [
+       "3D shape",
+       "Squares",
+       "Rectangles",
+       "Triangles"
+      ],
+      "rows": [
+       [
+        "cube",
+        "6",
+        "0",
+        "0"
+       ],
+       [
+        "cuboid",
+        "2",
+        "4",
+        "0"
+       ],
+       [
+        "triangular prism",
+        "0",
+        "3",
+        "2"
+       ]
+      ],
+      "hl": [
+       -1,
+       -1,
+       [
+        0,
+        1
+       ],
+       2
+      ],
+      "say": [
+       "The net has {3 rectangles} and {2 triangles}.",
+       "Look at the faces of each shape in the table. Find the same numbers.",
+       "A cube and a cuboid have no triangles. They |do not match|.",
+       "The net makes [a triangular prism]. // A triangular prism has 5 faces: 3 rectangles and 2 triangles. // *3* rectangles, *2* triangles: a triangular prism."
+      ],
+      "eq": [
+       "The net makes:",
+       "a triangular prism"
+      ]
+     }
+    }
+   ],
+   "materials": "1 triangular prism per group, 1 sheet of grid paper"
+  }
+ }
+}

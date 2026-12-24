@@ -31,16 +31,17 @@
  "warm-3": {
   "goal": "We find: 481 rounded to the nearest 100.",
   "steps": [
-   "481 is between 400 and 500.",
-   "Mark halfway: 450.",
-   "481 is after halfway.",
-   "481 is nearer 500 than 400.",
+   "Circle the hundreds digit: 4.",
+   "Underline its neighbor: 8. The neighbor decides.",
+   "Look at 8. Is it 4 or less, or 5 or more? || 8 is 5 or more. Up the score.",
+   "4 hundreds and 1 more is how many? || 5 hundreds.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 481 rounds to 500."
   ],
   "why": "481 is after halfway, 450, so it is nearer 500.",
   "say": [
-   "481 is between 400 and 500.",
-   "It is after halfway.",
+   "8 is 5 or more.",
+   "Up the score.",
    "481 rounds to 500."
   ],
   "answer": "481 rounds to 500."
@@ -48,21 +49,21 @@
  "exit-0": {
   "goal": "We find: the size and the direction of the turn.",
   "steps": [
-   "The gray arrow is the start, up. The red arrow is the end, right.",
+   "The gray arrow is the start, up. The red arrow is the end, left.",
    "Follow the blue arrow. Count the quarters: 1.",
    "Clockwise is the way clock hands go. Counterclockwise is the other way.",
-   "The blue arrow goes the way clock hands go.",
-   "So it is a quarter turn clockwise."
+   "The blue arrow goes the other way.",
+   "So it is a quarter turn counterclockwise."
   ],
-  "why": "Up to right is 1 of 4 quarters, the way clock hands go.",
+  "why": "Up to left is 1 of 4 quarters, the other way from clock hands.",
   "say": [
    "Size first, then direction.",
-   "Up to right is 1 quarter.",
-   "A quarter turn clockwise."
+   "Up to left is 1 quarter.",
+   "A quarter turn counterclockwise."
   ],
-  "answer": "A quarter turn. Direction: clockwise.",
+  "answer": "A quarter turn. Direction: counterclockwise.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "own", "marks": [["t", 50, 48, "start", "k", 26], ["t", 128, 118, "end", "r", 26]]}, {"k": "own", "marks": [["path", "M89 89L89 5A84 84 0 0 1 173 89z", "o"], ["t", 122, 56, "1", "o", 44]]}, {"k": "gk", "p": [["row", ["turn", 0, 90, "clockwise"], ["turn", 0, -90, "counterclockwise"]]]}, [{"k": "own", "h": 210}, {"k": "gk", "p": [["clk", 3, 0, {"a": [0, 15], "r": 70}]]}], [{"k": "own", "h": 250, "marks": [["path", "M89 89L89 5A84 84 0 0 1 173 89z", "o"]]}, {"k": "gk", "p": [["eq", "{b:a quarter turn, clockwise}", 36]]}]]
+  "keep": [{"k": "own"}, {"k": "gk", "p": [["turn", 0, -90, "1"]]}, {"k": "gk", "p": [["row", ["turn", 0, 90, "clockwise"], ["turn", 0, -90, "counterclockwise"]]]}, {"k": "gk", "p": [["turn", 0, -90, "counterclockwise"]]}, {"k": "gk", "p": [["turn", 0, -90, "quarter turn"]]}]
  },
  "exit-1": {
   "goal": "We find: which way I face after a half turn.",
@@ -180,7 +181,7 @@
    "It goes the way clock hands go: clockwise.",
    "So it is a three-quarter turn clockwise. Circle three-quarter."
   ],
-  "why": "The arrow goes round 3 of the 4 quarters.",
+  "why": "The arrow goes around 3 of the 4 quarters.",
   "say": [
    "I count the quarter turns.",
    "1, 2, 3.",
@@ -318,7 +319,8 @@
    "A quarter turn ends right.",
    "A full turn ends up."
   ],
-  "answer": "a) and c) end pointing down."
+  "answer": "a) and c) end pointing down.",
+  "keep": [-1, 0, 1, 2, 3, [{"k": "gk", "p": [["row", ["turn", 0, 180, "a: down"], ["turn", 0, 90, "b: right"], ["turn", 0, -180, "c: down"], ["turn", 0, 360, "d: up"], {"gap": 14}]]}, {"k": "cards", "items": ["a) half turn clockwise", "b) quarter turn clockwise", "c) half turn counterclockwise", "d) full turn"], "now": [], "w": 2}]]
  },
  "youdo-7": {
   "goal": "We decide: do both turns end in the same place?",

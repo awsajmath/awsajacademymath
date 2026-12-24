@@ -186,7 +186,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What are the equivalent fractions in problem 1?",
    "look_for": {
-    "right": "Both are equivalent to 4/5 : 16/20 ÷ 4 = 4/5 and 20/25 ÷ 5 = 4/5 . So they are equivalent.",
+    "right": "Both are equivalent to 4/5 : 16/20 = 4/5 (÷ 4 top and bottom) and 20/25 = 4/5 (÷ 5 top and bottom) . So they are equivalent.",
     "mistake": "Counts the whole row, not the shaded part."
    }
   },
@@ -204,7 +204,7 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What are the equivalent fractions in problem 1?",
    "look_for": {
-    "right": "1: 1/2 = 2/4 = 4/8 · 2: Yes. 1/3 = 2/6 · 3: × 5 and × 5. Yes. · 4: × 2 and × 3. No. · 5: ÷ 3 and ÷ 3. Yes. · 6: 4/32 , 100/800 , 5/40 · 7: Both are equivalent to 4/5 : 16/20 ÷ 4 = 4/5 and 20/25 ÷ 5 = 4/5 . So they are equivalent. · 8: 18/24 , 81/108 , 3/4",
+    "right": "1: 1/2 = 2/4 = 4/8 · 2: Yes. 1/3 = 2/6 · 3: × 5 and × 5. Yes. · 4: × 2 and × 3. No. · 5: ÷ 3 and ÷ 3. Yes. · 6: 4/32 , 100/800 , 5/40 · 7: Both are equivalent to 4/5 : 16/20 = 4/5 (÷ 4 top and bottom) and 20/25 = 4/5 (÷ 5 top and bottom) . So they are equivalent. · 8: 18/24 , 81/108 , 3/4",
     "mistake": "Counts the whole row, not the shaded part."
    }
   },
@@ -219,6 +219,24 @@
   },
   {
    "n": 25,
+   "say": "Write the missing numbers. Are the fractions equivalent?",
+   "ask": "2 times what makes 6?",
+   "look_for": {
+    "right": "× 3 and × 3. Yes.",
+    "mistake": "Writes + 4 and + 10: adds, does not multiply."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Divide to check. Write the missing numbers.",
+   "ask": "Did you check the top and the bottom?",
+   "look_for": {
+    "right": "÷ 3 and ÷ 4. No.",
+    "mistake": "Circles Yes: checks only the top."
+   }
+  },
+  {
+   "n": 27,
    "say": "Check both arrows for each fraction.",
    "ask": "Which fractions are equivalent to 5/7?",
    "look_for": {

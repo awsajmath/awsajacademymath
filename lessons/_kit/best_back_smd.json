@@ -2529,7 +2529,7 @@
      ],
      "rows": [
       "round the top",
-      "round the bottom",
+      "around the bottom",
       "all"
      ],
      "data": [
@@ -2555,7 +2555,7 @@
         "1@1"
        ],
        [
-        "round the bottom",
+        "around the bottom",
         "1@2"
        ],
        [
@@ -2571,7 +2571,7 @@
       "say": [
        "An {edge} is where 2 surfaces meet. On a cylinder the edges are curved.",
        "The top circle meets the curved surface: |1 edge|.",
-       "The bottom circle too: 1 more. A cylinder has [2] edges. // Each circle has 1 curved edge round it. // A cylinder has *2* curved edges."
+       "The bottom circle too: 1 more. A cylinder has [2] edges. // Each circle has 1 curved edge around it. // A cylinder has *2* curved edges."
       ],
       "eq": [
        "Edges:",
@@ -3223,29 +3223,6 @@
       "wh": "The number of circles tells which shape it is.",
       "echo": "1 circle: <b>C</b>. 2 circles: <b>A</b>. No faces: <b>B</b>.",
       "eq": "C, A, B"
-     }
-    }
-   ]
-  },
-  {
-   "q": "smd-back-22dec youdo-6",
-   "pre": "/div><h5>Teacher words</h5><p>“Each tin has 2 circle faces. 5 twos make 10.”</p></details>",
-   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &q",
-   "add": [
-    {
-     "k": "shapes2d",
-     "shapes": [
-      "square",
-      "circle",
-      "triangle"
-     ],
-     "show": [
-      "sides"
-     ],
-     "task": {
-      "t": "each",
-      "solid": "cylinder orange",
-      "n": 5
      }
     }
    ]
@@ -6217,7 +6194,7 @@
       ],
       "ans": "half",
       "fin": "[a:2 quarter turns] make a [a:half turn].",
-      "why": "Up to down is half of the way round.",
+      "why": "Up to down is half of the way around.",
       "echo": "Up to down: a *half* turn.",
       "h": "The turn:",
       "show": "half"
@@ -6469,7 +6446,7 @@
   },
   {
    "q": "smd-back-22dec youdo-6",
-   "pre": "h5><p>“It turned a quarter turn of the way round. It went counterclockwise.”</p></details>",
+   "pre": "h5><p>“It turned a quarter turn of the way around. It went counterclockwise.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: ",
    "add": [
     {
@@ -6654,7 +6631,7 @@
   },
   {
    "q": "smd-back-22dec wedo-3",
-   "pre": "Teacher words</h5><p>“It has at least 4 sides, so it can not be a triangle.”</p></details>",
+   "pre": "Teacher words</h5><p>“It has at least 4 sides, so it cannot be a triangle.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: ",
    "add": [
     {
@@ -6733,7 +6710,7 @@
   },
   {
    "q": "smd-back-22dec warm-1",
-   "pre": "]\"></div><h5>Teacher words</h5><p>“The long hand goes round once in 1 hour.”</p></details>",
+   "pre": "]\"></div><h5>Teacher words</h5><p>“The long hand goes around once in 1 hour.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quo",
    "add": [
     {
@@ -7486,7 +7463,7 @@
       ],
       "ask": "The clock shows [8 o'clock]. Think about each time.",
       "fin": "Circle [8 in the morning] and [8 at night].",
-      "why": "The short hand goes round 2 times in 1 day.",
+      "why": "The short hand goes around 2 times in 1 day.",
       "echo": "1 clock, <b>2</b> times a day.",
       "eq": [
        "The clock shows:",
@@ -11602,7 +11579,7 @@
  "g1-o-clock-and-half-past": [
   {
    "q": "smd-back-22dec wedo-0",
-   "pre": "hand has gone half way round. The short hand has gone half way from 7 to 8.”</p></details>",
+   "pre": "hand has gone half way around. The short hand has gone half way from 7 to 8.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: ",
    "add": [
     {
@@ -11616,7 +11593,7 @@
   },
   {
    "q": "smd-back-22dec wedo-3",
-   "pre": "nd has gone half way round. The short hand has gone half way from 11 to 12.”</p></details>",
+   "pre": "nd has gone half way around. The short hand has gone half way from 11 to 12.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: ",
    "add": [
     {
@@ -11630,7 +11607,7 @@
   },
   {
    "q": "smd-back-22dec youdo-0",
-   "pre": "hand has gone half way round. The short hand has gone half way from 1 to 2.”</p></details>",
+   "pre": "hand has gone half way around. The short hand has gone half way from 1 to 2.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: ",
    "add": [
     {
@@ -11643,7 +11620,7 @@
   },
   {
    "q": "smd-back-22dec youdo-5",
-   "pre": "hand has gone half way round. The short hand has gone half way from 5 to 6.”</p></details>",
+   "pre": "hand has gone half way around. The short hand has gone half way from 5 to 6.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quo",
    "add": [
     {
@@ -11657,7 +11634,7 @@
   },
   {
    "q": "smd-back-22dec youdo-7",
-   "pre": "and has gone half way round. The short hand has gone half way from 12 to 1.”</p></details>",
+   "pre": "and has gone half way around. The short hand has gone half way from 12 to 1.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quo",
    "add": [
     {
@@ -14429,23 +14406,6 @@
    ]
   },
   {
-   "q": "smd-back-22dec wedo-1",
-   "pre": "t is the same house each time. It makes a quarter turn clockwise each time.”</p></details>",
-   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: ",
-   "add": [
-    {
-     "k": "gridmap",
-     "job": "spin",
-     "sh": "house",
-     "start": "up",
-     "q": 1,
-     "shown": 3,
-     "next": 1,
-     "also": "Circle *A*."
-    }
-   ]
-  },
-  {
    "q": "smd-back-22dec youdo-0",
    "pre": "{&quot;k&quot;: &quot;fractioncircles&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 2}]\"></div><h5>Teacher words</h5><p>“It is the same arrow each time. It makes a half turn each time.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Use the turn arrow to show the next shape.&quot;, &quot;correct_when&quot;: &quot;Builds it: an arrow po",
@@ -14459,23 +14419,6 @@
      "shown": 4,
      "next": 1,
      "also": "It points *up*."
-    }
-   ]
-  },
-  {
-   "q": "smd-back-22dec youdo-1",
-   "pre": "he same half circle each time. It makes a quarter turn clockwise each time.”</p></details>",
-   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: ",
-   "add": [
-    {
-     "k": "gridmap",
-     "job": "spin",
-     "sh": "semicircle",
-     "start": "up",
-     "q": 1,
-     "shown": 3,
-     "next": 1,
-     "also": "Circle *A*."
     }
    ]
   },
@@ -22235,7 +22178,7 @@
         "j": 0
        },
        {
-        "say": "The long hand is on 9. It went 3 quarters round. Jump [o:15] minutes 3 times.",
+        "say": "The long hand is on 9. It went 3 quarters around. Jump [o:15] minutes 3 times.",
         "p": 3,
         "j": 3
        },
@@ -25004,7 +24947,7 @@
       "say": [
        "Picture a {clock}. Count its numbers from 1.",
        "1, 2, 3 ... 10. We do not stop: |11 and 12| come next.",
-       "24 is the hours in ~1 day~. The short hand goes round 2 times.",
+       "24 is the hours in ~1 day~. The short hand goes around 2 times.",
        "The last number on the clock is 12. Circle [12]. // The numbers go from 1 to 12. // A clock face has *12* numbers."
       ],
       "eq": [
@@ -31734,7 +31677,7 @@
   },
   {
    "q": "smd-back-22dec warm-0",
-   "pre": "ed&quot;: 2}]\"></div><h5>Teacher words</h5><p>“Half way round is half past.”</p></details>",
+   "pre": "ed&quot;: 2}]\"></div><h5>Teacher words</h5><p>“Half way around is half past.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: ",
    "add": [
     {
@@ -33662,7 +33605,7 @@
   },
   {
    "q": "smd-back-22dec warm-3",
-   "pre": "></div><h5>Teacher words</h5><p>“The hour hand goes round 2 times in a day.”</p></details>",
+   "pre": "></div><h5>Teacher words</h5><p>“The hour hand goes around 2 times in a day.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: ",
    "add": [
     {
@@ -34186,7 +34129,7 @@
  "g2-multiply-by-3": [
   {
    "q": "smd-back-22dec warm-3",
-   "pre": "ed&quot;: 2}]\"></div><h5>Teacher words</h5><p>“Half way round is half past.”</p></details>",
+   "pre": "ed&quot;: 2}]\"></div><h5>Teacher words</h5><p>“Half way around is half past.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: ",
    "add": [
     {
@@ -35736,7 +35679,7 @@
  "g2-partition-numbers-to-1000": [
   {
    "q": "smd-back-22dec warm-1",
-   "pre": "ed&quot;: 2}]\"></div><h5>Teacher words</h5><p>“Half way round is half past.”</p></details>",
+   "pre": "ed&quot;: 2}]\"></div><h5>Teacher words</h5><p>“Half way around is half past.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: ",
    "add": [
     {
@@ -40708,7 +40651,7 @@
   },
   {
    "q": "smd-back-22dec pre-1",
-   "pre": "5>Teacher words</h5><p>“The year goes round: December comes before January.”</p></details>",
+   "pre": "5>Teacher words</h5><p>“The year goes around: December comes before January.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: ",
    "add": [
     {
@@ -42832,7 +42775,7 @@
         "p": 5,
         "j": 0,
         "on": 3,
-        "why": "The short hand goes round 2 times in 1 day.",
+        "why": "The short hand goes around 2 times in 1 day.",
         "echo": "7:00 comes *2* times a day."
        }
       ],
@@ -46250,7 +46193,7 @@
         "j": 0
        },
        {
-        "say": "The thin hand goes round 1 time. That is [o:1 minute]: [g:60 seconds].",
+        "say": "The thin hand goes around 1 time. That is [o:1 minute]: [g:60 seconds].",
         "p": 2,
         "j": 1
        },
@@ -46258,7 +46201,7 @@
         "say": "100 seconds is 40 seconds more than 1 minute. It is [a:False]. 1 minute = [a:60 seconds].",
         "p": 3,
         "j": 2,
-        "why": "The thin hand goes round 60 small marks.",
+        "why": "The thin hand goes around 60 small marks.",
         "echo": "1 minute is *60* seconds."
        }
       ],
@@ -47658,7 +47601,7 @@
   {
    "q": "smd-back-22dec youdo-1",
    "pre": "ot;: &quot;ruler&quot;, &quot;unit&quot;: &quot;cm&quot;, &quot;length&quot;: 15}]\"></div>",
-   "post": "<h4>Introduce</h4><p>In this problem we find a value.</p><h4>Teaching point</h4><p>★ Up fr",
+   "post": "<h4>Introduce</h4><p>In this problem we find a value.</p><h4>Teaching point</h4><p>★ Up from day 3, then across: 6 cm.</p><h4>How to do it</h4><ol><li>Find day 3.</li><li>Up, then across.</li></ol><h4>Tell students</h4><p>“Check what the scale goes up in.”</p>",
    "add": [
     {
      "k": "ruler",
@@ -48474,18 +48417,6 @@
    ]
   },
   {
-   "q": "smd-back-22dec wedo-2",
-   "pre": "t;pentagon&quot;, &quot;hexagon&quot;], &quot;show&quot;: [&quot;symmetry&quot;]}]\"></div>",
-   "post": "<h4>Introduce</h4><p>In this problem we find a pattern.</p><h4>Teaching point</h4><p>A reg",
-   "add": [
-    {
-     "k": "symmetry",
-     "shape": "hexagon",
-     "line": "vertical"
-    }
-   ]
-  },
-  {
    "q": "smd-back-22dec youdo-0",
    "pre": "uot;: [&quot;isosceles triangle&quot;], &quot;show&quot;: [&quot;symmetry&quot;]}]\"></div>",
    "post": "<h4>Introduce</h4><p>In this problem we draw a line.</p><h4>Teaching point</h4><p>The tria",
@@ -48907,53 +48838,6 @@
       "wh": "The heavier side goes down.",
       "echo": "The melon is <b>heavier</b>.",
       "eq": "melon, heavier"
-     }
-    },
-    {
-     "k": "sorter",
-     "items": [
-      "apple",
-      "melon"
-     ],
-     "groups": [
-      "heavier",
-      "lighter"
-     ],
-     "answers": [
-      1,
-      0
-     ],
-     "work": {
-      "do": "boxes",
-      "items": [
-       [
-        "apple",
-        1,
-        "The apple side goes up, so it is lighter"
-       ],
-       [
-        "melon",
-        0,
-        "The melon side goes down, so it is heavier"
-       ]
-      ],
-      "boxes": [
-       "heavier",
-       "lighter"
-      ],
-      "ask": "Look at the 2 sides of the scale. 1 side is [down]. 1 side is [up].",
-      "fin": "Circle [the melon]. It is heavier.",
-      "why": "The heavier side goes down.",
-      "echo": "The <b>melon</b> is heavier.",
-      "eq": [
-       "Heavier:",
-       "the melon"
-      ],
-      "hot": 0,
-      "names": [
-       "apple",
-       "melon"
-      ]
      }
     }
    ]
@@ -50983,7 +50867,7 @@
         "j": 0
        },
        {
-        "say": "The long hand is on 9. It went 3 quarters round. Jump [o:15] minutes 3 times.",
+        "say": "The long hand is on 9. It went 3 quarters around. Jump [o:15] minutes 3 times.",
         "p": 3,
         "j": 3
        },
@@ -58184,7 +58068,7 @@
   },
   {
    "q": "smd-back-22dec pre-1",
-   "pre": "ks&quot;: 5}, {&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;09:54&quot;, &quot;to&quot;: &quot;10:00&quot;, &quot;digital&quot;: true}]\" data-meta=\"{&quot;timeline&quot;: {&quot;name&quot;: &quot;Time number line (elapsed time)&quot;, &quot;why&quot;: &quot;Hops along a time number line from a start time to an end time to find the time between.&quot;, &quot;planned&quot;: true}}\"></div><h5>Teacher words</h5><p>“We count on to the o'clock because an hour is 60 minutes.”</p></details>",
+   "pre": "ks&quot;: 5}, {&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;09:54&quot;, &quot;to&quot;: &quot;10:00&quot;, &quot;digital&quot;: true}]\" data-meta=\"{&quot;timeline&quot;: {&quot;name&quot;: &quot;Time number line (elapsed time)&quot;, &quot;why&quot;: &quot;Jumps along a time number line from a start time to an end time to find the time between.&quot;, &quot;planned&quot;: true}}\"></div><h5>Teacher words</h5><p>“We count on to the o'clock because an hour is 60 minutes.”</p></details>",
    "post": "",
    "add": [
     {
@@ -58197,7 +58081,7 @@
   },
   {
    "q": "smd-back-22dec ido-0",
-   "pre": "ks&quot;: 5}, {&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;09:54&quot;, &quot;to&quot;: &quot;11:12&quot;, &quot;digital&quot;: true}]\" data-meta=\"{&quot;timeline&quot;: {&quot;name&quot;: &quot;Time number line (elapsed time)&quot;, &quot;why&quot;: &quot;Hops along a time number line from a start time to an end time to find the time between.&quot;, &quot;planned&quot;: true}}\"></div><h5>Teacher words</h5><p>“We count on to the o'clock because an hour is 60 minutes.”</p></details>",
+   "pre": "ks&quot;: 5}, {&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;09:54&quot;, &quot;to&quot;: &quot;11:12&quot;, &quot;digital&quot;: true}]\" data-meta=\"{&quot;timeline&quot;: {&quot;name&quot;: &quot;Time number line (elapsed time)&quot;, &quot;why&quot;: &quot;Jumps along a time number line from a start time to an end time to find the time between.&quot;, &quot;planned&quot;: true}}\"></div><h5>Teacher words</h5><p>“We count on to the o'clock because an hour is 60 minutes.”</p></details>",
    "post": "",
    "add": [
     {
@@ -58210,7 +58094,7 @@
   },
   {
    "q": "smd-back-22dec ido-2",
-   "pre": "ks&quot;: 5}, {&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;08:10&quot;, &quot;to&quot;: &quot;08:37&quot;, &quot;digital&quot;: true}]\" data-meta=\"{&quot;timeline&quot;: {&quot;name&quot;: &quot;Time number line (elapsed time)&quot;, &quot;why&quot;: &quot;Hops along a time number line from a start time to an end time to find the time between.&quot;, &quot;planned&quot;: true}}\"></div><h5>Teacher words</h5><p>“We count on to the o'clock because an hour is 60 minutes.”</p></details>",
+   "pre": "ks&quot;: 5}, {&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;08:10&quot;, &quot;to&quot;: &quot;08:37&quot;, &quot;digital&quot;: true}]\" data-meta=\"{&quot;timeline&quot;: {&quot;name&quot;: &quot;Time number line (elapsed time)&quot;, &quot;why&quot;: &quot;Jumps along a time number line from a start time to an end time to find the time between.&quot;, &quot;planned&quot;: true}}\"></div><h5>Teacher words</h5><p>“We count on to the o'clock because an hour is 60 minutes.”</p></details>",
    "post": "",
    "add": [
     {
@@ -58223,7 +58107,7 @@
   },
   {
    "q": "smd-back-22dec youdo-2",
-   "pre": "ks&quot;: 5}, {&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;13:50&quot;, &quot;to&quot;: &quot;15:05&quot;, &quot;digital&quot;: true}]\" data-meta=\"{&quot;timeline&quot;: {&quot;name&quot;: &quot;Time number line (elapsed time)&quot;, &quot;why&quot;: &quot;Hops along a time number line from a start time to an end time to find the time between.&quot;, &quot;planned&quot;: true}}\"></div><h5>Teacher words</h5><p>“We count on to the o'clock because an hour is 60 minutes.”</p></details>",
+   "pre": "ks&quot;: 5}, {&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;13:50&quot;, &quot;to&quot;: &quot;15:05&quot;, &quot;digital&quot;: true}]\" data-meta=\"{&quot;timeline&quot;: {&quot;name&quot;: &quot;Time number line (elapsed time)&quot;, &quot;why&quot;: &quot;Jumps along a time number line from a start time to an end time to find the time between.&quot;, &quot;planned&quot;: true}}\"></div><h5>Teacher words</h5><p>“We count on to the o'clock because an hour is 60 minutes.”</p></details>",
    "post": "",
    "add": [
     {
@@ -58236,7 +58120,7 @@
   },
   {
    "q": "smd-back-22dec exit-0",
-   "pre": "ks&quot;: 5}, {&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;10:48&quot;, &quot;to&quot;: &quot;12:05&quot;, &quot;digital&quot;: true}]\" data-meta=\"{&quot;timeline&quot;: {&quot;name&quot;: &quot;Time number line (elapsed time)&quot;, &quot;why&quot;: &quot;Hops along a time number line from a start time to an end time to find the time between.&quot;, &quot;planned&quot;: true}}\"></div><h5>Teacher words</h5><p>“We count on to the o'clock because an hour is 60 minutes.”</p></details>",
+   "pre": "ks&quot;: 5}, {&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;10:48&quot;, &quot;to&quot;: &quot;12:05&quot;, &quot;digital&quot;: true}]\" data-meta=\"{&quot;timeline&quot;: {&quot;name&quot;: &quot;Time number line (elapsed time)&quot;, &quot;why&quot;: &quot;Jumps along a time number line from a start time to an end time to find the time between.&quot;, &quot;planned&quot;: true}}\"></div><h5>Teacher words</h5><p>“We count on to the o'clock because an hour is 60 minutes.”</p></details>",
    "post": "",
    "add": [
     {
@@ -67975,7 +67859,7 @@
   },
   {
    "q": "smd-back-22dec ido-0",
-   "pre": ";7&quot;]]}]\"></div><h5>Teacher words</h5><p>“We walk round each side once.”</p></details>",
+   "pre": ";7&quot;]]}]\"></div><h5>Teacher words</h5><p>“We walk around each side once.”</p></details>",
    "post": "",
    "add": [
     {
@@ -68386,7 +68270,7 @@
       ],
       "say": [
        "Make {1 mark} for each line segment.",
-       "Go round the outside: |4| line segments.",
+       "Go around the outside: |4| line segments.",
        "Look inside: ~1~ more, from corner to corner.",
        "4 + 1 = [5]. There are [5 line segments]. // Mark each one so we do not miss any. // *5* line segments."
       ],
@@ -70421,7 +70305,7 @@
        3
       ],
       "say": [
-       "B is below {(2, 8)}. So its x must be {2}. Check each card.",
+       "B is below {(2, 8)}. So its x is {2}. Check each card.",
        "(8, 6): x is |8|, no. (0, 9): x is |0|, no.",
        "(1, 7): x is ~1~, no. (2, 1): x is ~2~, yes.",
        "B is [(2, 1)]. // A side up and down keeps x the same. // Only *(2, 1)* has x = 2."
@@ -70809,7 +70693,7 @@
        2
       ],
       "say": [
-       "C is level with {(2, 8)}. So its y must be {8}. Check each card.",
+       "C is level with {(2, 8)}. So its y is {8}. Check each card.",
        "(7, 2): y is |2|, no. (9, 7): y is |7|, no.",
        "(8, 8): y is ~8~, yes. (2, 10): y is ~10~, no.",
        "C is [(8, 8)]. // A side across keeps y the same. // Only *(8, 8)* has y = 8."
@@ -72369,7 +72253,7 @@
   },
   {
    "q": "smd-back-22dec pre-1",
-   "pre": ": &quot;8:15&quot;, &quot;to&quot;: &quot;8:50&quot;, &quot;label&quot;: &quot;Clock: 8:15 to 8:50&quot;}]\" data-meta=\"{&quot;timeline&quot;: {&quot;name&quot;: &quot;Time number line (elapsed time)&quot;, &quot;why&quot;: &quot;Hops along a time number line from a start time to an end time to find the time between.&quot;, &quot;planned&quot;: true}}\"></div><h5>Teacher words</h5><p>“An hour has 60 minutes, so we count on to the o'clock first. We do not subtract like whole numbers.”</p></details>",
+   "pre": ": &quot;8:15&quot;, &quot;to&quot;: &quot;8:50&quot;, &quot;label&quot;: &quot;Clock: 8:15 to 8:50&quot;}]\" data-meta=\"{&quot;timeline&quot;: {&quot;name&quot;: &quot;Time number line (elapsed time)&quot;, &quot;why&quot;: &quot;Jumps along a time number line from a start time to an end time to find the time between.&quot;, &quot;planned&quot;: true}}\"></div><h5>Teacher words</h5><p>“An hour has 60 minutes, so we count on to the o'clock first. We do not subtract like whole numbers.”</p></details>",
    "post": "",
    "add": [
     {
@@ -72385,7 +72269,7 @@
   },
   {
    "q": "smd-back-22dec exit-1",
-   "pre": "uot;12:15&quot;, &quot;to&quot;: &quot;14:31&quot;, &quot;label&quot;: &quot;Clock: 12:15 to 14:31&quot;}]\" data-meta=\"{&quot;timeline&quot;: {&quot;name&quot;: &quot;Time number line (elapsed time)&quot;, &quot;why&quot;: &quot;Hops along a time number line from a start time to an end time to find the time between.&quot;, &quot;planned&quot;: true}}\"></div><h5>Teacher words</h5><p>“An hour has 60 minutes, so we count on to the o'clock first. We do not subtract like whole numbers.”</p></details>",
+   "pre": "uot;12:15&quot;, &quot;to&quot;: &quot;14:31&quot;, &quot;label&quot;: &quot;Clock: 12:15 to 14:31&quot;}]\" data-meta=\"{&quot;timeline&quot;: {&quot;name&quot;: &quot;Time number line (elapsed time)&quot;, &quot;why&quot;: &quot;Jumps along a time number line from a start time to an end time to find the time between.&quot;, &quot;planned&quot;: true}}\"></div><h5>Teacher words</h5><p>“An hour has 60 minutes, so we count on to the o'clock first. We do not subtract like whole numbers.”</p></details>",
    "post": "",
    "add": [
     {
@@ -72859,7 +72743,7 @@
   },
   {
    "q": "smd-back-22dec warm-1",
-   "pre": "uot;4:00&quot;}]\"></div><h5>Teacher words</h5><p>“Once round is 60 minutes.”</p></details>",
+   "pre": "uot;4:00&quot;}]\"></div><h5>Teacher words</h5><p>“Once around is 60 minutes.”</p></details>",
    "post": "",
    "add": [
     {
@@ -76613,59 +76497,6 @@
    ]
   }
  ],
- "g5-calculate-angles": [
-  {
-   "q": "smd-back-22dec youdo-6",
-   "pre": "/div><h5>Teacher words</h5><p>“Angles on a straight line meet at one point.”</p></details>",
-   "post": "",
-   "add": [
-    {
-     "k": "sorter",
-     "items": [
-      "1 point",
-      "2 points"
-     ],
-     "groups": [
-      "add to 180°",
-      "we do not know"
-     ],
-     "answers": [
-      0,
-      1
-     ],
-     "work": {
-      "do": "boxes",
-      "items": [
-       [
-        "word 1 point",
-        0,
-        "Side by side at 1 point: they make a straight line"
-       ],
-       [
-        "word 2 points",
-        1,
-        "b is at another point: we can't add them to 180°"
-       ]
-      ],
-      "boxes": [
-       "add to 180°",
-       "we do not know"
-      ],
-      "ask": "Angles add to 180° when they sit [side by side at 1 point] on a line. Check the 2 angles.",
-      "fin": "64° and b are not at the same point: [False].",
-      "why": "2 different points, so the rule does not work.",
-      "echo": "The angles must be at the <b>same point</b>.",
-      "eq": [
-       "b = 116°?",
-       "False"
-      ],
-      "hot": 1,
-      "ans": "False"
-     }
-    }
-   ]
-  }
- ],
  "g5-circles": [
   {
    "q": "smd-back-22dec warm-3",
@@ -78771,9 +78602,9 @@
       ],
       "say": [
        "A rectangle has 4 sides. Opposite sides are {the same}.",
-       "6 + 4 = |10 m|. This is halfway round.",
+       "6 + 4 = |10 m|. This is halfway around.",
        "The next side is 6 m too: 10 + 6 = ~16 m~.",
-       "The last side is 4 m: 16 + 4 = 20. The perimeter is [20 m]. // Perimeter is all the way round. // All the way round: *20 m*."
+       "The last side is 4 m: 16 + 4 = 20. The perimeter is [20 m]. // Perimeter is all the way around. // All the way around: *20 m*."
       ],
       "eq": [
        "Perimeter:",
@@ -86853,6 +86684,50 @@
      }
     }
    ]
+  },
+  {
+   "q": "smd-23dec pre-1",
+   "pre": "&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;rectangle&quot;]}]\"></div>",
+   "post": "<h4>Introduce</h4><p>In this problem we recall rectangles.</p><h4>Teaching point</h4><p>Op",
+   "add": [
+    {
+     "k": "quadgrid",
+     "pts": [
+      [
+       1,
+       1,
+       "A"
+      ],
+      [
+       6,
+       1,
+       "B"
+      ],
+      [
+       6,
+       4,
+       "C"
+      ],
+      [
+       1,
+       4,
+       "D"
+      ]
+     ],
+     "ask": "plot",
+     "shape": "rectangle",
+     "fin": {
+      "say": "A to B and D to C are both 5. B to C and A to D are both 3. Opposite sides are [equal].",
+      "why": "Opposite sides are across from each other.",
+      "echo": "Opposite sides / are equal.",
+      "eq": [
+       "Opposite sides are",
+       "equal"
+      ]
+     },
+     "ex": 1
+    }
+   ]
   }
  ],
  "g5-solve-problems-with-division": [
@@ -90050,7 +89925,7 @@
   },
   {
    "q": "smd-back-22dec warm-3",
-   "pre": "</div><h5>Teacher words</h5><p>“Each tick is 1 more. 7 hops after 10 is 17.”</p></details>",
+   "pre": "</div><h5>Teacher words</h5><p>“Each tick is 1 more. 7 jumps after 10 is 17.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quo",
    "add": [
     {
@@ -91732,7 +91607,7 @@
   },
   {
    "q": "smd-back-22dec warm-3",
-   "pre": "quot;to&quot;: 20}]\"></div><h5>Teacher words</h5><p>“3 hops after 10 is 13.”</p></details>",
+   "pre": "quot;to&quot;: 20}]\"></div><h5>Teacher words</h5><p>“3 jumps after 10 is 13.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quo",
    "add": [
     {
@@ -91839,7 +91714,7 @@
   },
   {
    "q": "smd-back-22dec warm-3",
-   "pre": "quot;to&quot;: 20}]\"></div><h5>Teacher words</h5><p>“6 hops after 10 is 16.”</p></details>",
+   "pre": "quot;to&quot;: 20}]\"></div><h5>Teacher words</h5><p>“6 jumps after 10 is 16.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quo",
    "add": [
     {
@@ -97141,7 +97016,7 @@
   },
   {
    "q": "smd-back-22dec wedo-2",
-   "pre": "er words</h5><p>“Find the date, then go up its column. 14 June is a Sunday.”</p></details>",
+   "pre": "er words</h5><p>“Find the date, then go up its column. June 14 is a Sunday.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: ",
    "add": [
     {
@@ -97390,7 +97265,7 @@
   },
   {
    "q": "smd-back-22dec youdo-7",
-   "pre": "r words</h5><p>“Find the date, then go up its column. 3 March is a Tuesday.”</p></details>",
+   "pre": "r words</h5><p>“Find the date, then go up its column. March 3 is a Tuesday.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: ",
    "add": [
     {
@@ -97790,7 +97665,7 @@
  "k-partition-into-tens-and-ones": [
   {
    "q": "smd-back-22dec warm-2",
-   "pre": "acher words</h5><p>“A quarter turn is 1 of 4 turns to go all the way round.”</p></details>",
+   "pre": "acher words</h5><p>“A quarter turn is 1 of 4 turns to go all the way around.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: ",
    "add": [
     {
@@ -97933,7 +97808,7 @@
   },
   {
    "q": "smd-back-22dec pre-0",
-   "pre": "iv><h5>Teacher words</h5><p>“A 3D shape is solid. We can hold it all round.”</p></details>",
+   "pre": "iv><h5>Teacher words</h5><p>“A 3D shape is solid. We can hold it all around.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: ",
    "add": [
     {
@@ -101654,7 +101529,7 @@
   },
   {
    "q": "smd-back-22dec wedo-3",
-   "pre": ">“The short hand has passed 1, not 2. It is half past 1. Jassim is wrong.”</p><h5>More ideas</h5><p>Fold a paper plate clock in half: the fold goes through 12 and 6. Half way round is 6.</p></details>",
+   "pre": ">“The short hand has passed 1, not 2. It is half past 1. Jassim is wrong.”</p><h5>More ideas</h5><p>Fold a paper plate clock in half: the fold goes through 12 and 6. Half way around is 6.</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is Jassim right?&quot;, &quot;choices&quot;: [&qu",
    "add": [
     {
@@ -101673,7 +101548,7 @@
   },
   {
    "q": "smd-back-22dec youdo-2",
-   "pre": "er plate clock in half: the fold goes through 12 and 6. Half way round is 6.</p></details>",
+   "pre": "er plate clock in half: the fold goes through 12 and 6. Half way around is 6.</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quo",
    "add": [
     {
@@ -102625,33 +102500,6 @@
    ]
   },
   {
-   "q": "smd-back-22dec wedo-3",
-   "pre": "Teacher words</h5><p>“It is almost a cylinder. The bumps make it different.”</p></details>",
-   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: ",
-   "add": [
-    {
-     "k": "shapes3d",
-     "shapes": [
-      "cylinder"
-     ],
-     "show": [
-      "faces"
-     ],
-     "task": {
-      "t": "almost",
-      "a": "castle",
-      "b": "cylinder purple",
-      "same": "curved all round",
-      "diff": "the top",
-      "sw": "curved",
-      "d1": "bumpy",
-      "d2": "flat",
-      "why": "The bumps on top stop it being a cylinder."
-     }
-    }
-   ]
-  },
-  {
    "q": "smd-back-22dec warm-3",
    "pre": "ot;: 2}]\"></div><h5>Teacher words</h5><p>“Star, ball repeats. Next is star.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quo",
@@ -102751,12 +102599,15 @@
     {
      "k": "actionpattern",
      "pattern": "AB",
-     "actions": [
-      "clap",
-      "stamp"
+     "things": [
+      "red circle",
+      "blue circle"
      ],
-     "repeats": 2,
-     "blanks": 2
+     "len": 5,
+     "actions": [
+      "red circle",
+      "blue circle"
+     ]
     }
    ]
   }
@@ -103907,7 +103758,7 @@
  "pk-compare-circles-and-triangles": [
   {
    "q": "smd-back-22dec pre-1",
-   "pre": "t;]}]\"></div><h5>Teacher words</h5><p>“The big circle sticks out all round.”</p></details>",
+   "pre": "t;]}]\"></div><h5>Teacher words</h5><p>“The big circle sticks out all around.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: ",
    "add": [
     {
@@ -104511,59 +104362,6 @@
   }
  ],
  "pk-compare-mass": [
-  {
-   "q": "smd-back-22dec wedo-3",
-   "pre": "5>Teacher words</h5><p>“We test, we do not guess. The small box is heavier.”</p></details>",
-   "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: ",
-   "add": [
-    {
-     "k": "unitmeasure",
-     "mode": "height",
-     "items": [
-      {
-       "name": "big box",
-       "len": 7,
-       "color": "blue"
-      },
-      {
-       "name": "small box",
-       "len": 3,
-       "color": "red"
-      }
-     ],
-     "unit": "cubes",
-     "units": true,
-     "job": {
-      "t": "mass",
-      "res": "small box",
-      "also": "The big box is not heavy here."
-     }
-    },
-    {
-     "k": "scale",
-     "mode": "balance",
-     "left": [
-      "big box"
-     ],
-     "right": [
-      "small box"
-     ],
-     "task": {
-      "t": "heavy",
-      "a": "big box",
-      "b": "small box",
-      "h": 1,
-      "ask": "heavier",
-      "claim": "The big box is heavy.",
-      "who": "A friend",
-      "cl": "big box",
-      "ans": [
-       "small box is heavier"
-      ]
-     }
-    }
-   ]
-  },
   {
    "q": "smd-back-22dec youdo-2",
    "pre": "Teacher words</h5><p>“The key is small but its side is down. It is heavier.”</p></details>",
@@ -105739,7 +105537,7 @@
       "say": [
        "Here are 2 balls. Check the {color}, then the {shape}.",
        "Color: yellow and yellow. |The same|.",
-       "Shape: round and round. They are [the same]. // Everything we check is the same. // They are *the same*."
+       "Shape: around and around. They are [the same]. // Everything we check is the same. // They are *the same*."
       ],
       "eq": [
        "The balls are",
@@ -108406,7 +108204,7 @@
  "pk-create-sorting-rules": [
   {
    "q": "smd-back-22dec wedo-1",
-   "pre": "v><h5>Teacher words</h5><p>“Different colors, all round. Round is the rule.”</p></details>",
+   "pre": "v><h5>Teacher words</h5><p>“Different colors, all around. Round is the rule.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: ",
    "add": [
     {
@@ -109314,7 +109112,7 @@
   },
   {
    "q": "smd-back-22dec wedo-0",
-   "pre": "t;: true}]\"></div><h5>Teacher words</h5><p>“The box is all round teddy: in.”</p></details>",
+   "pre": "t;: true}]\"></div><h5>Teacher words</h5><p>“The box is all around teddy: in.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &q",
    "add": [
     {
@@ -112912,7 +112710,7 @@
      "data": [
       [
        "different",
-       "all round"
+       "all around"
       ],
       [
        "different",
@@ -112931,7 +112729,7 @@
        [
         "pics red round button+purple round button+blue round button+yellow round button",
         "different@1",
-        "all round@2"
+        "all around@2"
        ],
        [
         "pics green square button+yellow star button+red heart button+red square button",
@@ -117384,7 +117182,7 @@
   },
   {
    "q": "smd-back-22dec youdo-1",
-   "pre": "ices&quot;]}]\"></div><h5>Teacher words</h5><p>“Round and round. No corners.”</p></details>",
+   "pre": "ices&quot;]}]\"></div><h5>Teacher words</h5><p>“Around and around. No corners.”</p></details>",
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: ",
    "add": [
     {
@@ -118454,7 +118252,7 @@
       "s0": "Look at the space. It is a house: a triangle on a square.",
       "res": "a house",
       "last": "We made {}",
-      "why": "The square moved over. The triangle turned round.",
+      "why": "The square moved over. The triangle turned around.",
       "echo": "I <b>slide</b> the square. I <b>turn</b> the triangle.",
       "lab": "We make",
       "free": 1
@@ -118859,7 +118657,7 @@
       "s0": "We can make a house. This is one way.",
       "res": "a house",
       "last": "I made {}. You can make another picture",
-      "why": "The square moved over. The triangle turned round.",
+      "why": "The square moved over. The triangle turned around.",
       "echo": "I <b>slid</b> the square. I <b>turned</b> the triangle.",
       "lab": "One way",
       "free": 1
@@ -119531,7 +119329,7 @@
       "say": [
        "Here are 2 buttons. Check the {color}, then the {shape}.",
        "Color: purple and purple. |The same|.",
-       "Shape: round and round. Circle [same]. // Everything we check is the same. // They are *the same*."
+       "Shape: around and around. Circle [same]. // Everything we check is the same. // They are *the same*."
       ],
       "eq": [
        "The buttons are",
@@ -123636,37 +123434,6 @@
    "post": "<div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: ",
    "add": [
     {
-     "k": "gridmap",
-     "job": "same",
-     "cols": 4,
-     "rows": 3,
-     "map": [
-      [
-       0,
-       2,
-       "park"
-      ],
-      [
-       2.6,
-       2,
-       "tree"
-      ],
-      [
-       1.3,
-       0,
-       "pond"
-      ]
-     ],
-     "models": [],
-     "ask": "build",
-     "put": [
-      "park",
-      "tree",
-      "pond"
-     ],
-     "words": "The park, the tree and the pond are in the same places as on the map."
-    },
-    {
      "k": "matchline",
      "a": 3,
      "b": 3,
@@ -125733,7 +125500,7 @@
        [
         "word plate",
         0,
-        "Round and smooth all the way round"
+        "Round and smooth all the way around"
        ],
        [
         "word tree slice",
@@ -128025,7 +127792,7 @@
        "sphere red"
       ],
       "by": "base",
-      "want": "flat all round",
+      "want": "flat all around",
       "abc": 0
      }
     }

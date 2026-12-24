@@ -1,0 +1,987 @@
+{
+ "id": "G5_Number_line_to_10000000",
+ "module": "g5_number_line_to_10000000",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(wide=True, prompt=\"Estimate the number at the arrow.\", svg=nl(8000000, 9000000, 1, labels=\"ends\", arrows=(8500000,)), work=fr(f\"The arrow is about {wb(9)}.\"),\n a=\"8,500,000\", notes=\"The arrow is halfway between 8,000,000 and 9,000,000: the midpoint, 8,500,000.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 8000000, &quot;to&quot;: 9000000, &quot;step&quot;: 100000, &quot;labels&quot;: &quot;all&quot;}]\"></div><h4>Introduce</h4><p>In this problem we estimate with a midpoint.</p><h4>Teaching point</h4><p>The arrow is halfway between 8,000,000 and 9,000,000: 8,500,000.</p><h4>How to do it</h4><ol><li>Find the marks either side.</li><li>Midpoint: 8,500,000.</li></ol><h4>Teacher words</h4><p>“Which marks is it between? Where is halfway?”</p><h4>ELL access</h4><p>Students say: “The *midpoint* / is halfway. | Halfway between 8,000,000 / and 9,000,000 / is about [8,500,000].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: halfway between 8 and 9 is 8 and a half. Then 8,000,000 and 9,000,000.</p><h4>Watch for</h4><p>Writing 8,050,000. Response: “Half of 1,000,000?”</p><h4>If stuck</h4><p>Reteach the prerequisite: half of 1,000,000 is 500,000. Fold a 0 to 1,000,000 strip in half.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 8000000, &quot;to&quot;: 9000000, &quot;step&quot;: 500000, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [8500000]}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;M&quot;, &quot;HTh&quot;, &quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 500000}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Take a paper strip. Write 8,000,000 at one end and 9,000,000 at the other.</li><li>Fold it into 2 equal parts. Count the parts (gaps), not the folds.</li><li>Each part is (9,000,000 − 8,000,000) ÷ 2 = 500,000. The fold is the midpoint: 8,500,000.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;M&quot;, &quot;HTh&quot;, &quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 500000}]\"></div><h5>Visual</h5><ol><li>Draw the line with 2 gaps. Write 500,000 in one gap.</li><li>Label every mark by counting on.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 8000000, &quot;to&quot;: 9000000, &quot;step&quot;: 500000, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [8500000]}]\"></div><h5>Teacher words</h5><p>“Halfway between 8,000,000 and 9,000,000 is 8,500,000.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 8000000, &quot;to&quot;: 9000000, &quot;step&quot;: 100000, &quot;labels&quot;: &quot;all&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;M&quot;, &quot;HTh&quot;, &quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 500000}, {&quot;k&quot;: &quot;arrowcards&quot;, &quot;n&quot;: &quot;500000&quot;}]\"></div>",
+   "steps": {
+    "goal": "We find: about what number the arrow points to.",
+    "steps": [
+     "The arrow is between 8,000,000 and 9,000,000.",
+     "The arrow is right on halfway.",
+     "Half of 1,000,000 is 500,000.",
+     "So the arrow is about 8,500,000."
+    ],
+    "why": "8,000,000 + 500,000 = 8,500,000, the number halfway between 8,000,000 and 9,000,000.",
+    "say": [
+     "It is between 8,000,000 and 9,000,000.",
+     "It is right on halfway.",
+     "It is about 8,500,000."
+    ],
+    "answer": "The arrow is about 8,500,000."
+   },
+   "g3": {
+    "say": "Find the midpoint of the line first.",
+    "ask": "What number is at the arrow?",
+    "right": "8,500,000",
+    "mistake": "Writes 8,050,000: thinks halfway adds 50,000, not 500,000."
+   },
+   "materials": "1 paper strip"
+  },
+  {
+   "for": "wedo-4",
+   "k": 8,
+   "item": "dict(wide=True, prompt=\"The line goes from 0 to 6,000,000 in 4 equal parts. Is the arrow at 4,000,000? Circle it.\",\n svg=nl(0, 6000000, 4, labels=\"ends\", arrows=(4500000,)), work=mc([\"Yes, 4,000,000\", \"No, 3,000,000\", \"No, 4,500,000\"]), a=\"c) No, 4,500,000\",\n notes=\"6,000,000 ÷ 4 = 1,500,000. The arrow is on the 3rd mark: 4,500,000.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 6000000, &quot;step&quot;: 1500000, &quot;labels&quot;: &quot;all&quot;}]\"></div><h4>Introduce</h4><p>In this problem we check an arrow.</p><h4>Teaching point</h4><p>6,000,000 ÷ 4 = 1,500,000. The 3rd mark is 4,500,000.</p><h4>How to do it</h4><ol><li>Count the gaps: 4.</li><li>1,500,000 each.</li><li>Count 3: 4,500,000.</li><li>Circle c).</li></ol><h4>Teacher words</h4><p>“What is each interval worth?”</p><h4>ELL access</h4><p>Students say: “Difference ÷ intervals / = *each interval*. | 6,000,000 ÷ 4 = [1,500,000]. / 3 intervals: [4,500,000]. / I circle [c].”</p><h4>Tier 2-3 access</h4><p>Give the first step: each interval is 1,500,000 is written. Student counts on 3.</p><h4>Watch for</h4><p>Circling a). Response: “Is any mark at 4,000,000?”</p><h4>If stuck</h4><p>Reteach the prerequisite: count the gaps, not the marks. On a 0 to 8 line in 4 gaps, touch each gap: 4 gaps, 2 each.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 6000000, &quot;step&quot;: 1500000, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [4500000]}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;M&quot;, &quot;HTh&quot;, &quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 1500000}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Take a paper strip. Write 0 at one end and 6,000,000 at the other.</li><li>Fold it into 4 equal parts. Count the parts (gaps), not the folds.</li><li>Each part is (6,000,000 − 0) ÷ 4 = 1,500,000. Count 3 parts: 4,500,000.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;M&quot;, &quot;HTh&quot;, &quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 1500000}]\"></div><h5>Visual</h5><ol><li>Draw the line with 4 gaps. Write 1,500,000 in one gap.</li><li>Label every mark by counting on.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 6000000, &quot;step&quot;: 1500000, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [4500000]}]\"></div><h5>Teacher words</h5><p>“Each part is 1,500,000, so no mark is at 4,000,000.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 6000000, &quot;step&quot;: 1500000, &quot;labels&quot;: &quot;all&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;M&quot;, &quot;HTh&quot;, &quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 1500000}, {&quot;k&quot;: &quot;arrowcards&quot;, &quot;n&quot;: &quot;1500000&quot;}]\"></div>",
+   "steps": {
+    "goal": "We decide: is the arrow at 4,000,000?",
+    "steps": [
+     "There are 4 equal gaps from 0 to 6,000,000.",
+     "1 gap: 6,000,000 ÷ 4 = 1,500,000.",
+     "The arrow is 3 gaps after 0.",
+     "So 3 × 1,500,000 = 4,500,000. Circle c)."
+    ],
+    "why": "All the gaps are the same size. We count gaps to find the arrow.",
+    "say": [
+     "Each gap is 1,500,000.",
+     "Count 3 gaps.",
+     "The arrow is at 4,500,000."
+    ],
+    "answer": "c) No, 4,500,000.",
+    "pic": {
+     "fp": "1l8rc33",
+     "make": [
+      [
+       "Take a paper strip for 6,000,000. Fold it into 4 equal parts. How much is 1 part?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "n": [
+           4,
+           1,
+           "?"
+          ],
+          "top": "6,000,000"
+         }
+        ]
+       }
+      ],
+      [
+       "6,000,000 ÷ 4 = 1,500,000. Write 1.5 million on each part.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "n": [
+           4,
+           1,
+           "1.5 million"
+          ],
+          "top": "6,000,000"
+         }
+        ]
+       }
+      ],
+      [
+       "Find the red arrow on the card. It is 3 parts along. Count 3 parts of 1.5 million.",
+       [
+        {
+         "k": "own",
+         "marks": [],
+         "crop": [
+          0,
+          -34,
+          700,
+          196
+         ],
+         "h": 150
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "n": [
+            4,
+            1,
+            "1.5 million"
+           ],
+           "shade": 3,
+           "top": "6,000,000",
+           "under": [
+            [
+             0,
+             2,
+             "?"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Look at the line from 0 to 6,000,000. Find the red arrow.",
+       {
+        "k": "own",
+        "marks": [],
+        "crop": [
+         0,
+         -34,
+         700,
+         196
+        ]
+       }
+      ],
+      [
+       "Count the gaps, not the marks. How many equal gaps are there?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M76.8,82 Q145.1,50 213.4,82",
+          "o"
+         ],
+         [
+          "path",
+          "M213.4,82 Q281.7,50 350,82",
+          "o"
+         ],
+         [
+          "path",
+          "M350,82 Q418.3,50 486.6,82",
+          "o"
+         ],
+         [
+          "path",
+          "M486.6,82 Q554.9,50 623.2,82",
+          "o"
+         ]
+        ],
+        "crop": [
+         0,
+         -34,
+         700,
+         196
+        ]
+       }
+      ],
+      [
+       "There are 4 gaps. 6,000,000 ÷ 4 = ?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M76.8,64 Q145.1,-4 213.4,64",
+          "o"
+         ],
+         [
+          "t",
+          145.1,
+          12,
+          "?",
+          "r",
+          30
+         ]
+        ],
+        "crop": [
+         0,
+         -34,
+         700,
+         196
+        ]
+       }
+      ],
+      [
+       "6,000,000 ÷ 4 = 1,500,000. Write 1,500,000 at the first mark. What is the next mark?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M76.8,64 Q145.1,-4 213.4,64",
+          "o"
+         ],
+         [
+          "t",
+          213.4,
+          130,
+          "1,500,000",
+          "b",
+          15
+         ],
+         [
+          "t",
+          350,
+          130,
+          "?",
+          "r",
+          30
+         ]
+        ],
+        "crop": [
+         0,
+         -34,
+         700,
+         196
+        ]
+       }
+      ],
+      [
+       "The next mark is 3,000,000. Keep counting in 1,500,000s.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M76.8,64 Q145.1,-4 213.4,64",
+          "o"
+         ],
+         [
+          "path",
+          "M213.4,64 Q281.7,-4 350,64",
+          "o"
+         ],
+         [
+          "t",
+          213.4,
+          130,
+          "1,500,000",
+          "b",
+          15
+         ],
+         [
+          "t",
+          350,
+          130,
+          "3,000,000",
+          "b",
+          15
+         ]
+        ],
+        "crop": [
+         0,
+         -34,
+         700,
+         196
+        ]
+       }
+      ],
+      [
+       "So count on to the arrow. Circle a), b) or c).",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M76.8,64 Q145.1,-4 213.4,64",
+           "o"
+          ],
+          [
+           "path",
+           "M213.4,64 Q281.7,-4 350,64",
+           "o"
+          ],
+          [
+           "t",
+           213.4,
+           130,
+           "1,500,000",
+           "b",
+           15
+          ],
+          [
+           "t",
+           350,
+           130,
+           "3,000,000",
+           "b",
+           15
+          ],
+          [
+           "t",
+           486.6,
+           130,
+           "?",
+           "r",
+           30
+          ]
+         ],
+         "crop": [
+          0,
+          -34,
+          700,
+          196
+         ],
+         "h": 170
+        },
+        {
+         "k": "cards",
+         "items": [
+          "a) Yes, 4,000,000",
+          "b) No, 3,000,000",
+          "c) No, 4,500,000"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M76.8,64 Q145.1,-4 213.4,64",
+         "o"
+        ],
+        [
+         "t",
+         145.1,
+         12,
+         "?",
+         "r",
+         30
+        ]
+       ],
+       "crop": [
+        0,
+        -34,
+        700,
+        196
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M76.8,64 Q145.1,-4 213.4,64",
+         "o"
+        ],
+        [
+         "t",
+         213.4,
+         130,
+         "1,500,000",
+         "b",
+         15
+        ],
+        [
+         "t",
+         350,
+         130,
+         "?",
+         "r",
+         30
+        ]
+       ],
+       "crop": [
+        0,
+        -34,
+        700,
+        196
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M76.8,64 Q145.1,-4 213.4,64",
+          "o"
+         ],
+         [
+          "path",
+          "M213.4,64 Q281.7,-4 350,64",
+          "o"
+         ],
+         [
+          "t",
+          213.4,
+          130,
+          "1,500,000",
+          "b",
+          15
+         ],
+         [
+          "t",
+          350,
+          130,
+          "3,000,000",
+          "b",
+          15
+         ],
+         [
+          "t",
+          486.6,
+          130,
+          "?",
+          "r",
+          30
+         ]
+        ],
+        "crop": [
+         0,
+         -34,
+         700,
+         196
+        ],
+        "h": 170
+       },
+       {
+        "k": "cards",
+        "items": [
+         "a) Yes, 4,000,000",
+         "b) No, 3,000,000",
+         "c) No, 4,500,000"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M76.8,64 Q145.1,-4 213.4,64",
+          "o"
+         ],
+         [
+          "path",
+          "M213.4,64 Q281.7,-4 350,64",
+          "o"
+         ],
+         [
+          "path",
+          "M350,64 Q418.3,-4 486.6,64",
+          "o"
+         ],
+         [
+          "t",
+          213.4,
+          130,
+          "1,500,000",
+          "b",
+          19
+         ],
+         [
+          "t",
+          350,
+          130,
+          "3,000,000",
+          "b",
+          19
+         ],
+         [
+          "line",
+          486.6,
+          106,
+          486.6,
+          146,
+          "b"
+         ],
+         [
+          "t",
+          486.6,
+          166,
+          "4,500,000",
+          "b",
+          26
+         ]
+        ],
+        "crop": [
+         0,
+         -34,
+         700,
+         222
+        ],
+        "h": 200
+       },
+       {
+        "k": "cards",
+        "items": [
+         "a) Yes, 4,000,000",
+         "b) No, 3,000,000",
+         "c) No, 4,500,000"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "6,000,000 ÷ 4 = 1,500,000.",
+    "ask": "Is the arrow at 4,000,000?",
+    "right": "c) No, 4,500,000",
+    "mistake": "Chooses a): guesses 4,000,000 and does not find that each part is 1,500,000."
+   },
+   "materials": "1 paper strip"
+  },
+  {
+   "for": "wedo-3",
+   "k": 9,
+   "item": "dict(wide=True, prompt=\"Noor says: “The midpoint of 5,000,000 and 6,000,000 is 5,050,000.” Circle True or False. Explain.\",\n svg=nl(5000000, 6000000, 10, labels=\"ends\"), work=TF + fr(f\"The midpoint is {wb(9)}.\"), a=\"False. 5,500,000\",\n notes=\"Half of 1,000,000 is 500,000, not 50,000. 5,000,000 + 500,000 = 5,500,000.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 5000000, &quot;to&quot;: 6000000, &quot;step&quot;: 100000, &quot;labels&quot;: &quot;all&quot;}]\"></div><h4>Introduce</h4><p>In this problem we check Noor.</p><h4>Teaching point</h4><p>Half of 1,000,000 is 500,000, so the midpoint is 5,500,000. Noor added 50,000.</p><h4>How to do it</h4><ol><li>Difference: 1,000,000.</li><li>Half: 500,000.</li><li>Circle False.</li><li>5,500,000.</li></ol><h4>Teacher words</h4><p>“What is half of 1,000,000?”</p><h4>ELL access</h4><p>Students say: “The *midpoint* is halfway. / Half of 1,000,000 / is 500,000. | The midpoint is [5,500,000]. / Noor is [not right].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: half of 1,000,000 = 500,000. Then add it to 5,000,000.</p><h4>Watch for</h4><p>Agreeing with Noor. Response: “Where is 5,050,000 on the line?”</p><h4>If stuck</h4><p>Reteach the prerequisite: half of 1,000,000 is 500,000. Fold a 0 to 1,000,000 strip in half.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 5000000, &quot;to&quot;: 6000000, &quot;step&quot;: 500000, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [5500000]}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;M&quot;, &quot;HTh&quot;, &quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 500000}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Take a paper strip. Write 5,000,000 at one end and 6,000,000 at the other.</li><li>Fold it into 2 equal parts. Count the parts (gaps), not the folds.</li><li>Each part is (6,000,000 − 5,000,000) ÷ 2 = 500,000. Fold in half: the fold is at 5,500,000, not 5,050,000.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;M&quot;, &quot;HTh&quot;, &quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 500000}]\"></div><h5>Visual</h5><ol><li>Draw the line with 2 gaps. Write 500,000 in one gap.</li><li>Label every mark by counting on.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 5000000, &quot;to&quot;: 6000000, &quot;step&quot;: 500000, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [5500000]}]\"></div><h5>Teacher words</h5><p>“Half of 1,000,000 is 500,000, not 50,000.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 5000000, &quot;to&quot;: 6000000, &quot;step&quot;: 100000, &quot;labels&quot;: &quot;all&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;M&quot;, &quot;HTh&quot;, &quot;TTh&quot;, &quot;Th&quot;, &quot;H&quot;, &quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 500000}, {&quot;k&quot;: &quot;arrowcards&quot;, &quot;n&quot;: &quot;500000&quot;}]\"></div>",
+   "steps": {
+    "goal": "We decide: is the midpoint 5,050,000?",
+    "steps": [
+     "The line is 6,000,000 − 5,000,000 = 1,000,000 long.",
+     "Half of it is 1,000,000 ÷ 2 = 500,000.",
+     "The midpoint is 500,000 after 5,000,000.",
+     "So 5,000,000 + 500,000 = 5,500,000. Circle False."
+    ],
+    "why": "Noor added 50,000. Half of the line is 500,000.",
+    "say": [
+     "Half is 500,000.",
+     "The midpoint is halfway."
+    ],
+    "answer": "False. The midpoint is 5,500,000.",
+    "pic": {
+     "fp": "iqbqp5",
+     "make": [
+      [
+       "Take a paper strip for the jump from 5,000,000 to 6,000,000. How long is the jump?",
+       [
+        {
+         "k": "eq",
+         "rows": [
+          "6,000,000 − 5,000,000 = ?"
+         ]
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "n": [
+            1,
+            2,
+            " ",
+            "o"
+           ],
+           "under": [
+            [
+             0,
+             0,
+             "?"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "6,000,000 − 5,000,000 = 1,000,000. Now fold the strip in half. How much is 1 half?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "n": [
+           2,
+           1,
+           "?"
+          ],
+          "top": "1,000,000"
+         }
+        ]
+       }
+      ],
+      [
+       "1,000,000 ÷ 2 = 500,000. Start at 5,000,000. Is the fold only 50,000 away?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "n": [
+           2,
+           1,
+           "500,000"
+          ],
+          "top": "1,000,000"
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the line. It goes from 5,000,000 to 6,000,000. Count the gaps.",
+       {
+        "k": "own",
+        "marks": [],
+        "crop": [
+         0,
+         -34,
+         700,
+         196
+        ]
+       }
+      ],
+      [
+       "There are 10 gaps. The whole line is 1,000,000. 1,000,000 ÷ 10 = ?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M76.8,64 Q104.12,-4 131.44,64",
+          "o"
+         ],
+         [
+          "t",
+          104.12,
+          14,
+          "?",
+          "r",
+          30
+         ]
+        ],
+        "crop": [
+         0,
+         -34,
+         700,
+         196
+        ]
+       }
+      ],
+      [
+       "1,000,000 ÷ 10 = 100,000. The first mark is 5,100,000.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          131.44,
+          50,
+          "5,100,000",
+          "b",
+          18
+         ],
+         [
+          "line",
+          131.44,
+          62,
+          131.44,
+          70,
+          "b"
+         ]
+        ],
+        "crop": [
+         0,
+         -34,
+         700,
+         196
+        ]
+       }
+      ],
+      [
+       "Noor says 5,050,000. Is this before or after the first mark?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          131.44,
+          50,
+          "5,100,000",
+          "b",
+          18
+         ],
+         [
+          "line",
+          131.44,
+          62,
+          131.44,
+          70,
+          "b"
+         ],
+         [
+          "dot",
+          104.12,
+          86,
+          "r"
+         ],
+         [
+          "line",
+          104.12,
+          -2,
+          104.12,
+          80,
+          "r"
+         ],
+         [
+          "t",
+          140,
+          -16,
+          "Noor: 5,050,000",
+          "r",
+          24
+         ]
+        ],
+        "crop": [
+         0,
+         -34,
+         700,
+         196
+        ]
+       }
+      ],
+      [
+       "It is before the first mark. Noor's number is the red dot. Is it halfway along the line?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "dot",
+          104.12,
+          86,
+          "r"
+         ],
+         [
+          "t",
+          104.12,
+          50,
+          "Noor",
+          "r",
+          20
+         ]
+        ],
+        "crop": [
+         0,
+         -34,
+         700,
+         196
+        ]
+       }
+      ],
+      [
+       "So count 5 gaps from each end. Circle True or False, and write the midpoint.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "dot",
+           104.12,
+           86,
+           "r"
+          ],
+          [
+           "t",
+           104.12,
+           50,
+           "Noor",
+           "r",
+           20
+          ],
+          [
+           "arrow",
+           350,
+           28,
+           350,
+           66,
+           "b"
+          ],
+          [
+           "t",
+           350,
+           8,
+           "?",
+           "b",
+           32
+          ]
+         ],
+         "crop": [
+          0,
+          -34,
+          700,
+          196
+         ],
+         "h": 170
+        },
+        {
+         "k": "cards",
+         "items": [
+          "True",
+          "False"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M76.8,64 Q350.0,-28 623.2,64",
+         "o"
+        ],
+        [
+         "t",
+         350.0,
+         -8,
+         "1,000,000",
+         "k",
+         26
+        ]
+       ],
+       "crop": [
+        0,
+        -50,
+        700,
+        212
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M76.8,64 Q213.4,-28 350,64",
+         "o"
+        ],
+        [
+         "t",
+         213.4,
+         -10,
+         "500,000",
+         "k",
+         26
+        ],
+        [
+         "path",
+         "M350,64 Q486.6,-28 623.2,64",
+         "o"
+        ],
+        [
+         "t",
+         486.6,
+         -10,
+         "500,000",
+         "k",
+         26
+        ]
+       ],
+       "crop": [
+        0,
+        -50,
+        700,
+        212
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M76.8,64 Q213.4,-28 350,64",
+         "o"
+        ],
+        [
+         "t",
+         213.4,
+         -10,
+         "+ 500,000",
+         "k",
+         26
+        ],
+        [
+         "ring",
+         329,
+         64,
+         42,
+         44
+        ]
+       ],
+       "crop": [
+        0,
+        -50,
+        700,
+        212
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "dot",
+          104.12,
+          86,
+          "r"
+         ],
+         [
+          "t",
+          104.12,
+          50,
+          "Noor",
+          "r",
+          22
+         ],
+         [
+          "arrow",
+          350,
+          20,
+          350,
+          66,
+          "b"
+         ],
+         [
+          "t",
+          350,
+          -6,
+          "5,500,000",
+          "b",
+          32
+         ]
+        ],
+        "crop": [
+         0,
+         -50,
+         700,
+         212
+        ],
+        "h": 185
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           "True",
+           [
+            "False",
+            "now"
+           ]
+          ]
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    "ask": "Noor says: “The midpoint of 5,000,000 and 6,000,000 is 5,050,000.” Circle True or False. Explain. {True|*False} // The midpoint is [5,500,000]."
+   },
+   "g3": {
+    "say": "Let's find halfway between 5,000,000 and 6,000,000.",
+    "ask": "Is Noor right?",
+    "right": "False. 5,500,000",
+    "mistake": "Says true: thinks halfway adds 50,000, not 500,000."
+   },
+   "materials": "1 paper strip"
+  }
+ ]
+}

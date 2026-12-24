@@ -1,22 +1,22 @@
 {
  "exit-0": {
-  "goal": "We decide: the type of triangle with sides of 7 cm, 4 cm and 5 cm.",
+  "goal": "We decide: the type of triangle with sides of 6 cm, 6 cm and 4 cm.",
   "steps": [
-   "Read the 3 lengths: 7 cm, 4 cm, 5 cm.",
-   "Are any 2 the same? No.",
-   "No equal sides: scalene.",
-   "So circle c) scalene."
+   "Read the 3 lengths: 6 cm, 6 cm, 4 cm.",
+   "Are any 2 the same? Yes: 6 cm and 6 cm.",
+   "2 equal sides: isosceles.",
+   "So circle b) isosceles."
   ],
-  "why": "7 cm, 4 cm and 5 cm are all different, so no sides are equal.",
+  "why": "2 sides are 6 cm. The third side is 4 cm, so only 2 sides are equal.",
   "say": [
-   "7 cm, 4 cm, 5 cm.",
-   "No equal sides.",
-   "It is scalene.",
-   "I circle c."
+   "6 cm, 6 cm, 4 cm.",
+   "2 equal sides.",
+   "It is isosceles.",
+   "I circle b."
   ],
-  "answer": "It is a scalene triangle.",
+  "answer": "It is an isosceles triangle.",
   "note": "The answer key is empty. The answer (c, scalene) is taken from the guide.",
-  "keep": [{"k": "gk", "p": [["opt", ["a) equilateral", "b) isosceles", "c) scalene"], {"per": 1}]]}, {"k": "shape", "shapes": [{"p": [[0, 0], [7, 0], [2.857, 2.799]], "sides": ["7 cm", "5 cm", "4 cm"]}]}, {"k": "bar", "rows": [{"lab": "7 cm", "parts": [[7, "7", "o"]]}, {"lab": "4 cm", "parts": [[4, "4", "g"]]}, {"lab": "5 cm", "parts": [[5, "5", "b"]]}]}, [{"k": "shape", "shapes": [{"p": [[0, 0], [7, 0], [2.857, 2.799]], "sides": ["7 cm", "5 cm", "4 cm"]}], "h": 200}, {"k": "cards", "items": [["a) equilateral", "3 equal sides"], ["b) isosceles", "2 equal sides"], ["c) scalene", "no equal sides"]], "w": 3}], [{"k": "shape", "shapes": [{"p": [[0, 0], [7, 0], [2.857, 2.799]], "sides": ["7 cm", "5 cm", "4 cm"]}], "h": 200}, {"k": "cards", "items": [["a) equilateral", "3 equal sides"], ["b) isosceles", "2 equal sides"], ["c) scalene", "no equal sides"]], "w": 3, "now": [2]}]]
+  "keep": [{"k": "gk", "p": [["opt", ["a) equilateral", "b) isosceles", "c) scalene"], {"per": 1}]]}, {"k": "bar", "rows": [{"lab": "6 cm", "parts": [[6, "6", "o"]]}, {"lab": "6 cm", "parts": [[6, "6", "g"]]}, {"lab": "4 cm", "parts": [[4, "4", "b"]]}]}, {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [2, 5.657]], "sides": ["4 cm", "6 cm", "6 cm"]}]}, {"k": "gk", "p": [["opt", ["a) equilateral", ["b) isosceles", "now"], "c) scalene"], {"per": 1}]]}]
  },
  "exit-1": {
   "goal": "We decide: is a shape with 3 sides and one curved side a triangle?",
@@ -299,7 +299,7 @@
    "make": [
     ["Make a triangle with 3 straws. All the ends touch.", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [2, 4]], "c": "w"}]}],
     ["Look at the shape on the card. Make it with straws. Cut a piece out of the left straw.", {"k": "own", "marks": [["ring", 3, 80, 35, 34]], "crop": [-26, -8, 170, 154]}],
-    ["Put a finger on the red dot. Move along the straws. Can you go all the way round?", {"k": "own", "marks": [["dot", 25, 82, "r"], ["t", 12, 96, "?", "r", 18]], "crop": [-26, -8, 170, 154]}]
+    ["Put a finger on the red dot. Move along the straws. Can you go all the way around?", {"k": "own", "marks": [["dot", 25, 82, "r"], ["t", 12, 96, "?", "r", 18]], "crop": [-26, -8, 170, 154]}]
    ],
    "see": [
     ["Look at the shape. Look at the ends of the lines.", {"k": "own"}],

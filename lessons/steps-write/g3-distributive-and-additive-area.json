@@ -294,16 +294,17 @@
  "warm-1": {
   "goal": "We find: 347 rounded to the nearest 100.",
   "steps": [
-   "347 is between 300 and 400.",
-   "Mark halfway: 350.",
-   "347 is before halfway.",
-   "347 is nearer 300 than 400.",
+   "Circle the hundreds digit: 3.",
+   "Underline its neighbor: 4. The neighbor decides.",
+   "Look at 4. Is it 4 or less, or 5 or more? || 4 is 4 or less. Let it rest.",
+   "The hundreds digit stays the same: 3.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 347 rounds to 300."
   ],
   "why": "347 is before halfway, 350, so it is nearer 300.",
   "say": [
-   "347 is between 300 and 400.",
-   "It is before halfway.",
+   "4 is 4 or less.",
+   "Let it rest.",
    "347 rounds to 300."
   ],
   "answer": "347 rounds to 300."

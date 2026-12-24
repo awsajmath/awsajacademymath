@@ -9,7 +9,7 @@
   "25d3ceac8c": "*Equal* means / the same amount. | 2 and 2 are [equal]. / I circle [Yes].",
   "00a7fd6d00": "A *double* is 2 groups / the same. | Double 3 is [6]. / 3 + 3 = [6].",
   "9d40d68670": "6 on 2 plates / is *3 and 3*. | *Half* means / [1 of 2 equal groups].",
-  "3873646e9d": "*Half* is 1 of / 2 equal groups. / 4 and 4 are equal. | Half of 8 / is [4].",
+  "b24804a555": "*Half* is 1 of / 2 equal groups. / 4 and 4 are equal. | Half of 8 / is [4].",
   "52696e5ac2": "*Half* is 1 of / 2 equal groups. / 3 and 3 are equal. | I circle [3]. / Half of 6 is [3].",
   "a96a6608ef": "*Half* is 1 of / 2 equal groups. / 2 and 2 are equal. | I color [2]. / Half of 4 is [2].",
   "5355699c59": "2 rows of 5. / Each row is *half*. | Half of 10 / is [5].",
@@ -23,6 +23,8 @@
   "91df8d780a": "2 rows of [8]. / Each row is *half*. | Half of 16 / is [8].",
   "0c08a67148": "5 is *half*. / The whole is double 5. | 5 + 5 = [10]. / 5 is half of [10].",
   "1fa111bf0e": "2 rows of [4]. / Each row is *half*. | Half of 8 is [4], / [not] 2. / It is [false].",
-  "af01d9bca9": "6 is *half*. / The whole is double 6. | 6 + 6 = [12]. / 6 is half of [12]."
+  "af01d9bca9": "6 is *half*. / The whole is double 6. | 6 + 6 = [12]. / 6 is half of [12].",
+  "0b2a5ebe61": "2 rows of 7. / Each row is *half*. | Half of 14 / is [7].",
+  "9210353b56": "9 is *half*. / The whole is 2 groups of 9. | Double 9 is [18]. / 9 is half of [18]."
  }
 }

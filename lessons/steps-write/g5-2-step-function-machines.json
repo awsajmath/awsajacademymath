@@ -297,25 +297,21 @@
  "warm-3": {
   "goal": "We find: 3.47 rounded to the nearest tenth.",
   "steps": [
-   "3.47 is between 3.4 and 3.5.",
-   "Look at the hundredths digit: 7.",
-   "7 is 5 or more, and 5 or more rounds up.",
+   "Circle the tenths digit: 4.",
+   "Underline its neighbor: 7. The neighbor decides.",
+   "Look at 7. Is it 4 or less, or 5 or more? || 7 is 5 or more. Up the score.",
+   "4 tenths and 1 more is how many? || 5 tenths.",
+   "The digit to the right of the tenths becomes 0, so we leave it off.",
    "So 3.47 rounds to 3.5."
   ],
   "why": "3.47 is only 3 hundredths from 3.5. It is 7 hundredths from 3.4.",
   "say": [
-   "3.47 is between 3.4 and 3.5.",
+   "7 is 5 or more.",
+   "Up the score.",
    "It is closer to 3.5."
   ],
   "answer": "3.47 rounded to the nearest tenth is 3.5.",
-  "pic": {
-   "fp": "16jdxuk",
-   "see": [
-    ["3.47 is between 3.4 and 3.5. Mark it on the line. 3.0 is far away.", {"k": "line", "lo": 3.4, "hi": 3.5, "step": 0.01, "lab": "ends", "pts": [[3.47, "3.47"]], "fmt": "d1"}],
-    ["Count the hundredths to each end: 7 back to 3.4 and 3 on to 3.5.", {"+": 1, "jumps": [[3.47, 3.4, "7 hundredths", "b"], [3.47, 3.5, "3 hundredths", "b"]]}],
-    ["So write the end that is closer to 3.47.", {"+": 1, "half": 3.45}]
-   ]
-  }
+  "pic": {"fp": "16jdxuk", "see": [["3.47 is between 3.4 and 3.5. Mark it on the line. 3.0 is far away.", {"k": "line", "lo": 3.4, "hi": 3.5, "step": 0.01, "lab": "ends", "pts": [[3.47, "3.47"]], "fmt": "d1"}], ["Count the hundredths to each end: 7 back to 3.4 and 3 on to 3.5.", {"+": 1, "jumps": [[3.47, 3.4, "7 hundredths", "b"], [3.47, 3.5, "3 hundredths", "b"]]}], ["So write the end that is closer to 3.47.", {"+": 1, "half": 3.45}]], "write": [{"k": "rnd", "rd": {"kind": "one", "it": [["3.47", -1]]}, "at": 0}, {"k": "rnd", "rd": {"kind": "one", "it": [["3.47", -1]]}, "at": 1}, {"k": "rnd", "rd": {"kind": "one", "it": [["3.47", -1]]}, "at": 2}, {"k": "rnd", "rd": {"kind": "one", "it": [["3.47", -1]]}, "at": 3}, {"k": "rnd", "rd": {"kind": "one", "it": [["3.47", -1]]}, "at": 4}, {"k": "rnd", "rd": {"kind": "one", "it": [["3.47", -1]]}, "at": "end"}]}
  },
  "youdo-6": {
   "goal": "We find: one step that does the same as two steps.",
@@ -386,7 +382,8 @@
     ["So write both outputs. Are they the same? Circle Yes or No.", [{"k": "own", "marks": [["t", 232, 24, "2", "b", 28], ["t", 418, 86, "?", "r", 34], ["t", 232, 178, "2", "b", 28], ["t", 418, 240, "?", "r", 34]]}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
   },
-  "fill": ["3", "4"]
+  "fill": ["3", "4"],
+  "mid": {"4": ["4", "4", null]}
  },
  "youdo-5": {
   "goal": "We decide: is Talal correct? Are the outputs the same?",
@@ -424,7 +421,8 @@
     ["So write both outputs. Is Talal correct? Circle Yes or No.", [{"k": "own", "marks": [["t", 232, 24, "5", "b", 28], ["t", 418, 86, "?", "r", 34], ["t", 232, 178, "3", "b", 28], ["t", 418, 240, "?", "r", 34]]}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
   },
-  "fill": ["7", "15"]
+  "fill": ["7", "15"],
+  "mid": {"4": ["15", "15", null]}
  },
  "wedo-3": {
   "goal": "We find: both outputs, and one step that does the same.",

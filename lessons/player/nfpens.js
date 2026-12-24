@@ -23,7 +23,7 @@
   const CSS = `.nf.full .stage{padding-left:84px}
 .nfp{position:fixed;left:0;bottom:0;width:72px;z-index:99991;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;gap:3px;padding:8px 0;background:#fff;color:#1A1614;border-right:2px solid #E5DED1;overflow-y:auto;scrollbar-width:none}
 .nfp[hidden],.nfpc[hidden]{display:none}
-.nfp button{position:relative;width:64px;height:52px;flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:0;border:2px solid transparent;border-radius:8px;background:none;color:inherit;font:700 11px/1 Lexend,'Segoe UI',sans-serif;cursor:pointer;touch-action:manipulation}
+.nfp button{position:relative;width:64px;height:52px;flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;padding:0;border:2px solid transparent;border-radius:8px;background:none;color:inherit;font:700 12px/1 Lexend,'Segoe UI',sans-serif;cursor:pointer;touch-action:manipulation}
 .nfp button svg{width:22px;height:22px}
 .nfp button:hover{background:#F6EEDC}
 .nfp button.on{background:#F6C96A;border-color:#1A1614;color:#1A1614}
@@ -66,7 +66,7 @@
       const k = b.dataset.p, p = page();
       if (k === 'undo') { const was = p.past.pop(); if (was) { p.ink = was.ink; p.marks = was.marks; } }
       else if (k === 'clear') { keep(); p.ink = []; p.marks = {}; }
-      else { tool = k; }
+      else { tool = tool === k && k !== 'point' ? 'point' : k; }        // a second tap on a pen turns it off, as in a lesson
       show();
       const f = rail.querySelector(`[data-p="${k}"]`); if (f && !f.disabled) f.focus({ preventScroll: true });
     });
@@ -180,12 +180,12 @@
       const on = root.classList.contains('full') && root.style.display !== 'none', k = on ? o.key() : '';
       const s = k ? size() : null;
       if (k !== key) { if (k && key && k.split('/')[0] !== key.split('/')[0]) pages = new Map(); if (!k) pages = new Map(); key = k || null; act = cur = null; if (!k) tool = 'point'; }
-      // a pause covers the problem, so its ink waits too
-      rail.hidden = !s; cv.hidden = !s || !!root.querySelector('.paused'); if (!s) { if (root.classList.contains('nfmg')) root.classList.remove('nfmg'); return; }
+      rail.hidden = !s; cv.hidden = !s; if (!s) { if (root.classList.contains('nfmg')) root.classList.remove('nfmg'); return; }
       const T = root.querySelector('.top'), top = T ? T.getBoundingClientRect().bottom : s.top;
       rail.style.top = top + 'px';
       box = { left: 72, top: s.top, width: s.right - 72, height: s.height, right: s.right, bottom: s.bottom };
       Object.assign(cv.style, { left: box.left + 'px', top: box.top + 'px', width: box.width + 'px', height: box.height + 'px' });
+      const adj = root.querySelector('.adj'); cv.style.clipPath = adj ? `inset(0 0 ${Math.max(0, s.bottom - adj.getBoundingClientRect().top)}px 0)` : '';     // no ink on the settings of a paused round
       const r = Math.min(2, window.devicePixelRatio || 1), W = Math.round(box.width * r), H = Math.round(box.height * r); if (cv.width !== W || cv.height !== H) { cv.width = W; cv.height = H; }
       paint(); draw(); paintRail();
     }

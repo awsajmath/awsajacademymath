@@ -2,13 +2,13 @@
  "pre-1": {
   "goal": "We find: how many hours are in 1 day.",
   "steps": [
-   "The hour hand goes round 2 times in 1 day.",
-   "Each time round is 12 hours. Add 12 + 12.",
+   "The hour hand goes around 2 times in 1 day.",
+   "Each time around is 12 hours. Add 12 + 12.",
    "So there are 24 hours in 1 day."
   ],
-  "why": "The hour hand goes round once for 12 hours, and 2 times in a day: 12 + 12 = 24.",
+  "why": "The hour hand goes around once for 12 hours, and 2 times in a day: 12 + 12 = 24.",
   "say": [
-   "The hour hand goes round 2 times.",
+   "The hour hand goes around 2 times.",
    "12 + 12 = 24.",
    "1 day is 24 hours."
   ],
@@ -133,7 +133,7 @@
    "Earlier means it comes first in the day.",
    "10:00 a.m. is before noon.",
    "2:00 p.m. is after noon.",
-   "So 10:00 a.m. is the earlier time."
+   "So circle 10:00 a.m. It is the earlier time."
   ],
   "why": "a.m. comes before p.m. in the day.",
   "say": [
@@ -141,7 +141,8 @@
    "p.m. is after noon.",
    "10:00 a.m. is earlier."
   ],
-  "answer": "10:00 a.m. is the earlier time."
+  "answer": "10:00 a.m. is the earlier time.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]], {}], ["row", ["em", "", "", 20], ["nl", 0, 24, 1, {"w": 588, "l": [], "n": {"0": "12 midnight", "12": "12 noon", "24": "12 midnight"}, "j": [[0, 10, "10:00 a.m.", 1], [12, 14, "2:00 p.m.", 0]]}], ["em", "", "", 20], {"gap": 0}], ["eq", "{b:10:00 a.m.} is earlier.", 30], ["opt", [["10:00 a.m.", "now"], "2:00 p.m."], {}]]}]
  },
  "ido-1": {
   "goal": "We find: does school end at 3:10 a.m. or 3:10 p.m.?",
@@ -149,7 +150,7 @@
    "3:10 a.m. is in the night. It is dark.",
    "3:10 p.m. is after noon. It is light.",
    "School ends in the afternoon.",
-   "So school ends at 3:10 p.m."
+   "So circle 3:10 p.m. School ends in the afternoon."
   ],
   "why": "The afternoon is after noon, and p.m. means after noon.",
   "say": [
@@ -157,7 +158,8 @@
    "After noon is p.m.",
    "School ends at 3:10 p.m."
   ],
-  "answer": "School ends at 3:10 p.m."
+  "answer": "School ends at 3:10 p.m.",
+  "keep": [1, 2, 3, {"k": "gk", "p": [["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]], {}], ["row", ["em", "", "", 20], ["nl", 0, 24, 1, {"w": 588, "l": [], "n": {"0": "12 midnight", "12": "12 noon", "24": "12 midnight"}, "j": [[0, 3.17, "3:10", 0], [12, 15.17, "3:10 p.m.", 1]]}], ["em", "", "", 20], {"gap": 0}], ["eq", "School ends at {b:3:10 p.m.}", 30], ["opt", ["3:10 a.m.", ["3:10 p.m.", "now"]], {}]]}]
  },
  "ido-2": {
   "goal": "We find: the 3 times in order, earliest first.",
@@ -198,7 +200,7 @@
    "All the times are a.m.",
    "Compare the hours: 9, 6, 10 and 7.",
    "6 is the smallest hour.",
-   "So 6:18 a.m. is the earliest time."
+   "So circle b). 6:18 a.m. is the earliest time."
   ],
   "why": "When all the times are a.m., the smallest hour comes first.",
   "say": [
@@ -206,7 +208,8 @@
    "Compare the hours.",
    "6:18 a.m. is the earliest."
   ],
-  "answer": "The earliest time is 6:18 a.m."
+  "answer": "The earliest time is 6:18 a.m.",
+  "keep": [{"k": "gk", "p": [["opt", ["a) 9:13 a.m.", "b) 6:18 a.m.", "c) 10:11 a.m.", "d) 7:59 a.m."], {"per": 2}]]}, {"k": "gk", "p": [["t", "before noon: a.m. hours", "k", 22], ["nl", 5, 12, 1, {"j": [[9, 9.22, "9:13", 1], [6, 6.3, "6:18", 1], [10, 10.18, "10:11", 1], [7, 7.98, "7:59", 1]], "m": {}, "l": 1}]]}, {"k": "gk", "p": [["t", "before noon: a.m. hours", "k", 22], ["nl", 5, 12, 1, {"j": [[9, 9.22, "9:13", 0], [6, 6.3, "6:18", 1], [10, 10.18, "10:11", 0], [7, 7.98, "7:59", 0]], "m": {}, "l": 1}]]}, {"k": "gk", "p": [["t", "before noon: a.m. hours", "k", 22], ["nl", 5, 12, 1, {"j": [[9, 9.22, "9:13", 0], [6, 6.3, "6:18", 1], [10, 10.18, "10:11", 0], [7, 7.98, "7:59", 0]], "m": {}, "l": 1}], ["opt", ["a) 9:13 a.m.", "b) 6:18 a.m.", "c) 10:11 a.m.", "d) 7:59 a.m."], {"per": 2}]]}]
  },
  "youdo-3": {
   "goal": "We find: the latest time.",
@@ -214,7 +217,7 @@
    "All the times are p.m.",
    "Compare the hours: 9, 6, 10 and 7.",
    "10 is the biggest hour.",
-   "So 10:11 p.m. is the latest time."
+   "So circle c). 10:11 p.m. is the latest time."
   ],
   "why": "These are all p.m., from 6 to 10. The biggest hour comes last.",
   "say": [
@@ -222,7 +225,8 @@
    "Compare the hours.",
    "10:11 p.m. is the latest."
   ],
-  "answer": "The latest time is 10:11 p.m."
+  "answer": "The latest time is 10:11 p.m.",
+  "keep": [{"k": "gk", "p": [["opt", ["a) 9:13 p.m.", "b) 6:18 p.m.", "c) 10:11 p.m.", "d) 7:59 p.m."], {"per": 2}]]}, {"k": "gk", "p": [["t", "after noon: p.m. hours", "k", 22], ["nl", 5, 12, 1, {"j": [[9, 9.22, "9:13", 1], [6, 6.3, "6:18", 1], [10, 10.18, "10:11", 1], [7, 7.98, "7:59", 1]], "m": {}, "l": 1}]]}, {"k": "gk", "p": [["t", "after noon: p.m. hours", "k", 22], ["nl", 5, 12, 1, {"j": [[9, 9.22, "9:13", 0], [6, 6.3, "6:18", 0], [10, 10.18, "10:11", 1], [7, 7.98, "7:59", 0]], "m": {}, "l": 1}]]}, {"k": "gk", "p": [["t", "after noon: p.m. hours", "k", 22], ["nl", 5, 12, 1, {"j": [[9, 9.22, "9:13", 0], [6, 6.3, "6:18", 0], [10, 10.18, "10:11", 1], [7, 7.98, "7:59", 0]], "m": {}, "l": 1}], ["opt", ["a) 9:13 p.m.", "b) 6:18 p.m.", "c) 10:11 p.m.", "d) 7:59 p.m."], {"per": 2}]]}]
  },
  "youdo-0": {
   "goal": "We find: is lunch at 12:30 a.m. or 12:30 p.m.?",
@@ -230,7 +234,7 @@
    "12:30 a.m. is just after midnight. It is dark.",
    "12:30 p.m. is just after noon. It is light.",
    "Sara eats lunch in the day.",
-   "So Sara eats lunch at 12:30 p.m."
+   "So circle p.m. Sara eats lunch at 12:30 p.m."
   ],
   "why": "12:30 at lunch is after 12 noon.",
   "say": [
@@ -238,7 +242,8 @@
    "After noon is p.m.",
    "Lunch is at 12:30 p.m."
   ],
-  "answer": "Sara eats lunch at 12:30 p.m."
+  "answer": "Sara eats lunch at 12:30 p.m.",
+  "keep": [1, 2, 3, {"k": "gk", "p": [["em", "🥪", "", 60], ["row", ["em", "", "", 20], ["nl", 0, 24, 1, {"w": 588, "l": [], "n": {"0": "12 midnight", "12": "12 noon", "24": "12 midnight"}, "j": [[0, 0.5, "12:30", 0], [12, 12.5, "12:30 p.m.", 1]]}], ["em", "", "", 20], {"gap": 0}], ["eq", "Lunch is at {b:12:30 p.m.}", 30], ["opt", ["a.m.", ["p.m.", "now"]], {}]]}]
  },
  "youdo-4": {
   "goal": "We find: the earliest time.",
@@ -246,7 +251,7 @@
    "a.m. comes before p.m. Look at 12:13 a.m. and 7:59 a.m.",
    "12:13 a.m. is 13 minutes after midnight.",
    "7:59 a.m. is almost 8 hours after midnight.",
-   "So 12:13 a.m. is the earliest time."
+   "So circle a). 12:13 a.m. is the earliest time."
   ],
   "why": "The day starts at 12 midnight, and 12:13 a.m. is just after it.",
   "say": [
@@ -254,7 +259,8 @@
    "12:13 a.m. is just after midnight.",
    "12:13 a.m. is the earliest."
   ],
-  "answer": "The earliest time is 12:13 a.m."
+  "answer": "The earliest time is 12:13 a.m.",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]], {}], ["row", ["em", "", "", 20], ["nl", 0, 24, 1, {"w": 588, "l": [], "n": {"0": "12 midnight", "12": "12 noon", "24": "12 midnight"}, "j": [[0, 0.22, "12:13", 1], [0, 7.98, "7:59", 1]]}], ["em", "", "", 20], {"gap": 0}]]}, {"k": "gk", "p": [["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]], {}], ["row", ["em", "", "", 20], ["nl", 0, 24, 1, {"w": 588, "l": [], "n": {"0": "12 midnight", "12": "12 noon", "24": "12 midnight"}, "j": [[0, 0.22, "12:13", 1], [0, 7.98, "7:59", 0]]}], ["em", "", "", 20], {"gap": 0}]]}, {"k": "gk", "p": [["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]], {}], ["row", ["em", "", "", 20], ["nl", 0, 24, 1, {"w": 588, "l": [], "n": {"0": "12 midnight", "12": "12 noon", "24": "12 midnight"}, "j": [[0, 0.22, "12:13", 0], [0, 7.98, "7:59", 1]]}], ["em", "", "", 20], {"gap": 0}]]}, {"k": "gk", "p": [["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]], {}], ["row", ["em", "", "", 20], ["nl", 0, 24, 1, {"w": 588, "l": [], "n": {"0": "12 midnight", "12": "12 noon", "24": "12 midnight"}, "j": [[0, 0.22, "12:13", 1], [0, 7.98, "7:59", 0], [12, 12.18, "12:11", 0], [12, 23.3, "11:18", 0]]}], ["em", "", "", 20], {"gap": 0}], ["opt", ["a) 12:13 a.m.", "b) 11:18 p.m.", "c) 12:11 p.m.", "d) 7:59 a.m."], {"per": 2, "z": 34}]]}]
  },
  "youdo-6": {
   "goal": "We find: the 3 times in order, earliest first.",
@@ -270,14 +276,15 @@
    "12:10 p.m. is just after noon.",
    "10:04 p.m. is last."
   ],
-  "answer": "The order is 7:15 a.m., 12:10 p.m., 10:04 p.m."
+  "answer": "The order is 7:15 a.m., 12:10 p.m., 10:04 p.m.",
+  "keep": [1, 2, 3, {"k": "gk", "p": [["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]], {}], ["row", ["em", "", "", 20], ["nl", 0, 24, 1, {"w": 588, "l": [], "n": {"0": "12 midnight", "12": "12 noon", "24": "12 midnight"}, "j": [[0, 7.25, "7:15", 1], [12, 12.17, "12:10", 1], [12, 22.07, "10:04", 1]]}], ["em", "", "", 20], {"gap": 0}], ["trk", ["7:15 a.m.", "12:10 p.m.", "10:04 p.m."], {"j": ["then", "then"], "z": 28}]]}]
  },
  "youdo-7": {
   "goal": "We find: why is Mo wrong about 3:00 a.m.?",
   "steps": [
-   "a.m. is the time before noon.",
+   "The a.m. part of the day stops at 12 noon.",
    "3:00 a.m. is 3 hours after midnight.",
-   "It is dark at 3:00 a.m. It is night.",
+   "Look at the sky at 3:00 a.m. It is dark.",
    "The afternoon is after noon. It is p.m.",
    "So a.m. is before noon, and 3:00 a.m. is in the night."
   ],
@@ -287,7 +294,8 @@
    "3:00 a.m. is in the night.",
    "The afternoon is p.m."
   ],
-  "answer": "a.m. is before noon. It is in the night."
+  "answer": "a.m. is before noon. It is in the night.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]], {}], ["row", ["em", "", "", 20], ["nl", 0, 24, 1, {"w": 588, "l": [], "n": {"0": "12 midnight", "12": "12 noon", "24": "12 midnight"}, "j": [[0, 3, "3:00 a.m.", 1]]}], ["em", "", "", 20], {"gap": 0}], ["eq", "a.m. is {b:before} noon.", 30], ["eq", "3:00 a.m. is in the {b:night}.", 30]]}]
  },
  "ido-0": {
   "goal": "We decide: is this 7:00 a.m. or p.m.?",
@@ -469,6 +477,16 @@
    "8:00 a.m."
   ],
   "answer": "8:00 a.m.",
-  "keep": [[{"k": "gk", "p": [["row", ["clk", 8, 0, {}], ["t", "breakfast", "k", 34], {"gap": 30}]]}], {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 12, 24], "shade": [[0, 12, "y"], [12, 24, "b"]], "pts": [[6, "a.m.", "o"], [12, "noon", "g"], [18, "p.m.", "b"]]}, {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 8, 12, 24], "shade": [[0, 12, "y"]], "pts": [[8, "8:00", "r"], [12, "noon", "g"]]}, [{"k": "gk", "p": [["row", ["clk", 8, 0, {}], ["t", "breakfast", "k", 34], {"gap": 30}]], "h": 230}, {"k": "gk", "p": [["opt", [["a.m.", "now"], "p.m."], {"per": 2}]]}]]
+  "keep": [[{"k": "gk", "p": [["row", ["clk", 8, 0, {}], ["t", "breakfast", "k", 34], {"gap": 30}]]}], {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 12, 24], "shade": [[0, 12, "y"], [12, 24, "b"]], "pts": [[6, "a.m.", "o"], [12, "noon", "g"], [18, "p.m.", "b"]]}, {"k": "line", "lo": 0, "hi": 24, "step": 1, "lab": [0, 8, 12, 24], "shade": [[0, 12, "y"]], "pts": [[8, "8:00", "r"], [12, "noon", "g"]]}, [{"k": "gk", "p": [["row", ["clk", 8, 0, {}], ["t", "breakfast", "k", 34], {"gap": 30}]], "h": 230}, {"k": "gk", "p": [["opt", [["a.m.", "now"], "p.m."], {"per": 2}]]}]],
+  "pic": {"fp": "19tx2gf", "make": [
+    ["Set a clock to 8:00.", {"k": "gk", "p": [["clk", 8, 0, {"lab": "8:00"}]]}],
+    ["Take a day strip. Fold it in the middle. The fold is noon.", {"k": "gk", "p": [["nl", 0, 24, 1, {"l": [0, 12, 24], "n": {"0": "midnight", "12": "noon", "24": "midnight"}}]]}],
+    ["8:00 comes 2 times in 1 day. Put a counter on each 8:00.", {"k": "gk", "p": [["nl", 0, 24, 1, {"l": [0, 12, 24], "n": {"0": "midnight", "12": "noon", "24": "midnight", "8": "8:00", "20": "8:00"}, "m": {"8": "r", "20": "r"}}]]}],
+    ["Which 8:00 is breakfast? Is it before noon or after noon?", [{"k": "gk", "p": [["row", ["em", "🍳", "breakfast", 60], ["clk", 8, 0, {"r": 56}], {"gap": 40}]]}, {"k": "gk", "p": [["nl", 0, 24, 1, {"l": [0, 12, 24], "n": {"0": "midnight", "12": "noon", "24": "midnight", "8": "?", "20": "?"}, "m": {"8": "?", "20": "?"}}]]}]]], "see": [
+    ["Look at the clock. You eat breakfast at 8:00.", {"k": "gk", "p": [["row", ["em", "🍳", "breakfast", 60], ["clk", 8, 0, {"r": 56}], {"gap": 40}]]}],
+    ["Draw 1 day: midnight, noon, midnight.", [{"k": "gk", "p": [["row", ["em", "🍳", "breakfast", 60], ["clk", 8, 0, {"r": 56}], {"gap": 40}]]}, {"k": "gk", "p": [["nl", 0, 24, 1, {"l": [0, 12, 24], "n": {"0": "midnight", "12": "noon", "24": "midnight"}}]]}]],
+    ["a.m. is before noon. p.m. is after noon.", [{"k": "gk", "p": [["row", ["em", "🍳", "breakfast", 60], ["clk", 8, 0, {"r": 56}], {"gap": 40}]]}, {"k": "gk", "p": [["nl", 0, 24, 1, {"l": [0, 12, 24], "n": {"0": "midnight", "12": "noon", "24": "midnight"}, "j": [[0, 12, "a.m."], [12, 24, "p.m."]]}]]}]],
+    ["Breakfast is in the morning. Put a dot at 8:00 in the morning.", [{"k": "gk", "p": [["row", ["em", "🍳", "breakfast", 60], ["clk", 8, 0, {"r": 56}], {"gap": 40}]]}, {"k": "gk", "p": [["nl", 0, 24, 1, {"l": [0, 12, 24], "n": {"0": "midnight", "12": "noon", "24": "midnight", "8": "8:00"}, "m": {"8": "r"}, "j": [[0, 12, "a.m."], [12, 24, "p.m."]]}]]}]],
+    ["So is the dot before noon or after noon? Circle a.m. or p.m.", [{"k": "gk", "p": [["nl", 0, 24, 1, {"l": [0, 12, 24], "n": {"0": "midnight", "12": "noon", "24": "midnight", "8": "8:00"}, "m": {"8": "r"}, "j": [[0, 12, "a.m."], [12, 24, "p.m."]]}]]}, {"k": "cards", "items": ["a.m.", "p.m."]}]]]}
  }
 }

@@ -1,0 +1,35 @@
+{
+ "id": "G4_Regular_and_irregular_polygons",
+ "module": "g4_regular_and_irregular_polygons",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"A square and 2 equilateral triangles make this shape. All sides are equal. Circle regular or irregular. Explain.\", svg=tri([(0, 1), (1.732, 0), (3.732, 0), (5.464, 1), (3.732, 2), (1.732, 2)], s=60, ticks=[1, 1, 1, 1, 1, 1]),\n             work=fr(REG) + fr(\"because\") + lines(1), a=\"Irregular. The sides are equal but the angles are not (60°, 150°).\",\n             notes=\"Joining regular shapes does not always make a regular shape. The angles are 60° and 150°: not equal.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;patternblocks&quot;, &quot;set&quot;: &quot;blocks&quot;, &quot;pieces&quot;: [&quot;square&quot;, &quot;triangle&quot;, &quot;triangle&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we join 3 regular shapes.</p><h4>Teaching point</h4><p>All sides equal, but the angles are 60° and 150°: irregular.</p><h4>How to do it</h4><ol><li>Sides: equal.</li><li>Angles: not equal.</li><li>Irregular.</li></ol><h4>ELL access</h4><p>Students say: “*Regular* means / all sides equal / and all angles equal. | The angles are 60° / and 150°: [not equal]. / It is [irregular].”</p><h4>Tier 2-3 access</h4><p>Give the first step: the sides are equal is written. Student checks the angles.</p><h4>Watch for</h4><p>Saying regular. Response: “Compare an end angle with a top angle.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;patternblocks&quot;, &quot;set&quot;: &quot;blocks&quot;, &quot;pieces&quot;: [&quot;square&quot;, &quot;triangle&quot;, &quot;triangle&quot;]}, {&quot;k&quot;: &quot;protractor&quot;, &quot;deg&quot;: 150}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build the shape: a square pattern block and 2 triangle blocks.</li><li>Compare an end angle with a top angle: different.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;patternblocks&quot;, &quot;set&quot;: &quot;blocks&quot;, &quot;pieces&quot;: [&quot;square&quot;, &quot;triangle&quot;, &quot;triangle&quot;]}]\"></div><h5>Visual</h5><ol><li>Write 60° in the 2 end corners and 150° in the 4 other corners.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;protractor&quot;, &quot;deg&quot;: 150}]\"></div><h5>Teacher words</h5><p>“Equal sides, but the angles are not equal: irregular.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;How it is made&quot;, &quot;Angle&quot;], &quot;rows&quot;: [&quot;2 end corners&quot;, &quot;4 other corners&quot;], &quot;data&quot;: [[&quot;the triangle&quot;, &quot;60\\u00b0&quot;], [&quot;square + triangle&quot;, &quot;150\\u00b0&quot;]], &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Corner&quot;, &quot;How it is made&quot;, &quot;Angle&quot;], &quot;rows&quot;: [[&quot;2 end corners&quot;, &quot;the triangle&quot;, &quot;60\\u00b0@1&quot;], [&quot;4 other corners&quot;, &quot;square + triangle&quot;, &quot;150\\u00b0@2&quot;]], &quot;hl&quot;: [-1, 0, 1, -1], &quot;say&quot;: [&quot;All 6 sides are equal. A regular shape needs {equal angles} too.&quot;, &quot;The 2 end corners are from the triangles: |60\\u00b0|.&quot;, &quot;The other 4 corners are ~90\\u00b0 + 60\\u00b0 = 150\\u00b0~.&quot;, &quot;It is [irregular]. // The sides are equal but the angles are not. // 60\\u00b0 and 150\\u00b0 are *not equal*.&quot;], &quot;eq&quot;: [&quot;The shape is&quot;, &quot;irregular&quot;]}}, {&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [{&quot;name&quot;: &quot;hexagon&quot;, &quot;pts&quot;: &quot;0 100,173 0,373 0,546 100,373 200,173 200&quot;}], &quot;show&quot;: [&quot;sides&quot;, &quot;angles&quot;]}]\"></div>",
+   "steps": {
+    "goal": "We decide: is this shape with a square and 2 triangles regular or irregular?",
+    "steps": [
+     "Check the sides: all sides are equal.",
+     "Check the angles: 60° and 150°.",
+     "The angles are not all equal.",
+     "So circle irregular: equal sides, but the angles are not equal."
+    ],
+    "why": "The end angles are 60° but the other angles are 150°, so the angles are not equal.",
+    "say": [
+     "The sides are equal.",
+     "The angles are not equal.",
+     "It is irregular."
+    ],
+    "answer": "It is irregular because the sides are equal but the angles (60°, 150°) are not."
+   },
+   "g3": {
+    "say": "The sides are equal. Now check the angles too.",
+    "ask": "Are all the angles equal?",
+    "right": "Irregular. The sides are equal but the angles are not (60°, 150°).",
+    "mistake": "Circles regular: checks only the sides, not the angles."
+   },
+   "materials": "1 square pattern block, 2 triangle pattern blocks"
+  }
+ ]
+}

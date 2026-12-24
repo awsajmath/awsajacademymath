@@ -20,7 +20,7 @@
   {"n": 18, "say": "Now the next problem, on your own.", "ask": "What is your answer to problem 4?", "look_for": {"right": "? + 6 = 13 · ? = 7 fish", "mistake": "Skips a step: Read, Circle, Draw, Write, Solve."}},
   {"n": 19, "say": "Mark your own work with a colored pen.", "ask": "What is 17 − 8?", "look_for": {"right": "1: 7 + 6 = 13 apples · 2: 12 − 4 = 8 birds · 3: 17 − 8 = 9 girls · 4: ? + 6 = 13 · ? = 7 fish", "mistake": "Writes 25 for the girls, adding."}},
   {"n": 20, "say": "Show me what you learned today on your own.", "ask": "What is 11 + 3?", "look_for": {"right": "whole ?, parts 11 and 3 · 11 + 3 = 14 pencils", "mistake": "Puts 14 as a part, not the whole."}},
-  {"n": 21, "say": "Saad has more, so add.", "ask": "What is 10 + 4?", "look_for": {"right": "10 + 4 = 14 cars", "mistake": "Writes 6, taking away."}},
+  {"n": 21, "say": "Khalid has more, so add.", "ask": "What is 9 + 4?", "look_for": {"right": "9 + 4 = 13 shells", "mistake": "Writes 5, taking away."}},
   {"n": 22, "say": "Start with 9, then count on 5.", "ask": "What is 9 + 5?", "look_for": {"right": "5 + 9 = 14 cubes", "mistake": "Writes 4, taking away."}},
   {"n": 23, "say": "Fewer is still the gap, so take away.", "ask": "What is 16 − 9?", "look_for": {"right": "16 − 9 = 7 fewer", "mistake": "Writes 25, adding."}},
   {"n": 24, "say": "Parts go on the bottom and the whole goes on top.", "ask": "What is 7 + 8?", "look_for": {"right": "whole ?, parts 7 and 8 · 7 + 8 = 15 cars", "mistake": "Puts 15 in a part box, not ? on top as the whole."}},

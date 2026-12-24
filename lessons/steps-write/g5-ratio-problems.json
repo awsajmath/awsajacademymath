@@ -160,21 +160,22 @@
   "answer": "20 pencils"
  },
  "youdo-5": {
-  "goal": "We find: the blue counters when there are 30 in all.",
+  "goal": "We find: how many girls there are.",
   "steps": [
-   "Bar model: 2 boxes for red, 3 boxes for blue.",
-   "There are 2 + 3 = 5 boxes. 1 box: 30 ÷ 5 = 6.",
-   "The blue counters are 3 boxes.",
-   "So there are 3 × 6 = 18 blue counters."
+   "Girls have more parts: 5 − 3 = 2.",
+   "These 2 parts are the 8 more girls.",
+   "Find 1 part: 8 ÷ 2 = 4.",
+   "So 5 × 4 = 20. There are 20 girls."
   ],
-  "why": "All the boxes are the same size. The total shares into 5 equal boxes.",
+  "why": "The 8 is only the difference. It fills the 2 extra parts, not all the parts.",
   "say": [
-   "5 boxes make 30.",
-   "1 box is 6.",
-   "18 blue counters."
+   "Girls have 2 more parts.",
+   "2 parts are 8.",
+   "1 part is 4.",
+   "5 parts are 20."
   ],
-  "answer": "18 blue counters",
-  "keep": [0, [{"k": "bar", "rows": [{"lab": "red", "n": [2, 1, "6", "r"]}, {"lab": "blue", "n": [3, 1, "6", "b"]}]}, {"k": "eq", "rows": ["30 ÷ 5 = 6"]}], [{"k": "bar", "rows": [{"lab": "red", "n": [2, 1, "6", "r"]}, {"lab": "blue", "n": [3, 1, "6", "b"], "under": [[0, 2, "?"]]}]}, {"k": "eq", "rows": ["3 × 6 = ?"]}], [{"k": "bar", "rows": [{"lab": "red", "n": [2, 1, "6", "r"]}, {"lab": "blue", "n": [3, 1, "6", "b"], "under": [[0, 2, "18"]]}]}, {"k": "eq", "rows": ["3 × 6 = 18"]}]]
+  "answer": "There are 20 girls.",
+  "pic": {"fp": "nklivf", "make": [["Take 3 boxes for boys and 5 boxes for girls. How many more boxes do girls have?", [{"k": "own", "marks": [], "h": 160}, {"k": "eq", "rows": ["5 − 3 = ?"]}]], ["Girls have 2 more boxes. These 2 boxes are the 8 more girls. Share 8 counters into 2 boxes.", [{"k": "gk", "p": [["cu", [[8, "o"]], {"per": 11}]]}, {"k": "grp", "n": 2, "each": 1, "as": "txt", "t": "?", "names": "1 box"}]], ["8 ÷ 2 = 4. Put 4 counters in each of the 5 girls' boxes. How many girls?", [{"k": "grp", "n": 5, "each": 4, "names": "1 box", "done": 2, "c": "o"}, {"k": "eq", "rows": ["5 × 4 = ?"]}]]], "see": [["Read the story two times. Look at the bars. Boys have 3 parts. Girls have 5 parts.", {"k": "own", "marks": []}], ["Girls have more parts. How many more? 5 − 3 = ?", {"k": "own", "marks": [["path", "M260,76 H359 V130 H260 Z", "r"]]}], ["5 − 3 = 2. These 2 parts are the 8 more girls. 8 ÷ 2 = ?", {"k": "own", "marks": [["path", "M260,76 H359 V130 H260 Z", "r"], ["path", "M260,136 V144 H359 V136", "r"], ["t", 309.6, 158, "8 more", "r", 20], ["t", 284.6, 103, "?", "r", 30], ["t", 334.6, 103, "?", "r", 30]], "crop": [0, 0, 372, 172]}], ["8 ÷ 2 = 4. All the parts are the same size. Write 4 in every part.", {"k": "own", "marks": [["path", "M260,76 H359 V130 H260 Z", "r"], ["path", "M260,136 V144 H359 V136", "r"], ["t", 309.6, 158, "8 more", "r", 20], ["t", 134.6, 103, "4", "n", 28], ["t", 184.6, 103, "4", "n", 28], ["t", 234.6, 103, "4", "n", 28], ["t", 284.6, 103, "4", "n", 28], ["t", 334.6, 103, "4", "n", 28], ["t", 134.6, 31, "4", "n", 28], ["t", 184.6, 31, "4", "n", 28], ["t", 234.6, 31, "4", "n", 28]], "crop": [0, 0, 372, 172]}], ["So find 5 parts of 4. Write how many girls there are.", [{"k": "own", "marks": [["path", "M109.6,76 H359.6 V130 H109.6 Z", "r"], ["t", 134.6, 103, "4", "n", 28], ["t", 184.6, 103, "4", "n", 28], ["t", 234.6, 103, "4", "n", 28], ["t", 284.6, 103, "4", "n", 28], ["t", 334.6, 103, "4", "n", 28], ["t", 134.6, 31, "4", "n", 28], ["t", 184.6, 31, "4", "n", 28], ["t", 234.6, 31, "4", "n", 28]], "h": 160}, {"k": "eq", "rows": ["5 × 4 = ?"]}]]]}
  },
  "warm-1": {
   "goal": "We find: the temperature after it gets 5 °C colder.",
@@ -526,35 +527,57 @@
   "fill": ["8", "15", "8", "15"]
  },
  "youdo-6": {
-  "goal": "We find: how many girls there are.",
+  "goal": "We find: the blue counters when there are 30 in all.",
   "steps": [
-   "Girls have more parts: 5 − 3 = 2.",
-   "These 2 parts are the 8 more girls.",
-   "Find 1 part: 8 ÷ 2 = 4.",
-   "So 5 × 4 = 20. There are 20 girls."
+   "Bar model: 2 boxes for red, 3 boxes for blue.",
+   "There are 2 + 3 = 5 boxes. 1 box: 30 ÷ 5 = 6.",
+   "The blue counters are 3 boxes.",
+   "So there are 3 × 6 = 18 blue counters."
   ],
-  "why": "The 8 is only the difference. It fills the 2 extra parts, not all the parts.",
+  "why": "All the boxes are the same size. The total shares into 5 equal boxes.",
   "say": [
-   "Girls have 2 more parts.",
-   "2 parts are 8.",
-   "1 part is 4.",
-   "5 parts are 20."
+   "5 boxes make 30.",
+   "1 box is 6.",
+   "18 blue counters."
   ],
-  "answer": "There are 20 girls.",
-  "pic": {
-   "fp": "nklivf",
-   "make": [
-    ["Take 3 boxes for boys and 5 boxes for girls. How many more boxes do girls have?", [{"k": "own", "marks": [], "h": 160}, {"k": "eq", "rows": ["5 − 3 = ?"]}]],
-    ["Girls have 2 more boxes. These 2 boxes are the 8 more girls. Share 8 counters into 2 boxes.", [{"k": "gk", "p": [["cu", [[8, "o"]], {"per": 11}]]}, {"k": "grp", "n": 2, "each": 1, "as": "txt", "t": "?", "names": "1 box"}]],
-    ["8 ÷ 2 = 4. Put 4 counters in each of the 5 girls' boxes. How many girls?", [{"k": "grp", "n": 5, "each": 4, "names": "1 box", "done": 2, "c": "o"}, {"k": "eq", "rows": ["5 × 4 = ?"]}]]
-   ],
-   "see": [
-    ["Read the story two times. Look at the bars. Boys have 3 parts. Girls have 5 parts.", {"k": "own", "marks": []}],
-    ["Girls have more parts. How many more? 5 − 3 = ?", {"k": "own", "marks": [["path", "M260,76 H359 V130 H260 Z", "r"]]}],
-    ["5 − 3 = 2. These 2 parts are the 8 more girls. 8 ÷ 2 = ?", {"k": "own", "marks": [["path", "M260,76 H359 V130 H260 Z", "r"], ["path", "M260,136 V144 H359 V136", "r"], ["t", 309.6, 158, "8 more", "r", 20], ["t", 284.6, 103, "?", "r", 30], ["t", 334.6, 103, "?", "r", 30]], "crop": [0, 0, 372, 172]}],
-    ["8 ÷ 2 = 4. All the parts are the same size. Write 4 in every part.", {"k": "own", "marks": [["path", "M260,76 H359 V130 H260 Z", "r"], ["path", "M260,136 V144 H359 V136", "r"], ["t", 309.6, 158, "8 more", "r", 20], ["t", 134.6, 103, "4", "n", 28], ["t", 184.6, 103, "4", "n", 28], ["t", 234.6, 103, "4", "n", 28], ["t", 284.6, 103, "4", "n", 28], ["t", 334.6, 103, "4", "n", 28], ["t", 134.6, 31, "4", "n", 28], ["t", 184.6, 31, "4", "n", 28], ["t", 234.6, 31, "4", "n", 28]], "crop": [0, 0, 372, 172]}],
-    ["So find 5 parts of 4. Write how many girls there are.", [{"k": "own", "marks": [["path", "M109.6,76 H359.6 V130 H109.6 Z", "r"], ["t", 134.6, 103, "4", "n", 28], ["t", 184.6, 103, "4", "n", 28], ["t", 234.6, 103, "4", "n", 28], ["t", 284.6, 103, "4", "n", 28], ["t", 334.6, 103, "4", "n", 28], ["t", 134.6, 31, "4", "n", 28], ["t", 184.6, 31, "4", "n", 28], ["t", 234.6, 31, "4", "n", 28]], "h": 160}, {"k": "eq", "rows": ["5 × 4 = ?"]}]]
-   ]
-  }
+  "answer": "18 blue counters",
+  "keep": [0, [{"k": "bar", "rows": [{"lab": "red", "n": [2, 1, "6", "r"]}, {"lab": "blue", "n": [3, 1, "6", "b"]}]}, {"k": "eq", "rows": ["30 ÷ 5 = 6"]}], [{"k": "bar", "rows": [{"lab": "red", "n": [2, 1, "6", "r"]}, {"lab": "blue", "n": [3, 1, "6", "b"], "under": [[0, 2, "?"]]}]}, {"k": "eq", "rows": ["3 × 6 = ?"]}], [{"k": "bar", "rows": [{"lab": "red", "n": [2, 1, "6", "r"]}, {"lab": "blue", "n": [3, 1, "6", "b"], "under": [[0, 2, "18"]]}]}, {"k": "eq", "rows": ["3 × 6 = 18"]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: the cups of flour for 18 cups of milk.",
+  "steps": [
+   "Bar model: 3 boxes for the milk, 4 boxes for the flour.",
+   "There are 18 cups of milk. 1 box: 18 ÷ 3 = 6. Write 6 in every box.",
+   "The cups of flour are 4 boxes.",
+   "So there are 4 × 6 = 24 cups of flour."
+  ],
+  "why": "All the boxes are the same size. Find 1 box first.",
+  "say": [
+   "18 cups fill 3 boxes.",
+   "1 box is 6.",
+   "24 cups of flour."
+  ],
+  "answer": "24 cups of flour",
+  "ask": "Milk : flour = 3 : 4. There are 18 cups of milk. Find the cups of flour. // [24] cups of flour",
+  "pic": {"fp": "1hajbpg", "first": true, "make": [["Take 18 cubes for the milk. Share them into 3 equal towers.", {"k": "arr", "r": 6, "c": 3, "as": "cube", "top": "milk"}], ["Make 4 towers of the same height for the flour. How many cubes are for the flour?", {"k": "arr", "r": 6, "c": 7, "as": "cube", "cuts": [3], "top": "milk: 3 towers    flour: 4 towers"}]], "see": [["Look at the bars. Milk has 3 boxes. Flour has 4 boxes. All the boxes are the same size.", {"k": "own", "marks": []}], ["18 cups of milk fill 3 boxes. Find 1 box: 18 ÷ 3 = ?", {"k": "bar", "rows": [{"lab": "milk", "n": [3, 6, "?", "b"], "top": "18"}, {"lab": "flour", "n": [4, 6, "?", "y"]}]}], ["18 ÷ 3 = 6. Write 6 in every box. How much is in the 4 flour boxes?", {"k": "bar", "rows": [{"lab": "milk", "n": [3, 6, "6", "b"], "top": "18"}, {"lab": "flour", "n": [4, 6, "6", "y"], "under": [[0, 3, "?"]]}]}], ["So write the cups of flour: 4 boxes of 6.", {"k": "bar", "rows": [{"lab": "milk", "n": [3, 6, "6", "b"], "top": "18"}, {"lab": "flour", "n": [4, 6, "6", "y"], "under": [[0, 3, "?"]]}]}]], "write": [{"k": "own", "marks": []}, {"k": "bar", "rows": [{"lab": "milk", "n": [3, 6, "6", "b"], "top": "18"}, {"lab": "flour", "n": [4, 6, "6", "y"]}]}, {"k": "bar", "rows": [{"lab": "milk", "n": [3, 6, "6", "b"], "top": "18"}, {"lab": "flour", "n": [4, 6, "6", "y"], "under": [[0, 3, "?"]]}]}, {"k": "bar", "rows": [{"lab": "milk", "n": [3, 6, "6", "b"], "top": "18"}, {"lab": "flour", "n": [4, 6, "6", "y"], "under": [[0, 3, "24"]]}]}]}
+ },
+ "youdo-9": {
+  "goal": "We find: the ratio that is the same as 3 : 4.",
+  "steps": [
+   "The same ratio has both numbers times the same number.",
+   "3 × 2 = 6. Multiply the 4 by 2 too.",
+   "12 is 3 × 4, but 4 × 4 = 16, not 13. 4 : 5 and 5 : 6 only add.",
+   "So 4 × 2 = 8. Circle d) 6 : 8."
+  ],
+  "why": "2 groups of 3 : 4 have 6 and 8. Every group is still 3 : 4.",
+  "say": [
+   "Multiply both by 2.",
+   "6 : 8 matches 3 : 4."
+  ],
+  "answer": "d) 6 : 8 is the same as 3 : 4.",
+  "pic": {"fp": "uzrtpg", "make": [["Make 1 group: 3 red counters and 4 blue counters. That is 3 : 4.", {"k": "arr", "r": 7, "c": 1, "as": "dot", "rcuts": [3]}], ["Make 1 more group the same. The ratio is still 3 red for every 4 blue.", {"k": "arr", "r": 7, "c": 2, "as": "dot", "rcuts": [3]}], ["Count all the red. Count all the blue. Find your 2 numbers on the cards.", [{"k": "arr", "r": 7, "c": 2, "as": "dot", "rcuts": [3], "side": "? : ?"}, {"k": "cards", "items": ["a) 4 : 5", "b) 5 : 6", "c) 12 : 13", "d) 6 : 8"]}]]], "see": [["Make a table. 3 red go with 4 blue.", {"k": "tab", "head": ["red", "blue"], "rows": [["3", "4"]], "hr": [0]}], ["Make 2 groups. Multiply the 3 and the 4 by the same number.", {"k": "tab", "head": ["red", "blue"], "rows": [["3", "4"], ["6", "?"]], "hr": [1], "side": [[0, 1, "× 2"]]}], ["Look at 4 : 5. It is 1 group and 1 red, 1 blue more. The extra part is not a full group.", {"k": "grp", "n": 2, "each": 1, "t": ["3 red, 4 blue", "1 red, 1 blue"], "as": "txt", "names": ["1 group", "not a group"]}], ["Look at 12 : 13. 12 red is 4 groups of 3. 4 groups of 4 blue is 16, not 13.", {"k": "tab", "head": ["red", "blue"], "rows": [["3", "4"], ["12", "16"]], "hr": [1], "side": [[0, 1, "× 4"]]}], ["So write the blue for 6 red. Circle the ratio that matches.", [{"k": "tab", "head": ["red", "blue"], "rows": [["3", "4"], ["6", "?"]], "hr": [1], "side": [[0, 1, "× 2"]]}, {"k": "cards", "items": ["a) 4 : 5", "b) 5 : 6", "c) 12 : 13", "d) 6 : 8"]}]]]},
+  "fill": [
+   "8"
+  ]
  }
 }

@@ -2,10 +2,10 @@
  "slug": "g2-right-angles",
  "lines": {
   "dfed91ee14": "Smaller: 2 × 5 first (5, 10), then 6 × 5.",
-  "12d3e380fd": "Act it out: student faces the front, then makes a quarter turn the way clock hands go. Then the arrow.",
+  "0776b959b7": "Act it out: student faces the front, then makes a quarter turn the way clock hands go. Then the arrow.",
   "a720ca8860": "Fewer: do the ones only (4 − 3 = 1). Then the tens (5 − 2).",
   "2972046f83": "Fewer: do the ones only (6 + 2 = 8). Then the tens (3 + 4).",
-  "22f7aed892": "Act it out: student makes 1 quarter turn, then 2, then 4. Ask, where do you face now?",
+  "122171c796": "Act it out: student makes 1 quarter turn, then 2, then 4. Ask, where do you face now?",
   "b5803cf8ac": "Smaller: count the 3 corners of a triangle first, then the 4 of the rectangle.",
   "bc100e1070": "Act it out: student makes 1 quarter turn, then 1 more. Ask, where do you face now?",
   "26795ac6a9": "Prerequisite first: fold the checker and test the corner of a book. Then test the turned angle.",
@@ -24,6 +24,7 @@
   "d72282a78a": "Choice of 2: point to the square corner and one slanted corner. Ask, which one fits?",
   "a48cb058bc": "Fewer: do the first sentence only, turning the body. Then the other 2.",
   "1e60dbf771": "Fewer: the quarter turn only first (1 right angle). Then add the half turn (2).",
-  "48e60110ce": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+  "48e60110ce": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "de0c535664": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

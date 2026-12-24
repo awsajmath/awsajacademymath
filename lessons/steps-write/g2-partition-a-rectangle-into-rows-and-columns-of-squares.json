@@ -234,7 +234,8 @@
    "The ones stay the same.",
    "45 + 30 = 75."
   ],
-  "answer": "45 + 30 = 75."
+  "answer": "45 + 30 = 75.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 4, 5, {"a": [0, 3, 0]}], ["eq", "4 tens + 3 tens = {b:7} tens", 30]]}, {"k": "gk", "p": [["b10", 0, 4, 5, {"a": [0, 3, 0]}], ["eq", "7 tens and {r:5} ones", 30]]}, {"k": "gk", "p": [["nl", 40, 80, 10, {"j": [[45, 55, "+10"], [55, 65, "+10"], [65, 75, "+10"]], "m": {"45": "r", "75": "b"}, "l": [40, 50, 60, 70, 80]}], ["eq", "45 + 30 = {b:75}", 38]]}]
  },
  "pre-0": {
   "goal": "We find: how many squares.",
@@ -641,5 +642,32 @@
     ["So add all 4 rows. Is the total 8? Circle Yes or No.", [{"k": "own", "marks": [["t", 199.2, 26.0, "4", "b", 30], ["t", 199.2, 66.0, "4", "b", 30], ["t", 199.2, 106.0, "4", "b", 30], ["t", 199.2, 146.0, "4", "b", 30]], "crop": [-63.4, 0, 298.7, 172], "h": 190}, {"k": "gk", "p": [["eq", "4 + 4 + 4 + 4 = [?]", 36], ["opt", ["Yes", "No"], {"per": 2}]]}]]
    ]
   }
+ },
+ "exit-0": {
+  "goal": "We find: how many squares are in 2 rows and 4 columns.",
+  "steps": [
+   "Join the side marks. 1 line makes 2 rows.",
+   "Join the top and bottom marks. 3 lines make 4 columns.",
+   "Count 1 row. || There are 4 squares.",
+   "Add the 2 rows: 4 + 4 = 8.",
+   "So there are 8 squares."
+  ],
+  "why": "The rows are equal, so we add 4 for each row.",
+  "say": [
+   "2 rows of 4.",
+   "4 + 4 = 8.",
+   "There are 8 squares."
+  ],
+  "answer": "2 rows and 4 columns make 8 squares.",
+  "pic": {"fp": "6yedrk", "make": [
+    ["Take a paper rectangle.", {"k": "gk", "p": [["rect", ["", "", "", ""], {"r": 2}]]}],
+    ["Fold the top down to the bottom. Open it: 2 rows.", {"k": "gk", "p": [["rect", ["", "", "", ""], {"r": 2, "g": [1, 2]}]]}],
+    ["Fold side to side 2 times. Open it: 4 columns.", {"k": "gk", "p": [["rect", ["", "", "", ""], {"r": 2, "g": [4, 2]}]]}],
+    ["Count the squares. How many are there?", [{"k": "gk", "p": [["rect", ["", "", "", ""], {"r": 2, "g": [4, 2]}]]}, {"k": "eq", "rows": ["1, 2, 3, 4, ... ?"]}]]], "see": [
+    ["We need 2 rows and 4 columns. Find the small marks.", {"k": "own", "crop": [0, 0, 250, 112]}],
+    ["Join the side marks. 1 line across makes 2 rows.", {"k": "own", "marks": [["line", 6, 56, 206, 56, "r"]], "crop": [0, 0, 250, 112]}],
+    ["Join the top and bottom marks. 3 lines make 4 columns.", {"k": "own", "marks": [["line", 6, 56, 206, 56, "r"], ["line", 56, 6, 56, 106, "b"], ["line", 106, 6, 106, 106, "b"], ["line", 156, 6, 156, 106, "b"]], "crop": [0, 0, 250, 112]}],
+    ["Count the squares in the top row. How many are there?", {"k": "own", "marks": [["line", 6, 56, 206, 56, "r"], ["line", 56, 6, 56, 106, "b"], ["line", 106, 6, 106, 106, "b"], ["line", 156, 6, 156, 106, "b"], ["t", 31, 31, "1", "k", 26], ["t", 81, 31, "2", "k", 26], ["t", 131, 31, "3", "k", 26], ["t", 181, 31, "?", "k", 26]], "crop": [0, 0, 250, 112]}],
+    ["So add the 2 rows. Write how many squares.", [{"k": "own", "marks": [["line", 6, 56, 206, 56, "r"], ["line", 56, 6, 56, 106, "b"], ["line", 106, 6, 106, 106, "b"], ["line", 156, 6, 156, 106, "b"], ["t", 230, 31, "4", "r", 28], ["t", 230, 81, "4", "r", 28]], "crop": [0, 0, 250, 112]}, {"k": "eq", "rows": ["4 + 4 = ?"]}]]]}
  }
 }

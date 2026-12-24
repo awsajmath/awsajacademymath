@@ -3,7 +3,7 @@
  "scripts": {
   "ddc42183de": "I count / in *5s*. | 5, 10, 15, [20].",
   "d05ee19d43": "Compare the *tens* first. / 7 tens is [more] / than 4 tens. | [74] is greater / than 47.",
-  "b574f588c3": "A *side* is / a straight edge. | A triangle has / [3] sides.",
+  "a8dd27d3aa": "A *side* is / a straight edge. | A triangle has / [3] sides.",
   "b4fe497238": "A rod is *1 ten*. / Count tens, then ones. | 2 tens and 5 ones / is [25].",
   "f68c576cb4": "The *empty boxes* / show the missing part. | 6 and [4] / make 10.",
   "f8d71a65cc": "The *parts* / make the whole. | 8 + 2 = [10]. / The whole is [10].",
@@ -24,6 +24,8 @@
   "c730d3c20b": "*Equal* means / the same amount. / Subtract starts with 10. | I cross out / [7 − 3 = 10] / and [3 − 10 = 7].",
   "a50c58f417": "The whole is 18. / The *parts* are 11 and 7. / Add in either order. | 11 + [7] = 18. / 18 − 11 = [7]. / 18 − 7 = [11].",
   "12e2ee8fe6": "The whole is 15. / Find the *missing part*. | 13 + [2] = 15. / 15 − [2] = 13.",
-  "7654913703": "3 and 7 make 10. / 13 is *10 more*. | 13 + 7 = [20] / 20 − 7 = [13]."
+  "7654913703": "3 and 7 make 10. / 13 is *10 more*. | 13 + 7 = [20] / 20 − 7 = [13].",
+  "23f4052a70": "The *parts* / make the whole. | 7 + 9 = [16]. / [16] − 9 = [7].",
+  "3ed4c6de18": "3 numbers make *4 facts*. / The whole is 13. / Add in either order. | 9 + [4] = 13. / 13 − 9 = [4]. / 13 − 4 = [9]."
  }
 }

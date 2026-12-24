@@ -544,7 +544,7 @@ def drop_extra(L, moved):
     """The next Extra Practice problem to leave out when the sheet is over EXTRA_CAP pages, or None:
     a We Do first (the last one), then the latest ★★★ You Do, then ★★, then ★, never the last one of a star level;
     then a moved exit problem."""
-    wd = [x for x in moved if x[0] == 'wedo']
+    wd = [x for x in moved if x[0] == 'wedo' or x[0] == 'youdo' and 'xp_for' in L['youdo'][x[1]]]   # or the new problem in its place (extra_new.py)
     if wd: return wd[-1]
     yd = [x for x in moved if x[0] == 'youdo']
     for st in (3, 2, 1):
@@ -640,6 +640,7 @@ def build_pdf(L, pdf_path, extra_path=None):
     nwm = max(0, len(wcand) - 2) if 'wedo' not in L.get('sheet_skip', ()) else 0
     if L.get('grade') == 'Kindergarten':
         n3 = sum(1 for p in L['youdo'] if p.get('stars', 1) >= 3)
+        n3 += sum(1 for p in L['youdo'] if p.get('extra') is True and p.get('stars', 1) < 3)   # these always move
         plans = [(0, r) for r in range(n3 + 1)] + [(m, r) for m in range(1, nwm + 1) for r in range(n3, len(order) + 1)]
     else:
         plans = [(m, r) for m in range(nwm + 1) for r in range(len(order) + 1)]
@@ -666,7 +667,10 @@ def build_pdf(L, pdf_path, extra_path=None):
     ok = best[0][0] == 0
     rep = _print(M, level, t, pages, fc, pdf_path, kid=True)
     # Extra Practice, in lesson order: the We Do that moved, the You Do that moved, then the other exit problems
-    moved = ([['wedo', i] for i in range(nw) if i not in wedo] + [['youdo', i] for i in range(n) if i not in keep] +
+    # (a We Do is never printed again: the new problem written for it takes its place, extra_new.py)
+    xnew = {i: [['youdo', j] for j, p in enumerate(L['youdo']) if p.get('xp_for') == i and j not in keep] for i in range(nw) if i not in wedo}
+    moved = ([x for i in xnew for x in xnew[i] or [['wedo', i]]] +
+             [['youdo', i] for i in range(n) if i not in keep and not any(['youdo', i] in v for v in xnew.values())] +
              [['exit', i] for i in range(nx) if i not in exits])
     rep.update(mstepCompact=mcomp, cap=cap, overCap=len(pages) > cap or bool(best[0][1] >= 100), youdo=keep, wedo=wedo, exits=exits, exitSmall=small, extra=moved, extraPages=0, extraPdf=None)
     dropped = []

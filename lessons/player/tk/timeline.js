@@ -546,8 +546,8 @@
     const st = [{ say: `Look at the long hand. It points to ${on}.`, D: V }];
     let say, why, echo;
     if (mm === 0) { say = `The long hand is on 12. The short hand is on ${R0.hr}. It is ${Aa(R0.ans)}.`; why = 'The long hand on 12 means o\'clock.'; echo = 'Long hand on 12: o\'clock.'; }
-    else if (mm === 30) { say = `The long hand is on 6: half way round. 30 minutes after ${R0.hr} is ${Aa(R0.ans)}.`; why = 'Half way round the clock is 30 minutes: half past.'; echo = 'Half way round is half past.'; }
-    else if (mm === 15) { say = `The long hand is on 3: a quarter of the way around. 15 minutes after ${R0.hr} is ${Aa(R0.ans)}.`; why = 'A quarter of the way round is 15 minutes: quarter past.'; echo = 'A quarter round is quarter past.'; }
+    else if (mm === 30) { say = `The long hand is on 6: half way around. 30 minutes after ${R0.hr} is ${Aa(R0.ans)}.`; why = 'Half way around the clock is 30 minutes: half past.'; echo = 'Half way around is half past.'; }
+    else if (mm === 15) { say = `The long hand is on 3: a quarter of the way around. 15 minutes after ${R0.hr} is ${Aa(R0.ans)}.`; why = 'A quarter of the way around is 15 minutes: quarter past.'; echo = 'A quarter round is quarter past.'; }
     else if (R0.to) { say = `The long hand is on ${on}. ${60 - mm} minutes before ${R0.hr} is ${Aa(R0.ans)}.`; why = `${60 - mm} minutes before the hour is "${60 - mm === 15 ? 'quarter' : (60 - mm) + ' minutes'} to".`; echo = '“To” counts back to the next hour.'; }
     else { say = `The long hand is on ${on}. Count in 5s: ${Array.from({ length: on }, (_, i) => (i + 1) * 5).join(', ')}. ${mm} minutes past ${R0.hr} is ${Aa(R0.ans)}.`; why = 'The long hand counts the minutes in 5s from 12.'; echo = 'Count in 5s from 12.'; }
     const V1 = Object.assign({}, V, { arc: true, words: R0.words === R0.ans ? R0.words : `${R0.words} = ${R0.digits}`, note: null });
@@ -622,13 +622,20 @@
   }
   const move2 = (D, P) => (q, svg) => { const all = k => [...svg.querySelectorAll(`[data-${k}]`)], ph = (P && P.hops || []).length; if (!P) q.fade([...svg.querySelectorAll('path, text')], { ms: 400 }); (D.hops || []).forEach((h, i) => { if (i < ph) return; q.hop(all('hop').filter(e => +e.dataset.hop === i)); q.fade(all('hd').filter(e => +e.dataset.hd === i), { ms: 250 }); }); const np = all('p').filter(e => !(P && P.pts.some(p => p.m === +e.dataset.p))); if (np.length) q.appear(np, { gap: 350 }); if (D.foot && !(P && P.foot)) { q.ring(all('p').filter(e => D.pts.some(p => p.c === 'a' && p.m === +e.dataset.p)).slice(0, 1)); q.fade(all('foot'), { ms: 500 }); } return q; };
 /*DM*/
+  /* Try it on the time line (the shared card): tap the first time after now, the latest good time, who is first, the time to
+     find, before it lights up. The other steps keep their boxes */
+  function tryOf(p, Y) {
+    let used = 0; return p.L.map((x, i) => { const B = x.D, A = i && p.L[i - 1].D, say = x.say.replace(/<[^>]+>/g, ''); if (used || !A || !A.pts || !B.pts || A.pts.length !== B.pts.length || A.a !== B.a) return undefined; const w = B.pts.find((z, k) => z.c === 'a' && A.pts[k].c !== 'a' && A.pts[k].m === z.m), at = (say.match(/after (\d+:\d\d)/) || [])[1], fd = (say.match(/^Find (\d+:\d\d)/) || [])[1]; if (!w) return undefined;
+      const ask = p.kind === 'next' && at ? `Which is the first time after ${at}? Tap it.` : p.kind === 'latest' && /latest good/.test(say) ? 'Which is the latest good time? Tap it.' : p.kind === 'first' ? 'Who is first? Tap the name.' : p.kind === 'starts' && fd ? `Find ${fd}. What starts then? Tap it.` : ''; if (!ask) return undefined; used = 1;
+      return Y.pick({ ask, at: '[data-p]', key: 'p', want: [w.m], skip: A.pts.filter(z => z.n === 'now' || z.n === 'by').map(z => z.m), D: { ...A, foot: null }, hint: p.kind === 'latest' ? 'It is not too late, and no other good time comes after it.' : p.kind === 'next' ? 'Look at the right side of now.' : 'Look along the line again.' }); });
+  }
   function demo(ctx, P) {
     if (!ctx.start) return null;
     const S0 = JSON.parse(ctx.start);
     try { ctx._P = P; } catch (e) { /* the problem as read (tests) */ }
     const p = planOf(S0, P);
     try { ctx._tl = p; } catch (e) { /* */ }
-    if (!p || p.steps.length < 2 || p.steps.length > 6 || p.steps.some(x => /NaN|undefined/.test(x.say))) { try { ctx._tl = null; } catch (e) { /* */ } return SM && dq() ? dq().demo(ctx, (I => plan2(I) || planT(I))(dq().info(P)), (D, P0) => move2(D, P0)) : null; }
+    if (!p || p.steps.length < 2 || p.steps.length > 6 || p.steps.some(x => /NaN|undefined/.test(x.say))) { try { ctx._tl = null; } catch (e) { /* */ } if (!SM || !dq()) return null; const q = (I => plan2(I) || planT(I))(dq().info(P)), Y = window.AwsajTry, pl = dq().demo(ctx, q, (D, P0) => move2(D, P0)); return pl && Y ? Y.on(ctx, pl, { kind: q.kind, steps: q.L.slice() }, tryOf(q, Y)) : pl; }
     return {
       kind: p.kind, look: p.look, steps: frameSteps(p.steps), tr: p.tr,
       eq: done => {
@@ -749,6 +756,7 @@
     summary: ctx => { const s = ctx.s, M = model(s, ctx._P && ctx._P.text), p = ctx._tl, Y = ctx._tryY; return { a: s.a, b: s.b, D: M ? M.D : null, h24: M ? M.F.h24 : null, kind: p ? p.kind : null, look: p ? p.look : null, st: s.tr.st, done: s.tr.done, demo: !!s.dm, free: !!(Y && Y.free), fj: (s.fj || []).slice(), hops: Y && Y.V && Y.V.hops ? Y.V.hops.map(h => [h.x1, h.x2, h.lab]) : [], ink: (s.ink || []).length }; },
     draw(ctx) {
       const s = ctx.s;
+      if (window.AwsajTry && window.AwsajTry.draw(ctx, draw2)) return;      // Try it: the student's turn
       if (s.dm && !(ctx.stp && ctx.stp.demo)) delete s.dm;
       if (s.dm && s.dm.pts) return draw2(ctx, s.dm);
       if (s.dm) {

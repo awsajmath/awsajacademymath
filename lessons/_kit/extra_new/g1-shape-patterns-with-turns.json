@@ -1,0 +1,1185 @@
+{
+ "id": "G1_Shape_patterns_with_turns",
+ "module": "g1_shape_patterns_with_turns",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 6,
+   "item": "dict(wide=True, prompt=\"Draw the next 2 shapes. The arrows turn. The triangles turn.\", svg=mixpat([(\"arrow\", 90), (\"tri\", 90), (\"arrow\", 180), (\"tri\", 180)], blanks=2), a=\"an arrow pointing left; a triangle turned a half turn from the first\", notes=\"2 shapes take turns. Each one also makes a quarter turn clockwise. Next: arrow pointing left, triangle turned again.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;turns&quot;, &quot;start&quot;: &quot;right&quot;, &quot;turn&quot;: &quot;quarter&quot;, &quot;dir&quot;: &quot;clockwise&quot;}, {&quot;k&quot;: &quot;patternmaker&quot;, &quot;pattern&quot;: &quot;AB&quot;, &quot;items&quot;: &quot;shapes&quot;}]\"></div><h4>Introduce</h4><p>In this problem 2 shapes take turns, and each one turns.</p><h4>Teaching point</h4><p>The pattern is arrow, triangle, arrow, triangle, and each arrow and each triangle makes a quarter turn clockwise.</p><h4>How to do it</h4><ol><li>Look at the arrows only: a quarter turn.</li><li>Look at the triangles only: a quarter turn.</li><li>Draw the next arrow, then the next triangle.</li></ol><h4>ELL access</h4><p>Students say: “The 2 shapes take turns. / *Each shape turns* / a quarter turn clockwise. | Next: an [arrow] / pointing [left], / then a [triangle].”</p><h4>Tier 2-3 access</h4><p>Fewer: draw the next arrow only. Cover the triangles and look at the arrows.</p><h4>Watch for</h4><p>Drawing the arrow the same way as before. Response: “Does it turn each time?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;turns&quot;, &quot;start&quot;: &quot;down&quot;, &quot;turn&quot;: &quot;quarter&quot;, &quot;dir&quot;: &quot;clockwise&quot;, &quot;end&quot;: true}, {&quot;k&quot;: &quot;patternmaker&quot;, &quot;pattern&quot;: &quot;AB&quot;, &quot;items&quot;: &quot;shapes&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Cut out an arrow and a triangle.</li><li>Put them down in turn: arrow, triangle.</li><li>Turn each one a quarter clockwise before you put it down again.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;turns&quot;, &quot;start&quot;: &quot;right&quot;, &quot;turn&quot;: &quot;quarter&quot;, &quot;dir&quot;: &quot;clockwise&quot;, &quot;end&quot;: true}]\"></div><h5>Visual</h5><ol><li>Cover the triangles: look only at the arrows.</li><li>Cover the arrows: look only at the triangles.</li><li>Draw the next of each.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;turns&quot;, &quot;start&quot;: &quot;right&quot;, &quot;turn&quot;: &quot;quarter&quot;, &quot;dir&quot;: &quot;clockwise&quot;}]\"></div><h5>Teacher words</h5><p>“2 shapes take turns, and each one turns a quarter turn clockwise.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;turns&quot;, &quot;start&quot;: &quot;right&quot;, &quot;turn&quot;: &quot;quarter&quot;, &quot;dir&quot;: &quot;clockwise&quot;}, {&quot;k&quot;: &quot;fractioncircles&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 1}, {&quot;k&quot;: &quot;patternmaker&quot;, &quot;pattern&quot;: &quot;AB&quot;, &quot;items&quot;: &quot;shapes&quot;, &quot;repeats&quot;: 3, &quot;blanks&quot;: 0, &quot;work&quot;: {&quot;do&quot;: &quot;seq&quot;, &quot;row&quot;: [&quot;arrow@90&quot;, &quot;tri@90&quot;, &quot;arrow@180&quot;, &quot;tri@180&quot;], &quot;next&quot;: [&quot;arrow@270&quot;, &quot;tri@270&quot;], &quot;blanks&quot;: 2, &quot;ask&quot;: &quot;turns&quot;}}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Use the turn arrow to show the next 2 shapes.&quot;, &quot;correct_when&quot;: &quot;Builds it: an arrow pointing left; a triangle turned a half turn from the first&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;turns&quot;, &quot;start&quot;: &quot;right&quot;, &quot;turn&quot;: &quot;quarter&quot;, &quot;dir&quot;: &quot;clockwise&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the next 2 shapes.",
+    "steps": [
+     "The shapes go arrow, triangle, arrow, triangle.",
+     "Each arrow is a quarter turn clockwise: right, then down.",
+     "Each triangle is a quarter turn clockwise from the last triangle.",
+     "Next arrow: down turns to left.",
+     "Next triangle: 1 more quarter turn, a half turn from the first.",
+     "So draw an arrow pointing left. Then draw the triangle, a half turn from the first."
+    ],
+    "why": "The 2 shapes take turns, and each one makes a quarter turn clockwise.",
+    "say": [
+     "Arrow, triangle, arrow, triangle.",
+     "Each one turns a quarter.",
+     "Next: arrow left, then triangle."
+    ],
+    "answer": "An arrow pointing left. Then a triangle, a half turn from the first.",
+    "ask": "Draw the next 2 shapes. The arrows turn. The triangles turn.",
+    "pic": {
+     "fp": "1tqh569",
+     "first": true,
+     "make": [
+      [
+       "Cut out an arrow and a triangle.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         226,
+         108
+        ],
+        "h": 230
+       }
+      ],
+      [
+       "Turn the arrow a quarter turn clockwise. Does it match the next arrow?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          2,
+          2,
+          104,
+          104
+         ],
+         [
+          "ring",
+          238,
+          2,
+          104,
+          104
+         ],
+         [
+          "t",
+          54,
+          124,
+          "right",
+          "b",
+          24
+         ],
+         [
+          "t",
+          290,
+          124,
+          "down",
+          "b",
+          24
+         ],
+         [
+          "path",
+          "M62.0,0.0 Q172.0,-68.0 282.0,0.0 M277.9,-8.0 L282.0,0.0 L273.0,-0.0",
+          "o"
+         ],
+         [
+          "t",
+          172,
+          -50,
+          "quarter turn",
+          "k",
+          20
+         ]
+        ],
+        "crop": [
+         -2.0,
+         -60,
+         702.0,
+         198.0
+        ]
+       }
+      ],
+      [
+       "Turn the triangle the same way. Does it match the next triangle?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          120,
+          2,
+          104,
+          104
+         ],
+         [
+          "ring",
+          356,
+          2,
+          104,
+          104
+         ],
+         [
+          "path",
+          "M180.0,0.0 Q290.0,-68.0 400.0,0.0 M395.9,-8.0 L400.0,0.0 L391.0,-0.0",
+          "o"
+         ],
+         [
+          "t",
+          290,
+          -50,
+          "quarter turn",
+          "k",
+          20
+         ]
+        ],
+        "crop": [
+         -2.0,
+         -60,
+         702.0,
+         198.0
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the row. Say the shapes: arrow, triangle, arrow, triangle.",
+       {
+        "k": "own",
+        "crop": [
+         -2,
+         -60,
+         702,
+         198
+        ]
+       }
+      ],
+      [
+       "Look only at the arrows. Each one makes a quarter turn.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          2,
+          2,
+          104,
+          104
+         ],
+         [
+          "ring",
+          238,
+          2,
+          104,
+          104
+         ],
+         [
+          "t",
+          54,
+          124,
+          "right",
+          "b",
+          24
+         ],
+         [
+          "t",
+          290,
+          124,
+          "down",
+          "b",
+          24
+         ],
+         [
+          "path",
+          "M62.0,0.0 Q172.0,-68.0 282.0,0.0 M277.9,-8.0 L282.0,0.0 L273.0,-0.0",
+          "o"
+         ],
+         [
+          "t",
+          172,
+          -50,
+          "quarter turn",
+          "k",
+          20
+         ]
+        ],
+        "crop": [
+         -2.0,
+         -60,
+         702.0,
+         198.0
+        ]
+       }
+      ],
+      [
+       "Look only at the triangles. Each one makes a quarter turn.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          120,
+          2,
+          104,
+          104
+         ],
+         [
+          "ring",
+          356,
+          2,
+          104,
+          104
+         ],
+         [
+          "path",
+          "M180.0,0.0 Q290.0,-68.0 400.0,0.0 M395.9,-8.0 L400.0,0.0 L391.0,-0.0",
+          "o"
+         ],
+         [
+          "t",
+          290,
+          -50,
+          "quarter turn",
+          "k",
+          20
+         ]
+        ],
+        "crop": [
+         -2.0,
+         -60,
+         702.0,
+         198.0
+        ]
+       }
+      ],
+      [
+       "Turn the last arrow 1 more time. Which way will it point?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M298.0,0.0 Q408.0,-68.0 518.0,0.0 M513.9,-8.0 L518.0,0.0 L509.0,-0.0",
+          "o"
+         ],
+         [
+          "t",
+          408,
+          -50,
+          "quarter turn",
+          "k",
+          20
+         ],
+         [
+          "ring",
+          238,
+          2,
+          104,
+          104
+         ],
+         [
+          "t",
+          526,
+          54,
+          "?",
+          "r",
+          30
+         ]
+        ],
+        "crop": [
+         -2.0,
+         -60,
+         702.0,
+         198.0
+        ]
+       }
+      ],
+      [
+       "So turn the last triangle too. Draw both shapes in the empty boxes.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M416.0,0.0 Q526.0,-68.0 636.0,0.0 M631.9,-8.0 L636.0,0.0 L627.0,-0.0",
+          "o"
+         ],
+         [
+          "t",
+          526,
+          -50,
+          "quarter turn",
+          "k",
+          20
+         ],
+         [
+          "ring",
+          356,
+          2,
+          104,
+          104
+         ],
+         [
+          "t",
+          644,
+          54,
+          "?",
+          "r",
+          30
+         ],
+         [
+          "t",
+          526,
+          54,
+          "?",
+          "r",
+          30
+         ]
+        ],
+        "crop": [
+         -2.0,
+         -60,
+         702.0,
+         198.0
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         54,
+         124,
+         "arrow",
+         "b",
+         20
+        ],
+        [
+         "t",
+         172,
+         124,
+         "triangle",
+         "b",
+         20
+        ],
+        [
+         "t",
+         290,
+         124,
+         "arrow",
+         "b",
+         20
+        ],
+        [
+         "t",
+         408,
+         124,
+         "triangle",
+         "b",
+         20
+        ]
+       ],
+       "crop": [
+        -2.0,
+        -60,
+        702.0,
+        198.0
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         2,
+         2,
+         104,
+         104
+        ],
+        [
+         "ring",
+         238,
+         2,
+         104,
+         104
+        ],
+        [
+         "t",
+         54,
+         124,
+         "right",
+         "b",
+         24
+        ],
+        [
+         "t",
+         290,
+         124,
+         "down",
+         "b",
+         24
+        ],
+        [
+         "path",
+         "M62.0,0.0 Q172.0,-68.0 282.0,0.0 M277.9,-8.0 L282.0,0.0 L273.0,-0.0",
+         "o"
+        ],
+        [
+         "t",
+         172,
+         -50,
+         "quarter turn",
+         "k",
+         20
+        ]
+       ],
+       "crop": [
+        -2.0,
+        -60,
+        702.0,
+        198.0
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         120,
+         2,
+         104,
+         104
+        ],
+        [
+         "ring",
+         356,
+         2,
+         104,
+         104
+        ],
+        [
+         "path",
+         "M180.0,0.0 Q290.0,-68.0 400.0,0.0 M395.9,-8.0 L400.0,0.0 L391.0,-0.0",
+         "o"
+        ],
+        [
+         "t",
+         290,
+         -50,
+         "quarter turn",
+         "k",
+         20
+        ]
+       ],
+       "crop": [
+        -2.0,
+        -60,
+        702.0,
+        198.0
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M298.0,0.0 Q408.0,-68.0 518.0,0.0 M513.9,-8.0 L518.0,0.0 L509.0,-0.0",
+         "o"
+        ],
+        [
+         "t",
+         408,
+         -50,
+         "quarter turn",
+         "k",
+         20
+        ],
+        [
+         "ring",
+         238,
+         2,
+         104,
+         104
+        ],
+        [
+         "t",
+         290,
+         124,
+         "down",
+         "b",
+         24
+        ],
+        [
+         "t",
+         526,
+         124,
+         "left",
+         "b",
+         24
+        ],
+        [
+         "paint",
+         "M563,68.8 L522.3,68.8 L522.3,74.3 L489,54 L522.3,33.7 L522.3,39.2 L563,39.2 Z",
+         "r",
+         1
+        ]
+       ],
+       "crop": [
+        -2.0,
+        -60,
+        702.0,
+        198.0
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M416.0,0.0 Q526.0,-68.0 636.0,0.0 M631.9,-8.0 L636.0,0.0 L627.0,-0.0",
+         "o"
+        ],
+        [
+         "t",
+         526,
+         -50,
+         "quarter turn",
+         "k",
+         20
+        ],
+        [
+         "ring",
+         356,
+         2,
+         104,
+         104
+        ],
+        [
+         "paint",
+         "M563,68.8 L522.3,68.8 L522.3,74.3 L489,54 L522.3,33.7 L522.3,39.2 L563,39.2 Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M614.4,83.6 L673.6,83.6 L673.6,24.4 Z",
+         "g",
+         1
+        ]
+       ],
+       "crop": [
+        -2.0,
+        -60,
+        702.0,
+        198.0
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -2,
+        -60,
+        702,
+        198
+       ],
+       "marks": [
+        [
+         "paint",
+         "M563,68.8 L522.3,68.8 L522.3,74.3 L489,54 L522.3,33.7 L522.3,39.2 L563,39.2 Z",
+         "r",
+         1
+        ],
+        [
+         "paint",
+         "M614.4,83.6 L673.6,83.6 L673.6,24.4 Z",
+         "g",
+         1
+        ],
+        [
+         "ring",
+         474,
+         2,
+         104,
+         104,
+         "b"
+        ],
+        [
+         "ring",
+         592,
+         2,
+         104,
+         104,
+         "b"
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Find the rule for the arrows and the triangles.",
+    "ask": "Which way will the next arrow point?",
+    "right": "an arrow pointing left; a triangle turned a half turn from the first",
+    "mistake": "Draws the arrow pointing down again."
+   },
+   "materials": "1 cut-out arrow, 1 cut-out triangle"
+  },
+  {
+   "for": "wedo-2",
+   "k": 7,
+   "item": "dict(wide=True, prompt=\"Circle the words that make the sentence true.\", svg=tpat(\"house\", [90, 0, 270, 180]), work='<p class=\"frame\">The house makes a ' + pick(\"quarter\", \"half\") + \" turn</p>\" + '<p class=\"frame\">' + pick(\"clockwise\", \"counterclockwise\") + \" each time.</p>\", a=\"quarter; counterclockwise\", notes=\"Watch the roof of the house: it turns the other way to clock hands. A quarter turn counterclockwise.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;turns&quot;, &quot;start&quot;: &quot;right&quot;, &quot;turn&quot;: &quot;quarter&quot;, &quot;dir&quot;: &quot;counterclockwise&quot;, &quot;end&quot;: true}]\"></div><h4>Introduce</h4><p>In this problem the house turns the other way.</p><h4>Teaching point</h4><p>The roof points right, up, left, down: each is a quarter turn counterclockwise.</p><h4>How to do it</h4><ol><li>Compare house 1 and 2.</li><li>It turned against the clock: counterclockwise.</li><li>Circle quarter and counterclockwise.</li></ol><h4>ELL access</h4><p>Students say: “Right, up, left, down. / It turns *against the clock*. | A [quarter] turn / [counterclockwise].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: clockwise or counterclockwise? Trace from house 1 to house 2 with a finger.</p><h4>Watch for</h4><p>Writing clockwise. Response: “Do clock hands go that way?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;turns&quot;, &quot;start&quot;: &quot;right&quot;, &quot;turn&quot;: &quot;quarter&quot;, &quot;dir&quot;: &quot;counterclockwise&quot;, &quot;end&quot;: true}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put a cut-out house down like the first picture.</li><li>Turn it until it matches the next picture.</li><li>Count the quarter turns.</li><li>Say which way it turned.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;dir&quot;: &quot;counterclockwise&quot;, &quot;end&quot;: true, &quot;hide&quot;: true, &quot;k&quot;: &quot;turns&quot;, &quot;start&quot;: &quot;right&quot;, &quot;turn&quot;: &quot;quarter&quot;}]\"></div><h5>Visual</h5><ol><li>Point to the first house and the next house.</li><li>Draw a curved arrow between them to show the turn.</li><li>Say the turn.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;dir&quot;: &quot;counterclockwise&quot;, &quot;end&quot;: true, &quot;hide&quot;: true, &quot;k&quot;: &quot;turns&quot;, &quot;start&quot;: &quot;right&quot;, &quot;turn&quot;: &quot;quarter&quot;}]\"></div><h5>Teacher words</h5><p>“It is the same house each time. It makes a quarter turn counterclockwise each time.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;turns&quot;, &quot;start&quot;: &quot;right&quot;, &quot;turn&quot;: &quot;quarter&quot;, &quot;dir&quot;: &quot;counterclockwise&quot;, &quot;end&quot;: true}, {&quot;k&quot;: &quot;fractioncircles&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 1}, {&quot;k&quot;: &quot;gridmap&quot;, &quot;size&quot;: 5, &quot;start&quot;: [2, 2], &quot;face&quot;: &quot;right&quot;, &quot;mode&quot;: &quot;turns&quot;}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Show the turn card: quarter, half or full.&quot;, &quot;choices&quot;: [&quot;quarter turn&quot;, &quot;half turn&quot;, &quot;full turn&quot;], &quot;answer&quot;: &quot;quarter turn&quot;, &quot;correct_when&quot;: &quot;Shows quarter turn: quarter; counterclockwise&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;turns&quot;, &quot;start&quot;: &quot;right&quot;, &quot;turn&quot;: &quot;quarter&quot;, &quot;dir&quot;: &quot;counterclockwise&quot;, &quot;end&quot;: true}, &quot;pics&quot;: {&quot;quarter turn&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M50 50 L50 18 A32 32 0 0 1 82.0 50.0 Z\\&quot; fill=\\&quot;#ddd\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;circle cx=\\&quot;50\\&quot; cy=\\&quot;50\\&quot; r=\\&quot;32\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;2\\&quot; stroke-dasharray=\\&quot;4 4\\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;half turn&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M50 50 L50 18 A32 32 0 0 1 50.0 82.0 Z\\&quot; fill=\\&quot;#ddd\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;circle cx=\\&quot;50\\&quot; cy=\\&quot;50\\&quot; r=\\&quot;32\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;2\\&quot; stroke-dasharray=\\&quot;4 4\\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;full turn&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;circle cx=\\&quot;50\\&quot; cy=\\&quot;50\\&quot; r=\\&quot;32\\&quot; fill=\\&quot;#ddd\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;line x1=\\&quot;50\\&quot; y1=\\&quot;50\\&quot; x2=\\&quot;50\\&quot; y2=\\&quot;22\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;polygon points=\\&quot;50,22 57,34 43,34\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;/svg&gt;&quot;}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how far and which way the house turns each time.",
+    "steps": [
+     "The roof of house 1 points right. The roof of house 2 points up.",
+     "Right to up is 1 quarter turn.",
+     "Clock hands go the other way, so it is counterclockwise.",
+     "Check: up to left, then left to down. The same turn.",
+     "So the house makes a quarter turn counterclockwise each time."
+    ],
+    "why": "Each house is 1 quarter turn from the one before, against the clock hands.",
+    "say": [
+     "Right, up, left, down.",
+     "A quarter turn, counterclockwise."
+    ],
+    "answer": "Quarter. Counterclockwise.",
+    "ask": "Circle the words that make the sentence true. // The house makes a {*quarter|half} turn // {clockwise|*counterclockwise} each time.",
+    "pic": {
+     "fp": "1jgiaic",
+     "first": true,
+     "make": [
+      [
+       "Cut out a house. Put it down like house 1.",
+       {
+        "k": "own",
+        "crop": [
+         -2,
+         -66,
+         466,
+         204
+        ],
+        "marks": [
+         [
+          "ring",
+          2,
+          2,
+          104,
+          104
+         ]
+        ]
+       }
+      ],
+      [
+       "Turn it until it looks like house 2.",
+       {
+        "k": "own",
+        "crop": [
+         -2,
+         -66,
+         466,
+         204
+        ],
+        "marks": [
+         [
+          "ring",
+          2,
+          2,
+          104,
+          104
+         ],
+         [
+          "ring",
+          120,
+          2,
+          104,
+          104
+         ],
+         [
+          "path",
+          "M62 -2Q113 -48 162 -4 M152 -16L162 -4L148 0",
+          "o"
+         ]
+        ]
+       }
+      ],
+      [
+       "How far did it turn? Which way did it turn?",
+       {
+        "k": "own",
+        "crop": [
+         -2,
+         -66,
+         466,
+         204
+        ],
+        "marks": [
+         [
+          "ring",
+          2,
+          2,
+          104,
+          104
+         ],
+         [
+          "ring",
+          120,
+          2,
+          104,
+          104
+         ],
+         [
+          "path",
+          "M62 -2Q113 -48 162 -4 M152 -16L162 -4L148 0",
+          "o"
+         ],
+         [
+          "t",
+          113,
+          -44,
+          "? turn",
+          "k",
+          22
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the roof of each house. Where does it point?",
+       {
+        "k": "own",
+        "crop": [
+         -2,
+         -66,
+         466,
+         204
+        ]
+       }
+      ],
+      [
+       "House 1 points right. House 2 points up.",
+       {
+        "k": "own",
+        "crop": [
+         -2,
+         -66,
+         466,
+         204
+        ],
+        "marks": [
+         [
+          "ring",
+          2,
+          2,
+          104,
+          104
+         ],
+         [
+          "ring",
+          120,
+          2,
+          104,
+          104
+         ],
+         [
+          "t",
+          54,
+          124,
+          "right",
+          "b",
+          26
+         ],
+         [
+          "t",
+          172,
+          124,
+          "up",
+          "b",
+          26
+         ]
+        ]
+       }
+      ],
+      [
+       "Clock hands go from up to right. Did the house go that way?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "turn",
+           0,
+           90,
+           "clock hands"
+          ],
+          [
+           "turn",
+           90,
+           -90,
+           "house 1 to house 2"
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "So check the next houses. Circle how far and which way.",
+       {
+        "k": "own",
+        "crop": [
+         -2,
+         -66,
+         466,
+         204
+        ],
+        "marks": [
+         [
+          "t",
+          54,
+          124,
+          "right",
+          "b",
+          26
+         ],
+         [
+          "t",
+          172,
+          124,
+          "up",
+          "b",
+          26
+         ],
+         [
+          "t",
+          290,
+          124,
+          "left",
+          "b",
+          26
+         ],
+         [
+          "t",
+          408,
+          124,
+          "down",
+          "b",
+          26
+         ],
+         [
+          "path",
+          "M62 -2Q113 -48 162 -4 M152 -16L162 -4L148 0",
+          "o"
+         ],
+         [
+          "path",
+          "M180 -2Q231 -48 280 -4 M270 -16L280 -4L266 0",
+          "o"
+         ],
+         [
+          "path",
+          "M298 -2Q349 -48 398 -4 M388 -16L398 -4L384 0",
+          "o"
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "crop": [
+        -2,
+        -66,
+        466,
+        204
+       ],
+       "marks": [
+        [
+         "ring",
+         2,
+         2,
+         104,
+         104
+        ],
+        [
+         "ring",
+         120,
+         2,
+         104,
+         104
+        ],
+        [
+         "t",
+         54,
+         124,
+         "right",
+         "b",
+         26
+        ],
+        [
+         "t",
+         172,
+         124,
+         "up",
+         "b",
+         26
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -2,
+        -66,
+        466,
+        204
+       ],
+       "marks": [
+        [
+         "ring",
+         2,
+         2,
+         104,
+         104
+        ],
+        [
+         "ring",
+         120,
+         2,
+         104,
+         104
+        ],
+        [
+         "t",
+         54,
+         124,
+         "right",
+         "b",
+         26
+        ],
+        [
+         "t",
+         172,
+         124,
+         "up",
+         "b",
+         26
+        ],
+        [
+         "path",
+         "M62 -2Q113 -48 162 -4 M152 -16L162 -4L148 0",
+         "o"
+        ],
+        [
+         "t",
+         113,
+         -44,
+         "quarter turn",
+         "k",
+         22
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "turn",
+          0,
+          90,
+          "clock hands"
+         ],
+         [
+          "turn",
+          90,
+          -90,
+          "house 1 to house 2"
+         ]
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -2,
+        -66,
+        466,
+        204
+       ],
+       "marks": [
+        [
+         "ring",
+         120,
+         2,
+         104,
+         104
+        ],
+        [
+         "ring",
+         238,
+         2,
+         104,
+         104
+        ],
+        [
+         "ring",
+         356,
+         2,
+         104,
+         104
+        ],
+        [
+         "t",
+         172,
+         124,
+         "up",
+         "b",
+         26
+        ],
+        [
+         "t",
+         290,
+         124,
+         "left",
+         "b",
+         26
+        ],
+        [
+         "t",
+         408,
+         124,
+         "down",
+         "b",
+         26
+        ],
+        [
+         "path",
+         "M180 -2Q231 -48 280 -4 M270 -16L280 -4L266 0",
+         "o"
+        ],
+        [
+         "t",
+         231,
+         -44,
+         "quarter turn",
+         "k",
+         22
+        ],
+        [
+         "path",
+         "M298 -2Q349 -48 398 -4 M388 -16L398 -4L384 0",
+         "o"
+        ],
+        [
+         "t",
+         349,
+         -44,
+         "quarter turn",
+         "k",
+         22
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -2,
+        -66,
+        466,
+        204
+       ],
+       "marks": [
+        [
+         "t",
+         54,
+         124,
+         "right",
+         "b",
+         26
+        ],
+        [
+         "t",
+         172,
+         124,
+         "up",
+         "b",
+         26
+        ],
+        [
+         "t",
+         290,
+         124,
+         "left",
+         "b",
+         26
+        ],
+        [
+         "t",
+         408,
+         124,
+         "down",
+         "b",
+         26
+        ],
+        [
+         "path",
+         "M62 -2Q113 -48 162 -4 M152 -16L162 -4L148 0",
+         "o"
+        ],
+        [
+         "t",
+         113,
+         -44,
+         "quarter turn",
+         "k",
+         22
+        ],
+        [
+         "path",
+         "M180 -2Q231 -48 280 -4 M270 -16L280 -4L266 0",
+         "o"
+        ],
+        [
+         "t",
+         231,
+         -44,
+         "quarter turn",
+         "k",
+         22
+        ],
+        [
+         "path",
+         "M298 -2Q349 -48 398 -4 M388 -16L398 -4L384 0",
+         "o"
+        ],
+        [
+         "t",
+         349,
+         -44,
+         "quarter turn",
+         "k",
+         22
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Look at how the house turns each time.",
+    "ask": "Does the house turn clockwise or counterclockwise?",
+    "right": "quarter; counterclockwise",
+    "mistake": "Circles clockwise: does not check the way it turns."
+   },
+   "materials": "1 turn card (paper clock face), 1 cut-out house"
+  }
+ ]
+}

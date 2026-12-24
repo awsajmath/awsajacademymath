@@ -1,0 +1,753 @@
+{
+ "id": "G1_Bonds_to_100_tens",
+ "module": "g1_bonds_to_100_tens",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 6,
+   "item": "dict(prompt=\"Which is NOT a bond to 100? Circle it.\", work=choices([\"80 + 20\", \"50 + 60\", \"10 + 90\"]), a=\"50 + 60 (5 + 6 is 11, not 10)\",\n notes=\"Partners check each one with the bond to 10: 8 + 2, 5 + 6, 1 + 9. ASK: 'Which bond is not 10?' 5 + 6 = 11, so 50 + 60 = 110.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 8, &quot;ones&quot;: 0}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 5, &quot;ones&quot;: 0}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 1, &quot;ones&quot;: 0}]\"></div><h4>Introduce</h4><p>In this problem we find the one that is NOT a bond to 100.</p><h4>Teaching point</h4><p>Check each with its bond to 10.</p><h4>Teacher words</h4><p>“Which bond is not 10?”</p><h4>Students say</h4><p>“I check each one with its bond to 10. 5 + 6 = 11, not 10. 50 + 60 is not 100.”</p><h4>ELL access</h4><p>Students say: “I check each one / with its *bond to 10*. | 5 + 6 = 11, not 10. / [50 + 60] / is not 100.”</p><h4>Tier 2-3 access</h4><p>Choice of 2: show only 80 + 20 and 50 + 60. Say each bond to 10 first.</p><h4>Watch for</h4><p>Circling 10 + 90 (order). Response: “1 + 9 is 10. Order does not matter.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 10, &quot;ones&quot;: 0}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 11, &quot;ones&quot;: 0}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build each pair with rods: 8 and 2, 5 and 6, 1 and 9.</li><li>Count the rods in each pair.</li><li>Find the pair that does not make 10 rods.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;rod&quot;, &quot;n&quot;: 10}]\"></div><h5>Visual</h5><ol><li>Draw sticks for each pair: 8 and 2, 5 and 6, 1 and 9.</li><li>Count the sticks in each pair.</li><li>Circle the pair that does not make 10 sticks.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 10, &quot;ones&quot;: 0}]\"></div><h5>Teacher words</h5><p>“50 + 60 is 11 tens: 110. It is not a bond to 100.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 80, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 8, &quot;ones&quot;: 0}, {&quot;k&quot;: &quot;hundred&quot;, &quot;end&quot;: 100, &quot;shade&quot;: [80]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show the answer with your number cards.&quot;, &quot;choices&quot;: [49, 50, 51], &quot;answer&quot;: 50, &quot;correct_when&quot;: &quot;Shows 50 (the number cards): 50 + 60 (5 + 6 is 11, not 10)&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 80, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: which is NOT a bond to 100.",
+    "steps": [
+     "Check 80 + 20. 8 tens + 2 tens = 10 tens.",
+     "Check 50 + 60. 5 tens + 6 tens = 11 tens.",
+     "Check 10 + 90. 1 ten + 9 tens = 10 tens.",
+     "So 50 + 60 is NOT a bond to 100. Circle it."
+    ],
+    "why": "5 + 6 is 11, so 50 + 60 is 110, not 100.",
+    "say": [
+     "I check each bond to 10.",
+     "5 + 6 = 11, not 10.",
+     "50 + 60 is not 100."
+    ],
+    "answer": "50 + 60 is not a bond to 100.",
+    "pic": {
+     "fp": "bydfat",
+     "first": true,
+     "write": [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          [
+           "80 + 20",
+           "now"
+          ],
+          "50 + 60",
+          "10 + 90"
+         ]
+        ],
+        [
+         "b10",
+         0,
+         8,
+         0,
+         {
+          "a": [
+           0,
+           2,
+           0
+          ]
+         }
+        ],
+        [
+         "eq",
+         "8 tens + 2 tens = {b:10} tens",
+         32
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          [
+           "80 + 20",
+           "dim"
+          ],
+          [
+           "50 + 60",
+           "now"
+          ],
+          "10 + 90"
+         ]
+        ],
+        [
+         "b10",
+         0,
+         5,
+         0,
+         {
+          "a": [
+           0,
+           6,
+           0
+          ]
+         }
+        ],
+        [
+         "eq",
+         "5 tens + 6 tens = {b:11} tens",
+         32
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          [
+           "80 + 20",
+           "dim"
+          ],
+          [
+           "50 + 60",
+           "dim"
+          ],
+          [
+           "10 + 90",
+           "now"
+          ]
+         ]
+        ],
+        [
+         "b10",
+         0,
+         1,
+         0,
+         {
+          "a": [
+           0,
+           9,
+           0
+          ]
+         }
+        ],
+        [
+         "eq",
+         "1 ten + 9 tens = {b:10} tens",
+         32
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "opt",
+         [
+          "80 + 20",
+          [
+           "50 + 60",
+           "now"
+          ],
+          "10 + 90"
+         ]
+        ],
+        [
+         "b10",
+         0,
+         5,
+         0,
+         {
+          "a": [
+           0,
+           6,
+           0
+          ]
+         }
+        ],
+        [
+         "eq",
+         "5 tens + 6 tens = {b:11} tens",
+         32
+        ]
+       ]
+      }
+     ],
+     "see": [
+      [
+       "Read the 3 bonds. 100 is 10 tens.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           "80 + 20",
+           "50 + 60",
+           "10 + 90"
+          ]
+         ],
+         [
+          "b10",
+          0,
+          10,
+          0,
+          {
+           "lab": "100"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Draw 8 tens and 2 tens. Is it 10 tens?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           [
+            "80 + 20",
+            "now"
+           ],
+           "50 + 60",
+           "10 + 90"
+          ]
+         ],
+         [
+          "b10",
+          0,
+          8,
+          0,
+          {
+           "a": [
+            0,
+            2,
+            0
+           ]
+          }
+         ],
+         [
+          "eq",
+          "8 tens + 2 tens = [?] tens",
+          32
+         ]
+        ]
+       }
+      ],
+      [
+       "Draw 5 tens and 6 tens. Is it 10 tens?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           "80 + 20",
+           [
+            "50 + 60",
+            "now"
+           ],
+           "10 + 90"
+          ]
+         ],
+         [
+          "b10",
+          0,
+          5,
+          0,
+          {
+           "a": [
+            0,
+            6,
+            0
+           ]
+          }
+         ],
+         [
+          "eq",
+          "5 tens + 6 tens = [?] tens",
+          32
+         ]
+        ]
+       }
+      ],
+      [
+       "Draw 1 ten and 9 tens. Is it 10 tens?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           "80 + 20",
+           "50 + 60",
+           [
+            "10 + 90",
+            "now"
+           ]
+          ]
+         ],
+         [
+          "b10",
+          0,
+          1,
+          0,
+          {
+           "a": [
+            0,
+            9,
+            0
+           ]
+          }
+         ],
+         [
+          "eq",
+          "1 ten + 9 tens = [?] tens",
+          32
+         ]
+        ]
+       }
+      ],
+      [
+       "So circle the one that does not make 10 tens.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           "80 + 20",
+           "50 + 60",
+           "10 + 90"
+          ]
+         ],
+         [
+          "b10",
+          0,
+          10,
+          0,
+          {
+           "lab": "100"
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "make": [
+      [
+       "Make 80 + 20: 8 rods and 2 rods. How many tens?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           "80 + 20"
+          ]
+         ],
+         [
+          "b10",
+          0,
+          8,
+          0,
+          {
+           "a": [
+            0,
+            2,
+            0
+           ]
+          }
+         ],
+         [
+          "eq",
+          "8 tens + 2 tens = [?] tens",
+          32
+         ]
+        ]
+       }
+      ],
+      [
+       "Make 50 + 60: 5 rods and 6 rods. How many tens?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           "50 + 60"
+          ]
+         ],
+         [
+          "b10",
+          0,
+          5,
+          0,
+          {
+           "a": [
+            0,
+            6,
+            0
+           ]
+          }
+         ],
+         [
+          "eq",
+          "5 tens + 6 tens = [?] tens",
+          32
+         ]
+        ]
+       }
+      ],
+      [
+       "Make 10 + 90: 1 rod and 9 rods. How many tens?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           "10 + 90"
+          ]
+         ],
+         [
+          "b10",
+          0,
+          1,
+          0,
+          {
+           "a": [
+            0,
+            9,
+            0
+           ]
+          }
+         ],
+         [
+          "eq",
+          "1 ten + 9 tens = [?] tens",
+          32
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    "ask": "Which is NOT a bond to 100? Circle it. {80 + 20|*50 + 60|10 + 90}"
+   },
+   "g3": {
+    "say": "Check which tens digits make 10.",
+    "ask": "Does 5 + 6 make 10?",
+    "right": "50 + 60 (5 + 6 is 11, not 10)",
+    "mistake": "Circles 80 + 20: does not add the tens digits to check."
+   },
+   "materials": "11 base 10 rods"
+  },
+  {
+   "for": "wedo-2",
+   "k": 7,
+   "item": "dict(prompt=\"Lulwa says: “2 + 8 = 10, so 20 + 8 = 100.” Find the mistake.\", work=lines(1) + eq(\"20 + {B} = 100\"),\n a=\"Lulwa only made one number into tens. 20 + 80 = 100.\",\n notes=\"ASK: 'Is 20 + 8 really 100? It is 28!' SAY: 'Both numbers become tens: 20 and 80.' Build it with rods to check.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 2, &quot;ones&quot;: 8}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 10, &quot;ones&quot;: 0}]\"></div><h4>Introduce</h4><p>In this problem we find Lulwa's mistake.</p><h4>Teaching point</h4><p>Both numbers must be tens.</p><h4>How to do it</h4><ol><li>Both numbers must be tens.</li><li>20 + 8 is not 100.</li><li>20 + 80 = 100.</li></ol><h4>Teacher words</h4><p>“Is 20 + 8 really 100?”</p><h4>Students say</h4><p>“Both numbers must be tens. 20 + 8 is not 100. 20 + 80 = 100.”</p><h4>ELL access</h4><p>Students say: “*Both numbers* / must be tens. | 20 + 8 is not 100. / 20 + [80] = 100.”</p><h4>Tier 2-3 access</h4><p>Choice of 2: show 20 + 8 and 20 + 80. Ask, which makes 100?</p><h4>Watch for</h4><p>Agreeing with Lulwa. Response: “Build it. Count it.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 2, &quot;ones&quot;: 8}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 10, &quot;ones&quot;: 0}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 20 + 8: 2 rods and 8 cubes.</li><li>Build 100 with 10 rods.</li><li>Take 2 rods away for 20.</li><li>Count the rods left in 10s.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 28, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Visual</h5><ol><li>Draw 10 sticks for 100.</li><li>Circle 2 sticks for 20.</li><li>Count the sticks that are not circled in 10s.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 10, &quot;ones&quot;: 0}]\"></div><h5>Teacher words</h5><p>“Both numbers must be tens: 8 tens is 80.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 28, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [2, 8], &quot;answer&quot;: 10}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 2, &quot;ones&quot;: 8}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show the answer with your number cards.&quot;, &quot;choices&quot;: [79, 80, 81], &quot;answer&quot;: 80, &quot;correct_when&quot;: &quot;Shows 80 after the steps: Lulwa only made one number into tens. 20 + 80 = 100.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 28, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: Lulwa's mistake.",
+    "steps": [
+     "2 + 8 = 10 is right.",
+     "20 is 2 tens, but 8 is only 8 ones. 20 + 8 = 28.",
+     "Both numbers must be tens: 2 tens + 8 tens = 10 tens.",
+     "So the mistake is 8. It must be 8 tens: 20 + 80 = 100."
+    ],
+    "why": "To make 100, both parts must be tens.",
+    "say": [
+     "20 + 8 is only 28.",
+     "Both must be tens.",
+     "20 + 80 = 100."
+    ],
+    "answer": "Lulwa only made one number into tens. 20 + 80 = 100.",
+    "pic": {
+     "fp": "4w6jcu",
+     "first": true,
+     "write": [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "tf",
+         2,
+         8
+        ],
+        [
+         "eq",
+         "2 + 8 = 10",
+         38
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "b10",
+         0,
+         2,
+         0,
+         {
+          "a": [
+           0,
+           0,
+           8
+          ]
+         }
+        ],
+        [
+         "eq",
+         "20 + 8 = 28",
+         38
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "b10",
+         0,
+         2,
+         0,
+         {
+          "a": [
+           0,
+           8,
+           0
+          ]
+         }
+        ],
+        [
+         "eq",
+         "2 tens + 8 tens = 10 tens",
+         30
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "b10",
+         0,
+         2,
+         0,
+         {
+          "a": [
+           0,
+           8,
+           0
+          ]
+         }
+        ],
+        [
+         "eq",
+         "20 + {b:80} = 100",
+         38
+        ]
+       ]
+      }
+     ],
+     "see": [
+      [
+       "Read what Lulwa says. Is it right?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "eq",
+          "2 + 8 = 10",
+          38
+         ],
+         [
+          "eq",
+          "20 + 8 = 100",
+          38
+         ]
+        ]
+       }
+      ],
+      [
+       "Draw 2 tens and 8 ones. Is it 100?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          2,
+          0,
+          {
+           "a": [
+            0,
+            0,
+            8
+           ]
+          }
+         ],
+         [
+          "eq",
+          "20 + 8 = [?]",
+          38
+         ]
+        ]
+       }
+      ],
+      [
+       "100 is 10 tens. 2 tens and how many tens?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          2,
+          0,
+          {
+           "a": [
+            0,
+            8,
+            0
+           ]
+          }
+         ],
+         [
+          "eq",
+          "2 tens + [?] tens = 10 tens",
+          30
+         ]
+        ]
+       }
+      ],
+      [
+       "So write the number that makes 100 with 20.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          2,
+          0,
+          {
+           "a": [
+            0,
+            8,
+            0
+           ]
+          }
+         ],
+         [
+          "eq",
+          "20 + [?] = 100",
+          38
+         ]
+        ]
+       }
+      ]
+     ],
+     "make": [
+      [
+       "Build 20 + 8: 2 rods and 8 cubes.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          2,
+          0,
+          {
+           "a": [
+            0,
+            0,
+            8
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Build 100: 10 rods.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          10,
+          0,
+          {
+           "lab": "100"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Take 2 rods for 20. The other rods are blue.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          2,
+          0,
+          {
+           "a": [
+            0,
+            8,
+            0
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Count the blue rods in 10s. How much is it?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          2,
+          0,
+          {
+           "a": [
+            0,
+            8,
+            0
+           ]
+          }
+         ],
+         [
+          "eq",
+          "20 + [?] = 100",
+          38
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    "ask": "Lulwa says: “2 + 8 = 10, so 20 + 8 = 100.” Find the mistake. // 20 + [80] = 100"
+   },
+   "g3": {
+    "say": "Both numbers must become tens.",
+    "ask": "Is 20 + 8 really 100?",
+    "right": "Lulwa only made one number into tens. 20 + 80 = 100.",
+    "mistake": "Agrees with Lulwa because 2 + 8 = 10."
+   },
+   "materials": "10 base 10 rods, 8 base 10 unit cubes"
+  }
+ ]
+}

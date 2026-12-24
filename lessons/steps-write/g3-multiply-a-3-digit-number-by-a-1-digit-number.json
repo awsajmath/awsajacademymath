@@ -294,7 +294,8 @@
    "3 × 2 = 6.",
    "3 fourths is 6 eighths."
   ],
-  "answer": "3 fourths = 6 eighths."
+  "answer": "3 fourths = 6 eighths.",
+  "keep": [{"k": "gk", "p": [["fr", [[1, 4, "fourths"], [2, 8, "eighths", "g"]]]]}, {"k": "gk", "p": [["fr", [[3, 4, "fourths"], [0, 8, "eighths"]]], ["eq", "3 × 2 eighths", 32]]}, {"k": "gk", "p": [["fr", [[3, 4, "fourths"], [6, 8, "eighths", "b"]]], ["eq", "3 fourths = {b:6} eighths", 34]]}]
  },
  "wedo-3": {
   "goal": "We find: the estimate, then 247 × 4.",
@@ -318,7 +319,7 @@
   "steps": [
    "200 × 5 = 1,000. There is more to add. Rashid is correct.",
    "5 × 5 = 25. It ends in 5. Talal is correct.",
-   "1,000 + 200 + 25 = 1,225.",
+   "Work it out: 1,000 + 200 + 25.",
    "So circle Both. 245 × 5 = 1,225."
   ],
   "why": "1,225 is greater than 1,000 and it ends in 5.",
@@ -328,7 +329,8 @@
    "5 × 5 = 25.",
    "1,225. Both are correct."
   ],
-  "answer": "Both are correct. 245 × 5 = 1,225."
+  "answer": "Both are correct. 245 × 5 = 1,225.",
+  "keep": [0, {"k": "gk", "p": [["arr", 5, 5, {}], ["eq", "5 × 5 = 2{b:5}", 36]]}, {"k": "gk", "p": [["tbl", [["×", "200", "40", "5"], ["5", "1,000", "200", "25"]], {}], ["eq", "1,000 + 200 + 25 = [?]", 32]]}, {"k": "gk", "p": [["tbl", [["×", "200", "40", "5"], ["5", "1,000", "200", "25"]], {}], ["eq", "245 × 5 = {b:1,225}", 36], ["opt", ["Rashid", "Talal", "Both", "Neither"], {}]]}]
  },
  "ido-2": {
   "goal": "We decide: is 150 × 3 = 45 right?",
@@ -480,6 +482,15 @@
    "198 × 3 = 594."
   ],
   "answer": "Estimate: 200 × 3 = 600. 198 × 3 = 594.",
-  "keep": [{"k": "line", "lo": 100, "hi": 200, "step": 10, "lab": "ends", "pts": [[198, "198", "r"]], "jumps": [[198, 200, ""]], "ring": [200]}, [{"k": "bar", "rows": [{"n": [3, 200, "200", "b"], "top": "600"}]}, {"k": "gk", "p": [["eq", "200 × 3 = 600", 36]]}], {"k": "area", "w": [100, 90, 8], "h": [3], "cells": [["300", "270", "24"]]}, [{"k": "area", "w": [100, 90, 8], "h": [3], "cells": [["300", "270", "24"]]}, {"k": "gk", "p": [["eq", "300 + 270 + 24 = {b:594}", 30], ["eq", "594 is near 600", 30]]}]]
+  "keep": [{"k": "line", "lo": 100, "hi": 200, "step": 10, "lab": "ends", "pts": [[198, "198", "r"]], "jumps": [[198, 200, ""]], "ring": [200]}, [{"k": "bar", "rows": [{"n": [3, 200, "200", "b"], "top": "600"}]}, {"k": "gk", "p": [["eq", "200 × 3 = 600", 36]]}], {"k": "area", "w": [100, 90, 8], "h": [3], "cells": [["300", "270", "24"]]}, [{"k": "area", "w": [100, 90, 8], "h": [3], "cells": [["300", "270", "24"]]}, {"k": "gk", "p": [["eq", "300 + 270 + 24 = {b:594}", 30], ["eq", "594 is near 600", 30]]}]],
+  "pic": {"fp": "t8jz27", "make": [
+    ["198 is near 200. Make 3 rows of 200. What is the estimate?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 2}, {"H": 2}, {"H": 2}]}, {"k": "eq", "rows": ["200 × 3 = ?"]}]],
+    ["Now make 198: 1 hundred, 9 tens, 8 ones.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 9, "O": 8}]}],
+    ["Make 3 rows of 198. Count each column. How many in all?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 9, "O": 8}, {"H": 1, "T": 9, "O": 8}, {"H": 1, "T": 9, "O": 8}]}, {"k": "eq", "rows": ["198 × 3 = ?"]}]]], "see": [
+    ["Find 198 on the line. Which hundred is it near?", {"k": "line", "lo": 100, "hi": 200, "step": 10, "lab": "ends", "pts": [[198, "198", "r"]]}],
+    ["198 is near 200. Draw 3 parts of 200. What is the estimate?", [{"k": "line", "lo": 100, "hi": 200, "step": 10, "lab": "ends", "pts": [[198, "198", "r"]], "ring": [200]}, {"k": "bar", "rows": [{"n": [3, 200, "200", "b"], "top": "?"}]}]],
+    ["Now split 198 into 100, 90 and 8. 100 × 3 = ?", {"k": "area", "w": [100, 90, 8], "h": [3], "cells": [["?", "", ""]]}],
+    ["100 × 3 = 300. Now 90 × 3 = ? and 8 × 3 = ?", {"k": "area", "w": [100, 90, 8], "h": [3], "cells": [["300", "?", "?"]]}],
+    ["So add the 3 parts. Write the estimate and the answer.", [{"k": "area", "w": [100, 90, 8], "h": [3], "cells": [["300", "270", "24"]]}, {"k": "eq", "rows": ["300 + 270 + 24 = ?"]}]]]}
  }
 }

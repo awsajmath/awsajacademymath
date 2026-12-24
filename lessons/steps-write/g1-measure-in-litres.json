@@ -159,21 +159,20 @@
   "answer": "7 L"
  },
  "youdo-3": {
-  "goal": "We find: what 1 line is worth, then the volume.",
+  "goal": "We decide: which one holds about 1 liter.",
   "steps": [
-   "Find 2 labeled marks: 10 L and 20 L. There are 5 small steps between them.",
-   "5 steps make 10 L. Count in equal jumps until you land on 10.",
-   "Start at 10 L. Count on 2 steps.",
-   "So 1 line is 2 L. 12, 14. The volume is 14 L."
+   "a) A spoon holds much less than 1 liter.",
+   "b) A big bottle of water holds about 1 liter.",
+   "c) A bath holds much more than 1 liter.",
+   "So circle b) a big bottle."
   ],
-  "why": "The 5 equal steps share 10 L. We count on from the last label.",
+  "why": "1 liter is about 1 big bottle of water.",
   "say": [
-   "1 line is 2 L.",
-   "I start at 10.",
-   "I count on 2 steps.",
-   "The volume is 14 L."
+   "A spoon is too small.",
+   "A bath is too big.",
+   "A big bottle: 1 liter."
   ],
-  "answer": "1 line = 2 L. The volume is 14 L."
+  "answer": "b) A big bottle holds about 1 liter."
  },
  "youdo-4": {
   "goal": "We find: the volume of water.",
@@ -254,20 +253,21 @@
   "answer": "False. A can is small. I use milliliters."
  },
  "youdo-2": {
-  "goal": "We decide: which one holds about 1 liter.",
+  "goal": "We find: what 1 line is worth, then the volume.",
   "steps": [
-   "a) A spoon holds much less than 1 liter.",
-   "b) A big bottle of water holds about 1 liter.",
-   "c) A bath holds much more than 1 liter.",
-   "So circle b) a big bottle."
+   "Find 2 labeled marks: 10 L and 20 L. There are 5 small steps between them.",
+   "5 steps make 10 L. Count in equal jumps until you land on 10.",
+   "Start at 10 L. Count on 2 steps.",
+   "So 1 line is 2 L. 12, 14. The volume is 14 L."
   ],
-  "why": "1 liter is about 1 big bottle of water.",
+  "why": "The 5 equal steps share 10 L. We count on from the last label.",
   "say": [
-   "A spoon is too small.",
-   "A bath is too big.",
-   "A big bottle: 1 liter."
+   "1 line is 2 L.",
+   "I start at 10.",
+   "I count on 2 steps.",
+   "The volume is 14 L."
   ],
-  "answer": "b) A big bottle holds about 1 liter."
+  "answer": "1 line = 2 L. The volume is 14 L."
  },
  "pre-2": {
   "goal": "We find: the glass that is full.",
@@ -483,5 +483,22 @@
    "see": []
   },
   "keep": [{"k": "gk", "p": [["em", "🛁", "bath: a lot of water", 110]]}, {"k": "gk", "p": [["em", "🥄", "a little water: milliliters", 110]]}, {"k": "gk", "p": [["em", "🛁", "a lot of water: ?", 110], ["opt", ["liters", "milliliters"], {"per": 4}]]}, {"k": "gk", "p": [["em", "🛁", "a lot of water: liters", 110], ["opt", [["liters", "now"], "milliliters"], {"per": 4}]]}]
+ },
+ "youdo-8": {
+  "goal": "We find: the capacity of the jug.",
+  "steps": [
+   "Half of the jug holds 4 L.",
+   "The other half holds 4 L too.",
+   "Capacity is how much a full jug holds.",
+   "So 4 + 4 = 8. The capacity is 8 L."
+  ],
+  "why": "2 equal halves make the whole jug.",
+  "say": [
+   "Half is 4 L.",
+   "4 and 4 make 8.",
+   "The capacity is 8 L."
+  ],
+  "answer": "The capacity of the jug is 8 L.",
+  "pic": {"fp": "keggy2", "make": [["Pour 4 L of water in a jug. It is half full.", {"k": "own", "crop": [40, 10, 310, 320]}], ["Pour 4 L more on top. Now it is full.", {"k": "own", "marks": [["fill", 147, 50, 144, 136, "b"], ["path", "M147 50H291V187H147Z", "n"], ["t", 236, 118, "4 L more", "r", 24], ["t", 236, 255, "4 L", "r", 32]], "crop": [40, 10, 310, 320]}], ["Say 4. Count on 4 more. Where do you stop?", "="]], "see": [["Look at the jug. The water is 4 L. It is half full.", {"k": "own", "marks": [["ring", 78, 172, 62, 30]], "crop": [40, 10, 310, 320]}], ["The water is 1 half. The empty part is the other half.", {"k": "own", "marks": [["t", 236, 255, "4 L", "r", 32], ["path", "M147 50H291V187H147Z", "g"]], "crop": [40, 10, 310, 320]}], ["The 2 halves are the same size. How much fits on top?", {"k": "own", "marks": [["t", 236, 255, "4 L", "r", 32], ["fill", 147, 50, 144, 136, "b"], ["path", "M147 50H291V187H147Z", "n"], ["t", 236, 118, "?", "b", 32]], "crop": [40, 10, 310, 320]}], ["4 L more fits on top.", {"k": "own", "marks": [["t", 236, 255, "4 L", "r", 32], ["fill", 147, 50, 144, 136, "b"], ["path", "M147 50H291V187H147Z", "n"], ["t", 236, 118, "4 L", "r", 32]], "crop": [40, 10, 310, 320]}], ["So add the 2 halves. Write the capacity.", [{"k": "own", "marks": [["t", 236, 255, "4 L", "r", 32], ["fill", 147, 50, 144, 136, "b"], ["path", "M147 50H291V187H147Z", "n"], ["t", 236, 118, "4 L", "r", 32]], "h": 200, "crop": [40, 10, 310, 320]}, {"k": "eq", "rows": ["4 + 4 = ?"]}]]]}
  }
 }

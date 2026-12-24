@@ -464,5 +464,23 @@
     ["So find 4 equal parts, 1 colored. Circle the letter.", {"k": "own"}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: a fourth of 24.",
+  "steps": [
+   "The whole bar is 24.",
+   "The bar has 4 equal parts.",
+   "Count 1 part: 6.",
+   "So a fourth of 24 is 6."
+  ],
+  "why": "24 in 4 equal parts is 6 in each part, and 1 part is a fourth.",
+  "say": [
+   "24 in 4 equal parts.",
+   "Each part is the same.",
+   "1 part is 6."
+  ],
+  "answer": "A fourth of 24 is 6.",
+  "pic": {"fp": "1mdw3nv", "first": true, "make": [["Count out 24 counters. Put out 4 plates.", [{"k": "gk", "p": [["cu", [[24, "r"]], {"per": 12}]]}, {"k": "grp", "n": 4, "each": 0, "as": "dot"}]], ["Share the counters, 1 at a time, until none are left.", {"k": "grp", "n": 4, "each": 6, "as": "dot"}], ["Count 1 plate. 1 plate is a fourth.", {"k": "grp", "n": 4, "each": 6, "as": "dot", "ring": [0], "names": ["?", "", "", ""]}]], "see": [["Look at the whole bar. It is 24.", {"k": "own", "crop": [0, -26, 312, 140]}], ["The bar has 4 equal parts. 1 part is a fourth.", {"k": "own", "crop": [0, -26, 312, 140], "marks": [["ring", 4, 46, 76, 64]]}], ["Share 24 dots into the 4 parts. Count 1 part.", [{"k": "own", "crop": [0, -26, 312, 140], "h": 170, "marks": [["ring", 4, 46, 76, 64]]}, {"k": "grp", "n": 4, "each": 6, "as": "dot", "ring": [0]}]], ["So write how many are in 1 part.", [{"k": "own", "crop": [0, -26, 312, 140], "marks": [["ring", 4, 46, 76, 64]]}, {"k": "gk", "p": [["eq", "A fourth of 24 is [?]", 36]]}]]], "write": [{"k": "own", "crop": [0, -26, 312, 140]}, {"k": "own", "crop": [0, -26, 312, 140], "marks": [["ring", 4, 46, 76, 64]]}, [{"k": "own", "crop": [0, -26, 312, 140], "h": 170, "marks": [["ring", 4, 46, 76, 64], ["fill", 14, 60, 56, 40, "w"], ["t", 42, 78, "6", "b", 34]]}, {"k": "grp", "n": 4, "each": 6, "as": "dot", "ring": [0]}], [{"k": "own", "crop": [0, -26, 312, 140], "marks": [["ring", 4, 46, 76, 64], ["fill", 14, 60, 56, 40, "w"], ["t", 42, 78, "6", "b", 34]]}, {"k": "gk", "p": [["eq", "A fourth of 24 is {b:6}", 36]]}]]},
+  "ask": "Complete the sentence. // A fourth of 24 is [6]."
  }
 }

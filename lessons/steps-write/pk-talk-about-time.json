@@ -1,0 +1,421 @@
+{
+ "warm-0": {
+  "goal": "We find: the next number.",
+  "steps": [
+   "Point and say: 6, 7, 8.",
+   "What number comes next?",
+   "So the next number is 9."
+  ],
+  "why": "When we count, each number is 1 more.",
+  "say": [
+   "6, 7, 8.",
+   "1 more than 8 is 9.",
+   "The next number is 9."
+  ],
+  "answer": "The next number is 9.",
+  "pic": {
+   "fp": "d9ublk",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [0.0, 0.0, 346.4, 84.0]},
+    {"k": "own", "marks": [["ring", 262, 2, 80, 80]], "crop": [0.0, 0.0, 346.4, 84.0]},
+    {"k": "own", "marks": [["fill", 268, 8, 68, 68, "w"], ["t", 302, 42, "9", "b", 56]], "crop": [0.0, 0.0, 346.4, 84.0]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: the longer pencil.",
+  "steps": [
+   "Look at the 2 pencils.",
+   "The left ends line up. Which sticks out?",
+   "So circle the green pencil. It is longer."
+  ],
+  "why": "We line up one end, then look at the other end.",
+  "say": [
+   "The ends line up.",
+   "The green pencil sticks out.",
+   "It is longer."
+  ],
+  "answer": "The green pencil at the top is longer. Circle it.",
+  "pic": {
+   "fp": "1tj1ytc",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["line", 212, 4, 212, 130, "y"]]},
+    {"k": "own", "marks": [["line", 212, 4, 212, 130, "y"], ["path", "M30 10h282a12 12 0 0 1 12 12v26a12 12 0 0 1 -12 12h-282a12 12 0 0 1 -12 -12v-26a12 12 0 0 1 12 -12Z", "b"]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: what comes next in the pattern.",
+  "steps": [
+   "Read: apple, banana, apple, banana, apple.",
+   "Apple, banana. That part repeats.",
+   "What comes next after apple?",
+   "So circle the banana."
+  ],
+  "why": "A pattern repeats the same part again and again.",
+  "say": [
+   "Apple, banana, apple, banana.",
+   "After apple comes banana."
+  ],
+  "answer": "The banana comes next. Circle the banana.",
+  "pic": {
+   "fp": "1e6p57w",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [0.0, -4.3, 340.3, 194.9]},
+    {"k": "own", "marks": [["ring", 2, 2, 118, 60]], "crop": [0.0, -4.3, 340.3, 194.9]},
+    {"k": "own", "marks": [["ring", 280, 0, 56, 56]], "crop": [0.0, -4.3, 340.3, 194.9]},
+    {"k": "own", "marks": [["path", "M201 69h54a14 14 0 0 1 14 14v54a14 14 0 0 1 -14 14h-54a14 14 0 0 1 -14 -14v-54a14 14 0 0 1 14 -14Z", "b"]], "crop": [0.0, -4.3, 340.3, 194.9]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: how many balls there are.",
+  "steps": [
+   "Count the 5 balls.",
+   "Here is 1 more ball. How many now?",
+   "So circle 6. 5 and 1 more is 6."
+  ],
+  "why": "1 more is the next number when we count.",
+  "say": [
+   "1, 2, 3, 4, 5.",
+   "1 more than 5 is 6.",
+   "Circle 6."
+  ],
+  "answer": "There are 6 balls. Circle 6.",
+  "pic": {
+   "fp": "wl962z",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "marks": [["t", 39, 43, "1", "k", 36.5], ["t", 119, 43, "2", "k", 36.5], ["t", 199, 43, "3", "k", 36.5], ["t", 279, 43, "4", "k", 36.5], ["t", 359, 43, "5", "k", 36.5]], "crop": [0.0, -6.1, 524.1, 203.6]},
+    {"k": "own", "marks": [["t", 39, 43, "1", "k", 36.5], ["t", 119, 43, "2", "k", 36.5], ["t", 199, 43, "3", "k", 36.5], ["t", 279, 43, "4", "k", 36.5], ["t", 359, 43, "5", "k", 36.5], ["ring", 431, -1, 88, 88], ["t", 475, 43, "?", "k", 36.5]], "crop": [0.0, -6.1, 524.1, 203.6]},
+    {"k": "own", "marks": [["t", 39, 43, "1", "k", 36.5], ["t", 119, 43, "2", "k", 36.5], ["t", 199, 43, "3", "k", 36.5], ["t", 279, 43, "4", "k", 36.5], ["t", 359, 43, "5", "k", 36.5], ["t", 475, 43, "6", "b", 44.5], ["path", "M237 108h44a14 14 0 0 1 14 14v56a14 14 0 0 1 -14 14h-44a14 14 0 0 1 -14 -14v-56a14 14 0 0 1 14 -14Z", "b"]], "crop": [0.0, -6.1, 524.1, 203.6]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the night picture.",
+  "steps": [
+   "Look at the 2 pictures.",
+   "Look at the sky. Find the moon.",
+   "So circle the night picture. It has the moon."
+  ],
+  "why": "At night the sky is dark and we see the moon.",
+  "say": [
+   "The sun means day.",
+   "The moon means night.",
+   "Circle the night picture."
+  ],
+  "answer": "The picture on the right shows night. Circle it.",
+  "pic": {
+   "fp": "1lxij3s",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [0.0, -4.4, 286.0, 132.4]},
+    {"k": "own", "marks": [["oval", 44, 22, 40, 40], ["oval", 200, 26, 44, 44]], "crop": [0.0, -4.4, 286.0, 132.4]},
+    {"k": "own", "marks": [["path", "M170 0h102a12 12 0 0 1 12 12v102a12 12 0 0 1 -12 12h-102a12 12 0 0 1 -12 -12v-102a12 12 0 0 1 12 -12Z", "b"]], "crop": [0.0, -4.4, 286.0, 132.4]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: how many balls there are.",
+  "steps": [
+   "Touch each ball. Count them.",
+   "Count the balls. How many?",
+   "So circle 5. There are 5 balls."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3, 4, 5.",
+   "5 balls. Circle 5."
+  ],
+  "answer": "There are 5 balls. Circle 5.",
+  "pic": {
+   "fp": "op8e09",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [0.0, 0.0, 282.0, 152.4]},
+    {"k": "own", "marks": [["t", 29, 29, "1", "k", 19.9], ["t", 85, 29, "2", "k", 19.9], ["t", 141, 29, "3", "k", 19.9], ["t", 197, 29, "4", "k", 19.9], ["t", 253, 29, "?", "k", 19.9]], "crop": [0.0, 0.0, 282.0, 152.4]},
+    {"k": "own", "marks": [["t", 29, 29, "1", "k", 19.9], ["t", 85, 29, "2", "k", 19.9], ["t", 141, 29, "3", "k", 19.9], ["t", 197, 29, "4", "k", 19.9], ["t", 253, 29, "5", "b", 19.9], ["path", "M123 74h36a14 14 0 0 1 14 14v46a14 14 0 0 1 -14 14h-36a14 14 0 0 1 -14 -14v-46a14 14 0 0 1 14 -14Z", "b"]], "crop": [0.0, 0.0, 282.0, 152.4]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: how many jumps we do before the sand stops.",
+  "steps": [
+   "Look. The sand is at the top.",
+   "Jump and count each jump.",
+   "So I did 15 jumps. Here is 1 way."
+  ],
+  "why": "The sand falls while we jump, so it shows how long.",
+  "say": [
+   "Turn the timer over.",
+   "Jump and count.",
+   "Stop when the sand stops."
+  ],
+  "answer": "Here is 1 way: I did 15 jumps before the sand stopped.",
+  "pic": {
+   "fp": "nzvl3q",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["arrow", 81, 96, 81, 170, "y"]]},
+    {"k": "own", "marks": [["fill", 23, 42, 117, 80, "w"], ["path", "M22 42Q24 112 81 121Q138 112 140 42", "k"], ["paint", "M31 194a50 24 0 1 0 100 0a50 24 0 1 0 -100 0Z", "r", 1], ["t", 81, 80, "15", "b", 40]]}
+   ]
+  },
+  "note": "Any number of jumps is right. Each child counts their own jumps."
+ },
+ "ido-1": {
+  "goal": "We find: what we did yesterday.",
+  "steps": [
+   "Today is Wednesday. Find Wednesday.",
+   "Go back 1 day. What is there?",
+   "So yesterday was Tuesday. We played ball."
+  ],
+  "why": "Yesterday is the day before today.",
+  "say": [
+   "Today is Wednesday.",
+   "Go back 1 day.",
+   "Yesterday was Tuesday."
+  ],
+  "answer": "Yesterday was Tuesday. We played ball.",
+  "pic": {
+   "fp": "oalns",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "marks": [["ring", 276, 0, 100, 142]], "crop": [0.0, -5.6, 652.0, 151.6]},
+    {"k": "own", "marks": [["ring", 184, 0, 100, 142]], "crop": [0.0, -5.6, 652.0, 151.6]},
+    {"k": "own", "marks": [["path", "M199 1h70a14 14 0 0 1 14 14v112a14 14 0 0 1 -14 14h-70a14 14 0 0 1 -14 -14v-112a14 14 0 0 1 14 -14Z", "b"]], "crop": [0.0, -5.6, 652.0, 151.6]}
+   ]
+  },
+  "note": "Tomorrow is Thursday, the day after Wednesday: the class will bake cookies."
+ },
+ "wedo-0": {
+  "goal": "We find: how many claps we do before the sand stops.",
+  "steps": [
+   "Look. The sand is at the top.",
+   "Clap and count each clap.",
+   "So I did 20 claps. Here is 1 way."
+  ],
+  "why": "The sand falls while we clap, so it shows how long.",
+  "say": [
+   "Turn the timer over.",
+   "Clap and count.",
+   "Stop when the sand stops."
+  ],
+  "answer": "Here is 1 way: I did 20 claps before the sand stopped.",
+  "pic": {
+   "fp": "1511kpr",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["arrow", 74, 90, 74, 156, "y"]]},
+    {"k": "own", "marks": [["fill", 21, 38, 109, 73, "w"], ["path", "M20 38Q22 103 74.6 111Q127 103 129 38", "k"], ["paint", "M28.599999999999994 178a46 22 0 1 0 92 0a46 22 0 1 0 -92 0Z", "r", 1], ["t", 74.6, 74, "20", "b", 38]]}
+   ]
+  },
+  "note": "Any number of claps is right. Each child counts their own claps."
+ },
+ "wedo-1": {
+  "goal": "We find: how many pom poms Ali collected.",
+  "steps": [
+   "Touch each pom pom. Count them.",
+   "Count the pom poms. How many?",
+   "So Ali collected 8 pom poms."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "Count on to 8.",
+   "8 pom poms."
+  ],
+  "answer": "Ali collected 8 pom poms.",
+  "pic": {
+   "fp": "113w8ch",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["t", 40, 54, "1", "k", 28.3], ["t", 96, 54, "2", "k", 28.3], ["t", 152, 54, "3", "k", 28.3], ["t", 208, 54, "4", "k", 28.3], ["t", 264, 54, "5", "k", 28.3], ["t", 320, 54, "6", "k", 28.3], ["t", 40, 110, "7", "k", 28.3], ["t", 96, 110, "?", "k", 28.3]]},
+    {"k": "own", "marks": [["t", 40, 54, "1", "k", 28.3], ["t", 96, 54, "2", "k", 28.3], ["t", 152, 54, "3", "k", 28.3], ["t", 208, 54, "4", "k", 28.3], ["t", 264, 54, "5", "k", 28.3], ["t", 320, 54, "6", "k", 28.3], ["t", 40, 110, "7", "k", 28.3], ["t", 96, 110, "8", "b", 28.3]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the timer that is just starting.",
+  "steps": [
+   "Look at the sand in each timer.",
+   "Find the top of each timer.",
+   "So circle the middle timer. It is just starting."
+  ],
+  "why": "All the sand on top means no time has passed yet.",
+  "say": [
+   "Look at the sand.",
+   "All the sand is on top.",
+   "That timer is just starting."
+  ],
+  "answer": "The middle timer is just starting. All its sand is at the top.",
+  "pic": {
+   "fp": "rzz1jz",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [0.0, -4.1, 444.8, 182.2]},
+    {"k": "own", "marks": [["ring", 2, 18, 114, 70], ["ring", 164, 18, 114, 70], ["ring", 326, 18, 114, 70]], "crop": [0.0, -4.1, 444.8, 182.2]},
+    {"k": "own", "marks": [["path", "M176 1h90a14 14 0 0 1 14 14v144a14 14 0 0 1 -14 14h-90a14 14 0 0 1 -14 -14v-144a14 14 0 0 1 14 -14Z", "b"]], "crop": [0.0, -4.1, 444.8, 182.2]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the toast that was in for a short time.",
+  "steps": [
+   "Look at the 2 pieces of toast.",
+   "Look at the color of each one.",
+   "So circle the light toast. It was in a short time."
+  ],
+  "why": "A longer time in the toaster makes darker toast.",
+  "say": [
+   "Light toast: a short time.",
+   "Dark toast: a long time."
+  ],
+  "answer": "The light toast on the left was in the toaster for a short time. Circle it.",
+  "pic": {
+   "fp": "1qjorkc",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-3.8, -3.8, 369.8, 175.5]},
+    {"k": "own", "marks": [["ring", 7, 7, 154, 154], ["ring", 205, 7, 154, 154]], "crop": [-3.8, -3.8, 369.8, 175.5]},
+    {"k": "own", "marks": [["path", "M15 1h138a14 14 0 0 1 14 14v138a14 14 0 0 1 -14 14h-138a14 14 0 0 1 -14 -14v-138a14 14 0 0 1 14 -14Z", "b"]], "crop": [-3.8, -3.8, 369.8, 175.5]}
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the timer that has finished.",
+  "steps": [
+   "Look at the sand in each timer.",
+   "Find the bottom of each timer.",
+   "So circle the right timer. It has finished."
+  ],
+  "why": "All the sand at the bottom means the time is up.",
+  "say": [
+   "Look at the sand.",
+   "All the sand is at the bottom.",
+   "That timer has finished."
+  ],
+  "answer": "The timer on the right has finished. All its sand is at the bottom.",
+  "pic": {
+   "fp": "1ediob9",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -6, 328, 188]},
+    {"k": "own", "marks": [["ring", 2, 88, 114, 72], ["ring", 198, 88, 114, 72]], "crop": [-8, -6, 328, 188]},
+    {"k": "own", "marks": [["path", "M210 1h90a14 14 0 0 1 14 14v144a14 14 0 0 1 -14 14h-90a14 14 0 0 1 -14 -14v-144a14 14 0 0 1 14 -14Z", "b"]], "crop": [-8, -6, 328, 188]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: which day was yesterday.",
+  "steps": [
+   "Today is Friday. Find Friday.",
+   "Go back 1 day. Which day is it?",
+   "So circle Thursday. Thursday was yesterday."
+  ],
+  "why": "Yesterday is the day before today.",
+  "say": [
+   "Today is Friday.",
+   "Go back 1 day.",
+   "Yesterday was Thursday."
+  ],
+  "answer": "Yesterday was Thursday. Circle Thursday."
+ },
+ "exit-0": {
+  "goal": "We find: which day was yesterday.",
+  "steps": [
+   "Today is Wednesday. Find Wednesday.",
+   "Go back 1 day. Which day is it?",
+   "So circle Tuesday. Tuesday was yesterday."
+  ],
+  "why": "Yesterday is the day before today.",
+  "say": [
+   "Today is Wednesday.",
+   "Go back 1 day.",
+   "Yesterday was Tuesday."
+  ],
+  "answer": "Yesterday was Tuesday. Circle Tuesday.",
+  "pic": {
+   "fp": "1qoyeh2",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "marks": [["ring", 288, 0, 104, 146]], "crop": [0.0, -5.7, 680.0, 155.7]},
+    {"k": "own", "marks": [["ring", 192, 0, 104, 146]], "crop": [0.0, -5.7, 680.0, 155.7]},
+    {"k": "own", "marks": [["path", "M207 1h74a14 14 0 0 1 14 14v116a14 14 0 0 1 -14 14h-74a14 14 0 0 1 -14 -14v-116a14 14 0 0 1 14 -14Z", "b"]], "crop": [0.0, -5.7, 680.0, 155.7]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: how many marbles Huda collected.",
+  "steps": [
+   "Touch each marble. Count them.",
+   "Count the marbles. How many?",
+   "So circle 6. There are 6 marbles."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3, 4, 5, 6.",
+   "6 marbles. Circle 6."
+  ],
+  "answer": "Huda collected 6 marbles. Circle 6.",
+  "pic": {
+   "fp": "uss0k1",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [0.0, 0.0, 392.0, 174.9]},
+    {"k": "own", "marks": [["t", 31, 31, "1", "k", 27.6], ["t", 97, 31, "2", "k", 27.6], ["t", 163, 31, "3", "k", 27.6], ["t", 229, 31, "4", "k", 27.6], ["t", 295, 31, "5", "k", 27.6], ["t", 361, 31, "?", "k", 27.6]], "crop": [0.0, 0.0, 392.0, 174.9]},
+    {"k": "own", "marks": [["t", 31, 31, "1", "k", 27.6], ["t", 97, 31, "2", "k", 27.6], ["t", 163, 31, "3", "k", 27.6], ["t", 229, 31, "4", "k", 27.6], ["t", 295, 31, "5", "k", 27.6], ["t", 361, 31, "6", "b", 27.6], ["path", "M174 86h44a14 14 0 0 1 14 14v56a14 14 0 0 1 -14 14h-44a14 14 0 0 1 -14 -14v-56a14 14 0 0 1 14 -14Z", "b"]], "crop": [0.0, 0.0, 392.0, 174.9]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: a way to show what we will do tomorrow.",
+  "steps": [
+   "Think: what will you do tomorrow?",
+   "Draw it in the box.",
+   "So here is 1 way. I will play ball."
+  ],
+  "why": "Tomorrow has not happened yet, so we draw what we plan.",
+  "say": [
+   "Tomorrow is the next day.",
+   "Think of 1 thing.",
+   "Draw it in the box."
+  ],
+  "answer": "Here is 1 way: a ball, because tomorrow I will play ball.",
+  "pic": {
+   "fp": "1stvxlw",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["ring", 20, 60, 386, 150]]},
+    {"k": "own", "marks": [["paint", "M161 140a52 52 0 1 0 104 0a52 52 0 1 0 -104 0Z", "y", 1], ["path", "M161 140Q213 112 265 140", "k"], ["path", "M161 140Q213 168 265 140", "k"]]}
+   ]
+  },
+  "note": "Any true plan is right. The child says \"Tomorrow I will ___.\" while pointing at the drawing."
+ }
+}

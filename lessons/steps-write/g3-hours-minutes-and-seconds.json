@@ -2,13 +2,13 @@
  "pre-0": {
   "goal": "We find: how many minutes are in 1 hour.",
   "steps": [
-   "The long hand goes round once in 1 hour.",
-   "Count in 5s round the clock: 5, 10, 15 ... 60.",
+   "The long hand goes around once in 1 hour.",
+   "Count in 5s around the clock: 5, 10, 15 ... 60.",
    "So there are 60 minutes in 1 hour."
   ],
-  "why": "12 jumps of 5 minutes take the long hand all the way round: 60.",
+  "why": "12 jumps of 5 minutes take the long hand all the way around: 60.",
   "say": [
-   "The long hand goes round once.",
+   "The long hand goes around once.",
    "Count in 5s.",
    "1 hour is 60 minutes."
   ],
@@ -116,12 +116,12 @@
  "wedo-3": {
   "goal": "We decide: is 1 minute 100 seconds?",
   "steps": [
-   "The second hand goes round once in 1 minute.",
-   "Count in 5s round the clock: 5, 10 ... 60.",
+   "The second hand goes around once in 1 minute.",
+   "Count in 5s around the clock: 5, 10 ... 60.",
    "60 is not 100. Time does not count in 100s.",
    "So circle False. 1 minute = 60 seconds."
   ],
-  "why": "Once round the clock is 60 seconds, not 100.",
+  "why": "Once around the clock is 60 seconds, not 100.",
   "say": [
    "Time is not in 100s.",
    "1 minute is 60 seconds.",
@@ -213,7 +213,16 @@
   ],
   "answer": "360 seconds is longer.",
   "note": "Exit answer key is empty; 360 seconds is from the guide.",
-  "keep": [{"k": "tab", "head": ["time", "in minutes"], "rows": [["360 seconds", "?"], ["5 minutes", "5"]]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"]], "top": "360 seconds"}]}, {"k": "gk", "p": [["eq", "360 ÷ 60 = 6 minutes", 36]]}], [{"k": "bar", "rows": [{"lab": "360 s", "parts": [[1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"]], "top": "6 minutes"}, {"lab": "5 min", "parts": [[1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"]], "top": "5 minutes"}]}, {"k": "gk", "p": [["eq", "6 > 5", 36]]}], [{"k": "bar", "rows": [{"lab": "360 s", "parts": [[1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"]], "top": "6 minutes"}, {"lab": "5 min", "parts": [[1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"]], "top": "5 minutes"}]}, {"k": "gk", "p": [["opt", [["360 seconds", "now"], "5 minutes"], {"per": 4}]]}]]
+  "keep": [{"k": "tab", "head": ["time", "in minutes"], "rows": [["360 seconds", "?"], ["5 minutes", "5"]]}, [{"k": "bar", "rows": [{"lab": "", "parts": [[60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"], [60, "60", "b"]], "top": "360 seconds"}]}, {"k": "gk", "p": [["eq", "360 ÷ 60 = 6 minutes", 36]]}], [{"k": "bar", "rows": [{"lab": "360 s", "parts": [[1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"]], "top": "6 minutes"}, {"lab": "5 min", "parts": [[1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"]], "top": "5 minutes"}]}, {"k": "gk", "p": [["eq", "6 > 5", 36]]}], [{"k": "bar", "rows": [{"lab": "360 s", "parts": [[1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"], [1, "1", "b"]], "top": "6 minutes"}, {"lab": "5 min", "parts": [[1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"], [1, "1", "g"]], "top": "5 minutes"}]}, {"k": "gk", "p": [["opt", [["360 seconds", "now"], "5 minutes"], {"per": 4}]]}]],
+  "pic": {"fp": "o7y2z9", "make": [
+    ["Make 1 paper strip for 1 minute. Write 60 seconds on it.", {"k": "bar", "rows": [{"lab": "1 minute", "parts": [[60, "60", "b"], [300, "", "w", "d"]], "top": "360 seconds"}]}],
+    ["Add strips of 60 until you have 360. How many minutes?", {"k": "bar", "rows": [{"lab": "? minutes", "n": [6, 60, "60", "b"], "top": "360 seconds"}]}],
+    ["Now make 5 minutes with 5 strips. Which row is longer?", {"k": "bar", "rows": [{"lab": "", "n": [6, 60, "60", "b"], "top": "360 seconds"}, {"lab": "", "n": [5, 60, "60", "g"], "top": "5 minutes"}]}]], "see": [
+    ["Look at the 2 times. The units are not the same.", {"k": "cards", "items": ["360 seconds", "5 minutes"]}],
+    ["Change seconds to minutes. 60 seconds is 1 minute.", [{"k": "cards", "items": ["360 seconds", "5 minutes"], "now": [0]}, {"k": "line", "lo": 0, "hi": 360, "step": 60, "jumps": [[0, 60, "1 min"]]}]],
+    ["Jump in 60s to 360. How many minutes is that?", [{"k": "cards", "items": ["360 seconds", "5 minutes"], "now": [0]}, {"k": "line", "lo": 0, "hi": 360, "step": 60, "jumps": [[0, 60, "1 min"], [60, 120, "1 min"], [120, 180, "1 min"], [180, 240, "1 min"], [240, 300, "1 min"], [300, 360, "1 min"]]}, {"k": "eq", "rows": ["360 ÷ 60 = ?"]}]],
+    ["360 seconds is 6 minutes. Compare 6 minutes and 5 minutes.", [{"k": "cards", "items": ["360 seconds", "5 minutes"]}, {"k": "bar", "rows": [{"lab": "360 s", "n": [6, 1, "1", "b"], "top": "6 minutes"}, {"lab": "5 min", "n": [5, 1, "1", "g"]}]}]],
+    ["So circle the longer time.", [{"k": "cards", "items": ["360 seconds", "5 minutes"]}, {"k": "bar", "rows": [{"lab": "360 s", "n": [6, 1, "1", "b"], "top": "6 minutes"}, {"lab": "5 min", "n": [5, 1, "1", "g"]}]}]]]}
  },
  "youdo-1": {
   "goal": "We find: 3 days in hours.",
@@ -295,7 +304,8 @@
    "90 is less than 120.",
    "Mo is not right."
   ],
-  "answer": "2 minutes = 120 seconds. 90 seconds is shorter than 2 minutes."
+  "answer": "2 minutes = 120 seconds. 90 seconds is shorter than 2 minutes.",
+  "keep": [0, {"k": "gk", "p": [["bar", [["2 min", [[60, "60 s", "b"], [60, "60 s", "b"]]]], {"top": "120 seconds"}]]}, {"k": "gk", "p": [["bar", [["90 s", [[90, "90 s", "r"]]], ["2 min", [[60, "60 s", "b"], [60, "60 s", "b"]]]], {"under": "120 seconds"}], ["eq", "90 < 120", 36]]}, {"k": "gk", "p": [["bar", [["90 s", [[90, "90 s", "r"]]], ["2 min", [[60, "60 s", "b"], [60, "60 s", "b"]]]], {"under": "120 seconds"}], ["eq", "2 minutes = {b:120} seconds", 30], ["eq", "90 seconds is {b:shorter} than 2 minutes.", 28]]}]
  },
  "warm-2": {
   "goal": "We find: the perimeter of the rectangle.",
@@ -390,5 +400,40 @@
    "6 × 60 = 360."
   ],
   "answer": "6 × 60 = 360."
+ },
+ "youdo-8": {
+  "goal": "We find: the time 49 minutes after 8:47.",
+  "steps": [
+   "Start at 8:47.",
+   "Jump on 13 minutes to 9:00.",
+   "Jump on 36 more minutes. Where do you land?",
+   "So the time is 9:36. Draw the hands at 9:36."
+  ],
+  "why": "From 8:47 to 9:36 is 49 minutes.",
+  "say": [
+   "Start at 8:47.",
+   "Jump to the o’clock first.",
+   "It ends at 9:36."
+  ],
+  "answer": "The time is 9:36.",
+  "keep": [{"k": "open", "stops": ["8:47", "", "?"], "at": [0.0, 26.5, 100.0]}, {"k": "open", "stops": ["8:47", "9:00", "?"], "at": [0.0, 26.5, 100.0], "jumps": [[0, 1, "+13 min"]]}, {"k": "open", "stops": ["8:47", "9:00", "?"], "at": [0.0, 26.5, 100.0], "jumps": [[0, 1, "+13 min"], [1, 2, "+36 min"]]}, {"k": "gk", "p": [["clk", 9, 36, {"lab": "9:36", "r": 100}]]}]
+ },
+ "youdo-9": {
+  "goal": "We decide: is 1 hour 100 minutes?",
+  "steps": [
+   "The minute hand goes round once in 1 hour.",
+   "Count in 5s round the clock: 5, 10 ... 60.",
+   "60 is not 100. Time does not count in 100s.",
+   "So circle False. 1 hour = 60 minutes."
+  ],
+  "why": "Once round the clock is 60 minutes, not 100.",
+  "say": [
+   "Time is not in 100s.",
+   "1 hour is 60 minutes.",
+   "It is false."
+  ],
+  "answer": "False. 1 hour = 60 minutes.",
+  "ask": "Hamad says: “1 hour = 100 minutes.” Circle True or False. {True|*False}",
+  "pic": {"fp": "uqzexi", "first": true, "make": [["Take a clock. Put the long hand on 12.", {"k": "gk", "p": [["clk", 3, 0, {"r": 120}]]}], ["Turn the long hand once round, back to 12. This is 1 hour.", {"k": "gk", "p": [["clk", 4, 0, {"r": 120, "a": [0, 60]}]]}]], "see": [["Look at a clock. The long hand counts the minutes. It starts at 12.", {"k": "gk", "p": [["clk", 3, 0, {"r": 120}]]}], ["Count in 5s from 12: 5, 10, 15 ... Go all the way round.", {"k": "gk", "p": [["clk", 3, 15, {"r": 120, "a": [0, 15]}]]}], ["The long hand is back at 12. 1 hour is over. How many minutes did you count?", [{"k": "gk", "p": [["clk", 4, 0, {"r": 120, "a": [0, 60]}]]}, {"k": "eq", "rows": ["1 hour = ? minutes"]}]], ["So compare your number with 100. Circle True or False.", [{"k": "gk", "p": [["clk", 4, 0, {"r": 120, "a": [0, 60]}]]}, {"k": "eq", "rows": ["Hamad: 1 hour = 100 minutes"], "size": 30}]]], "write": [{"k": "gk", "p": [["clk", 4, 0, {"r": 120, "a": [0, 60]}]]}, [{"k": "gk", "p": [["clk", 4, 0, {"r": 120, "a": [0, 60]}]]}, {"k": "eq", "rows": ["12 × 5 = 60 minutes"]}], [{"k": "gk", "p": [["clk", 4, 0, {"r": 120, "a": [0, 60]}]]}, {"k": "eq", "rows": ["60 is not 100"]}], [{"k": "gk", "p": [["clk", 4, 0, {"r": 120, "a": [0, 60]}]]}, {"k": "eq", "rows": ["1 hour = 60 minutes"]}]]}
  }
 }

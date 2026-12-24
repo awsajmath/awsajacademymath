@@ -395,9 +395,9 @@ L["warm4_guides"] = [
           support=_S(["Build 47 × 6 with base 10: 4 tens, 7 ones, 6 times: 282.", "Then 47 × 30: 10 times bigger than 47 × 3: 1,410.", "Add the two parts."],
                      ["Area model: 40 + 7 across, 30 + 6 down.", "1,200 + 210 + 240 + 42 = 1,692."], "“We split 36 into 30 and 6, then add the parts.”", [COL(47, 36)])),
     _gd_s(intro="In this box we change 2 hours to minutes.", steps=["1 hour = 60 minutes.", "2 hours = 60 + 60.", "Write 120."],
-          point="Each hour is 60 minutes, so 2 hours is 2 groups of 60.", ell="Frame: “2 hours is ___ minutes.”", tier2="A clock: the minute hand goes round twice.",
+          point="Each hour is 60 minutes, so 2 hours is 2 groups of 60.", ell="Frame: “2 hours is ___ minutes.”", tier2="A clock: the minute hand goes around twice.",
           watch="Writing 200 or 20. Response: “1 hour is 60 minutes, not 100.”", tools=[{"k": "convert", "pair": "h-min", "rows": [1, 2]}, {"k": "clock", "time": "1:00", "to": "3:00"}],
-          support=_S(["Turn the minute hand of a clock all the way round: 60 minutes.", "Turn it round again: 120."], ["Draw 2 bars of 60 minutes.", "60 + 60 = 120."],
+          support=_S(["Turn the minute hand of a clock all the way around: 60 minutes.", "Turn it around again: 120."], ["Draw 2 bars of 60 minutes.", "60 + 60 = 120."],
                      "“Each hour is 60 minutes.”", [{"k": "barmodel", "mode": "equal", "groups": 2, "each": 60, "total": "?", "unit": "minutes", "answer": 120}])),
 ]
 for _w, _g in zip(L["warm4"], L["warm4_guides"]): _w["guide"] = _g

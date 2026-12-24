@@ -285,7 +285,8 @@
    "Trace the edge.",
    "Perimeter is the distance around."
   ],
-  "answer": "Perimeter is the distance around."
+  "answer": "Perimeter is the distance around.",
+  "keep": [0, {"k": "gk", "p": [["bar", [["", [[6, "6", "y"], [4, "4", "y"], [6, "6", "y"], [4, "4", "y"]]]], {"top": "perimeter"}]]}, {"k": "gk", "p": [["row", ["col", ["grid", 8, 6, {"p": [[[[1, 1], [7, 1], [7, 5], [1, 5]], "m"]], "a": [[1, 1, 7, 1], [7, 1, 7, 5], [7, 5, 1, 5], [1, 5, 1, 1]]}], ["opt", [["the distance around", "now"]], {"z": 30}]], ["col", ["grid", 8, 6, {"f": [[1, 1, "b"], [1, 2, "b"], [1, 3, "b"], [1, 4, "b"], [2, 1, "b"], [2, 2, "b"], [2, 3, "b"], [2, 4, "b"], [3, 1, "b"], [3, 2, "b"], [3, 3, "b"], [3, 4, "b"], [4, 1, "b"], [4, 2, "b"], [4, 3, "b"], [4, 4, "b"], [5, 1, "b"], [5, 2, "b"], [5, 3, "b"], [5, 4, "b"], [6, 1, "b"], [6, 2, "b"], [6, 3, "b"], [6, 4, "b"]]}], ["opt", [["the space inside", "dim"]], {"z": 30}]], {"gap": 50}]]}]
  },
  "warm-2": {
   "goal": "We decide: is this a right angle?",
@@ -415,5 +416,22 @@
     ["So circle True or False. Then write why.", [{"k": "own", "marks": [["path", "M12.0,52.5 L30.0,83.7 A36,36 0 0 0 48.0,52.5 Z", "p"], ["path", "M168.4,52.5 L132.4,52.5 A36,36 0 0 0 186.4,83.7 Z", "g"], ["path", "M246.6,187.9 L228.6,156.7 A36,36 0 0 0 210.6,187.9 Z", "p"], ["path", "M90.2,187.9 L126.2,187.9 A36,36 0 0 0 72.2,156.7 Z", "g"]], "h": 170}, {"k": "gk", "p": [["opt", ["True", "False"]], ["t", "because ____________", 28]]}]]
    ]
   }
+ },
+ "youdo-3": {
+  "goal": "We find: the perimeter of the shape.",
+  "steps": [
+   "Sides with the same mark are equal. There are two 12 cm sides and two 4 cm sides.",
+   "The last side is 7 cm.",
+   "Add the equal sides: 12 + 12 = 24 and 4 + 4 = 8.",
+   "24 + 8 = 32. 32 + 7 = 39.",
+   "So the perimeter is 39 cm."
+  ],
+  "why": "The perimeter is all the way around, so we add all 5 sides.",
+  "say": [
+   "Find the equal sides.",
+   "Add all 5 sides.",
+   "The perimeter is 39 cm."
+  ],
+  "answer": "The perimeter is 39 cm."
  }
 }

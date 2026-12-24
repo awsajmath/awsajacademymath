@@ -16,19 +16,19 @@
  "exit-0": {
   "goal": "We find: angle d on the straight line and the reason.",
   "steps": [
-   "137° and d are on a straight line.",
+   "118° and d are on a straight line.",
    "A straight line is 180°.",
-   "Take 137° from 180°.",
-   "So 180° − 137° = 43°. d = 43° because angles on a straight line add to 180°."
+   "Take 118° from 180°.",
+   "So 180° − 118° = 62°. d = 62° because angles on a straight line add to 180°."
   ],
   "why": "The angles on a straight line make a half turn, 180°. Check: all the angles add to 180°.",
   "say": [
    "Angles on a line make 180°.",
-   "180° − 137° = 43°."
+   "180° − 118° = 62°."
   ],
-  "answer": "d = 43° because angles on a straight line add to 180°.",
+  "answer": "d = 62° because angles on a straight line add to 180°.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "own", "marks": [["fill", 26, 160, 340, 14, "y"]]}, [{"k": "own", "h": 230}, {"k": "bar", "rows": [{"parts": [[180, "180°", "y"]]}]}], [{"k": "own", "h": 230}, {"k": "bar", "rows": [{"parts": [[137, "137°", "b"], [43, "d", "y"]], "top": "180°"}]}, {"k": "eq", "rows": ["180° − 137° = ?"]}], [{"k": "own", "h": 230, "marks": [["t", 48, 105, "43°", "b", 32]]}, {"k": "bar", "rows": [{"parts": [[137, "137°", "b"], [43, "43°", "y"]], "top": "180°"}]}, {"k": "eq", "rows": ["180° − 137° = 43°"]}]]
+  "keep": [{"k": "own"}, {"k": "bar", "rows": [{"parts": [[180, "180°", "y"]]}]}, [{"k": "bar", "rows": [{"parts": [[118, "118°", "b"], [62, "d", "y"]], "top": "180°"}]}, {"k": "eq", "rows": ["180° − 118° = ?"]}], [{"k": "bar", "rows": [{"parts": [[118, "118°", "b"], [62, "62°", "y"]], "top": "180°"}]}, {"k": "eq", "rows": ["180° − 118° = 62°"]}]]
  },
  "pre-0": {
   "goal": "We find: angle d.",
@@ -76,7 +76,8 @@
    "5 × 2 = 10.",
    "10 × 3 = 30 cubic cm."
   ],
-  "answer": "The volume is 30 cubic cm."
+  "answer": "The volume is 30 cubic cm.",
+  "keep": [[{"k": "box", "l": 5, "w": 2, "h": 1, "cubes": true}, {"k": "eq", "rows": ["5 × 2 = 10"], "size": 36}], [{"k": "box", "l": 5, "w": 2, "h": 3, "cubes": true}, {"k": "eq", "rows": ["10 × 3 = ?"], "size": 36}], [{"k": "box", "l": 5, "w": 2, "h": 3, "cubes": true}, {"k": "eq", "rows": ["10 × 3 = 30"], "size": 34}]]
  },
  "warm-1": {
   "goal": "We find: the mean of 2, 4, 6 and 8.",
@@ -486,37 +487,21 @@
   "fill": ["60°"]
  },
  "youdo-1": {
-  "goal": "We find: a.",
+  "goal": "We decide: which reason goes with a = 75°?",
   "steps": [
-   "2 straight lines cross. a faces 75°.",
-   "Vertically opposite angles are equal.",
-   "So a = 75°."
+   "Straight line: a is not next to 75°. This does not fit.",
+   "Triangle: we do not know the 2 bottom angles. This does not fit.",
+   "2 lines cross. a faces 75° across the crossing.",
+   "So a and 75° are opposite. Circle b) vertically opposite angles are equal."
   ],
-  "why": "Both angles make 180° with the same angle beside them.",
+  "why": "Opposite angles face each other where 2 straight lines cross.",
   "say": [
    "a faces 75 degrees.",
+   "The lines cross.",
    "Opposite angles are equal."
   ],
-  "answer": "a = 75° (vertically opposite).",
-  "pic": {
-   "fp": "1ybt082",
-   "make": [
-    ["Cross 2 straws. Open them until one angle is 75°.", {"k": "angle", "parts": [[75, "75°", "o"], [105, "", "w"], [75, "", "w"], [105, "", "w"]], "turn": 360, "from": 55}],
-    ["Find a. It is the angle across the crossing from 75°.", {"k": "angle", "parts": [[75, "75°", "o"], [105, "", "w"], [75, "a", "g"], [105, "", "w"]], "turn": 360, "from": 55}],
-    ["Trace the 75° angle on thin paper. Turn it round to a. Does it fit?", {"k": "angle", "parts": [[75, "75°", "o"], [105, "", "w"], [75, "a = ?", "g"], [105, "", "w"]], "turn": 360, "from": 55}]
-   ],
-   "see": [
-    ["Trace the 2 lines with your finger. They cross at the top of the triangle.", {"k": "own", "marks": [["line", 26, 558.2, 395.4, 30.7, "r"], ["line", 586, 558.2, 143.4, 30.7, "b"]]}],
-    ["Find a. It faces 75° across the crossing.", {"k": "own", "marks": [["path", "M280.7,194.4 L312.8,148.5 A56,56 0 0 0 244.7,151.5 Z", "o"], ["path", "M280.7,194.4 L250.9,237.0 A52,52 0 0 0 314.1,234.2 Z", "g"]]}],
-    ["The purple angle makes a straight line with 75°. It makes a straight line with a too. Compare a with 75°.", [{"k": "own", "marks": [["path", "M280.7,194.4 L253.7,162.2 A42,42 0 0 0 256.6,228.8 Z", "p"], ["path", "M280.7,194.4 L312.8,148.5 A56,56 0 0 0 244.7,151.5 Z", "o"], ["path", "M280.7,194.4 L250.9,237.0 A52,52 0 0 0 314.1,234.2 Z", "g"]], "crop": [0, 0, 612.0, 344]}, {"k": "bar", "rows": [{"parts": [[75, "75°", "o"], [105, "same", "p"]], "top": "180° (line 1)"}, {"parts": [[75, "a = ?", "g"], [105, "same", "p"]], "top": "180° (line 2)"}]}]],
-    ["So compare a with 75°. Write a.", {"k": "own", "marks": [["path", "M280.7,194.4 L312.8,148.5 A56,56 0 0 0 244.7,151.5 Z", "o"], ["path", "M280.7,194.4 L250.9,237.0 A52,52 0 0 0 314.1,234.2 Z", "g"]]}]
-   ],
-   "write": [
-    {"k": "own", "marks": [["line", 26, 558.2, 395.4, 30.7, "r"], ["line", 586, 558.2, 143.4, 30.7, "b"]]},
-    [{"k": "own", "marks": [["path", "M280.7,194.4 L253.7,162.2 A42,42 0 0 0 256.6,228.8 Z", "p"], ["path", "M280.7,194.4 L312.8,148.5 A56,56 0 0 0 244.7,151.5 Z", "o"], ["path", "M280.7,194.4 L250.9,237.0 A52,52 0 0 0 314.1,234.2 Z", "g"]], "crop": [0, 0, 612.0, 344]}, {"k": "bar", "rows": [{"parts": [[75, "75°", "o"], [105, "same", "p"]], "top": "180° (line 1)"}, {"parts": [[75, "a = ?", "g"], [105, "same", "p"]], "top": "180° (line 2)"}]}],
-    {"k": "own", "marks": [["path", "M280.7,194.4 L312.8,148.5 A56,56 0 0 0 244.7,151.5 Z", "o"], ["path", "M280.7,194.4 L250.9,237.0 A52,52 0 0 0 314.1,234.2 Z", "g"], ["t", 281, 358, "75°", "b", 32]]}
-   ]
-  }
+  "answer": "b) Vertically opposite angles are equal.",
+  "pic": {"fp": "zas6mt", "make": [["Cross 2 straws. Open them until one angle is 75°.", {"k": "angle", "parts": [[75, "75°", "o"], [105, "", "w"], [75, "", "w"], [105, "", "w"]], "turn": 360, "from": 55}], ["Find a. Is it next to 75°, or across from 75°?", {"k": "angle", "parts": [[75, "75°", "o"], [105, "", "w"], [75, "a", "g"], [105, "", "w"]], "turn": 360, "from": 55}], ["Trace the 75° angle on thin paper. Turn it round to a. Does it fit?", {"k": "angle", "parts": [[75, "75°", "o"], [105, "", "w"], [75, "a", "g"], [105, "", "w"]], "turn": 360, "from": 55}]], "see": [["Find a and 75°. Trace the 2 lines that cross.", {"k": "own", "marks": [["line", 26, 558.2, 395.4, 30.7, "r"], ["line", 586, 558.2, 143.4, 30.7, "b"]]}], ["Test a). Two angles on a straight line sit side by side. Do 75° and a sit side by side?", [{"k": "own", "marks": [["path", "M280.7,194.4 L312.8,148.5 A56,56 0 0 0 244.7,151.5 Z", "o"], ["path", "M280.7,194.4 L250.9,237.0 A52,52 0 0 0 314.1,234.2 Z", "g"]]}, {"k": "cards", "items": [["a)", "straight line: 180°"], ["b)", "opposite: equal"], ["c)", "triangle: 180°"]], "w": 3, "now": [0]}]], ["Test b). Opposite angles face each other across a crossing. Do 75° and a face each other?", [{"k": "own", "marks": [["path", "M280.7,194.4 L312.8,148.5 A56,56 0 0 0 244.7,151.5 Z", "o"], ["path", "M280.7,194.4 L250.9,237.0 A52,52 0 0 0 314.1,234.2 Z", "g"]]}, {"k": "cards", "items": [["a)", "straight line: 180°"], ["b)", "opposite: equal"], ["c)", "triangle: 180°"]], "w": 3, "now": [1]}]], ["Test c). For the triangle we need the 2 bottom angles. Do we know them?", [{"k": "own", "marks": [["path", "M280.7,194.4 L250.9,237.0 A52,52 0 0 0 314.1,234.2 Z", "g"], ["t", 82, 528, "?", "r", 40], ["t", 530, 528, "?", "r", 40]]}, {"k": "cards", "items": [["a)", "straight line: 180°"], ["b)", "opposite: equal"], ["c)", "triangle: 180°"]], "w": 3, "now": [2]}]], ["So circle the reason that fits 75° and a.", [{"k": "own", "marks": [["path", "M280.7,194.4 L312.8,148.5 A56,56 0 0 0 244.7,151.5 Z", "o"], ["path", "M280.7,194.4 L250.9,237.0 A52,52 0 0 0 314.1,234.2 Z", "g"]]}, {"k": "cards", "items": [["a)", "straight line: 180°"], ["b)", "opposite: equal"], ["c)", "triangle: 180°"]], "w": 3, "now": []}]]]}
  },
  "youdo-4": {
   "goal": "We find: a first, then b.",
@@ -595,35 +580,19 @@
   }
  },
  "youdo-5": {
-  "goal": "We decide: which reason goes with a = 75°?",
+  "goal": "We find: a.",
   "steps": [
-   "Straight line: a is not next to 75°. This does not fit.",
-   "Triangle: we do not know the 2 bottom angles. This does not fit.",
-   "2 lines cross. a faces 75° across the crossing.",
-   "So a and 75° are opposite. Circle b) vertically opposite angles are equal."
+   "2 straight lines cross. a faces 75°.",
+   "Vertically opposite angles are equal.",
+   "So a = 75°."
   ],
-  "why": "Opposite angles face each other where 2 straight lines cross.",
+  "why": "Both angles make 180° with the same angle beside them.",
   "say": [
    "a faces 75 degrees.",
-   "The lines cross.",
    "Opposite angles are equal."
   ],
-  "answer": "b) Vertically opposite angles are equal.",
-  "pic": {
-   "fp": "zas6mt",
-   "make": [
-    ["Cross 2 straws. Open them until one angle is 75°.", {"k": "angle", "parts": [[75, "75°", "o"], [105, "", "w"], [75, "", "w"], [105, "", "w"]], "turn": 360, "from": 55}],
-    ["Find a. Is it next to 75°, or across from 75°?", {"k": "angle", "parts": [[75, "75°", "o"], [105, "", "w"], [75, "a", "g"], [105, "", "w"]], "turn": 360, "from": 55}],
-    ["Trace the 75° angle on thin paper. Turn it round to a. Does it fit?", {"k": "angle", "parts": [[75, "75°", "o"], [105, "", "w"], [75, "a", "g"], [105, "", "w"]], "turn": 360, "from": 55}]
-   ],
-   "see": [
-    ["Find a and 75°. Trace the 2 lines that cross.", {"k": "own", "marks": [["line", 26, 558.2, 395.4, 30.7, "r"], ["line", 586, 558.2, 143.4, 30.7, "b"]]}],
-    ["Test a). Two angles on a straight line sit side by side. Do 75° and a sit side by side?", [{"k": "own", "marks": [["path", "M280.7,194.4 L312.8,148.5 A56,56 0 0 0 244.7,151.5 Z", "o"], ["path", "M280.7,194.4 L250.9,237.0 A52,52 0 0 0 314.1,234.2 Z", "g"]]}, {"k": "cards", "items": [["a)", "straight line: 180°"], ["b)", "opposite: equal"], ["c)", "triangle: 180°"]], "w": 3, "now": [0]}]],
-    ["Test b). Opposite angles face each other across a crossing. Do 75° and a face each other?", [{"k": "own", "marks": [["path", "M280.7,194.4 L312.8,148.5 A56,56 0 0 0 244.7,151.5 Z", "o"], ["path", "M280.7,194.4 L250.9,237.0 A52,52 0 0 0 314.1,234.2 Z", "g"]]}, {"k": "cards", "items": [["a)", "straight line: 180°"], ["b)", "opposite: equal"], ["c)", "triangle: 180°"]], "w": 3, "now": [1]}]],
-    ["Test c). For the triangle we need the 2 bottom angles. Do we know them?", [{"k": "own", "marks": [["path", "M280.7,194.4 L250.9,237.0 A52,52 0 0 0 314.1,234.2 Z", "g"], ["t", 82, 528, "?", "r", 40], ["t", 530, 528, "?", "r", 40]]}, {"k": "cards", "items": [["a)", "straight line: 180°"], ["b)", "opposite: equal"], ["c)", "triangle: 180°"]], "w": 3, "now": [2]}]],
-    ["So circle the reason that fits 75° and a.", [{"k": "own", "marks": [["path", "M280.7,194.4 L312.8,148.5 A56,56 0 0 0 244.7,151.5 Z", "o"], ["path", "M280.7,194.4 L250.9,237.0 A52,52 0 0 0 314.1,234.2 Z", "g"]]}, {"k": "cards", "items": [["a)", "straight line: 180°"], ["b)", "opposite: equal"], ["c)", "triangle: 180°"]], "w": 3, "now": []}]]
-   ]
-  }
+  "answer": "a = 75° (vertically opposite).",
+  "pic": {"fp": "1ybt082", "make": [["Cross 2 straws. Open them until one angle is 75°.", {"k": "angle", "parts": [[75, "75°", "o"], [105, "", "w"], [75, "", "w"], [105, "", "w"]], "turn": 360, "from": 55}], ["Find a. It is the angle across the crossing from 75°.", {"k": "angle", "parts": [[75, "75°", "o"], [105, "", "w"], [75, "a", "g"], [105, "", "w"]], "turn": 360, "from": 55}], ["Trace the 75° angle on thin paper. Turn it round to a. Does it fit?", {"k": "angle", "parts": [[75, "75°", "o"], [105, "", "w"], [75, "a = ?", "g"], [105, "", "w"]], "turn": 360, "from": 55}]], "see": [["Trace the 2 lines with your finger. They cross at the top of the triangle.", {"k": "own", "marks": [["line", 26, 558.2, 395.4, 30.7, "r"], ["line", 586, 558.2, 143.4, 30.7, "b"]]}], ["Find a. It faces 75° across the crossing.", {"k": "own", "marks": [["path", "M280.7,194.4 L312.8,148.5 A56,56 0 0 0 244.7,151.5 Z", "o"], ["path", "M280.7,194.4 L250.9,237.0 A52,52 0 0 0 314.1,234.2 Z", "g"]]}], ["The purple angle makes a straight line with 75°. It makes a straight line with a too. Compare a with 75°.", [{"k": "own", "marks": [["path", "M280.7,194.4 L253.7,162.2 A42,42 0 0 0 256.6,228.8 Z", "p"], ["path", "M280.7,194.4 L312.8,148.5 A56,56 0 0 0 244.7,151.5 Z", "o"], ["path", "M280.7,194.4 L250.9,237.0 A52,52 0 0 0 314.1,234.2 Z", "g"]], "crop": [0, 0, 612.0, 344]}, {"k": "bar", "rows": [{"parts": [[75, "75°", "o"], [105, "same", "p"]], "top": "180° (line 1)"}, {"parts": [[75, "a = ?", "g"], [105, "same", "p"]], "top": "180° (line 2)"}]}]], ["So compare a with 75°. Write a.", {"k": "own", "marks": [["path", "M280.7,194.4 L312.8,148.5 A56,56 0 0 0 244.7,151.5 Z", "o"], ["path", "M280.7,194.4 L250.9,237.0 A52,52 0 0 0 314.1,234.2 Z", "g"]]}]], "write": [{"k": "own", "marks": [["line", 26, 558.2, 395.4, 30.7, "r"], ["line", 586, 558.2, 143.4, 30.7, "b"]]}, [{"k": "own", "marks": [["path", "M280.7,194.4 L253.7,162.2 A42,42 0 0 0 256.6,228.8 Z", "p"], ["path", "M280.7,194.4 L312.8,148.5 A56,56 0 0 0 244.7,151.5 Z", "o"], ["path", "M280.7,194.4 L250.9,237.0 A52,52 0 0 0 314.1,234.2 Z", "g"]], "crop": [0, 0, 612.0, 344]}, {"k": "bar", "rows": [{"parts": [[75, "75°", "o"], [105, "same", "p"]], "top": "180° (line 1)"}, {"parts": [[75, "a = ?", "g"], [105, "same", "p"]], "top": "180° (line 2)"}]}], {"k": "own", "marks": [["path", "M280.7,194.4 L312.8,148.5 A56,56 0 0 0 244.7,151.5 Z", "o"], ["path", "M280.7,194.4 L250.9,237.0 A52,52 0 0 0 314.1,234.2 Z", "g"], ["t", 281, 358, "75°", "b", 32]]}]}
  },
  "youdo-7": {
   "goal": "We decide: is c = 50°? Then we find c.",

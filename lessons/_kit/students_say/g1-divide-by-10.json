@@ -28,6 +28,8 @@
   "d6749fc857": "*Divide* by 10 asks: / how many groups of 10? | [4] groups of 10. / 40 ÷ 10 = [4] jars.",
   "c3fa749053": "*10 in each* / means groups of 10. | 7 × 10 = 70, / so 70 ÷ 10 = [7] bags.",
   "e9c3af4efa": "*10 in each* / means groups of 10. | 60 is [6] tens. / 60 ÷ 10 = [6] packs.",
-  "11104d82a0": "*10 on each page* / means groups of 10. | 100 is [10] tens. / 100 ÷ 10 = [10] pages."
+  "11104d82a0": "*10 on each page* / means groups of 10. | 100 is [10] tens. / 100 ÷ 10 = [10] pages.",
+  "ef81c84cde": "*Divide undoes multiply*. | 3 × 10 = [30], / so [30] ÷ 10 = [3].",
+  "a50bc127e0": "*10 in each* / means groups of 10. | 8 × 10 = 80, / so 80 ÷ 10 = [8] boxes."
  }
 }

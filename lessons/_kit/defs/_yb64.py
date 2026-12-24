@@ -6,7 +6,7 @@ auto-loading).
 Re-exports the yb48 note and sheet helpers and adds big, plain pictures:
   cg       a written column method grid with up to 5 place value columns (TTh Th H T O), write-in boxes, carried
            digits, a sign, lines and side labels (partial products)
-  arr      counters in rows and columns (an array), optional ring round a row
+  arr      counters in rows and columns (an array), optional ring around a row
   sqgrid   an n by m grid of squares (square numbers: n by n is a square)
   sqrow    several square grids side by side with a label under each
   cont     a plain container (glass, bottle, bucket, jug, cup) filled to a fraction, no scale, a label under it

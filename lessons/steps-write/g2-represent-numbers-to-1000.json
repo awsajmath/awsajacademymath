@@ -506,5 +506,45 @@
     ["So count the last box. Write how many.", [{"k": "own", "h": 100}, {"k": "eq", "rows": ["50 + 10 = ?"]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: the whole for 400 + 60 + 3.",
+  "steps": [
+   "400 is 4 hundreds. 60 is 6 tens. 3 is 3 ones.",
+   "Read the digits from the left.",
+   "So the whole is 463."
+  ],
+  "why": "Each part is one column's value. Together they make 463.",
+  "say": [
+   "Each part in its column.",
+   "400 + 60 + 3 = 463."
+  ],
+  "answer": "The whole is 463.",
+  "note": "The parts are only in the card's part-whole model.",
+  "ask": "Complete the part-whole model.",
+  "pic": {"fp": "rmpc3", "first": true, "make": [["Build each part: 4 hundreds, 6 tens and 3 ones.", {"k": "gk", "p": [["row", ["b10", 4, 0, 0, {"lab": "400"}], ["b10", 0, 6, 0, {"lab": "60"}], ["b10", 0, 0, 3, {"lab": "3"}], {"gap": 34}]]}], ["Put the parts together. What number do you make?", {"k": "gk", "p": [["b10", 4, 6, 3, {"lab": "?"}]]}]], "see": [["Look at the model. The 3 parts are 400, 60 and 3.", {"k": "own", "crop": [0, 0, 224, 146]}], ["The empty circle is the whole. Add the parts.", [{"k": "own", "marks": [["t", 112, 34, "?", "b", 28]], "h": 230}, {"k": "eq", "rows": ["400 + 60 + 3 = ?"]}]], ["Write each part in the chart. Start each one in its own column.", {"k": "pv", "cols": "H T O", "rows": ["400", "60", "3"]}], ["So read the hundreds, the tens and the ones. Write the whole.", [{"k": "own", "marks": [["t", 112, 34, "?", "b", 28]], "h": 170}, {"k": "pv", "cols": "H T O", "rows": ["???"]}]]], "write": [{"k": "own", "marks": [["t", 28, 160, "4 hundreds", "p", 22], ["t", 116, 160, "6 tens", "p", 22], ["t", 192, 160, "3 ones", "p", 22]], "h": 230, "crop": [-34, 0, 292, 172]}, [{"k": "own", "marks": [["t", 112, 34, "?", "b", 28]], "h": 170}, {"k": "pv", "cols": "H T O", "rows": ["463"]}], [{"k": "own", "marks": [["t", 112, 34, "463", "b", 34]], "h": 230}, {"k": "eq", "rows": ["400 + 60 + 3 = 463"]}]]}
+ },
+ "youdo-9": {
+  "goal": "We find: the hidden pieces of 436.",
+  "steps": [
+   "436 is 4 hundreds, 3 tens and 6 ones.",
+   "I see 3 hundreds, 1 ten and 4 ones.",
+   "Hundreds: 4 − 3 = 1.",
+   "Tens: 3 − 1 = 2.",
+   "So the ones are 6 − 4 = 2. 1 hundred, 2 tens and 2 ones are hidden."
+  ],
+  "why": "Hidden pieces are the pieces we need take away the pieces we see.",
+  "say": [
+   "What do we need?",
+   "What do we see?",
+   "Take away in each place."
+  ],
+  "answer": "1 hundred, 2 tens and 2 ones are hidden.",
+  "pic": {"fp": "18ej6lo", "make": [["Build 436: 4 hundreds, 3 tens, 6 ones.", {"k": "gk", "p": [["b10", 4, 3, 6, {"lab": "436"}]]}], ["Look at the card. These are the pieces you can see.", {"k": "own"}], ["Take the same pieces away from your 436. First take away 3 hundreds.", {"k": "gk", "p": [["b10", 4, 3, 6, {"x": [3, 0, 0]}]]}], ["Do the same with the tens and the ones. The pieces that stay are the hidden pieces.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["b10", 4, 3, 6, {"x": [3, 0, 0]}]]}]]], "see": [["Look at the picture. These pieces are not hidden.", {"k": "own"}], ["The number is 436. Count the pieces you see: hundreds, tens, ones.", [{"k": "own", "h": 130}, {"k": "tab", "head": ["", "hundreds", "tens", "ones"], "rows": [["436", "4", "3", "6"], ["I see", "?", "?", "?"], ["hidden", "", "", ""]]}]], ["We see 3 hundreds, 1 ten and 4 ones.", [{"k": "own", "h": 130}, {"k": "tab", "head": ["", "hundreds", "tens", "ones"], "rows": [["436", "4", "3", "6"], ["I see", "3", "1", "4"], ["hidden", "", "", ""]]}]], ["Look at the hundreds. We need 4. We see 3. How many are hidden?", [{"k": "own", "marks": [["path", "M1,1 H293 V97 H1 Z", "o"]], "h": 130}, {"k": "tab", "head": ["", "hundreds", "tens", "ones"], "rows": [["436", "4", "3", "6"], ["I see", "3", "1", "4"], ["hidden", "?", "", ""]], "hc": [1]}]], ["So do the same with the tens and the ones. Write how many are hidden.", [{"k": "own", "h": 130}, {"k": "tab", "head": ["", "hundreds", "tens", "ones"], "rows": [["436", "4", "3", "6"], ["I see", "3", "1", "4"], ["hidden", "?", "?", "?"]]}]]]},
+  "fill": [
+   "1",
+   "2",
+   "2"
+  ]
  }
 }

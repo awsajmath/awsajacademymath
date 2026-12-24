@@ -1,0 +1,329 @@
+{
+ "id": "G4_Find_missing_numbers",
+ "module": "g4_find_missing_numbers",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Maryam says: “65 + 48 = 62 + 45.” Is Maryam right?\",\n svg=comp_bars([(65, \"65\"), (48, \"48\")], [(62, \"62\"), (45, \"45\")], changes=(\"− 3\", \"− 3\")),\n work=yes_no() + S(\"65 + 48 = 62 + □\"), a=\"No. 62 + 45 = 107, not 113. It is 62 + 51.\",\n notes=\"ASK: 'Maryam took 3 from both. Are the bars still the same length?' No: the total is 6 less. 'For a total, move them opposite ways.' 62 + 51.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 113, &quot;parts&quot;: [62, &quot;?&quot;], &quot;answer&quot;: 51}]\"></div><h4>Introduce</h4><p>In this problem we check what Maryam says.</p><h4>Teaching point</h4><p>Maryam moved both numbers in an addition: false.</p><h4>How to do it</h4><ol><li>Same total: move the numbers opposite ways.</li><li>62 + 45 = 107, not 113.</li><li>Maryam is wrong.</li><li>It is 62 + 51.</li></ol><h4>Teacher words</h4><p>“Are the bars the same length?”</p><h4>Students say</h4><p>“Same total: move opposite ways. 62 + 45 = 107. Maryam is not right. It is 62 + 51.”</p><h4>ELL access</h4><p>Students say: “*Same total*: / move opposite ways. | 62 + 45 = [107]. / Maryam is [not right]. / It is 62 + [51].”</p><h4>Tier 2-3 access</h4><p>Give the first step: 65 + 48 = 113 is written. Student finds 62 + 45 and compares.</p><h4>Watch for</h4><p>Agreeing because both went down 3. “Total: opposite ways.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 113, &quot;parts&quot;: [62, &quot;?&quot;], &quot;answer&quot;: 51}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 65 and 48 as cube towers: 113.</li><li>Take 3 from each tower: 62 and 45 = 107. 6 cubes are gone.</li><li>Move 3 cubes instead: 62 and 51.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 113, &quot;parts&quot;: [62, &quot;?&quot;], &quot;answer&quot;: 51}]\"></div><h5>Visual</h5><ol><li>Draw both bar pairs. 62 + 45 is shorter than 65 + 48.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 113, &quot;parts&quot;: [62, &quot;?&quot;], &quot;answer&quot;: 51}]\"></div><h5>Teacher words</h5><p>“For a total, the numbers move opposite ways.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 113, &quot;parts&quot;: [62, &quot;?&quot;], &quot;answer&quot;: 51}, {&quot;k&quot;: &quot;barbuilder&quot;, &quot;story&quot;: &quot;Maryam says: \\u201c65 + 48 = 62 + 45.\\u201d Is Maryam right?&quot;, &quot;target&quot;: {&quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 113, &quot;parts&quot;: [62, &quot;?&quot;], &quot;answer&quot;: 51}}, {&quot;k&quot;: &quot;column&quot;, &quot;op&quot;: &quot;+&quot;, &quot;a&quot;: &quot;65&quot;, &quot;b&quot;: &quot;48&quot;}]\"></div>",
+   "steps": {
+    "goal": "We decide: is Maryam right that 65 + 48 = 62 + 45?",
+    "steps": [
+     "65 + 48 = 113, but 62 + 45 = 107. Not the same.",
+     "Maryam took 3 from both numbers. The total is 6 less.",
+     "65 to 62 is 3 less. The other number must be 3 more.",
+     "So the answer is No. 48 + 3 = 51, and 65 + 48 = 62 + 51."
+    ],
+    "why": "To keep the total, take 3 from one number and give it to the other.",
+    "say": [
+     "3 less here.",
+     "3 more there.",
+     "The total stays the same."
+    ],
+    "answer": "No. 62 + 45 = 107, not 113. 65 + 48 = 62 + 51.",
+    "pic": {
+     "make": [
+      [
+       "Build 65 and 48 with ten rods and ones.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "t",
+           "65",
+           "b",
+           24
+          ],
+          [
+           "b10",
+           0,
+           6,
+           5
+          ]
+         ],
+         [
+          "row",
+          [
+           "t",
+           "48",
+           "b",
+           24
+          ],
+          [
+           "b10",
+           0,
+           4,
+           8
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Take 3 cubes from each number, like Maryam. 6 cubes are gone. Is the total the same?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "t",
+           "65",
+           "b",
+           24
+          ],
+          [
+           "b10",
+           0,
+           6,
+           5,
+           {
+            "x": [
+             0,
+             0,
+             3
+            ]
+           }
+          ]
+         ],
+         [
+          "row",
+          [
+           "t",
+           "48",
+           "b",
+           24
+          ],
+          [
+           "b10",
+           0,
+           4,
+           8,
+           {
+            "x": [
+             0,
+             0,
+             3
+            ]
+           }
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Put the 6 cubes back. Now move 3 cubes from 65 to 48. No cube is gone.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "t",
+           "65",
+           "b",
+           24
+          ],
+          [
+           "b10",
+           0,
+           6,
+           5,
+           {
+            "x": [
+             0,
+             0,
+             3
+            ]
+           }
+          ]
+         ],
+         [
+          "row",
+          [
+           "t",
+           "48",
+           "b",
+           24
+          ],
+          [
+           "b10",
+           0,
+           4,
+           8,
+           {
+            "a": [
+             0,
+             0,
+             3
+            ]
+           }
+          ]
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the 2 bars. Maryam says 65 + 48 = 62 + 45.",
+       {
+        "k": "own",
+        "marks": []
+       }
+      ],
+      [
+       "Look between the bars. Maryam took 3 from both numbers.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          102.5,
+          66,
+          68,
+          32
+         ],
+         [
+          "ring",
+          322.5,
+          66,
+          68,
+          32
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at the ends of the bars. The bottom bar is shorter.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          427.5,
+          98,
+          22,
+          62,
+          "y"
+         ],
+         [
+          "line",
+          450,
+          2,
+          450,
+          162,
+          "r"
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         470,
+         164
+        ]
+       }
+      ],
+      [
+       "Draw 2 bars with the same length. 62 is 3 less than 65. The other part must be longer.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            65,
+            "65",
+            "o"
+           ],
+           [
+            48,
+            "48",
+            "g"
+           ]
+          ]
+         },
+         {
+          "parts": [
+           [
+            62,
+            "62",
+            "o"
+           ],
+           [
+            51,
+            "?",
+            "w",
+            "d"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "So is Maryam right? Circle Yes or No. Write the number that keeps the total.",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "parts": [
+            [
+             65,
+             "65",
+             "o"
+            ],
+            [
+             48,
+             "48",
+             "g"
+            ]
+           ]
+          },
+          {
+           "parts": [
+            [
+             62,
+             "62",
+             "o"
+            ],
+            [
+             51,
+             "?",
+             "w",
+             "d"
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "Yes",
+          "No"
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "cd3xdo"
+    },
+    "fill": [
+     "51"
+    ]
+   },
+   "g3": {
+    "say": "Find both totals and compare them.",
+    "ask": "Is Maryam right?",
+    "right": "No. 62 + 45 = 107, not 113. It is 62 + 51.",
+    "mistake": "Agrees with Maryam: moves both numbers down 3."
+   },
+   "materials": "113 linking cubes"
+  }
+ ]
+}

@@ -61,9 +61,9 @@
   "pic": {
    "fp": "si6ivw",
    "make": [
-    ["Take shape card A. Run your finger all the way round. Is there a gap? Is there a curve?", {"k": "own", "marks": [["path", "M95.0 29.5 L151.0 120.5 L39.0 120.5 Z", "g"]], "crop": [0, -10, 190, 206]}],
-    ["Take card B. Run your finger round it. Is there a gap? Is there a curve?", {"k": "own", "crop": [190, -10, 190, 206]}],
-    ["Take card C. Run your finger from one end. Can you go all the way round?", {"k": "own", "marks": [["path", "M426.0 50.5 L426.0 117.0 L524.0 117.0 L489.0 33.0", "g"], ["t", 470, 48, "?", "r", 22]], "crop": [380, -10, 190, 206]}],
+    ["Take shape card A. Run your finger all the way around. Is there a gap? Is there a curve?", {"k": "own", "marks": [["path", "M95.0 29.5 L151.0 120.5 L39.0 120.5 Z", "g"]], "crop": [0, -10, 190, 206]}],
+    ["Take card B. Run your finger around it. Is there a gap? Is there a curve?", {"k": "own", "crop": [190, -10, 190, 206]}],
+    ["Take card C. Run your finger from one end. Can you go all the way around?", {"k": "own", "marks": [["path", "M426.0 50.5 L426.0 117.0 L524.0 117.0 L489.0 33.0", "g"], ["t", 470, 48, "?", "r", 22]], "crop": [380, -10, 190, 206]}],
     ["Test D, E and F too. Put each card in one of 2 piles.", [{"k": "own", "crop": [570, -10, 570, 206]}, {"k": "cards", "items": ["polygon", "not a polygon"]}]]
    ],
    "see": [
@@ -128,7 +128,7 @@
   "goal": "We find: how many sides, and the name of the shape.",
   "steps": [
    "Start at the top. Number the sides: 1, 2.",
-   "Go round. Number each side one time.",
+   "Go around. Number each side one time.",
    "Look at the table. The number of sides tells the name.",
    "So count 1, 2, 3, 4, 5, 6, 7, 8. It has 8 sides. It is an octagon."
   ],
@@ -143,13 +143,13 @@
    "fp": "5yfvbj",
    "make": [
     ["Take the shape card. Put a counter on one side.", {"k": "own", "marks": [["dot", 82.7, 18.0, "r"]], "crop": [-22, -2, 210, 170]}],
-    ["Go round. Put one counter on each side. Do not miss a side.", {"k": "own", "marks": [["dot", 82.7, 18.0, "r"], ["dot", 128.4, 36.95, "r"], ["dot", 147.3, 82.7, "r"], ["dot", 128.4, 128.4, "r"]], "crop": [-22, -2, 210, 170]}],
+    ["Go around. Put one counter on each side. Do not miss a side.", {"k": "own", "marks": [["dot", 82.7, 18.0, "r"], ["dot", 128.4, 36.95, "r"], ["dot", 147.3, 82.7, "r"], ["dot", 128.4, 128.4, "r"]], "crop": [-22, -2, 210, 170]}],
     ["Keep going to the start. Then count the counters.", {"k": "own", "marks": [["dot", 82.7, 18.0, "r"], ["dot", 128.4, 36.95, "r"], ["dot", 147.3, 82.7, "r"], ["dot", 128.4, 128.4, "r"], ["dot", 82.7, 147.3, "r"], ["t", 82.7, 82.7, "?", "r", 24]], "crop": [-22, -2, 210, 170]}]
    ],
    "see": [
     ["Look at the shape. Each small line marks one side.", {"k": "own", "crop": [-22, -2, 210, 170]}],
     ["Start at the top. Number the sides.", {"k": "own", "marks": [["dot", 82.7, 18.0, "r"], ["t", 82.7, 45.0, "1", "r", 26], ["dot", 128.4, 36.95, "r"], ["t", 109.3, 56.0, "2", "r", 26], ["t", 120.3, 82.7, "?", "r", 17]], "crop": [-22, -2, 210, 170]}],
-    ["Go round. Number each side one time.", {"k": "own", "marks": [["dot", 82.7, 18.0, "r"], ["t", 82.7, 45.0, "1", "r", 26], ["dot", 128.4, 36.95, "r"], ["t", 109.3, 56.0, "2", "r", 26], ["dot", 147.3, 82.7, "r"], ["t", 120.3, 82.7, "3", "r", 26], ["dot", 128.4, 128.4, "r"], ["t", 109.3, 109.3, "4", "r", 26], ["dot", 82.7, 147.3, "r"], ["t", 82.7, 120.3, "5", "r", 26], ["t", 56.0, 109.3, "?", "r", 17]], "crop": [-22, -2, 210, 170]}],
+    ["Go around. Number each side one time.", {"k": "own", "marks": [["dot", 82.7, 18.0, "r"], ["t", 82.7, 45.0, "1", "r", 26], ["dot", 128.4, 36.95, "r"], ["t", 109.3, 56.0, "2", "r", 26], ["dot", 147.3, 82.7, "r"], ["t", 120.3, 82.7, "3", "r", 26], ["dot", 128.4, 128.4, "r"], ["t", 109.3, 109.3, "4", "r", 26], ["dot", 82.7, 147.3, "r"], ["t", 82.7, 120.3, "5", "r", 26], ["t", 56.0, 109.3, "?", "r", 17]], "crop": [-22, -2, 210, 170]}],
     ["Look at the names. The number of sides tells the name.", [{"k": "own", "crop": [-22, -2, 210, 170], "h": 165}, {"k": "tab", "head": ["Sides", "Name"], "rows": [["3", "triangle"], ["5", "pentagon"], ["6", "hexagon"], ["8", "octagon"]], "hc": [0]}]],
     ["So write how many sides. Find this number in the table. Write the name.", [{"k": "own", "crop": [-22, -2, 210, 170], "h": 165}, {"k": "tab", "head": ["Sides", "Name"], "rows": [["3", "triangle"], ["5", "pentagon"], ["6", "hexagon"], ["8", "octagon"]]}]]
    ],
@@ -262,7 +262,7 @@
    "fp": "1eqaylv",
    "make": [
     ["Take the shape card. Put a counter on one side.", {"k": "own", "marks": [["dot", 132.14999999999998, 45.65, "r"]], "crop": [-14, 0, 216, 186]}],
-    ["Go round. Put one counter on each side.", {"k": "own", "marks": [["dot", 132.14999999999998, 45.65, "r"], ["dot", 155.64999999999998, 118.0, "r"], ["dot", 94.1, 162.7, "r"]], "crop": [-14, 0, 216, 186]}],
+    ["Go around. Put one counter on each side.", {"k": "own", "marks": [["dot", 132.14999999999998, 45.65, "r"], ["dot", 155.64999999999998, 118.0, "r"], ["dot", 94.1, 162.7, "r"]], "crop": [-14, 0, 216, 186]}],
     ["Keep going to the start. Then count the counters.", {"k": "own", "marks": [["dot", 132.14999999999998, 45.65, "r"], ["dot", 155.64999999999998, 118.0, "r"], ["dot", 94.1, 162.7, "r"], ["t", 94, 100, "?", "r", 26]], "crop": [-14, 0, 216, 186]}]
    ],
    "see": [
@@ -303,7 +303,7 @@
    ],
    "see": [
     ["Look at the shape. A polygon is closed and has only straight sides.", {"k": "own", "crop": [-24, -4, 244, 168]}],
-    ["Is it closed? Go all the way round with your finger.", {"k": "own", "marks": [["path", "M14 134 L164 134 L89 14 Q-21 59 14 134 Z", "g"]], "crop": [-24, -4, 244, 168]}],
+    ["Is it closed? Go all the way around with your finger.", {"k": "own", "marks": [["path", "M14 134 L164 134 L89 14 Q-21 59 14 134 Z", "g"]], "crop": [-24, -4, 244, 168]}],
     ["There is no gap. It is closed. Now look at each side.", {"k": "own", "marks": [["line", 14, 134, 164, 134, "g"], ["line", 164, 134, 89, 14, "g"], ["t", 89, 116, "straight", "g", 26], ["t", 166, 62, "straight", "g", 26], ["t", 10, 44, "?", "r", 22]], "crop": [-24, -4, 244, 168]}],
     ["So look at the red side. Is it straight? Circle Yes or No.", [{"k": "own", "marks": [["path", "M89 14 Q-21 59 14 134", "r"]], "crop": [-24, -4, 244, 168], "h": 180}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
@@ -328,7 +328,7 @@
    "fp": "1eqaylv",
    "make": [
     ["Make this L shape on a geoboard with a rubber band.", {"k": "own", "marks": [["dot", 18, 18, "g"], ["dot", 82, 18, "g"], ["dot", 82, 82, "g"], ["dot", 154, 82, "g"], ["dot", 154, 138, "g"], ["dot", 18, 138, "g"], ["path", "M18.0 18.0 L82.0 18.0 L82.0 82.0 L154.0 82.0 L154.0 138.0 L18.0 138.0 Z", "g"]], "crop": [0, 0, 172, 156]}],
-    ["Put a counter on one side. Go round. One counter on each side.", {"k": "own", "marks": [["dot", 50.0, 18.0, "r"], ["dot", 82.0, 50.0, "r"], ["dot", 118.0, 82.0, "r"]], "crop": [0, 0, 172, 156]}],
+    ["Put a counter on one side. Go around. One counter on each side.", {"k": "own", "marks": [["dot", 50.0, 18.0, "r"], ["dot", 82.0, 50.0, "r"], ["dot", 118.0, 82.0, "r"]], "crop": [0, 0, 172, 156]}],
     ["Keep going to the start. Then count the counters.", {"k": "own", "marks": [["dot", 50.0, 18.0, "r"], ["dot", 82.0, 50.0, "r"], ["dot", 118.0, 82.0, "r"], ["dot", 154.0, 110.0, "r"], ["t", 60, 106, "?", "r", 22]], "crop": [0, 0, 172, 156]}]
    ],
    "see": [
@@ -509,7 +509,8 @@
    "After means later.",
    "Now it is 4:30."
   ],
-  "answer": "20 minutes after 4:10 is 4:30."
+  "answer": "20 minutes after 4:10 is 4:30.",
+  "keep": [0, {"k": "gk", "p": [["nl", 5, 35, 5, {"j": [[10, 15, "+5"], [15, 20, "+5"], [20, 25, "+5"], [25, 30, "+5"]], "m": {"10": "r", "30": "?"}, "l": [15, 20, 25]}], ["t", "minutes after 4 o’clock", "k", 24]]}, 1, {"k": "gk", "p": [["row", ["clk", 4, 10, {"lab": "4:10"}], ["clk", 4, 30, {"lab": "4:30"}], {"gap": 50}], ["eq", "20 minutes after 4:10 is {b:4:30}", 26]]}]
  },
  "warm-2": {
   "goal": "We find: 12 + 8 + 6 = ?",

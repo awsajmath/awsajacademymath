@@ -24,5 +24,5 @@
   {"n": 22, "say": "Count on from 73 to 100.", "ask": "How many seats are empty?", "look_for": {"right": "27 seats", "mistake": "Writing 37: making the tens add to 10."}},
   {"n": 23, "say": "The ones make 10, so the tens must make 9.", "ask": "Is Saad right?", "look_for": {"right": "No (42 + 68 = 110) · 42 + 58 = 100", "mistake": "Says yes: sees the ones make 10 and stops checking."}},
   {"n": 24, "say": "Look for the ones that make 10, then check the tens.", "ask": "Which two pairs make 100?", "look_for": {"right": "37 + 63 = 100 · 45 + 55 = 100 (64 is left)", "mistake": "Pairing 37 and 64, which makes 101."}},
-  {"n": 25, "say": "Count the coins, then count on to 100.", "ask": "How much more does Noor need?", "look_for": {"right": "62 dirhams · 62 + 38 = 100 · 38 dirhams more", "mistake": "Writes 48: makes the tens add to 10, not 9."}}
+  {"n": 25, "say": "Count the coins, then count on to 100.", "ask": "How much more does Aisha need?", "look_for": {"right": "57 dirhams · 57 + 43 = 100 · 43 dirhams more", "mistake": "Writes 53: makes the tens add to 10, not 9."}}
  ]}

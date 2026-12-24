@@ -1,0 +1,1029 @@
+{
+ "id": "K_Count_by_making_groups_of_tens",
+ "module": "k_count_by_making_groups_of_tens",
+ "items": [
+  {
+   "for": "wedo-4",
+   "k": 7,
+   "item": "dict(prompt=\"Dana says: “2 groups of ten and 6 more. That is 26.” Circle True or False.\",\n             svg=loops(\"sweet\", 2, 6, s=30, sizes=[9, 10], gpr=2), work=TF + fr(TOT), a=\"False. The first group has only 9. 25 in all.\",\n             notes=\"Count the first group: only 9. So 1 group of ten, 9 more and 6 more: 25.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 25}]\"></div><h4>Introduce</h4><p>In this problem we check Dana's groups.</p><h4>Teaching point</h4><p>A group of ten must have 10. One group has 9, so it is not a ten.</p><h4>How to do it</h4><ol><li>Count each group.</li><li>The first group has 9.</li><li>Circle False.</li><li>Count all: 25.</li></ol><h4>Teacher words</h4><p>“Count every group. Is each one really ten?”</p><h4>ELL access</h4><p>Students say: “A ten / must have *10*. | Dana is [not right]. / [25] in all.”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: count the first group alone. Ask, is it 10?</p><h4>Watch for</h4><p>Circling True. Response: “Count that group. Is it really ten?”</p><h4>If stuck</h4><p>Reteach the prerequisite: 10 ones make a ten. Count 10 cubes into a cup and say “1 ten”.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 25}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 2, &quot;ones&quot;: 5}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put 1 cube on each candy on a printed copy.</li><li>Snap the cubes for each loop into a tower.</li><li>Count the cubes in each tower.</li><li>Count all the cubes.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;cubes&quot;, &quot;towers&quot;: [9, 10, 6]}]\"></div><h5>Visual</h5><ol><li>Count the candies in the first loop.</li><li>Count the candies in the second loop.</li><li>Count all the candies.</li><li>Circle True or False.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;countmat&quot;, &quot;n&quot;: 25, &quot;kind&quot;: &quot;candy&quot;, &quot;layout&quot;: &quot;scatter&quot;}]\"></div><h5>Teacher words</h5><p>“A ten must have 10. Count every group.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 30, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [2, 6, 26]}, {&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 25}, {&quot;k&quot;: &quot;countmat&quot;, &quot;n&quot;: 25, &quot;kind&quot;: &quot;counter&quot;, &quot;layout&quot;: &quot;line&quot;}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is Dana right?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;no&quot;, &quot;correct_when&quot;: &quot;Shows no (card or thumb down): False. The first group has only 9. 25 in all.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 30, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [2, 6, 26]}, &quot;key&quot;: &quot;wedo-4&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is Dana right? How many in all?",
+    "steps": [
+     "The first group has 9. It is not a ten.",
+     "The second group has 10. It is a ten.",
+     "Start at 10. Count on 9. Then count on 6.",
+     "So Dana is not right. Circle False. There are 25 in all."
+    ],
+    "why": "A group of ten must have 10. 10, 9 and 6 make 25.",
+    "say": [
+     "A ten must have 10.",
+     "9 is not a ten.",
+     "10, 9 and 6 is 25."
+    ],
+    "answer": "False. There are 25 in all, not 26.",
+    "pic": {
+     "make": [
+      [
+       "Make a frame for the first group. Is it full?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M20,2 h150 a18,18 0 0 1 18,18 v42 a18,18 0 0 1 -18,18 h-150 a18,18 0 0 1 -18,-18 v-42 a18,18 0 0 1 18,-18 Z",
+           "r"
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "tf",
+           9,
+           0,
+           {
+            "e": 1
+           }
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Make a frame for the second group. Is it full?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M224,2 h150 a18,18 0 0 1 18,18 v42 a18,18 0 0 1 -18,18 h-150 a18,18 0 0 1 -18,-18 v-42 a18,18 0 0 1 18,-18 Z",
+           "r"
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "tf",
+           10,
+           0
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Take 1 loose candy. Put it in the empty box.",
+       [
+        {
+         "k": "gk",
+         "p": [
+          [
+           "tf",
+           9,
+           1
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "cu",
+           [
+            [
+             6,
+             "b"
+            ]
+           ],
+           {
+            "per": 11,
+            "x": 1
+           }
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Count the full frames in tens. Count on the rest.",
+       [
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "tf",
+            9,
+            1
+           ],
+           [
+            "tf",
+            10,
+            0
+           ]
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "cu",
+           [
+            [
+             6,
+             "b"
+            ]
+           ],
+           {
+            "per": 11,
+            "x": 1
+           }
+          ],
+          [
+           "eq",
+           "[?] in all",
+           34
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Teacher reads, class says it back. Look at Dana's candies.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -66,
+          -8,
+          528,
+          196
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "t",
+           "Dana says: “2 groups of ten",
+           "k",
+           24
+          ],
+          [
+           "t",
+           "and 6 more. That is 26.”",
+           "k",
+           24
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Count the first group. Is it a ten?",
+       {
+        "k": "own",
+        "crop": [
+         -66,
+         -8,
+         528,
+         196
+        ],
+        "marks": [
+         [
+          "path",
+          "M20,2 h150 a18,18 0 0 1 18,18 v42 a18,18 0 0 1 -18,18 h-150 a18,18 0 0 1 -18,-18 v-42 a18,18 0 0 1 18,-18 Z",
+          "r"
+         ],
+         [
+          "path",
+          "M152,45 h30 v28 h-30 Z",
+          "b"
+         ]
+        ]
+       }
+      ],
+      [
+       "Count the second group. Is it a ten?",
+       {
+        "k": "own",
+        "crop": [
+         -66,
+         -8,
+         528,
+         196
+        ],
+        "marks": [
+         [
+          "path",
+          "M224,2 h150 a18,18 0 0 1 18,18 v42 a18,18 0 0 1 -18,18 h-150 a18,18 0 0 1 -18,-18 v-42 a18,18 0 0 1 18,-18 Z",
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "Count all the candies. Start at 10.",
+       {
+        "k": "own",
+        "crop": [
+         -66,
+         -8,
+         528,
+         196
+        ],
+        "marks": [
+         [
+          "t",
+          428,
+          41,
+          "10",
+          "b",
+          30
+         ],
+         [
+          "t",
+          -32,
+          41,
+          "+ 9",
+          "b",
+          28
+         ],
+         [
+          "t",
+          152,
+          137,
+          "+ 6",
+          "b",
+          28
+         ]
+        ]
+       }
+      ],
+      [
+       "So circle True or False. Write how many in all.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -66,
+          -8,
+          528,
+          196
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "opt",
+           [
+            "True",
+            "False"
+           ]
+          ],
+          [
+           "eq",
+           "[?] in all",
+           34
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "1is3ymq"
+    },
+    "fill": [
+     "25"
+    ]
+   },
+   "g3": {
+    "say": "Let's check Dana's groups.",
+    "ask": "Is Dana right?",
+    "right": "False. The first group has only 9. 25 in all.",
+    "mistake": "Says True: does not count the ones."
+   },
+   "materials": "25 linking cubes"
+  },
+  {
+   "for": "wedo-3",
+   "k": 8,
+   "item": "dict(prompt=\"Aisha has packs. Yousef has loose pencils. Who has more?\",\n             svg=named([pencil_packs(2, 2, s=1.0), pencil_packs(0, 22, s=0.8)], [\"Aisha\", \"Yousef\"], gap=50),\n             work=mc([\"Aisha\", \"the same\", \"Yousef\"]), a=\"b) the same\",\n             notes=\"Aisha: 2 tens and 2 more, 22. Yousef: count 22 loose pencils. Same number, a different look.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 2, &quot;ones&quot;: 2}]\"></div><h4>Introduce</h4><p>In this problem we compare packs and loose pencils.</p><h4>Teaching point</h4><p>2 packs and 2 is 22. 22 loose pencils is also 22. Same number.</p><h4>How to do it</h4><ol><li>Count Aisha's packs in tens: 10, 20.</li><li>Count on the loose pencils: 21, 22.</li><li>Count Yousef's loose pencils one by one: 22.</li><li>Both have 22. Circle b) the same.</li></ol><h4>Teacher words</h4><p>“Count both. Is packed more than loose?”</p><h4>ELL access</h4><p>Students say: “Tens and ones, / or all loose: / *same number*. | 2 tens, 2 ones / is [22]. / They are [the same].”</p><h4>Tier 2-3 access</h4><p>Smaller: 1 pack and 3 loose, or 13 loose, first. Ask, the same? Then 22.</p><h4>Watch for</h4><p>Circling Yousef (looks like more). Response: “Count both.”</p><h4>If stuck</h4><p>Reteach the prerequisite: the same number in 2 looks. Make 22 as bundles and as loose straws.</p><h4>This shows</h4><p>Sees that the look does not change the number. Skip if overloaded.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 2, &quot;ones&quot;: 2}, {&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 22}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make Aisha's: 2 bundles of 10 straws and 2 straws.</li><li>Give Yousef loose straws to match the pencils on the slide.</li><li>Bundle Yousef's straws into tens.</li><li>Compare the two sets.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 2, &quot;ones&quot;: 2}]\"></div><h5>Visual</h5><ol><li>Point to Aisha's 2 packs and 2 pencils on the slide.</li><li>Count Yousef's pencils, 10 at a time.</li><li>Compare the two numbers.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 2, &quot;ones&quot;: 2}]\"></div><h5>Teacher words</h5><p>“Packed or loose, 22 is 22.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 2, &quot;ones&quot;: 2}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 22, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 22, &quot;frames&quot;: 3}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the answer.&quot;, &quot;correct_when&quot;: &quot;Points to b) the same&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 2, &quot;ones&quot;: 2}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: who has more pencils?",
+    "steps": [
+     "Aisha has 2 tens and 2 ones.",
+     "Circle Yousef's pencils in groups of 10.",
+     "Yousef has 2 tens and 2 ones too.",
+     "So they both have 22. Circle b) the same."
+    ],
+    "why": "The tens match and the ones match. The numbers are the same.",
+    "say": [
+     "Aisha has 2 tens and 2 ones.",
+     "Yousef has 2 tens and 2 ones.",
+     "They have the same."
+    ],
+    "answer": "b) the same. They both have 22 pencils.",
+    "pic": {
+     "make": [
+      [
+       "Make Aisha's pencils: a rod for each pack, a cube for each loose one.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -6,
+          -52,
+          600,
+          214
+         ],
+         "marks": [
+          [
+           "path",
+           "M2,1 h226 v116 h-226 Z",
+           "r"
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "b10",
+           0,
+           2,
+           2
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Take 1 cube for each of Yousef's pencils.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -6,
+          -52,
+          600,
+          214
+         ],
+         "marks": [
+          [
+           "path",
+           "M278 6 h284 v104 h-284 Z",
+           "r"
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "b10",
+           0,
+           0,
+           22
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Snap 10 of Yousef's cubes together. Make a ten rod.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -6,
+          -52,
+          600,
+          214
+         ],
+         "marks": [
+          [
+           "path",
+           "M281 6 h127 v104 h-127 Z",
+           "r"
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "b10",
+           0,
+           1,
+           12
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Make 1 more rod if you can. Put it next to Aisha's.",
+       [
+        {
+         "k": "gk",
+         "p": [
+          [
+           "t",
+           "Aisha's",
+           "k",
+           22
+          ],
+          [
+           "b10",
+           0,
+           2,
+           2
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "t",
+           "Yousef's: can you make 1 more ten?",
+           "k",
+           22
+          ],
+          [
+           "b10",
+           0,
+           1,
+           12
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Look at Aisha's packs. Count in tens.",
+       {
+        "k": "own",
+        "crop": [
+         -6,
+         -52,
+         600,
+         214
+        ],
+        "marks": [
+         [
+          "t",
+          43,
+          -24,
+          "10",
+          "b",
+          28
+         ],
+         [
+          "t",
+          135,
+          -28,
+          "?",
+          "b",
+          28
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at Aisha's loose pencils. They are ones.",
+       {
+        "k": "own",
+        "crop": [
+         -6,
+         -52,
+         600,
+         214
+        ],
+        "marks": [
+         [
+          "t",
+          43,
+          -24,
+          "10",
+          "b",
+          28
+         ],
+         [
+          "t",
+          135,
+          -28,
+          "?",
+          "b",
+          28
+         ],
+         [
+          "path",
+          "M187,1 h31 v116 h-31 Z",
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "Circle 10 of Yousef's pencils. This is 1 ten.",
+       {
+        "k": "own",
+        "crop": [
+         -6,
+         -52,
+         600,
+         214
+        ],
+        "marks": [
+         [
+          "path",
+          "M281 6 h127 v104 h-127 Z",
+          "r"
+         ],
+         [
+          "t",
+          344,
+          -20,
+          "10",
+          "b",
+          28
+         ]
+        ]
+       }
+      ],
+      [
+       "Circle 10 more. Look at the pencils with no circle.",
+       {
+        "k": "own",
+        "crop": [
+         -6,
+         -52,
+         600,
+         214
+        ],
+        "marks": [
+         [
+          "path",
+          "M281 6 h127 v104 h-127 Z",
+          "r"
+         ],
+         [
+          "path",
+          "M409 6 h127 v104 h-127 Z",
+          "r"
+         ],
+         [
+          "t",
+          344,
+          -20,
+          "10",
+          "b",
+          28
+         ],
+         [
+          "t",
+          472,
+          -24,
+          "?",
+          "b",
+          28
+         ],
+         [
+          "t",
+          564,
+          -20,
+          "ones",
+          "b",
+          22
+         ]
+        ]
+       }
+      ],
+      [
+       "So compare the tens. Compare the ones. Circle a, b or c.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -6,
+          -52,
+          600,
+          214
+         ],
+         "marks": [
+          [
+           "path",
+           "M281 6 h127 v104 h-127 Z",
+           "r"
+          ],
+          [
+           "path",
+           "M409 6 h127 v104 h-127 Z",
+           "r"
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "opt",
+           [
+            "a) Aisha",
+            "b) the same",
+            "c) Yousef"
+           ]
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "phcso8"
+    }
+   },
+   "g3": {
+    "say": "Let's compare packs and loose pencils.",
+    "ask": "Who has more?",
+    "right": "b) the same",
+    "mistake": "Circles Yousef: loose pencils look like more."
+   },
+   "materials": "44 straws (2 bundles of 10 and 24)"
+  },
+  {
+   "for": "wedo-2",
+   "k": 9,
+   "item": "dict(wide=True, prompt=\"Circle groups of ten. Count.\", svg=_pf.tenblocks(\"ball\", 37, s=40, per_row=5), work=fr(TOT), a=\"37\",\n             notes=\"3 groups of 10: 10, 20, 30. 7 more: 37.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 3, &quot;ones&quot;: 7}]\"></div><h4>Introduce</h4><p>In this problem we circle 3 groups of ten.</p><h4>Teaching point</h4><p>3 groups of ten and 7 more is 37.</p><h4>How to do it</h4><ol><li>Circle a group of 10 balls. Do it 3 times.</li><li>Count in tens: 10, 20, 30.</li><li>Count on: 31, 32, 33, 34, 35, 36, 37.</li></ol><h4>Teacher words</h4><p>“Circle a group of 10. Count in 10s, then on.”</p><h4>ELL access</h4><p>Students say: “10 ones make / *1 ten*. | 3 tens and 7 ones / is [37].”</p><h4>Tier 2-3 access</h4><p>Partly done: 2 tens are circled. Student circles 1 more, then counts.</p><h4>Watch for</h4><p>Writing 73. Response: “Groups of ten first, then the ones.”</p><h4>If stuck</h4><p>Reteach the prerequisite: 10 ones make a ten. Count 10 cubes into a cup and say “1 ten”.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 3, &quot;ones&quot;: 7}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Lay 1 ten rod on each group of 10 balls on the slide.</li><li>Put 1 cube on each ball left over.</li><li>Count the rods in tens.</li><li>Count on the cubes.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 37, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Visual</h5><ol><li>Point to the first 10 balls: 5 on top, 5 below.</li><li>Circle each group of 10 with your finger.</li><li>Count the groups in tens.</li><li>Count on the balls left over.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;ones&quot;: 0, &quot;tens&quot;: 0}]\"></div><h5>Teacher words</h5><p>“3 tens and 7 ones. 37 in all.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 3, &quot;ones&quot;: 7}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 37, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 37, &quot;frames&quot;: 4}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Hold up the number card for your answer.&quot;, &quot;choices&quot;: [36, 37, 38], &quot;answer&quot;: 37, &quot;correct_when&quot;: &quot;Shows the 37 card: 37&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 3, &quot;ones&quot;: 7}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how many balls in all.",
+    "steps": [
+     "Count 10 balls. Circle them: 1 ten.",
+     "Do it again until you cannot make a ten.",
+     "7 balls have no circle. They are 7 ones.",
+     "So count 10, 20, 30, then 31 to 37. There are 37 balls in all."
+    ],
+    "why": "3 tens is 30. 7 more ones makes 37.",
+    "say": [
+     "10 ones make 1 ten.",
+     "10, 20, 30, then 7 more.",
+     "3 tens and 7 ones is 37."
+    ],
+    "answer": "There are 37 balls in all.",
+    "pic": {
+     "make": [
+      [
+       "Take 1 cube for each ball. Snap 10 together.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -6,
+          -6,
+          998,
+          110
+         ],
+         "marks": [
+          [
+           "path",
+           "M6,4 h224 v90 h-224 Z",
+           "r"
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "b10",
+           0,
+           1,
+           27
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Make more ten rods until you cannot make one.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          3,
+          7
+         ]
+        ]
+       }
+      ],
+      [
+       "Count the rods in tens. Count on the loose cubes.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          3,
+          7,
+          {
+           "lab": "?"
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Count 10 balls. Circle them. This is 1 ten.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -16,
+          -46,
+          576,
+          156
+         ],
+         "marks": [
+          [
+           "fill",
+           500,
+           -4,
+           70,
+           110,
+           "w"
+          ],
+          [
+           "path",
+           "M6,4 h224 v90 h-224 Z",
+           "r"
+          ],
+          [
+           "t",
+           118,
+           -18,
+           "10",
+           "b",
+           28
+          ]
+         ]
+        },
+        {
+         "k": "own",
+         "crop": [
+          484,
+          -46,
+          506,
+          156
+         ]
+        }
+       ]
+      ],
+      [
+       "Count 10 more balls. Circle them. Do it again.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -16,
+          -46,
+          576,
+          156
+         ],
+         "marks": [
+          [
+           "fill",
+           500,
+           -4,
+           70,
+           110,
+           "w"
+          ],
+          [
+           "path",
+           "M6,4 h224 v90 h-224 Z",
+           "r"
+          ],
+          [
+           "t",
+           118,
+           -18,
+           "10",
+           "b",
+           28
+          ],
+          [
+           "path",
+           "M256,4 h224 v90 h-224 Z",
+           "r"
+          ],
+          [
+           "t",
+           368,
+           -18,
+           "20",
+           "b",
+           28
+          ]
+         ]
+        },
+        {
+         "k": "own",
+         "crop": [
+          484,
+          -46,
+          506,
+          156
+         ],
+         "marks": [
+          [
+           "path",
+           "M506,4 h224 v90 h-224 Z",
+           "r"
+          ],
+          [
+           "t",
+           618,
+           -20,
+           "?",
+           "b",
+           28
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Look for the balls with no circle. They are ones.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -16,
+          -46,
+          576,
+          156
+         ],
+         "marks": [
+          [
+           "fill",
+           500,
+           -4,
+           70,
+           110,
+           "w"
+          ],
+          [
+           "path",
+           "M6,4 h224 v90 h-224 Z",
+           "r"
+          ],
+          [
+           "t",
+           118,
+           -18,
+           "10",
+           "b",
+           28
+          ],
+          [
+           "path",
+           "M256,4 h224 v90 h-224 Z",
+           "r"
+          ],
+          [
+           "t",
+           368,
+           -18,
+           "20",
+           "b",
+           28
+          ]
+         ]
+        },
+        {
+         "k": "own",
+         "crop": [
+          484,
+          -46,
+          506,
+          156
+         ],
+         "marks": [
+          [
+           "path",
+           "M506,4 h224 v90 h-224 Z",
+           "r"
+          ],
+          [
+           "t",
+           618,
+           -20,
+           "?",
+           "b",
+           28
+          ],
+          [
+           "path",
+           "M756,4 h224 v90 h-224 Z",
+           "b"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So write how many balls in all.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -16,
+          -46,
+          576,
+          156
+         ],
+         "marks": [
+          [
+           "fill",
+           500,
+           -4,
+           70,
+           110,
+           "w"
+          ],
+          [
+           "path",
+           "M6,4 h224 v90 h-224 Z",
+           "r"
+          ],
+          [
+           "path",
+           "M256,4 h224 v90 h-224 Z",
+           "r"
+          ]
+         ]
+        },
+        {
+         "k": "own",
+         "crop": [
+          484,
+          -10,
+          506,
+          156
+         ],
+         "marks": [
+          [
+           "path",
+           "M506,4 h224 v90 h-224 Z",
+           "r"
+          ],
+          [
+           "t",
+           764,
+           122,
+           "? in all",
+           "b",
+           30
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "w9ppr5"
+    },
+    "fill": [
+     "37"
+    ]
+   },
+   "g3": {
+    "say": "Let's circle 3 groups of ten.",
+    "ask": "How many in all?",
+    "right": "37",
+    "mistake": "Writes 73: mixes up the tens and the ones."
+   },
+   "materials": "3 base 10 rods, 7 base 10 unit cubes"
+  }
+ ]
+}

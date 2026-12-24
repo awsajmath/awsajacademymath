@@ -13,7 +13,7 @@
   "93a1205322": "Each column / is a *group of 2*. | 4 × 2 = [8]. / 2 × 4 = [8] too.",
   "3395f3b56c": "A *pair* / is a group of 2. | 7 groups of 2. / 7 × 2 = [14].",
   "f93f9342ce": "I count in 2s. / 2s numbers are *even*. | The answers are [6], [8], [10], / [14] and [16].",
-  "93fff4c4ed": "Each column / is a *group of 2*. | 5 columns of 2. / 5 × 2 = [10].",
+  "dbeb549919": "Each column / is a *group of 2*. | 5 columns of 2. / 5 × 2 = [10].",
   "0387ad3a57": "I count in 2s to 18. / I *count the 2s*. | [9] groups of 2 / is 18.",
   "d29370ed30": "Each plate / is a *group of 2*. | 2, 4, 6, 8, [10]. / 5 × 2 = [10].",
   "440a7d53a3": "10 twos / are the same as / *2 tens*. | 10 × 2 = [20].",
@@ -26,6 +26,9 @@
   "be02cb5e43": "2s numbers / are *even*. | The answers are / [12], [16] and [20].",
   "b094e90ac5": "Groups of 2 make pairs. / Pairs with none left / are [even]. | 11 × 2 = [22]. / 22 is [even].",
   "31ba5df235": "*2 times as many* / is 2 equal bars. | 8 + 8 = [16]. / Sara has [16] stickers.",
-  "e83fc2e333": "I count in 2s. / 2s numbers are *even*. | The answers are [6], [8], [10], / [14] and [16]."
+  "e83fc2e333": "I count in 2s. / 2s numbers are *even*. | The answers are [6], [8], [10], / [14] and [16].",
+  "fb293cc08a": "Each column / is a *group of 2*. | 9 columns of 2. / 9 × 2 = [18].",
+  "3bae79d3c9": "I count in 2s to 16. / I *count the 2s*. | [8] groups of 2 / is 16.",
+  "43ab648ea9": "I count in 2s to 16. / I *count the 2s*. | [8] groups of 2 / is 16."
  }
 }

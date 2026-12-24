@@ -195,8 +195,8 @@ def _meas(d):
 
 
 def _refl(small):
-    return _S(["Make the small angle with 2 straws.", "Turn one straw all the way round: a full turn is 360°.", f"The rest of the turn is 360 − {small} = {360 - small}°."],
-              [f"Draw a circle round the vertex. Shade the small angle {small}°.", f"Draw a bar of 360: {small} and ?. ? = {360 - small}."], "“The 2 angles make a full turn.”",
+    return _S(["Make the small angle with 2 straws.", "Turn one straw all the way around: a full turn is 360°.", f"The rest of the turn is 360 − {small} = {360 - small}°."],
+              [f"Draw a circle around the vertex. Shade the small angle {small}°.", f"Draw a bar of 360: {small} and ?. ? = {360 - small}."], "“The 2 angles make a full turn.”",
               [AN(360 - small), {"k": "barmodel", "mode": "partwhole", "whole": 360, "parts": [small, "?"], "answer": 360 - small}])
 
 

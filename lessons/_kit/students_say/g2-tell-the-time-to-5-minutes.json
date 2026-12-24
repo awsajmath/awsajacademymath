@@ -4,9 +4,9 @@
   "e08b34ab7b": "*Multiply* is equal groups. / 8 groups of 5. | 8 × 5 = [40].",
   "53a9f2ca39": "I start with / the *greatest* coin / and count on. | 50, 75, [85]. / There are [85] dirhams.",
   "db45e1d4b2": "*Divide* is / sharing equally. / 2 equal groups. | [9] and [9] make 18. / 18 ÷ 2 = [9].",
-  "0341e559f6": "The minute hand / goes *once around*. / That is 1 hour. | 1 hour = [60] minutes.",
+  "bce11dacac": "The minute hand / goes *once around*. / That is 1 hour. | 1 hour = [60] minutes.",
   "4bfe9189e0": "*Multiply* is equal groups. / 7 groups of 5. | 7 × 5 = [35].",
-  "7136a95455": "*Quarter past*: / the minute hand / goes a fourth of the way. | The minute hand / points to [3].",
+  "d002cce2d3": "*Quarter past*: / the minute hand / goes a fourth of the way. | The minute hand / points to [3].",
   "1917fd6ab6": "Each number / is *5 minutes*. / 12 equal parts make 60. | The right side is [past]. / The left side is [to].",
   "2729ea4a03": "Each number / is *5 minutes*. / Right side: past. | 2 × 5 = [10]. / It is [10] minutes past [2].",
   "8ce7856758": "Left side: *to*. / I count the numbers / to the 12. | 5 × 5 = [25]. / It is [25] minutes to [5].",
@@ -26,6 +26,7 @@
   "d13d92f622": "Each number / is *5 minutes*. / Right side: past. | 4 × 5 = [20]. / It is [20] minutes past [5].",
   "cc8a5d4050": "20 minutes to: / I count back *4 numbers* / from the 12. | Long hand on [8]. / Short hand [nearly at 4].",
   "f5f51be623": "30 minutes / is *6 jumps* of 5. / I start at 10 past 9. | It ends at / [40] minutes past 9, / [20] minutes to 10.",
-  "ba03e15be0": "*Ones* add to ones. / *Tens* add to tens. | 4 + 5 = [9]. / 30 + 20 = [50]. / 34 + 25 = [59]."
+  "ba03e15be0": "*Ones* add to ones. / *Tens* add to tens. | 4 + 5 = [9]. / 30 + 20 = [50]. / 34 + 25 = [59].",
+  "91bae0900c": "Each number / is *5 minutes*. / 20 is [4] fives. | The long hand / points to [4]. / Short hand [between 8 and 9]."
  }
 }

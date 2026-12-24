@@ -19,7 +19,7 @@
   {"n": 17, "say": "Now the next problem, on your own.", "ask": "What is your answer to problem 3?", "look_for": {"right": "Majid 6 cm · Amal 15 cm · 15 − 6 = 9 cm", "mistake": "Skips a step: Read, Circle, Draw, Write, Solve."}},
   {"n": 18, "say": "Mark your own work with a colored pen.", "ask": "What is half of 18?", "look_for": {"right": "1: 60 cm · 2: 9 cm · 3: Majid 6 cm · Amal 15 cm · 15 − 6 = 9 cm", "mistake": "Problem 3: writes 6 cm, giving Majid's card only."}},
   {"n": 19, "say": "Show me what you learned today on your own.", "ask": "What is 45 + 30?", "look_for": {"right": "75 cm", "mistake": "Writes 15 cm, taking away."}},
-  {"n": 20, "say": "Share 12 into 6 equal blocks.", "ask": "What is 12 ÷ 6?", "look_for": {"right": "2 cm", "mistake": "Writes 6 cm, giving the number of blocks."}},
+  {"n": 20, "say": "Share 20 into 5 equal blocks.", "ask": "What is 20 ÷ 5?", "look_for": {"right": "4 cm", "mistake": "Writes 5 cm, giving the number of blocks."}},
   {"n": 21, "say": "Write cm on your answer.", "ask": "What is 15 − 9?", "look_for": {"right": "6 cm", "mistake": "Writes 24 cm, adding."}},
   {"n": 22, "say": "Double means 2 of them.", "ask": "What is 7 + 7?", "look_for": {"right": "14 cm", "mistake": "Writes 9 cm, adding 2."}},
   {"n": 23, "say": "Choose the operation first, then work it out.", "ask": "What is 20 − 12?", "look_for": {"right": "subtract: 20 − 12 = 8 cm", "mistake": "Circles add and writes 32 cm."}},

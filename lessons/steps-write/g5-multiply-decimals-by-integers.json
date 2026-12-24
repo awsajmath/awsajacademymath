@@ -113,7 +113,13 @@
    "10 or more: I exchange.",
    "2.4 × 3 = 7.2."
   ],
-  "answer": "2.4 × 3 = 7.2."
+  "answer": "2.4 × 3 = 7.2.",
+  "keep": [
+   {"k": "col", "op": "×", "rows": ["2.4", "3"], "heads": true, "end": true, "ans": "_._", "nopoint": true},
+   {"k": "col", "op": "×", "rows": ["2.4", "3"], "heads": true, "end": true, "ans": "_.2", "nopoint": true, "hi": [-1], "carry": {"0": "1"}},
+   {"k": "col", "op": "×", "rows": ["2.4", "3"], "heads": true, "end": true, "ans": "7.2", "nopoint": true, "hi": [0], "carry": {"0": "1"}},
+   {"k": "col", "op": "×", "rows": ["2.4", "3"], "heads": true, "end": true, "ans": "7.2", "carry": {"0": "1"}},
+   [{"k": "col", "op": "×", "rows": ["2.4", "3"], "heads": true, "end": true, "ans": "7.2", "carry": {"0": "1"}}, {"k": "eq", "rows": ["2.4 × 3 = 7.2"]}]]
  },
  "wedo-0": {
   "goal": "We find: 0.6 × 7 and 0.06 × 7. We know 7 × 6 = 42.",
@@ -167,7 +173,14 @@
    "0 holds the tenths place.",
    "4.01 × 6 = 24.06."
   ],
-  "answer": "4.01 × 6 = 24.06."
+  "answer": "4.01 × 6 = 24.06.",
+  "keep": [
+   {"k": "col", "op": "×", "rows": ["4.01", "6"], "heads": true, "end": true, "ans": "__.__", "nopoint": true},
+   {"k": "col", "op": "×", "rows": ["4.01", "6"], "heads": true, "end": true, "ans": "__._6", "nopoint": true, "hi": [-2]},
+   {"k": "col", "op": "×", "rows": ["4.01", "6"], "heads": true, "end": true, "ans": "__.06", "nopoint": true, "hi": [-1]},
+   {"k": "col", "op": "×", "rows": ["4.01", "6"], "heads": true, "end": true, "ans": "24.06", "nopoint": true, "hi": [0, 1]},
+   {"k": "col", "op": "×", "rows": ["4.01", "6"], "heads": true, "end": true, "ans": "24.06"},
+   [{"k": "col", "op": "×", "rows": ["4.01", "6"], "heads": true, "end": true, "ans": "24.06"}, {"k": "eq", "rows": ["4.01 × 6 = 24.06"]}]]
  },
  "youdo-0": {
   "goal": "We find: 0.7 × 2 with the counters.",
@@ -200,7 +213,13 @@
    "Then I multiply the ones.",
    "3.2 × 3 = 9.6."
   ],
-  "answer": "3.2 × 3 = 9.6."
+  "answer": "3.2 × 3 = 9.6.",
+  "keep": [
+   {"k": "col", "op": "×", "rows": ["3.2", "3"], "heads": true, "end": true, "ans": "_._", "nopoint": true},
+   {"k": "col", "op": "×", "rows": ["3.2", "3"], "heads": true, "end": true, "ans": "_.6", "nopoint": true, "hi": [-1]},
+   {"k": "col", "op": "×", "rows": ["3.2", "3"], "heads": true, "end": true, "ans": "9.6", "nopoint": true, "hi": [0]},
+   {"k": "col", "op": "×", "rows": ["3.2", "3"], "heads": true, "end": true, "ans": "9.6"},
+   [{"k": "col", "op": "×", "rows": ["3.2", "3"], "heads": true, "end": true, "ans": "9.6"}, {"k": "eq", "rows": ["3.2 × 3 = 9.6"]}]]
  },
  "youdo-2": {
   "goal": "We decide: true or false for each one.",
@@ -250,7 +269,14 @@
    "0 tenths plus 5 tenths is 5.",
    "2.09 × 6 = 12.54."
   ],
-  "answer": "2.09 × 6 = 12.54."
+  "answer": "2.09 × 6 = 12.54.",
+  "keep": [
+   {"k": "col", "op": "×", "rows": ["2.09", "6"], "heads": true, "end": true, "ans": "__.__", "nopoint": true},
+   {"k": "col", "op": "×", "rows": ["2.09", "6"], "heads": true, "end": true, "ans": "__._4", "nopoint": true, "hi": [-2], "carry": {"-1": "5"}},
+   {"k": "col", "op": "×", "rows": ["2.09", "6"], "heads": true, "end": true, "ans": "__.54", "nopoint": true, "hi": [-1], "carry": {"-1": "5"}},
+   {"k": "col", "op": "×", "rows": ["2.09", "6"], "heads": true, "end": true, "ans": "12.54", "nopoint": true, "hi": [0, 1], "carry": {"-1": "5"}},
+   {"k": "col", "op": "×", "rows": ["2.09", "6"], "heads": true, "end": true, "ans": "12.54", "carry": {"-1": "5"}},
+   [{"k": "col", "op": "×", "rows": ["2.09", "6"], "heads": true, "end": true, "ans": "12.54", "carry": {"-1": "5"}}, {"k": "eq", "rows": ["2.09 × 6 = 12.54"]}]]
  },
  "youdo-5": {
   "goal": "We find: 5.2 × 4. We circle the answer.",
@@ -327,16 +353,17 @@
  "warm-1": {
   "goal": "We find: 3,762 rounded to the nearest 100.",
   "steps": [
-   "3,762 is between 3,700 and 3,800.",
-   "Mark halfway: 3,750.",
-   "3,762 is after halfway.",
-   "3,762 is nearer 3,800 than 3,700.",
+   "Circle the hundreds digit: 7.",
+   "Underline its neighbor: 6. The neighbor decides.",
+   "Look at 6. Is it 4 or less, or 5 or more? || 6 is 5 or more. Up the score.",
+   "7 hundreds and 1 more is how many? || 8 hundreds.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 3,762 rounds to 3,800."
   ],
   "why": "3,762 is after halfway, 3,750, so it is nearer 3,800.",
   "say": [
-   "3,762 is between 3,700 and 3,800.",
-   "It is after halfway.",
+   "6 is 5 or more.",
+   "Up the score.",
    "3,762 rounds to 3,800."
   ],
   "answer": "3,762 rounds to 3,800."
@@ -391,7 +418,14 @@
    "10 or more: I exchange.",
    "2.83 × 3 = 8.49."
   ],
-  "answer": "2.83 × 3 = 8.49."
+  "answer": "2.83 × 3 = 8.49.",
+  "keep": [
+   {"k": "col", "op": "×", "rows": ["2.83", "3"], "heads": true, "end": true, "ans": "_.__", "nopoint": true},
+   {"k": "col", "op": "×", "rows": ["2.83", "3"], "heads": true, "end": true, "ans": "_._9", "nopoint": true, "hi": [-2]},
+   {"k": "col", "op": "×", "rows": ["2.83", "3"], "heads": true, "end": true, "ans": "_.49", "nopoint": true, "hi": [-1], "carry": {"0": "2"}},
+   {"k": "col", "op": "×", "rows": ["2.83", "3"], "heads": true, "end": true, "ans": "8.49", "nopoint": true, "hi": [0], "carry": {"0": "2"}},
+   {"k": "col", "op": "×", "rows": ["2.83", "3"], "heads": true, "end": true, "ans": "8.49", "carry": {"0": "2"}},
+   [{"k": "col", "op": "×", "rows": ["2.83", "3"], "heads": true, "end": true, "ans": "8.49", "carry": {"0": "2"}}, {"k": "eq", "rows": ["2.83 × 3 = 8.49"]}]]
  },
  "wedo-3": {
   "goal": "We find: 21.3 × 4 and 2.13 × 4, using 213 × 4 = 852.",
@@ -426,7 +460,14 @@
    "I add each exchanged digit.",
    "4.86 × 4 = 19.44."
   ],
-  "answer": "4.86 × 4 = 19.44."
+  "answer": "4.86 × 4 = 19.44.",
+  "keep": [
+   {"k": "col", "op": "×", "rows": ["4.86", "4"], "heads": true, "end": true, "ans": "__.__", "nopoint": true},
+   {"k": "col", "op": "×", "rows": ["4.86", "4"], "heads": true, "end": true, "ans": "__._4", "nopoint": true, "hi": [-2], "carry": {"-1": "2"}},
+   {"k": "col", "op": "×", "rows": ["4.86", "4"], "heads": true, "end": true, "ans": "__.44", "nopoint": true, "hi": [-1], "carry": {"-1": "2", "0": "3"}},
+   {"k": "col", "op": "×", "rows": ["4.86", "4"], "heads": true, "end": true, "ans": "19.44", "nopoint": true, "hi": [0, 1], "carry": {"-1": "2", "0": "3"}},
+   {"k": "col", "op": "×", "rows": ["4.86", "4"], "heads": true, "end": true, "ans": "19.44", "carry": {"-1": "2", "0": "3"}},
+   [{"k": "col", "op": "×", "rows": ["4.86", "4"], "heads": true, "end": true, "ans": "19.44", "carry": {"-1": "2", "0": "3"}}, {"k": "eq", "rows": ["4.86 × 4 = 19.44"]}]]
  },
  "warm-3": {
   "goal": "We find: how many minutes are in 2 hours.",
@@ -444,7 +485,7 @@
   "pic": {
    "fp": "1v3mzcg",
    "see": [
-    ["1 hour: the minute hand goes all the way round. That is 60 minutes.", {"k": "clock", "times": ["1:00", "2:00"], "names": ["start", "1 hour later"]}],
+    ["1 hour: the minute hand goes all the way around. That is 60 minutes.", {"k": "clock", "times": ["1:00", "2:00"], "names": ["start", "1 hour later"]}],
     ["Draw 2 hours. Each hour is 60 minutes.", {"k": "bar", "rows": [{"parts": [[60, "60", "o"], [60, "60", "g"]], "top": "?", "under": [[0, 0, "1 hour"], [1, 1, "1 hour"]]}]}],
     ["So add the 2 parts. Write how many minutes.", [{"k": "bar", "rows": [{"parts": [[60, "60", "o"], [60, "60", "g"]], "top": "?", "under": [[0, 0, "1 hour"], [1, 1, "1 hour"]]}]}, {"k": "eq", "rows": ["60 + 60 = ?"]}]]
    ]
@@ -482,5 +523,24 @@
    ]
   },
   "fill": ["15.5", "15.5"]
+ },
+ "youdo-8": {
+  "goal": "We find: 32.6 × 3 and 3.26 × 3, using 326 × 3 = 978.",
+  "steps": [
+   "We know 326 × 3 = 978.",
+   "32.6 is 10 times smaller than 326. The answer is 10 times smaller too: move each digit 1 place right.",
+   "3.26 is 100 times smaller than 326. The answer is 100 times smaller too: move each digit 2 places right.",
+   "So 32.6 × 3 = 97.8 and 3.26 × 3 = 9.78."
+  ],
+  "why": "32.6 is 326 ÷ 10 and 3.26 is 326 ÷ 100, so the answers are 10 and 100 times smaller than 978.",
+  "say": [
+   "32.6 is 10 times smaller.",
+   "32.6 × 3 = 97.8.",
+   "3.26 is 100 times smaller.",
+   "3.26 × 3 = 9.78."
+  ],
+  "answer": "32.6 × 3 = 97.8 and 3.26 × 3 = 9.78.",
+  "ask": "326 × 3 = 978. Use it to work out 32.6 × 3 and 3.26 × 3. // 32.6 × 3 = [97.8], 3.26 × 3 = [9.78]",
+  "keep": [0, 1, 2, {"k": "eq", "rows": ["326 × 3 = 978", "32.6 × 3 = 97.8", "3.26 × 3 = 9.78"]}]
  }
 }

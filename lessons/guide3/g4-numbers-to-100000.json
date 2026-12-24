@@ -138,20 +138,20 @@
   },
   {
    "n": 16,
-   "say": "There are no tens, so write 0 in the tens place.",
-   "ask": "How many tens are there?",
+   "say": "Find the place first.",
+   "ask": "What is the value of the 3 in 83,145?",
    "look_for": {
-    "right": "31,205",
-    "mistake": "Writes 3,125: leaves out the 0 in the tens place."
+    "right": "c) 3,000",
+    "mistake": "Circles d) 30,000: counts the places wrong."
    }
   },
   {
    "n": 17,
-   "say": "Read the part before the comma, say thousand, then read the rest.",
-   "ask": "How do we read 42,163?",
+   "say": "One part for each place.",
+   "ask": "What is the missing number?",
    "look_for": {
-    "right": "42,163",
-    "mistake": "Reads it digit by digit: four, two, one, six, three."
+    "right": "300",
+    "mistake": "Writes 30: uses the wrong place."
    }
   },
   {
@@ -159,8 +159,8 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 24,153 · 2: 31,205 · 3: 42,163",
-    "mistake": "Writes 3,125 for problem 2: leaves out the 0 in the tens place."
+    "right": "1: 24,153 · 2: c) 3,000 · 3: 300",
+    "mistake": "Writes 3 for problem 2: gives the digit, not its value."
    }
   },
   {
@@ -177,35 +177,35 @@
    "say": "Each mark is worth 1,000.",
    "ask": "What number does the arrow point to?",
    "look_for": {
-    "right": "62,000",
-    "mistake": "Writes 60,002: counts in 1s."
+    "right": "73,000",
+    "mistake": "Writes 70,003: counts in 1s."
    }
   },
   {
    "n": 21,
-   "say": "Find the value of the 4 in 40,020.",
-   "ask": "Is Tariq right?",
+   "say": "Find the value of the 3 in 30,060.",
+   "ask": "Is Hamad right?",
    "look_for": {
-    "right": "False. 40,020 = 40,000 + 20: the 0s hold the thousands and hundreds.",
+    "right": "False. 30,060 = 30,000 + 60: the 0s hold the thousands and hundreds.",
     "mistake": "Circles True: leaves out a 0."
    }
   },
   {
    "n": 22,
-   "say": "Find the place first.",
-   "ask": "What is the value of the 3 in 83,145?",
+   "say": "There are no tens, so write 0 in the tens place.",
+   "ask": "How many tens are there?",
    "look_for": {
-    "right": "c) 3,000",
-    "mistake": "Circles d) 30,000: counts the places wrong."
+    "right": "31,205",
+    "mistake": "Writes 3,125: leaves out the 0 in the tens place."
    }
   },
   {
    "n": 23,
-   "say": "One part for each place.",
-   "ask": "What is the missing number?",
+   "say": "Read the part before the comma, say thousand, then read the rest.",
+   "ask": "How do we read 42,163?",
    "look_for": {
-    "right": "300",
-    "mistake": "Writes 30: uses the wrong place."
+    "right": "42,163",
+    "mistake": "Reads it digit by digit: four, two, one, six, three."
    }
   },
   {

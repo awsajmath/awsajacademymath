@@ -1,0 +1,412 @@
+{
+ "id": "G1_Flexibly_partition_numbers_to_100",
+ "module": "g1_flexibly_partition_numbers_to_100",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 7,
+   "item": "dict(prompt=\"Bilal says: “73 = 60 + 3.” Circle True or False. Explain.\", work=TF + big(\"73 = 60 + {B}\"),\n a=\"False. It is 13.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 73, &quot;parts&quot;: [60, 13]}]\"></div><h4>Introduce</h4><p>In this problem we check Bilal.</p><h4>Teaching point</h4><p>60 + 3 is 63, not 73. 73 = 60 + 13.</p><h4>How to do it</h4><ol><li>Build 60 + 3: 63.</li><li>Circle False.</li><li>73 = 60 + 13.</li></ol><h4>Teacher words</h4><p>“Build 60 and 3. Is it 73?”</p><h4>ELL access</h4><p>Students say: “60 + 3 is 63, / not 73. / *Check* the ones. | It is [false]. / 73 = 60 + [13].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: 60 + 3 = 63 alone. Then ask, true or false, 73 = 60 + 3?</p><h4>Watch for</h4><p>Circling True. Response: “Count Bilal's tens and ones.”</p><h4>If stuck</h4><p>Reteach the prerequisite: a part-whole model. Put the cubes for each part on a mat, then push them together: the whole.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 6, &quot;ones&quot;: 13}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 73, &quot;parts&quot;: [60, 13]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 60 + 3: 6 rods and 3 cubes.</li><li>Count it.</li><li>Build 73 with 6 rods and some cubes.</li><li>Count the cubes you need.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 60, &quot;b&quot;: 3, &quot;op&quot;: &quot;+&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;], &quot;answer&quot;: 63}]\"></div><h5>Visual</h5><ol><li>Draw a part-whole model: 73 on top.</li><li>Write 60 in one part.</li><li>Find the other part.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 73, &quot;parts&quot;: [60, &quot;?&quot;], &quot;answer&quot;: 13}]\"></div><h5>Teacher words</h5><p>“60 + 3 is 63. For 73 with 6 tens we need 13 ones.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 73, &quot;parts&quot;: [60, 13]}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 60, &quot;b&quot;: 3, &quot;op&quot;: &quot;+&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;], &quot;answer&quot;: 63}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 6, &quot;ones&quot;: 13}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Show true or false.&quot;, &quot;choices&quot;: [&quot;true&quot;, &quot;false&quot;], &quot;answer&quot;: &quot;false&quot;, &quot;correct_when&quot;: &quot;Shows false: False. It is 13.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 73, &quot;parts&quot;: [60, 13]}, &quot;pics&quot;: {&quot;true&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M18 52 L42 76 L84 26\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;false&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M24 24 L76 76 M76 24 L24 76\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is 73 = 60 + 3 right?",
+    "steps": [
+     "Build 60 + 3: 6 tens and 3 ones.",
+     "Count: 10, 20, 30, 40, 50, 60. Then 61, 62, 63.",
+     "73 has 7 tens. 60 + 3 has 1 ten less.",
+     "Put that ten with the 3 ones: 1 ten and 3 ones is 13.",
+     "So circle False. 73 = 60 + 13."
+    ],
+    "why": "73 is 7 tens and 3 ones. 60 has 1 ten less, so the ones part is 10 more: 13.",
+    "say": [
+     "60 + 3 is 63.",
+     "1 ten and 3 ones is 13.",
+     "73 = 60 + 13."
+    ],
+    "answer": "False. 73 = 60 + 13.",
+    "ask": "Bilal says: “73 = 60 + 3.” Circle True or False. Explain. {True|*False} // 73 = 60 + [13]",
+    "pic": {
+     "fp": "1ket91f",
+     "first": true,
+     "make": [
+      [
+       "Build 60. Use 6 tens.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          6,
+          0,
+          {
+           "lab": "60"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Put 3 ones next to it.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           6,
+           0,
+           {
+            "lab": "60"
+           }
+          ],
+          [
+           "b10",
+           0,
+           0,
+           3,
+           {
+            "lab": "3"
+           }
+          ],
+          {
+           "gap": 50
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Now build 73. Use 7 tens and 3 ones. Are they the same?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           6,
+           3,
+           {
+            "lab": "60 + 3"
+           }
+          ],
+          [
+           "b10",
+           0,
+           7,
+           3,
+           {
+            "lab": "73"
+           }
+          ],
+          {
+           "gap": 70
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Draw a part-whole model. The whole is 73. One part is 60.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "pw",
+          "73",
+          [
+           "60",
+           "?"
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at 60 + 3. Is it as many as 73?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           6,
+           3,
+           {
+            "lab": "60 + 3"
+           }
+          ],
+          [
+           "b10",
+           0,
+           7,
+           3,
+           {
+            "lab": "73"
+           }
+          ],
+          {
+           "gap": 70
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "73 has 7 tens. Take away 6 tens. What is left?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          7,
+          3,
+          {
+           "x": [
+            0,
+            6,
+            0
+           ]
+          }
+         ],
+         [
+          "eq",
+          "73 = 60 + [?]",
+          38
+         ]
+        ]
+       }
+      ],
+      [
+       "So circle True or False. Write the other part.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "pw",
+          "73",
+          [
+           "60",
+           "?"
+          ]
+         ],
+         [
+          "opt",
+          [
+           "True",
+           "False"
+          ]
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "b10",
+          0,
+          6,
+          0,
+          {
+           "lab": "60"
+          }
+         ],
+         [
+          "b10",
+          0,
+          0,
+          3,
+          {
+           "lab": "3"
+          }
+         ],
+         {
+          "gap": 50
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "b10",
+         0,
+         6,
+         3,
+         {
+          "lab": "60 + 3 is 63"
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "b10",
+          0,
+          6,
+          3,
+          {
+           "lab": "60 + 3"
+          }
+         ],
+         [
+          "b10",
+          0,
+          7,
+          3,
+          {
+           "lab": "73"
+          }
+         ],
+         {
+          "gap": 70
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "b10",
+          0,
+          6,
+          0,
+          {
+           "lab": "60"
+          }
+         ],
+         [
+          "b10",
+          0,
+          1,
+          3,
+          {
+           "lab": "13"
+          }
+         ],
+         {
+          "gap": 70
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "pw",
+         "73",
+         [
+          "60",
+          "13"
+         ]
+        ],
+        [
+         "eq",
+         "73 = 60 + {b:13}",
+         36
+        ],
+        [
+         "opt",
+         [
+          "True",
+          "False"
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Build 60 and 3 and check.",
+    "ask": "Is 60 + 3 the same as 73?",
+    "right": "False. It is 13.",
+    "mistake": "Says True without building it."
+   },
+   "materials": "6 base 10 rods, 13 base 10 unit cubes"
+  },
+  {
+   "for": "wedo-2",
+   "k": 8,
+   "item": "dict(prompt=\"Complete the part-whole model.\", svg=PW(85, [70, None], r=50), work=big(\"85 = 70 + {B}\"), a=\"15\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 85, &quot;parts&quot;: [70, 15]}]\"></div><h4>Introduce</h4><p>In this problem we use 7 tens for 85.</p><h4>Teaching point</h4><p>85 is 8 tens and 5 ones. Use 7 tens; 1 ten joins the ones: 15.</p><h4>How to do it</h4><ol><li>85 = 80 + 5.</li><li>Break 1 ten: 70 + 15.</li></ol><h4>Teacher words</h4><p>“85 has 8 tens. We use 7 tens. Where is the 8th ten?”</p><h4>ELL access</h4><p>Students say: “85 has 8 tens. / I use 7 tens. / 1 ten joins *the ones*. | 10 + 5 = 15. / 85 = 70 + [15].”</p><h4>Tier 2-3 access</h4><p>Give the first step: 85 = 80 + 5 is written. Student moves 1 ten: 10 + 5 = 15.</p><h4>Watch for</h4><p>Writing 5. Response: “Where is the 8th ten?”</p><h4>If stuck</h4><p>Reteach the prerequisite: 10 ones make 1 ten. Exchange a real rod for 10 cubes and count them all.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 7, &quot;ones&quot;: 15}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 85, &quot;parts&quot;: [70, 15]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 85 with 8 ten rods and 5 cubes.</li><li>Exchange 1 rod for 10 cubes.</li><li>Count the cubes.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 85, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Visual</h5><ol><li>Point to the part-whole model: 85 on top, 70 in one part.</li><li>Count on from 70 to 85.</li><li>Write that jump in the empty part.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 85, &quot;parts&quot;: [70, &quot;?&quot;], &quot;answer&quot;: 15}]\"></div><h5>Teacher words</h5><p>“We did not add or take away any cubes. 85 = 70 + 15.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 85, &quot;parts&quot;: [70, 15]}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 85, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 7, &quot;ones&quot;: 15}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show the answer with your number cards.&quot;, &quot;choices&quot;: [14, 15, 16], &quot;answer&quot;: 15, &quot;correct_when&quot;: &quot;Shows 15 (the number cards): 15&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 85, &quot;parts&quot;: [70, 15]}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: 85 = 70 + ?",
+    "steps": [
+     "85 = 80 + 5.",
+     "70 is 1 ten less than 80.",
+     "Exchange 1 ten for 10 ones.",
+     "Now the ones are 10 and 5.",
+     "So 85 = 80 + 5 = 70 + 15."
+    ],
+    "why": "1 ten became 10 ones. 70 + 15 = 85.",
+    "say": [
+     "Exchange 1 ten for 10 ones.",
+     "10 and 5 make 15.",
+     "85 = 70 + 15."
+    ],
+    "answer": "85 = 70 + 15."
+   },
+   "g3": {
+    "say": "85 has 8 tens, and we use 7 tens.",
+    "ask": "Where is the 8th ten?",
+    "right": "15",
+    "mistake": "Writes 5, forgetting the other ten."
+   },
+   "materials": "8 base 10 rods, 15 base 10 unit cubes"
+  },
+  {
+   "for": "wedo-1",
+   "k": 9,
+   "item": "dict(prompt=\"Count the tens and ones. Complete.\", svg=TO(4, 14, s=44), work=big(\"54 = 40 + {B}\"), a=\"14\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 4, &quot;ones&quot;: 14}]\"></div><h4>Introduce</h4><p>In this problem we count tens and ones.</p><h4>Teaching point</h4><p>4 tens and 14 ones: 40 + 14 = 54.</p><h4>How to do it</h4><ol><li>Count the tens: 40.</li><li>Count the ones: 14.</li></ol><h4>Teacher words</h4><p>“How many tens? How many ones? Count every cube.”</p><h4>ELL access</h4><p>Students say: “4 tens and 14 ones. / *Tens and ones* together. | 54 = 40 + [14].”</p><h4>Tier 2-3 access</h4><p>Smaller: 1 ten and 14 ones first (24). Then 4 tens and 14 ones.</p><h4>Watch for</h4><p>Writing 4. Response: “Count every cube.”</p><h4>If stuck</h4><p>Reteach the prerequisite: 10 ones make 1 ten. Exchange a real rod for 10 cubes and count them all.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 4, &quot;ones&quot;: 14}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 54, &quot;parts&quot;: [40, 14]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 54 with 5 ten rods and 4 cubes.</li><li>Exchange 1 rod for 10 cubes.</li><li>Count the cubes.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 54, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Visual</h5><ol><li>Draw a part-whole model: 54 on top.</li><li>Write 40 in one part.</li><li>Find the other part.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 54, &quot;parts&quot;: [40, &quot;?&quot;], &quot;answer&quot;: 14}]\"></div><h5>Teacher words</h5><p>“We did not add or take away any cubes. 54 = 40 + 14.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 54, &quot;parts&quot;: [40, 14]}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 54, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 4, &quot;ones&quot;: 14}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show the answer with your number cards.&quot;, &quot;choices&quot;: [13, 14, 15], &quot;answer&quot;: 14, &quot;correct_when&quot;: &quot;Shows 14 (the number cards): 14&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 54, &quot;parts&quot;: [40, 14]}, &quot;key&quot;: &quot;wedo-1&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: 54 = 40 + ?",
+    "steps": [
+     "54 = 50 + 4.",
+     "40 is 1 ten less than 50.",
+     "Exchange 1 ten for 10 ones.",
+     "Now the ones are 10 and 4.",
+     "So 54 = 50 + 4 = 40 + 14."
+    ],
+    "why": "1 ten became 10 ones. 40 + 14 = 54.",
+    "say": [
+     "Exchange 1 ten for 10 ones.",
+     "10 and 4 make 14.",
+     "54 = 40 + 14."
+    ],
+    "answer": "54 = 40 + 14.",
+    "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+   },
+   "g3": {
+    "say": "Count every cube.",
+    "ask": "How many ones are there?",
+    "right": "14",
+    "mistake": "Writes 4, counting only the loose ones."
+   },
+   "materials": "5 base 10 rods, 14 base 10 unit cubes"
+  }
+ ]
+}

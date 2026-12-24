@@ -549,23 +549,32 @@
    "80 and 90."
   ],
   "answer": "720 ÷ 9 = 80 and 720 ÷ 8 = 90.",
-  "keep": [[{"k": "arr", "r": 8, "c": 9, "as": "dot", "top": "9", "side": "8", "h": 250}, {"k": "eq", "rows": ["8 × 9 = 72"], "size": 36}], [{"k": "arr", "r": 8, "c": 9, "as": "dot", "top": "9", "side": "8", "h": 230}, {"k": "eq", "rows": ["72 ÷ 9 = 8", "72 ÷ 8 = 9"], "size": 36}], {"k": "pv", "cols": "H T O", "rows": [["72", "72"], ["72 × 10", "720"]], "move": [0, 1], "same": true}, [{"k": "bar", "rows": [{"n": [9, 8, "?", "b"], "top": "72 tens"}]}, {"k": "bar", "rows": [{"n": [8, 9, "?", "g"], "top": "72 tens"}]}], [{"k": "bar", "rows": [{"n": [9, 80, "80", "b"], "top": "720"}]}, {"k": "bar", "rows": [{"n": [8, 90, "90", "g"], "top": "720"}]}]]
+  "keep": [[{"k": "arr", "r": 8, "c": 9, "as": "dot", "top": "9", "side": "8", "h": 250}, {"k": "eq", "rows": ["8 × 9 = 72"], "size": 36}], [{"k": "arr", "r": 8, "c": 9, "as": "dot", "top": "9", "side": "8", "h": 230}, {"k": "eq", "rows": ["72 ÷ 9 = 8", "72 ÷ 8 = 9"], "size": 36}], {"k": "pv", "cols": "H T O", "rows": [["72", "72"], ["72 × 10", "720"]], "move": [0, 1], "same": true}, [{"k": "bar", "rows": [{"n": [9, 8, "?", "b"], "top": "72 tens"}]}, {"k": "bar", "rows": [{"n": [8, 9, "?", "g"], "top": "72 tens"}]}], [{"k": "bar", "rows": [{"n": [9, 80, "80", "b"], "top": "720"}]}, {"k": "bar", "rows": [{"n": [8, 90, "90", "g"], "top": "720"}]}]],
+  "pic": {"fp": "1hq1ljy", "make": [
+    ["Put down 72 tens counters: 8 rows of 9. This is 720.", [{"k": "arr", "r": 8, "c": 9, "as": "dot", "top": "9", "side": "8"}, {"k": "eq", "rows": ["72 tens = 720"], "size": 30}]],
+    ["Share 72 tens into 9 equal groups. How many tens in 1 group?", [{"k": "arr", "r": 8, "c": 9, "as": "dot", "hc": [0], "top": "9 groups"}, {"k": "eq", "rows": ["72 tens ÷ 9 = ? tens"], "size": 30}]],
+    ["Now share 72 tens into 8 equal groups. How many tens in 1 group?", [{"k": "arr", "r": 8, "c": 9, "as": "dot", "hr": [0], "side": "8"}, {"k": "eq", "rows": ["72 tens ÷ 8 = ? tens"], "size": 30}]]], "see": [
+    ["Look at the fact. 8 rows of 9 make 72.", [{"k": "arr", "r": 8, "c": 9, "as": "dot", "top": "9", "side": "8"}, {"k": "eq", "rows": ["8 × 9 = 72"]}]],
+    ["Use the fact to divide. 72 ÷ 9 = ? and 72 ÷ 8 = ?", [{"k": "arr", "r": 8, "c": 9, "as": "dot", "top": "9", "side": "8"}, {"k": "eq", "rows": ["72 ÷ 9 = ?", "72 ÷ 8 = ?"]}]],
+    ["72 ÷ 9 = 8 and 72 ÷ 8 = 9. How many tens make 720?", {"k": "pv", "cols": "H T O", "rows": [["72", "72"], ["72 × 10", "720"]], "move": [0, 1]}],
+    ["720 is 72 tens. Share it into 9 parts, then into 8 parts.", [{"k": "bar", "rows": [{"n": [9, 8, "?", "b"], "top": "72 tens"}]}, {"k": "bar", "rows": [{"n": [8, 9, "?", "g"], "top": "72 tens"}]}]],
+    ["So write how much 1 part is each time.", [{"k": "bar", "rows": [{"n": [9, 8, "?", "b"], "top": "720"}]}, {"k": "bar", "rows": [{"n": [8, 9, "?", "g"], "top": "720"}]}, {"k": "eq", "rows": ["720 ÷ 9 = ?", "720 ÷ 8 = ?"], "size": 30}]]]}
  },
  "exit-1": {
-  "goal": "We find: 85 × 6.",
+  "goal": "We find: 65 × 6.",
   "steps": [
-   "The bar shows 5 groups of 85. That is 425.",
-   "85 × 6 is 6 groups of 85: 1 more group.",
-   "Add 1 more 85 to 425.",
-   "So 85 × 6 = 425 + 85 = 510."
+   "The bar shows 5 groups of 65. That is 325.",
+   "65 × 6 is 6 groups of 65: 1 more group.",
+   "Add 1 more 65 to 325.",
+   "So 65 × 6 = 325 + 65 = 390."
   ],
-  "why": "6 groups of 85 is 5 groups of 85 and 1 more group.",
+  "why": "6 groups of 65 is 5 groups of 65 and 1 more group.",
   "say": [
-   "85 × 5 = 425.",
-   "1 more 85.",
-   "85 × 6 = 510."
+   "65 × 5 = 325.",
+   "1 more 65.",
+   "65 × 6 = 390."
   ],
-  "answer": "85 × 6 = 510.",
-  "keep": [{"k": "own", "marks": [["ring", 4, 56, 434, 68]]}, {"k": "own", "marks": [["ring", 434, 56, 90, 68]]}, [{"k": "own", "marks": [["ring", 434, 56, 90, 68]], "h": 230}, {"k": "eq", "rows": ["425 + 85 = ?"], "size": 36}], [{"k": "own", "marks": [["fill", 240, 144, 48, 36, "w"], ["t", 264, 163, "510", "b", 30]], "h": 230}, {"k": "gk", "p": [["eq", "85 × 6 = 425 + 85 = {b:510}", 36]]}]]
+  "answer": "65 × 6 = 390.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[65, "65", "b"], [65, "65", "b"], [65, "65", "b"], [65, "65", "b"], [65, "65", "b"]], "top": "325"}]}, {"k": "bar", "rows": [{"parts": [[65, "65", "b"], [65, "65", "b"], [65, "65", "b"], [65, "65", "b"], [65, "65", "b"], [65, "65", "y"]], "top": "?"}]}, {"k": "eq", "rows": ["325 + 65 = ?"]}, {"k": "eq", "rows": ["65 × 6 = 325 + 65 = 390"]}]
  }
 }

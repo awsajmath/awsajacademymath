@@ -1,0 +1,834 @@
+{
+ "id": "G2_Compare_mass",
+ "module": "g2_compare_mass",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Hamad says: “800 g is heavier than 1 kg.” Circle True or False.\", svg=None, work=TF + fr(\"1 kg = {B} g\"),\n a=\"False. 1 kg = 1,000 g, so 1 kg is heavier.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 800, &quot;b&quot;: 1000, &quot;towers&quot;: false}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 800, &quot;b&quot;: 1000, &quot;towers&quot;: false}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1000, &quot;step&quot;: 100, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [800, 1000]}, {&quot;k&quot;: &quot;scale&quot;, &quot;mode&quot;: &quot;dial&quot;, &quot;value&quot;: 800, &quot;max&quot;: 1000, &quot;step&quot;: 100, &quot;minor&quot;: 2, &quot;unit&quot;: &quot;g&quot;}]\"></div><h4>Introduce</h4><p>In this problem we check Hamad's idea.</p><h4>Teaching point</h4><p>1 kg is 1,000 g, so 1 kg is heavier than 800 g.</p><h4>How to do it</h4><ol><li>1 kg = 1,000 g.</li><li>Compare 800 and 1,000.</li><li>Circle False.</li></ol><h4>ELL access</h4><p>Students say: “Look at the *unit* first. / 1 kg is 1,000 g. | 1,000 g &gt; 800 g. / Hamad's idea is [false].”</p><h4>Tier 2-3 access</h4><p>Give the fact: 1 kg = 1,000 g is written. Ask, which is more, 800 or 1,000?</p><h4>Watch for</h4><p>Circling True. Response: “Is 800 more than 1,000?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 800, &quot;b&quot;: 1000, &quot;towers&quot;: false}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1000, &quot;step&quot;: 100, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [800, 1000]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put a 1 kg bag of sugar on one side of a balance.</li><li>Put 800 g of gram weights on the other side.</li><li>Watch which side goes down.</li></ol><h5>Visual</h5><ol><li>Draw a number line in grams up to 1 kg.</li><li>Mark 800 g.</li><li>Mark 1 kg.</li><li>Point to the mark further along.</li></ol><h5>Teacher words</h5><p>“1 kg is 1,000 g. 800 g is lighter.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Show true or false.&quot;, &quot;choices&quot;: [&quot;true&quot;, &quot;false&quot;], &quot;answer&quot;: &quot;false&quot;, &quot;correct_when&quot;: &quot;Shows false: False. 1 kg = 1,000 g, so 1 kg is heavier.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 800, &quot;b&quot;: 1000, &quot;towers&quot;: false}, &quot;pics&quot;: {&quot;true&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M18 52 L42 76 L84 26\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;false&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M24 24 L76 76 M76 24 L24 76\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is Hamad right that 800 g is heavier than 1 kg?",
+    "steps": [
+     "1 kg = 1,000 g. That is 10 bags of 100 g.",
+     "Draw 800 g and 1,000 g as bars.",
+     "Compare the bars. The 1 kg bar is longer.",
+     "So circle False. 1 kg is heavier."
+    ],
+    "why": "Look at the unit first: 1 kg is 1,000 g.",
+    "say": [
+     "Look at the unit first.",
+     "1 kg is 1,000 g."
+    ],
+    "answer": "False. 1 kg is heavier.",
+    "ask": "Hamad says: “800 g is heavier than 1 kg.” {True|*False} // 1 kg = [1,000] g",
+    "pic": {
+     "fp": "1ecrdgk",
+     "first": true,
+     "make": [
+      [
+       "Take 100 g bags. Put 8 bags in a line. This is 800 g.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "bar",
+          [
+           [
+            "800 g",
+            [
+             [
+              100,
+              "100",
+              "r"
+             ],
+             [
+              100,
+              "100",
+              "r"
+             ],
+             [
+              100,
+              "100",
+              "r"
+             ],
+             [
+              100,
+              "100",
+              "r"
+             ],
+             [
+              100,
+              "100",
+              "r"
+             ],
+             [
+              100,
+              "100",
+              "r"
+             ],
+             [
+              100,
+              "100",
+              "r"
+             ],
+             [
+              100,
+              "100",
+              "r"
+             ]
+            ]
+           ]
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Now make 1 kg. It takes 10 bags of 100 g.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "bar",
+          [
+           [
+            "800 g",
+            [
+             [
+              100,
+              "100",
+              "r"
+             ],
+             [
+              100,
+              "100",
+              "r"
+             ],
+             [
+              100,
+              "100",
+              "r"
+             ],
+             [
+              100,
+              "100",
+              "r"
+             ],
+             [
+              100,
+              "100",
+              "r"
+             ],
+             [
+              100,
+              "100",
+              "r"
+             ],
+             [
+              100,
+              "100",
+              "r"
+             ],
+             [
+              100,
+              "100",
+              "r"
+             ]
+            ]
+           ],
+           [
+            "1 kg",
+            [
+             [
+              100,
+              "100",
+              "b"
+             ],
+             [
+              100,
+              "100",
+              "b"
+             ],
+             [
+              100,
+              "100",
+              "b"
+             ],
+             [
+              100,
+              "100",
+              "b"
+             ],
+             [
+              100,
+              "100",
+              "b"
+             ],
+             [
+              100,
+              "100",
+              "b"
+             ],
+             [
+              100,
+              "100",
+              "b"
+             ],
+             [
+              100,
+              "100",
+              "b"
+             ],
+             [
+              100,
+              "100",
+              "b"
+             ],
+             [
+              100,
+              "100",
+              "b"
+             ]
+            ]
+           ]
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Which line has more bags?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "bar",
+          [
+           [
+            "800 g",
+            [
+             [
+              100,
+              "100",
+              "r"
+             ],
+             [
+              100,
+              "100",
+              "r"
+             ],
+             [
+              100,
+              "100",
+              "r"
+             ],
+             [
+              100,
+              "100",
+              "r"
+             ],
+             [
+              100,
+              "100",
+              "r"
+             ],
+             [
+              100,
+              "100",
+              "r"
+             ],
+             [
+              100,
+              "100",
+              "r"
+             ],
+             [
+              100,
+              "100",
+              "r"
+             ]
+            ]
+           ],
+           [
+            "1 kg",
+            [
+             [
+              100,
+              "100",
+              "b"
+             ],
+             [
+              100,
+              "100",
+              "b"
+             ],
+             [
+              100,
+              "100",
+              "b"
+             ],
+             [
+              100,
+              "100",
+              "b"
+             ],
+             [
+              100,
+              "100",
+              "b"
+             ],
+             [
+              100,
+              "100",
+              "b"
+             ],
+             [
+              100,
+              "100",
+              "b"
+             ],
+             [
+              100,
+              "100",
+              "b"
+             ],
+             [
+              100,
+              "100",
+              "b"
+             ],
+             [
+              100,
+              "100",
+              "b"
+             ]
+            ]
+           ]
+          ]
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the units. One is g, one is kg.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cmp",
+          "800 g",
+          "1 kg",
+          38
+         ]
+        ]
+       }
+      ],
+      [
+       "1 kg is 1,000 g. Find 800 and 1,000 on the line.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "nl",
+          0,
+          1000,
+          100,
+          {
+           "l": [
+            0,
+            200,
+            400,
+            600,
+            1000
+           ],
+           "m": {
+            "800": "r",
+            "1000": "b"
+           }
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Farther right means heavier. Which one is farther right?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "nl",
+          0,
+          1000,
+          100,
+          {
+           "l": [
+            0,
+            200,
+            400,
+            600,
+            1000
+           ],
+           "m": {
+            "800": "r",
+            "1000": "b"
+           }
+          }
+         ],
+         [
+          "eq",
+          "{r:800 g}   {b:1 kg}",
+          36
+         ]
+        ]
+       }
+      ],
+      [
+       "So decide: is 800 g heavier? Circle True or False.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "cmp",
+          "800 g",
+          "1,000 g",
+          38
+         ],
+         [
+          "opt",
+          [
+           "True",
+           "False"
+          ],
+          {}
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "bar",
+         [
+          [
+           "1 kg",
+           [
+            [
+             100,
+             "100",
+             "b"
+            ],
+            [
+             100,
+             "100",
+             "b"
+            ],
+            [
+             100,
+             "100",
+             "b"
+            ],
+            [
+             100,
+             "100",
+             "b"
+            ],
+            [
+             100,
+             "100",
+             "b"
+            ],
+            [
+             100,
+             "100",
+             "b"
+            ],
+            [
+             100,
+             "100",
+             "b"
+            ],
+            [
+             100,
+             "100",
+             "b"
+            ],
+            [
+             100,
+             "100",
+             "b"
+            ],
+            [
+             100,
+             "100",
+             "b"
+            ]
+           ]
+          ]
+         ]
+        ],
+        [
+         "eq",
+         "1 kg = 1,000 g",
+         36
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "bar",
+         [
+          [
+           "800 g",
+           [
+            [
+             100,
+             "100",
+             "r"
+            ],
+            [
+             100,
+             "100",
+             "r"
+            ],
+            [
+             100,
+             "100",
+             "r"
+            ],
+            [
+             100,
+             "100",
+             "r"
+            ],
+            [
+             100,
+             "100",
+             "r"
+            ],
+            [
+             100,
+             "100",
+             "r"
+            ],
+            [
+             100,
+             "100",
+             "r"
+            ],
+            [
+             100,
+             "100",
+             "r"
+            ]
+           ]
+          ],
+          [
+           "1 kg",
+           [
+            [
+             100,
+             "100",
+             "b"
+            ],
+            [
+             100,
+             "100",
+             "b"
+            ],
+            [
+             100,
+             "100",
+             "b"
+            ],
+            [
+             100,
+             "100",
+             "b"
+            ],
+            [
+             100,
+             "100",
+             "b"
+            ],
+            [
+             100,
+             "100",
+             "b"
+            ],
+            [
+             100,
+             "100",
+             "b"
+            ],
+            [
+             100,
+             "100",
+             "b"
+            ],
+            [
+             100,
+             "100",
+             "b"
+            ],
+            [
+             100,
+             "100",
+             "b"
+            ]
+           ]
+          ]
+         ]
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "bar",
+         [
+          [
+           "800 g",
+           [
+            [
+             100,
+             "100",
+             "r"
+            ],
+            [
+             100,
+             "100",
+             "r"
+            ],
+            [
+             100,
+             "100",
+             "r"
+            ],
+            [
+             100,
+             "100",
+             "r"
+            ],
+            [
+             100,
+             "100",
+             "r"
+            ],
+            [
+             100,
+             "100",
+             "r"
+            ],
+            [
+             100,
+             "100",
+             "r"
+            ],
+            [
+             100,
+             "100",
+             "r"
+            ]
+           ]
+          ],
+          [
+           "1 kg",
+           [
+            [
+             100,
+             "100",
+             "b"
+            ],
+            [
+             100,
+             "100",
+             "b"
+            ],
+            [
+             100,
+             "100",
+             "b"
+            ],
+            [
+             100,
+             "100",
+             "b"
+            ],
+            [
+             100,
+             "100",
+             "b"
+            ],
+            [
+             100,
+             "100",
+             "b"
+            ],
+            [
+             100,
+             "100",
+             "b"
+            ],
+            [
+             100,
+             "100",
+             "b"
+            ],
+            [
+             100,
+             "100",
+             "b"
+            ],
+            [
+             100,
+             "100",
+             "b"
+            ]
+           ]
+          ]
+         ]
+        ],
+        [
+         "eq",
+         "{r:800 g} is less than {b:1,000 g}",
+         30
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "bar",
+         [
+          [
+           "800 g",
+           [
+            [
+             100,
+             "100",
+             "r"
+            ],
+            [
+             100,
+             "100",
+             "r"
+            ],
+            [
+             100,
+             "100",
+             "r"
+            ],
+            [
+             100,
+             "100",
+             "r"
+            ],
+            [
+             100,
+             "100",
+             "r"
+            ],
+            [
+             100,
+             "100",
+             "r"
+            ],
+            [
+             100,
+             "100",
+             "r"
+            ],
+            [
+             100,
+             "100",
+             "r"
+            ]
+           ]
+          ],
+          [
+           "1 kg",
+           [
+            [
+             100,
+             "100",
+             "b"
+            ],
+            [
+             100,
+             "100",
+             "b"
+            ],
+            [
+             100,
+             "100",
+             "b"
+            ],
+            [
+             100,
+             "100",
+             "b"
+            ],
+            [
+             100,
+             "100",
+             "b"
+            ],
+            [
+             100,
+             "100",
+             "b"
+            ],
+            [
+             100,
+             "100",
+             "b"
+            ],
+            [
+             100,
+             "100",
+             "b"
+            ],
+            [
+             100,
+             "100",
+             "b"
+            ],
+            [
+             100,
+             "100",
+             "b"
+            ]
+           ]
+          ]
+         ]
+        ],
+        [
+         "eq",
+         "{r:800 g} < {b:1,000 g}",
+         36
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Change 1 kg to grams, then compare.",
+    "ask": "Is Hamad right?",
+    "right": "False. 1 kg = 1,000 g, so 1 kg is heavier.",
+    "mistake": "Circles True: compares 800 and 1 without changing 1 kg to 1,000 g."
+   },
+   "materials": "1 balance scale per group, 1 bag (1 kg), 800 g of gram weights"
+  }
+ ]
+}

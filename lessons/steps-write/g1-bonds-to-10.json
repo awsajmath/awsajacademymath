@@ -325,7 +325,8 @@
    "5 and 5 make 10.",
    "3 and 7 make 10."
   ],
-  "answer": "The missing numbers are 5 and 7."
+  "answer": "The missing numbers are 5 and 7.",
+  "keep": [{"k": "gk", "p": [["row", ["col", ["tf", 5, 0], ["eq", "5 + [?] = 10", 34]], ["col", ["tf", 3, 0], ["eq", "3 + [?] = 10", 34]], {"gap": 60}]]}, {"k": "gk", "p": [["tf", 5, 5], ["eq", "5 + {b:5} = 10", 38]]}, {"k": "gk", "p": [["tf", 3, 7], ["eq", "3 + {b:7} = 10", 38]]}, {"k": "gk", "p": [["row", ["col", ["tf", 5, 5], ["eq", "5 + {b:5} = 10", 34]], ["col", ["tf", 3, 7], ["eq", "3 + {b:7} = 10", 34]], {"gap": 60}]]}]
  },
  "youdo-3": {
   "goal": "We find: 2 + ? = 10",
@@ -480,5 +481,24 @@
    ]
   },
   "box": ["10", "4"]
+ },
+ "youdo-8": {
+  "goal": "We find: 7 + 3 = ? and 10 − 4 = ?",
+  "steps": [
+   "7 + 3: start at 7. Jump 3 more.",
+   "10 − 4: start at 10. Jump back 4.",
+   "Write each answer under its line.",
+   "So 7 + 3 = 10 and 10 − 4 = 6."
+  ],
+  "why": "7 and 3 more is 10. 4 back from 10 is 6.",
+  "say": [
+   "Start at 7. Jump 3 more.",
+   "7 + 3 = 10.",
+   "Start at 10. Jump back 4.",
+   "10 − 4 = 6."
+  ],
+  "answer": "The answers are 10 and 6.",
+  "pic": {"fp": "1m6l3y9", "make": [["Put 7 counters on a ten frame.", {"k": "gk", "p": [["tf", 7, 0]]}], ["Add 3 counters. Is the frame full?", {"k": "gk", "p": [["tf", 7, 3]]}], ["Now put out 10 counters. Take 1 away. Keep going until you take 4.", {"k": "gk", "p": [["tf", 10, 0, {"x": 1}]]}]], "see": [["Read down: 7 + 3.", {"k": "own", "marks": [["path", "M2 12H136V149H2Z", "b"]]}], ["Start at 7. Jump 3 more. Where do you stop?", {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "jumps": [[7, 10, "+3"]], "ask": [10]}], ["Read down: 10 − 4.", {"k": "own", "marks": [["path", "M230 12H360V149H230Z", "b"]]}], ["Start at 10. Jump back 4. Where do you stop?", {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "jumps": [[10, 6, "−4"]], "ask": [6]}], ["So write the 2 answers under the lines.", {"k": "own", "marks": [["t", 96, 199, "?", "b", 26], ["t", 324, 199, "?", "b", 26]]}]], "first": true, "write": [[{"k": "own", "h": 190, "marks": [["path", "M2 12H136V149H2Z", "b"]]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "jumps": [[7, 10, "+3"]], "ask": [10]}], [{"k": "own", "h": 190, "marks": [["path", "M230 12H360V149H230Z", "b"]]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "jumps": [[10, 6, "−4"]], "ask": [6]}], {"k": "own", "marks": [["t", 96, 199, "?", "b", 26], ["t", 324, 199, "?", "b", 26]]}, {"k": "own", "marks": [["t", 96, 199, "10", "b", 40], ["t", 324, 199, "6", "b", 40]]}]},
+  "ask": "Add or subtract. Write the answer under the line."
  }
 }

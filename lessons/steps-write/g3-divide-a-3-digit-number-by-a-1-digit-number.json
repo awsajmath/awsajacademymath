@@ -291,7 +291,8 @@
    "After means later.",
    "Now it is 3:50."
   ],
-  "answer": "20 minutes after 3:30 is 3:50."
+  "answer": "20 minutes after 3:30 is 3:50.",
+  "keep": [0, {"k": "gk", "p": [["trk", ["3:30", "3:35", "3:40", "3:45", "?"], {"j": "+5"}]]}, 1, {"k": "gk", "p": [["row", ["clk", 3, 30, {"lab": "3:30"}], ["clk", 3, 50, {"lab": "3:50", "a": [30, 50]}], {"gap": 70}], ["eq", "20 minutes after 3:30 is {b:3:50}", 28]]}]
  },
  "youdo-3": {
   "goal": "We find: 728 ÷ 7.",

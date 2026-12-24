@@ -131,7 +131,7 @@
   "why": "We take away ones from ones and tens from tens. Check: 41 + 31 = 72.",
   "say": [
    "Ones first, then tens.",
-   "2 − 1 = 1 ones.",
+   "2 − 1 = 1 one.",
    "7 − 3 = 4 tens.",
    "72 − 31 = 41."
   ],
@@ -144,7 +144,7 @@
    "4 weeks = 28 days.",
    "March has 31 days.",
    "31 is 3 more than 28.",
-   "So 4 weeks = 28 days, March has 31 days, and the answer is No."
+   "So circle No. 4 weeks = 28 days, but March has 31 days."
   ],
   "why": "March is 3 days longer than 4 weeks.",
   "say": [
@@ -152,12 +152,13 @@
    "March has 31 days.",
    "They are not the same."
   ],
-  "answer": "No. 4 weeks is 28 days, but March has 31 days."
+  "answer": "No. 4 weeks is 28 days, but March has 31 days.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["bar", [["4 weeks", [[28, "28 days", "r"]]], ["March", [[28, "28 days", "b"], [3, "3", "y"]]]], {}], ["eq", "28 days is {b:not} 31 days.", 32], ["opt", ["Yes", "No"], {}]]}]
  },
  "pre-0": {
   "goal": "We find: which day comes after Monday?",
   "steps": [
-   "Say the days: Sunday, Monday, Tuesday.",
+   "Say the days in order: Sunday, Monday.",
    "After means the next day.",
    "So Tuesday comes after Monday."
   ],
@@ -166,14 +167,16 @@
    "Sunday, Monday, Tuesday.",
    "Tuesday comes after Monday."
   ],
-  "answer": "Tuesday comes after Monday."
+  "answer": "Tuesday comes after Monday.",
+  "keep": [{"k": "gk", "p": [["trk", ["Sunday", "Monday", "?"], {}]]}, {"k": "gk", "p": [["trk", ["Sunday", "Monday", "?"], {"now": 1, "j": ["", "next day"]}]]}, {"k": "gk", "p": [["trk", ["Sunday", "Monday", "?"], {"j": ["", "next day"]}]]}],
+  "fill": ["Tuesday"]
  },
  "pre-1": {
   "goal": "We find: which month comes before January?",
   "steps": [
    "January is the first month of a new year.",
    "The month before it is the last month of the old year.",
-   "The year ends: October, November, December.",
+   "Say the months: October, November, and 1 more.",
    "So December comes before January."
   ],
   "why": "The year ends with December. Then January starts a new year.",
@@ -181,7 +184,9 @@
    "October, November, December, January.",
    "December comes before January."
   ],
-  "answer": "December comes before January."
+  "answer": "December comes before January.",
+  "keep": [{"k": "gk", "p": [["trk", ["October", "November", "?", "January"], {"now": 3, "z": 21}]]}, {"k": "gk", "p": [["trk", ["October", "November", "?", "January"], {"z": 21}], ["t", "the old year ends, then a new year starts", "k", 22]]}, {"k": "gk", "p": [["trk", ["October", "November", "?", "January"], {"now": [0, 1], "z": 21}]]}, {"k": "gk", "p": [["trk", ["October", "November", "?", "January"], {"z": 21}]]}],
+  "fill": ["December"]
  },
  "wedo-2": {
   "goal": "We find: 2 weeks ? 14 days",
@@ -219,7 +224,7 @@
  "youdo-1": {
   "goal": "We find: which month comes after June?",
   "steps": [
-   "Say the months: April, May, June, July.",
+   "Say the months in order: April, May, June.",
    "After June means the next month.",
    "So July comes after June."
   ],
@@ -228,7 +233,9 @@
    "April, May, June, July.",
    "July comes after June."
   ],
-  "answer": "The month after June is July."
+  "answer": "The month after June is July.",
+  "keep": [{"k": "gk", "p": [["trk", ["April", "May", "June", "?"], {}]]}, {"k": "gk", "p": [["trk", ["April", "May", "June", "?"], {"now": 2, "j": ["", "", "next"]}]]}, {"k": "gk", "p": [["trk", ["April", "May", "June", "?"], {"j": ["", "", "next"]}]]}],
+  "fill": ["July"]
  },
  "youdo-3": {
   "goal": "We find: which months have 30 days?",
@@ -237,7 +244,7 @@
    "May has 31 days.",
    "June has 30 days.",
    "July has 31 days.",
-   "So we circle April and June."
+   "So circle April and June. They have 30 days."
   ],
   "why": "April and June stop at 30. May and July stop at 31.",
   "say": [
@@ -245,7 +252,8 @@
    "June has 30 days.",
    "May and July have 31."
   ],
-  "answer": "April and June have 30 days."
+  "answer": "April and June have 30 days.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["bar", [["April", [[30, "30 days", "b"]]], ["May", [[31, "31 days", "e"]]], ["June", [[30, "30 days", "b"]]], ["July", [[31, "31 days", "e"]]]], {}], ["opt", ["April", "May", "June", "July"], {"z": 32}]]}]
  },
  "youdo-5": {
   "goal": "We find: how many days are in February in a leap year?",
@@ -294,7 +302,8 @@
    "January has 31 days.",
    "January is longer than 4 weeks."
   ],
-  "answer": "4 weeks is 28 days, but January has 31 days."
+  "answer": "4 weeks is 28 days, but January has 31 days.",
+  "keep": [{"k": "gk", "p": [["arr", 4, 7], ["eq", "4 × 7 = {b:28}", 36]]}, {"k": "gk", "p": [["trk", ["7", "14", "21", "28"], {"j": "+7"}], ["eq", "4 weeks = {b:28} days", 30]]}, 2, 3, {"k": "gk", "p": [["bar", [["4 weeks", [[28, "28 days", "r"]]], ["January", [[28, "28 days", "b"], [3, "3", "g"]]]], {}], ["eq", "4 weeks = {b:28} days", 28], ["eq", "January = {b:31} days", 28]]}]
  },
  "ido-1": {
   "goal": "We find: the days in April.",

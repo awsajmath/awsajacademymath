@@ -1,0 +1,1049 @@
+{
+ "id": "K_20_30_40_and_50",
+ "module": "k_20_30_40_and_50",
+ "items": [
+  {
+   "for": "wedo-4",
+   "k": 9,
+   "item": "dict(prompt=\"Khalid says: “18 is greater than 20, because 8 is greater than 0.” Is Khalid right?\", svg=named([(\"18\", 18), (\"20\", 20)], cell=22),\n             work=yes_no() + fr(\"20 is \" + pick(\"greater\", \"less\") + \" than 18.\"), a=\"No. 20 is 2 full tens. 18 is 1 ten and 8 ones. 20 is greater.\",\n             notes=\"ASK: 'How many full tens in 20? In 18?' Build both on ten frames. SAY: '2 full tens is more than 1 ten and 8.'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 18, &quot;frames&quot;: 2}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 20, &quot;frames&quot;: 2}]\"></div><h4>Introduce</h4><p>In this problem we check Khalid's idea about 18 and 20.</p><h4>Teaching point</h4><p>Compare the tens first: 20 is greater than 18.</p><h4>How to do it</h4><ol><li>20 has 2 full tens.</li><li>18 has 1 ten and 8 ones.</li><li>More tens is greater.</li><li>Circle no and greater.</li></ol><h4>Teacher words</h4><p>“How many full tens in each?”</p><h4>Students say</h4><p>“More tens is greater. 20 is greater than 18. I circle No.”</p><h4>ELL access</h4><p>Students say: “More tens / is *greater*. | 20 is [greater] / than 18. / I circle [No].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: 20 is 2 tens, 18 is 1 ten and 8 ones. Ask, which has more tens?</p><h4>Watch for</h4><p>Agreeing with Khalid. Response: “Which has more full tens?”</p><h4>If stuck</h4><p>Reteach the prerequisite: a full ten frame is 10. Fill a frame with real counters and say “1 ten”.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 18, &quot;frames&quot;: 2}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 20, &quot;frames&quot;: 2}, {&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 20, &quot;b&quot;: 18}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 18 on 2 ten frames: 1 full, 8 in the next.</li><li>Build 20: 2 full frames.</li><li>Compare the full frames.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 18, &quot;frames&quot;: 2}]\"></div><h5>Visual</h5><ol><li>Look at 18 and 20 on the ten frames.</li><li>Count the full tens in each number.</li><li>Compare the tens.</li><li>Circle Yes or No.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 18, &quot;frames&quot;: 2}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 20, &quot;frames&quot;: 2}]\"></div><h5>Teacher words</h5><p>“20 has 2 full tens. 18 has only 1. More tens means greater.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [18, 20]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 20, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [18, 20, 8]}, {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 18, &quot;frames&quot;: 2}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is Khalid right?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;no&quot;, &quot;correct_when&quot;: &quot;Shows no (card or thumb down): No. 20 is 2 full tens. 18 is 1 ten and 8 ones. 20 is greater.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [18, 20, 8]}, &quot;key&quot;: &quot;wedo-4&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is 18 greater than 20?",
+    "steps": [
+     "20 is 2 full tens.",
+     "18 is 1 ten and 8 ones.",
+     "2 tens is more than 1 ten.",
+     "So circle No and greater. 20 is greater than 18."
+    ],
+    "why": "Compare the tens first. More tens is greater.",
+    "say": [
+     "20 is 2 tens.",
+     "18 is 1 ten and 8 ones."
+    ],
+    "answer": "No. 20 is greater than 18.",
+    "pic": {
+     "fp": "16zrn8a",
+     "make": [
+      [
+       "Build 18. Fill the first frame, then the next.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "tf",
+           10
+          ],
+          [
+           "tf",
+           8
+          ],
+          {
+           "gap": 24
+          }
+         ],
+         [
+          "t",
+          "18"
+         ]
+        ]
+       }
+      ],
+      [
+       "Build 20 under it.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "tf",
+           10
+          ],
+          [
+           "tf",
+           8
+          ],
+          {
+           "gap": 24
+          }
+         ],
+         [
+          "t",
+          "18"
+         ],
+         [
+          "row",
+          [
+           "tf",
+           10
+          ],
+          [
+           "tf",
+           10
+          ],
+          {
+           "gap": 24
+          }
+         ],
+         [
+          "t",
+          "20"
+         ]
+        ]
+       }
+      ],
+      [
+       "Look for the empty box. Which has more full frames?",
+       "="
+      ]
+     ],
+     "see": [
+      [
+       "Look at 18. Ring the full tens.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          5,
+          49,
+          116,
+          50
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at 20. Ring the full tens.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          5,
+          49,
+          116,
+          50
+         ],
+         [
+          "ring",
+          149,
+          49,
+          116,
+          50
+         ],
+         [
+          "ring",
+          149,
+          105,
+          116,
+          50
+         ]
+        ]
+       }
+      ],
+      [
+       "Compare the tens first. Which has more tens?",
+       [
+        {
+         "k": "own",
+         "h": 170,
+         "marks": [
+          [
+           "ring",
+           5,
+           49,
+           116,
+           50
+          ],
+          [
+           "ring",
+           149,
+           49,
+           116,
+           50
+          ],
+          [
+           "ring",
+           149,
+           105,
+           116,
+           50
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "pv",
+           [
+            "Tens",
+            "Ones"
+           ],
+           [
+            [
+             "1",
+             "8"
+            ],
+            [
+             "2",
+             "0"
+            ]
+           ],
+           {
+            "hl": 0,
+            "names": [
+             "18",
+             "20"
+            ]
+           }
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So circle Yes or No. Then circle greater or less.",
+       [
+        {
+         "k": "own",
+         "h": 170
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "opt",
+            [
+             "Yes",
+             [
+              "No",
+              ""
+             ]
+            ]
+           ],
+           {
+            "gap": 20
+           }
+          ],
+          [
+           "row",
+           [
+            "t",
+            "20 is",
+            "k",
+            28
+           ],
+           [
+            "opt",
+            [
+             [
+              "greater",
+              ""
+             ],
+             "less"
+            ]
+           ],
+           [
+            "t",
+            "than 18.",
+            "k",
+            28
+           ],
+           {
+            "gap": 16
+           }
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "first": true,
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         149,
+         49,
+         116,
+         50
+        ],
+        [
+         "ring",
+         149,
+         105,
+         116,
+         50
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         149,
+         49,
+         116,
+         50
+        ],
+        [
+         "ring",
+         149,
+         105,
+         116,
+         50
+        ],
+        [
+         "ring",
+         5,
+         49,
+         116,
+         50
+        ]
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "h": 170,
+        "marks": [
+         [
+          "ring",
+          5,
+          49,
+          116,
+          50
+         ],
+         [
+          "ring",
+          149,
+          49,
+          116,
+          50
+         ],
+         [
+          "ring",
+          149,
+          105,
+          116,
+          50
+         ]
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "pv",
+          [
+           "Tens",
+           "Ones"
+          ],
+          [
+           [
+            "1",
+            "8"
+           ],
+           [
+            "2",
+            "0"
+           ]
+          ],
+          {
+           "hl": 0,
+           "names": [
+            "18",
+            "20"
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 170
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "opt",
+           [
+            "Yes",
+            [
+             "No",
+             "now"
+            ]
+           ]
+          ],
+          {
+           "gap": 20
+          }
+         ],
+         [
+          "row",
+          [
+           "t",
+           "20 is",
+           "k",
+           28
+          ],
+          [
+           "opt",
+           [
+            [
+             "greater",
+             "now"
+            ],
+            "less"
+           ]
+          ],
+          [
+           "t",
+           "than 18.",
+           "k",
+           28
+          ],
+          {
+           "gap": 16
+          }
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    "ask": "Khalid says: “18 is greater than 20, because 8 is greater than 0.” Is Khalid right? // {Yes|*No} 20 is {*greater|less} than 18."
+   },
+   "g3": {
+    "say": "Let's check Khalid's idea about 18 and 20.",
+    "ask": "Is Khalid right?",
+    "right": "No.",
+    "mistake": "Says yes: looks at the ones, 8 is greater than 0."
+   },
+   "materials": "38 counters, 4 ten frames"
+  },
+  {
+   "for": "wedo-3",
+   "k": 10,
+   "item": "dict(prompt=\"Dana gets 10 points for each bean bag in the hoop. Dana has 40 points. Draw the bean bags in the hoop. How many bean bags?\",\n             svg=_w(hoop_throw(0, 0, s=64)), work=fr(\"10, 20, 30, 40.\") + fr(\"{B} bean bags\"), a=\"4 bean bags\",\n             notes=\"DO: Draw a bean bag in the hoop for each 10 as you count: '10, 20, 30, 40.' ASK: 'How many bean bags?' (4).\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 40, &quot;step&quot;: 10, &quot;jumps&quot;: [[0, 10, &quot;+10&quot;], [10, 20, &quot;+10&quot;], [20, 30, &quot;+10&quot;], [30, 40, &quot;+10&quot;]]}]\"></div><h4>Introduce</h4><p>In this problem Dana gets 10 points for each bean bag.</p><h4>Teaching point</h4><p>Count in tens to solve a problem.</p><h4>How to do it</h4><ol><li>Count in tens: 10, 20, 30, 40.</li><li>Draw 1 bean bag for each 10.</li><li>Count the bean bags: 4.</li></ol><h4>Teacher words</h4><p>“Each bean bag is 10 points.”</p><h4>Students say</h4><p>“Each bean bag is 10 points. 10, 20, 30, 40. That is 4 bean bags.”</p><h4>ELL access</h4><p>Students say: “Each bean bag / is *10* points. | 10, 20, 30, 40. / That is [4] bean bags.”</p><h4>Tier 2-3 access</h4><p>Smaller: 20 points first: 10, 20 is 2 bean bags. Then 40.</p><h4>Watch for</h4><p>Writing 40. Response: “40 is the points. How many bean bags?”</p><h4>If stuck</h4><p>Reteach the prerequisite: count in tens to 40. Clap and count: 10, 20, 30, 40.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 40, &quot;step&quot;: 10, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [10, 20, 30, 40]}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 4, &quot;ones&quot;: 0}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put a counter on 0 on your desk number line, 0 to 40.</li><li>Move it in jumps of 10 to 40.</li><li>Count the jumps.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 40, &quot;step&quot;: 10, &quot;labels&quot;: &quot;all&quot;}]\"></div><h5>Visual</h5><ol><li>Draw 1 bag in the hoop for 10 points.</li><li>Keep drawing bags as you count in tens.</li><li>Stop at 40.</li><li>Count the bags.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: &quot;?&quot;, &quot;each&quot;: 10, &quot;total&quot;: 40, &quot;answer&quot;: 4, &quot;item&quot;: &quot;points&quot;}]\"></div><h5>Teacher words</h5><p>“Each bag is 10 points. 40 points is 4 tens, so 4 bags.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 40, &quot;step&quot;: 10, &quot;jumps&quot;: [[0, 10, &quot;+10&quot;], [10, 20, &quot;+10&quot;], [20, 30, &quot;+10&quot;], [30, 40, &quot;+10&quot;]]}, {&quot;k&quot;: &quot;hundred&quot;, &quot;window&quot;: [1, 40]}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 4, &quot;each&quot;: 10, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 40}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show how many bean bags with your fingers or a card.&quot;, &quot;choices&quot;: [3, 4, 5], &quot;answer&quot;: 4, &quot;correct_when&quot;: &quot;Shows 4 (fingers or the 4 card): 4 bean bags&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 40, &quot;step&quot;: 10, &quot;jumps&quot;: [[0, 10, &quot;+10&quot;], [10, 20, &quot;+10&quot;], [20, 30, &quot;+10&quot;], [30, 40, &quot;+10&quot;]]}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how many bean bags make 40 points?",
+    "steps": [
+     "Each bean bag is 10 points.",
+     "Count in 10s to 40: 10, 20, 30, 40.",
+     "Draw 1 bag for each 10. Count the bags.",
+     "So Dana has 4 bean bags."
+    ],
+    "why": "4 bean bags of 10 points is 40 points: 4 tens.",
+    "say": [
+     "Each bean bag is 10.",
+     "Count in 10s to 40.",
+     "4 bean bags."
+    ],
+    "answer": "Dana has 4 bean bags.",
+    "pic": {
+     "fp": "p9rhgr",
+     "make": [
+      [
+       "Put 1 bean bag in the hoop. Say 10.",
+       {
+        "k": "grp",
+        "n": 1,
+        "each": 1,
+        "as": "cube",
+        "names": [
+         "10 points"
+        ]
+       }
+      ],
+      [
+       "Put in 1 more. Say 20.",
+       {
+        "k": "grp",
+        "n": 1,
+        "each": 2,
+        "as": "cube",
+        "names": [
+         "20 points"
+        ]
+       }
+      ],
+      [
+       "Put in 1 more each time. Stop at 40.",
+       [
+        {
+         "k": "grp",
+         "n": 1,
+         "each": 3,
+         "as": "cube",
+         "names": [
+          "30 points"
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "t",
+           "Keep going. Stop at 40 points."
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Read it two times. Teacher reads, class says it back. Look at the hoop.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Look at the hoop. We draw 1 bag for each 10.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          33,
+          44,
+          34,
+          32,
+          "r"
+         ],
+         [
+          "path",
+          "M33 44 H67 V76 H33 Z",
+          "r"
+         ],
+         [
+          "t",
+          50,
+          60,
+          "10",
+          "n",
+          26
+         ]
+        ]
+       }
+      ],
+      [
+       "Each jump is 1 bag. Keep going to 40.",
+       [
+        {
+         "k": "own",
+         "h": 150,
+         "marks": [
+          [
+           "fill",
+           33,
+           44,
+           34,
+           32,
+           "r"
+          ],
+          [
+           "path",
+           "M33 44 H67 V76 H33 Z",
+           "r"
+          ],
+          [
+           "t",
+           50,
+           60,
+           "10",
+           "n",
+           26
+          ],
+          [
+           "fill",
+           77,
+           44,
+           34,
+           32,
+           "r"
+          ],
+          [
+           "path",
+           "M77 44 H111 V76 H77 Z",
+           "r"
+          ],
+          [
+           "t",
+           94,
+           60,
+           "10",
+           "n",
+           26
+          ],
+          [
+           "t",
+           135,
+           58,
+           "...",
+           "k",
+           30
+          ]
+         ]
+        },
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 40,
+         "step": 10,
+         "lab": 10,
+         "jumps": [
+          [
+           0,
+           10,
+           "1 bag"
+          ],
+          [
+           10,
+           20,
+           "1 bag"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So draw all the bags. Write how many.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "fill",
+           33,
+           44,
+           34,
+           32,
+           "r"
+          ],
+          [
+           "path",
+           "M33 44 H67 V76 H33 Z",
+           "r"
+          ],
+          [
+           "t",
+           50,
+           60,
+           "10",
+           "n",
+           26
+          ],
+          [
+           "fill",
+           77,
+           44,
+           34,
+           32,
+           "r"
+          ],
+          [
+           "path",
+           "M77 44 H111 V76 H77 Z",
+           "r"
+          ],
+          [
+           "t",
+           94,
+           60,
+           "10",
+           "n",
+           26
+          ],
+          [
+           "t",
+           135,
+           58,
+           "...",
+           "k",
+           30
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "eq",
+           "[?] bean bags",
+           38
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         33,
+         44,
+         34,
+         32,
+         "r"
+        ],
+        [
+         "path",
+         "M33 44 H67 V76 H33 Z",
+         "r"
+        ],
+        [
+         "t",
+         50,
+         60,
+         "10",
+         "n",
+         26
+        ]
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "h": 150,
+        "marks": [
+         [
+          "fill",
+          33,
+          44,
+          34,
+          32,
+          "r"
+         ],
+         [
+          "path",
+          "M33 44 H67 V76 H33 Z",
+          "r"
+         ],
+         [
+          "t",
+          50,
+          60,
+          "10",
+          "n",
+          26
+         ],
+         [
+          "fill",
+          77,
+          44,
+          34,
+          32,
+          "r"
+         ],
+         [
+          "path",
+          "M77 44 H111 V76 H77 Z",
+          "r"
+         ],
+         [
+          "t",
+          94,
+          60,
+          "10",
+          "n",
+          26
+         ],
+         [
+          "fill",
+          121,
+          44,
+          34,
+          32,
+          "r"
+         ],
+         [
+          "path",
+          "M121 44 H155 V76 H121 Z",
+          "r"
+         ],
+         [
+          "t",
+          138,
+          60,
+          "10",
+          "n",
+          26
+         ],
+         [
+          "fill",
+          165,
+          44,
+          34,
+          32,
+          "r"
+         ],
+         [
+          "path",
+          "M165 44 H199 V76 H165 Z",
+          "r"
+         ],
+         [
+          "t",
+          182,
+          60,
+          "10",
+          "n",
+          26
+         ]
+        ]
+       },
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 40,
+        "step": 10,
+        "lab": 10,
+        "jumps": [
+         [
+          0,
+          10,
+          "1 bag"
+         ],
+         [
+          10,
+          20,
+          "1 bag"
+         ],
+         [
+          20,
+          30,
+          "1 bag"
+         ],
+         [
+          30,
+          40,
+          "1 bag"
+         ]
+        ]
+       }
+      ],
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         33,
+         44,
+         34,
+         32,
+         "r"
+        ],
+        [
+         "path",
+         "M33 44 H67 V76 H33 Z",
+         "r"
+        ],
+        [
+         "t",
+         50,
+         60,
+         "10",
+         "n",
+         26
+        ],
+        [
+         "fill",
+         77,
+         44,
+         34,
+         32,
+         "r"
+        ],
+        [
+         "path",
+         "M77 44 H111 V76 H77 Z",
+         "r"
+        ],
+        [
+         "t",
+         94,
+         60,
+         "10",
+         "n",
+         26
+        ],
+        [
+         "fill",
+         121,
+         44,
+         34,
+         32,
+         "r"
+        ],
+        [
+         "path",
+         "M121 44 H155 V76 H121 Z",
+         "r"
+        ],
+        [
+         "t",
+         138,
+         60,
+         "10",
+         "n",
+         26
+        ],
+        [
+         "fill",
+         165,
+         44,
+         34,
+         32,
+         "r"
+        ],
+        [
+         "path",
+         "M165 44 H199 V76 H165 Z",
+         "r"
+        ],
+        [
+         "t",
+         182,
+         60,
+         "10",
+         "n",
+         26
+        ]
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          33,
+          44,
+          34,
+          32,
+          "r"
+         ],
+         [
+          "path",
+          "M33 44 H67 V76 H33 Z",
+          "r"
+         ],
+         [
+          "t",
+          50,
+          60,
+          "10",
+          "n",
+          26
+         ],
+         [
+          "fill",
+          77,
+          44,
+          34,
+          32,
+          "r"
+         ],
+         [
+          "path",
+          "M77 44 H111 V76 H77 Z",
+          "r"
+         ],
+         [
+          "t",
+          94,
+          60,
+          "10",
+          "n",
+          26
+         ],
+         [
+          "fill",
+          121,
+          44,
+          34,
+          32,
+          "r"
+         ],
+         [
+          "path",
+          "M121 44 H155 V76 H121 Z",
+          "r"
+         ],
+         [
+          "t",
+          138,
+          60,
+          "10",
+          "n",
+          26
+         ],
+         [
+          "fill",
+          165,
+          44,
+          34,
+          32,
+          "r"
+         ],
+         [
+          "path",
+          "M165 44 H199 V76 H165 Z",
+          "r"
+         ],
+         [
+          "t",
+          182,
+          60,
+          "10",
+          "n",
+          26
+         ]
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "eq",
+          "{b:4} bean bags",
+          38
+         ]
+        ]
+       }
+      ]
+     ],
+     "first": true
+    },
+    "ask": "Dana gets 10 points for each bean bag in the hoop. Dana has 40 points. Draw the bean bags in the hoop. How many bean bags? // 10, 20, 30, 40. [4] bean bags"
+   },
+   "g3": {
+    "say": "Now try this one on your own.",
+    "ask": "How many bean bags are in the hoop?",
+    "right": "4 bean bags",
+    "mistake": "Guesses without looking at the picture."
+   },
+   "materials": "1 counter, 1 number line (0 to 40)"
+  }
+ ]
+}

@@ -229,7 +229,8 @@
    "40 is 4 tens.",
    "40 + 6 = 46."
   ],
-  "answer": "40 + 6 = 46."
+  "answer": "40 + 6 = 46.",
+  "keep": [{"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "40"}], ["b10", 0, 0, 6, {"lab": "6"}], {"gap": 80}]]}, 0, {"k": "gk", "p": [["nl", 38, 48, 1, {"j": [[40, 46, "+6", 0]], "m": {"40": "r", "46": "b"}, "l": [38, 48]}], ["eq", "40 + 6 = {b:46}", 38]]}]
  },
  "exit-1": {
   "goal": "We find: how to draw a line 5 cm long.",
@@ -332,7 +333,8 @@
    "2 short sides: 3 cm.",
    "4 square corners."
   ],
-  "answer": "The rectangle is 6 cm long and 3 cm wide."
+  "answer": "The rectangle is 6 cm long and 3 cm wide.",
+  "keep": [0, 2, {"k": "gk", "p": [["grid", 8, 5, {"p": [[[[1, 1], [1, 4], [7, 4], [7, 1], [1, 1]], "b"]], "d": [[1, 4, "b"], [7, 4, "b"], [1, 1, "b"], [7, 1, "b"]]}], ["t", "top: 6 cm", "k", 26]]}, {"k": "gk", "p": [["rect", ["6 cm", "3 cm", "6 cm", "3 cm"], {"g": [6, 3]}]]}]
  },
  "youdo-7": {
   "goal": "We find: which line is longer, and how much longer.",
@@ -411,5 +413,24 @@
     [{"k": "own", "marks": [["path", "M118,22 Q141,-6 164,22", "r"], ["t", 141.0, -6, "1", "r", 20], ["path", "M164,22 Q187,-6 210,22", "r"], ["t", 187.0, -6, "2", "r", 20], ["path", "M210,22 Q233,-6 256,22", "r"], ["t", 233.0, -6, "3", "r", 20], ["path", "M256,22 Q279,-6 302,22", "r"], ["t", 279.0, -6, "4", "r", 20], ["path", "M302,22 Q325,-6 348,22", "r"], ["t", 325.0, -6, "5", "r", 20], ["path", "M348,22 Q371,-6 394,22", "r"], ["t", 371.0, -6, "6", "b", 20]], "crop": [0, -40, 512, 150]}, {"k": "cards", "items": ["Yes", "No"]}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: how to draw a line 90 mm long.",
+  "steps": [
+   "10 mm = 1 cm.",
+   "Count in 10s: 10, 20, 30, 40, 50, 60, 70, 80, 90. That is 9 tens.",
+   "90 mm = 9 cm.",
+   "Draw a dot at 0 and a dot at 9.",
+   "So join the dots from 0 to 9: 90 mm = 9 cm."
+  ],
+  "why": "Each cm on the ruler is 10 mm.",
+  "say": [
+   "10 mm is 1 cm.",
+   "90 mm is 9 cm.",
+   "Draw from 0 to 9."
+  ],
+  "answer": "The line is 9 cm long, and 9 cm = 90 mm.",
+  "ask": "Use your ruler. Draw a line 90 mm long.",
+  "pic": {"fp": "12t6ry7", "first": true, "make": [["Put the 0 of the ruler on a dot.", {"k": "gk", "p": [["ruler", 10, {"mm": 1, "o": [[0, 0.12, "dot"]]}]]}], ["Count the small mm marks in 10s: 10, 20, 30, and on to 90.", {"k": "gk", "p": [["ruler", 10, {"mm": 1, "o": [[0, 1, "10"], [1, 2, "20"], [2, 3, "30"], [3, 4, "40"], [4, 5, "50"], [5, 6, "60"], [6, 7, "70"], [7, 8, "80"], [8, 9, "90"]]}]]}], ["Put a dot at 90 mm. Join the dots along the ruler.", {"k": "gk", "p": [["ruler", 10, {"mm": 1, "o": [0, 9, "90 mm"]}]]}]], "see": [["Each small space is 1 mm. 10 small spaces make 1 cm.", {"k": "gk", "p": [["ruler", 10, {"mm": 1, "o": [0, 1, "10 mm"]}]]}], ["Count in 10s to find 90 mm.", {"k": "gk", "p": [["ruler", 10, {"mm": 1, "o": [[0, 1, "10"], [1, 2, "20"], [2, 3, "30"], [3, 4, "40"], [4, 5, "50"], [5, 6, "60"], [6, 7, "70"], [7, 8, "80"], [8, 9, "90"]]}]]}], ["How many cm is 90 mm? Read the ruler.", {"k": "gk", "p": [["ruler", 10, {"mm": 1, "o": [0, 9, "90 mm = ? cm"]}]]}], ["So draw a line from 0 to that mark. Check it with your ruler.", {"k": "gk", "p": [["ruler", 10, {"mm": 1, "o": [[0, 0.12, "dot"], [8.94, 9.06, "dot"]]}]]}]], "write": [{"k": "gk", "p": [["ruler", 10, {"mm": 1, "o": [0, 1, "10 mm"]}]]}, {"k": "gk", "p": [["ruler", 10, {"mm": 1, "o": [[0, 1, "10"], [1, 2, "20"], [2, 3, "30"], [3, 4, "40"], [4, 5, "50"], [5, 6, "60"], [6, 7, "70"], [7, 8, "80"], [8, 9, "90"]]}]]}, {"k": "gk", "p": [["ruler", 10, {"mm": 1, "o": [0, 9, "90 mm = 9 cm"]}]]}, {"k": "gk", "p": [["ruler", 10, {"mm": 1, "o": [[0, 0.12, "dot"], [8.94, 9.06, "dot"]]}]]}, {"k": "gk", "p": [["ruler", 10, {"mm": 1, "o": [0, 9, "90 mm = 9 cm"]}]]}]}
  }
 }

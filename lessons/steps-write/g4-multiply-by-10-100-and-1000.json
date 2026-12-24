@@ -435,16 +435,17 @@
  "warm-2": {
   "goal": "We find: 4,562 rounded to the nearest 1,000.",
   "steps": [
-   "4,562 is between 4,000 and 5,000.",
-   "Mark halfway: 4,500.",
-   "4,562 is after halfway.",
-   "4,562 is nearer 5,000 than 4,000.",
+   "Circle the thousands digit: 4.",
+   "Underline its neighbor: 5. The neighbor decides.",
+   "Look at 5. Is it 4 or less, or 5 or more? || 5 is 5 or more. Up the score.",
+   "4 thousands and 1 more is how many? || 5 thousands.",
+   "Every digit to the right of the thousands becomes 0.",
    "So 4,562 rounds to 5,000."
   ],
   "why": "4,562 is after halfway, 4,500, so it is nearer 5,000.",
   "say": [
-   "4,562 is between 4,000 and 5,000.",
-   "It is after halfway.",
+   "5 is 5 or more.",
+   "Up the score.",
    "4,562 rounds to 5,000."
   ],
   "answer": "4,562 rounds to 5,000."
@@ -473,5 +474,39 @@
     ["So circle the number that has more hundreds.", {"k": "pv", "cols": "Th H T O", "rows": ["4,056", "4,506"], "hl": ["H"]}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: 83 × 10.",
+  "steps": [
+   "Write 83 on the chart: 8 tens and 3 ones.",
+   "× 10: every digit moves 1 place left.",
+   "8 tens become 8 hundreds. 3 ones become 3 tens.",
+   "So 83 × 10 = 830. The 0 holds the ones place."
+  ],
+  "why": "10 ones make 1 ten. 10 tens make 1 hundred. Each digit is worth 10 times more.",
+  "say": [
+   "Move 1 place left.",
+   "The 0 holds the ones.",
+   "83 × 10 = 830."
+  ],
+  "answer": "83 × 10 = 830.",
+  "pic": {"first": true, "make": [["Build 83 on the chart: 8 tens and 3 ones.", {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 8, "O": 3}]}], ["× 10: move every counter 1 place left.", {"k": "pv", "cols": "Th H T O", "cnt": [{"T": 8, "O": 3}, {"H": 8, "T": 3}]}], ["Look at the empty ones place. Which digit holds it? Read the number.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 8, "T": 3}], "hl": ["O"]}]], "see": [["Look at the chart. Point to the 8 tens and the 3 ones.", {"k": "own", "marks": []}], ["Follow the arrows. Every digit moves 1 place left.", {"k": "own", "marks": []}], ["So write 8 hundreds and 3 tens. Write the digit that holds the ones place.", [{"k": "pv", "cols": "Th H T O", "cnt": [{"H": 8, "T": 3}]}, {"k": "eq", "rows": ["83 × 10 = ?"]}]]], "write": [{"k": "pv", "cols": "Th H T O", "cnt": [{"T": 8, "O": 3}]}, {"k": "own", "marks": []}, {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 8, "T": 3}]}, [{"k": "pv", "cols": "Th H T O", "cnt": [{"H": 8, "T": 3}]}, {"k": "eq", "rows": ["83 × 10 = ?"]}]]}
+ },
+ "youdo-9": {
+  "goal": "We find: 204 × 100.",
+  "steps": [
+   "Write 204 on the chart: 2 hundreds, 0 tens, 4 ones.",
+   "× 100: every digit moves 2 places left. The 0 moves too.",
+   "2 hundreds become 2 ten thousands. 4 ones become 4 hundreds.",
+   "So 204 × 100 = 20,400. 0s hold the tens and the ones."
+  ],
+  "why": "100 ones make 1 hundred. Each digit is worth 100 times more.",
+  "say": [
+   "Move 2 places left.",
+   "The 0 moves too.",
+   "204 × 100 = 20,400."
+  ],
+  "answer": "204 × 100 = 20,400.",
+  "pic": {"first": true, "make": [["Build 204 on the chart: 2 hundreds and 4 ones. The tens are empty.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"H": 2, "O": 4}]}], ["× 100: move every counter 2 places left.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"H": 2, "O": 4}, {"TTh": 2, "H": 4}]}], ["Look at the empty places. Which digit holds each one? Read the number.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 2, "H": 4}], "hl": ["Th", "T", "O"]}]], "see": [["Look at the chart. Point to the 2 hundreds, the 0 tens and the 4 ones.", {"k": "own", "marks": []}], ["Follow the arrows. Every digit moves 2 places left. The 0 moves too.", {"k": "own", "marks": []}], ["So write the digits in their new places. Write 0 in the empty places.", [{"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 2, "H": 4}]}, {"k": "eq", "rows": ["204 × 100 = ?"]}]]], "write": [{"k": "pv", "cols": "TTh Th H T O", "cnt": [{"H": 2, "O": 4}]}, {"k": "own", "marks": []}, {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 2, "H": 4}]}, [{"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 2, "H": 4}]}, {"k": "eq", "rows": ["204 × 100 = ?"]}]]}
  }
 }

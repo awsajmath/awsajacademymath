@@ -24,6 +24,8 @@
   "c706f9ffe7": "The *weekend* / is Friday and Saturday. | School days: [Sunday], / [Tuesday], [Thursday].",
   "7fe472a0c4": "*Today* is 1 day back / from tomorrow. | Tomorrow is Monday, / so today is [Sunday].",
   "02f5456a34": "The *weekend* / has no school. | The weekend is / [Friday] and [Saturday].",
-  "f9ab2ae592": "The week / *starts again*. | After Saturday / comes [Sunday]."
+  "f9ab2ae592": "The week / *starts again*. | After Saturday / comes [Sunday].",
+  "82da9fb568": "I count *each day* / once. | There are [7] days / in a week.",
+  "f71132e97a": "The week / *starts again*. | Before Sunday / comes [Saturday]. / Badr is [not right]."
  }
 }

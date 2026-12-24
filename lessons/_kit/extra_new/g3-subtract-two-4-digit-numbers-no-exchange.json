@@ -1,0 +1,235 @@
+{
+ "id": "G3_Subtract_two_4_digit_numbers_no_exchange",
+ "module": "g3_subtract_two_4_digit_numbers_no_exchange",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"4,786 people visit a museum. 4,532 people are adults. How many people are children?\",\n             svg=svg.part_whole(\"4,786\", [\"4,532\", None], r=46), work=fr(f\"{BOX} children\"), a=\"254 children\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 4786, &quot;parts&quot;: [4532, &quot;?&quot;]}, {&quot;k&quot;: &quot;column&quot;, &quot;a&quot;: &quot;4,786&quot;, &quot;b&quot;: &quot;4,532&quot;, &quot;op&quot;: &quot;-&quot;, &quot;mode&quot;: &quot;steps&quot;}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 4786, &quot;parts&quot;: [4532, &quot;?&quot;]}, {&quot;k&quot;: &quot;column&quot;, &quot;a&quot;: &quot;4,786&quot;, &quot;b&quot;: &quot;4,532&quot;, &quot;op&quot;: &quot;-&quot;, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 4786, &quot;b&quot;: 4532, &quot;op&quot;: &quot;-&quot;}]\"></div><h4>Introduce</h4><p>In this problem we find the children.</p><h4>Teaching point</h4><p>4,786 is the whole. 4,532 is one part. Whole subtract part is the other part: 254.</p><h4>How to do it</h4><ol><li>Read it two times.</li><li>Circle 4,786 and 4,532.</li><li>Draw a Take away bar.</li><li>Write 4,786 − 4,532 = ?</li><li>Solve: 4,786 − 4,532 = 254.</li><li>Check: 4,532 + 254 = 4,786.</li><li>Why? Point to the missing part.</li></ol><h4>Teacher words</h4><p>“We know the whole and one part. How do we find the other part?”</p><h4>Students say</h4><p>“Whole − part = the other part. 4,786 − 4,532 = 254. 254 people are children.”</p><h4>ELL access</h4><p>Students say: “Whole − part / = the *other part*. | 4,786 − 4,532 = [254]. / [254] people are children.”</p><h4>Tier 2-3 access</h4><p>Smaller: 86 − 32 first. Then 4,786 − 4,532.</p><h4>Watch for</h4><p>Adding 4,786 + 4,532. Response: “Is 4,786 already the whole? Then subtract.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 4786, &quot;parts&quot;: [4532, &quot;?&quot;]}, {&quot;k&quot;: &quot;column&quot;, &quot;a&quot;: &quot;4,786&quot;, &quot;b&quot;: &quot;4,532&quot;, &quot;op&quot;: &quot;-&quot;, &quot;mode&quot;: &quot;steps&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make 4,786 with place value counters: all the people.</li><li>Take away the 4,532 adults.</li><li>Count what is left.</li></ol><h5>Visual</h5><ol><li>Point to 4,786 at the top of the model.</li><li>Point to 4,532 and the empty circle.</li><li>Find the empty part: whole take away part.</li></ol><h5>Teacher words</h5><p>“We know the whole and one part. Subtract to find the other part.”</p><h5>More ideas</h5><p>Point to the empty circle: that is the children.</p></details>",
+   "steps": {
+    "goal": "We find: how many people are children.",
+    "steps": [
+     "The whole is 4,786. One part is 4,532. The other part is missing.",
+     "Take the part from the whole: 4,786 − 4,532.",
+     "Ones: 6 − 2 = 4. Tens: 8 − 3 = 5.",
+     "Hundreds: 7 − 5 = 2. Thousands: 4 − 4 = 0.",
+     "So 4,786 − 4,532 = 254. 254 people are children."
+    ],
+    "why": "A part is missing. We take the part we know from the whole. Check: 4,532 + 254 = 4,786.",
+    "say": [
+     "A part is missing.",
+     "4,786 − 4,532 = 254.",
+     "254 people are children."
+    ],
+    "answer": "254 children.",
+    "ask": "4,786 people visit a museum. 4,532 people are adults. // How many people are children? [254] children",
+    "pic": {
+     "fp": "1nbg33o",
+     "first": true,
+     "make": [
+      [
+       "Make 4,786 with counters. These are all the people.",
+       {
+        "k": "pv",
+        "cols": "Th H T O",
+        "cnt": [
+         {
+          "Th": 4,
+          "H": 7,
+          "T": 8,
+          "O": 6
+         }
+        ]
+       }
+      ],
+      [
+       "Take away 4,532. These are the adults.",
+       {
+        "k": "pv",
+        "cols": "Th H T O",
+        "cnt": [
+         {
+          "Th": 4,
+          "H": 7,
+          "T": 8,
+          "O": 6
+         }
+        ],
+        "gone": {
+         "Th": 4,
+         "H": 5,
+         "T": 3,
+         "O": 2
+        }
+       }
+      ],
+      [
+       "Count what is left in each column. How many children?",
+       "="
+      ]
+     ],
+     "see": [
+      [
+       "Look at the model. The whole is 4,786 people. One part is 4,532 adults.",
+       {
+        "k": "own",
+        "marks": []
+       }
+      ],
+      [
+       "Draw a bar. The small ? part is the children.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "4,786 people",
+          "parts": [
+           [
+            4532,
+            "4,532 adults",
+            "o"
+           ],
+           [
+            254,
+            "",
+            "w"
+           ]
+          ],
+          "under": [
+           [
+            1,
+            1,
+            "?"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Write 4,786 − 4,532 in columns. Start with the ones.",
+       {
+        "k": "col",
+        "op": "−",
+        "rows": [
+         "4,786",
+         "4,532"
+        ],
+        "ans": "?",
+        "heads": true,
+        "hi": [
+         0
+        ]
+       }
+      ],
+      [
+       "So take away in each column. Write how many children.",
+       {
+        "k": "col",
+        "op": "−",
+        "rows": [
+         "4,786",
+         "4,532"
+        ],
+        "ans": "?",
+        "heads": true,
+        "hi": []
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": []
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "4,786 people",
+         "parts": [
+          [
+           4532,
+           "4,532 adults",
+           "o"
+          ],
+          [
+           254,
+           "",
+           "w"
+          ]
+         ],
+         "under": [
+          [
+           1,
+           1,
+           "?"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "col",
+       "op": "−",
+       "rows": [
+        "4,786",
+        "4,532"
+       ],
+       "ans": "__54",
+       "heads": true,
+       "hi": [
+        0,
+        1
+       ]
+      },
+      {
+       "k": "col",
+       "op": "−",
+       "rows": [
+        "4,786",
+        "4,532"
+       ],
+       "ans": "_254",
+       "heads": true,
+       "hi": [
+        2,
+        3
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          160,
+          170,
+          "254",
+          "b",
+          24
+         ]
+        ],
+        "h": 230
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "4,786 − 4,532 = 254"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Let's find the children.",
+    "ask": "What is 4,786 − 4,532?",
+    "right": "254 children",
+    "mistake": "Writes 9,318: adds instead of subtracts."
+   },
+   "materials": "25 place value counters"
+  }
+ ]
+}

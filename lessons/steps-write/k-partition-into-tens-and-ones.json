@@ -97,7 +97,7 @@
    "Each rod is 1 ten. Count the rods.",
    "Each cube is 1 one. Count the cubes.",
    "1 rod is 10. Count on the cubes from 10.",
-   "So there are 1 ten and 6 ones: 16."
+   "So there is 1 ten and 6 ones: 16."
   ],
   "why": "The rods are the tens. The cubes are the ones.",
   "say": [
@@ -105,7 +105,7 @@
    "Then count the ones.",
    "1 ten and 6 ones is 16."
   ],
-  "answer": "There are 1 ten and 6 ones: 16.",
+  "answer": "There is 1 ten and 6 ones: 16.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-2": {
@@ -212,7 +212,7 @@
    "Each rod is 1 ten. Count the rods.",
    "Each cube is 1 one. Count the cubes.",
    "1 rod is 10. Count on the cubes from 10.",
-   "So there are 1 ten and 4 ones: 14."
+   "So there is 1 ten and 4 ones: 14."
   ],
   "why": "The rods are the tens. The cubes are the ones.",
   "say": [
@@ -220,7 +220,7 @@
    "Then count the ones.",
    "1 ten and 4 ones is 14."
   ],
-  "answer": "There are 1 ten and 4 ones: 14.",
+  "answer": "There is 1 ten and 4 ones: 14.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-7": {
@@ -356,7 +356,8 @@
    "3 tens is 30.",
    "Circle 30 and 6."
   ],
-  "answer": "Circle b) 30 and 6."
+  "answer": "Circle b) 30 and 6.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 3, 6, {"a": [0, 0, 0], "lab": "36: 3 tens and 6 ones"}]]}, {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"a": [0, 0, 0], "lab": "30"}], ["b10", 0, 0, 6, {"a": [0, 0, 0], "lab": "6"}], {"gap": 60}]]}, {"k": "gk", "p": [["row", ["b10", 0, 0, 9, {"lab": "3 and 6: 9"}], ["b10", 0, 6, 3, {"a": [0, 0, 0], "lab": "60 and 3: 63"}], {"gap": 60}]]}, {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"a": [0, 0, 0], "lab": "30"}], ["b10", 0, 0, 6, {"a": [0, 0, 0], "lab": "6"}], {"gap": 60}], ["eq", "36 = {b:30} + {b:6}", 38], ["opt", ["a) 3 and 6", "b) 30 and 6", "c) 60 and 3"], {"z": 24}]]}]
  },
  "youdo-6": {
   "goal": "We decide: who is right about 28?",
@@ -418,13 +419,13 @@
   "steps": [
    "Start at the gray arrow.",
    "Follow the blue arrow to the red arrow.",
-   "Count the quarters it goes round: 1.",
+   "Count the quarters it goes around: 1.",
    "So it is a quarter turn."
   ],
-  "why": "A quarter turn goes 1 fourth of the way round; a half turn goes 2 quarters.",
+  "why": "A quarter turn goes 1 fourth of the way around; a half turn goes 2 quarters.",
   "say": [
    "Count the quarters.",
-   "It goes round 1 quarter.",
+   "It goes around 1 quarter.",
    "It is a quarter turn."
   ],
   "answer": "Quarter turn."
@@ -478,5 +479,21 @@
    ]
   },
   "fill": ["4"]
+ },
+ "youdo-8": {
+  "goal": "We find: the parts of 40.",
+  "steps": [
+   "40 is the whole.",
+   "Put the rods in one part. Count the rods in 10s.",
+   "There are no cubes. The other part is 0.",
+   "So the parts are 40 and 0."
+  ],
+  "why": "40 is 4 tens and 0 ones.",
+  "say": [
+   "The whole is 40.",
+   "The tens part is 40.",
+   "The ones part is 0."
+  ],
+  "answer": "The parts are 40 and 0."
  }
 }

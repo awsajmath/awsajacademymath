@@ -3,7 +3,7 @@ html.pbar #navToc, html.pbar #navWhere{display:none!important}
 html.pbar.aplus #apTabs [data-tab="contents"], html.pbar.aplus #apTabs [data-id="contents"]{display:none!important}
 #partbar{display:flex;align-items:center;gap:8px;flex:none;height:100%;padding:3px 0;box-sizing:border-box;font-family:Lexend,'Segoe UI',system-ui,sans-serif}
 #partbar .pb-track{display:flex;align-items:stretch;height:100%;background:#fff;border-radius:10px;padding:0 6px 0 0;box-shadow:inset 0 0 0 1px #d4d6dc;overflow:hidden;flex:none}
-#partbar .pb-lab{writing-mode:vertical-rl;transform:rotate(180deg);font:800 9px/1 system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:#2a2d34;display:flex;align-items:center;justify-content:center;padding:0 4px;border-radius:0 10px 10px 0}
+#partbar .pb-lab{writing-mode:vertical-rl;transform:rotate(180deg);font:800 12px/1 system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:#2a2d34;display:flex;align-items:center;justify-content:center;padding:0 4px;border-radius:0 10px 10px 0}
 #partbar .pb-part{--pc:#555;display:flex;flex-direction:column;justify-content:center;gap:3px;padding:0 9px;border-right:1px solid #e3e5ea;flex:none}
 #partbar .pb-part:last-child{border-right:0}
 #partbar .pb-part{cursor:pointer;transition:background-color .12s}
@@ -16,10 +16,7 @@ html.pbar.aplus #apTabs [data-tab="contents"], html.pbar.aplus #apTabs [data-id=
 #partbar .pb-part.here{background:color-mix(in srgb,var(--pc) 12%,#fff)}
 #partbar .pb-top{display:flex;align-items:center;gap:6px;white-space:nowrap}
 #partbar .pb-name{border:0;background:none;padding:0;font:700 14px/1.1 Lexend,'Segoe UI',sans-serif;color:var(--pc);cursor:pointer}
-#partbar .pb-badge{font:700 11px/1 system-ui,sans-serif;color:#fff;background:var(--pc);border-radius:999px;padding:3px 7px;white-space:nowrap}
-#partbar .pb-paper{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;color:var(--pc);text-decoration:none;border:1px solid currentColor;border-radius:5px;margin-left:2px}
-#partbar .pb-paper span{display:none}
-#partbar .pb-paper .lu{width:12px;height:12px}
+#partbar .pb-badge{font:700 12px/1 system-ui,sans-serif;color:#fff;background:var(--pc);border-radius:999px;padding:3px 7px;white-space:nowrap}
 #partbar .pb-dots{display:flex;align-items:center;gap:4px}
 #partbar .pb-dot{width:11px;height:11px;border-radius:50%;border:2px solid var(--pc);background:#fff;padding:0;cursor:pointer;flex:none;box-sizing:border-box}
 #partbar .pb-dot.f{background:var(--pc)}
@@ -32,7 +29,7 @@ html.pbar.aplus #apTabs [data-tab="contents"], html.pbar.aplus #apTabs [data-id=
 #partbar .pb-pill small{font:12px/1.1 system-ui,sans-serif;opacity:.85}
 #partbar .pb-pill.pk-practice{border-color:#6B4FBB}
 #partbar .pb-pill.pk-assessment{border-color:#D4A017}
-#partbar .pb-today{background:#D4A017;color:#1b1b1f;border-radius:4px;padding:0 4px;font-size:11px}
+#partbar .pb-today{background:#D4A017;color:#1b1b1f;border-radius:4px;padding:0 4px;font-size:12px}
 #partbar .pb-pill.soon{opacity:.55;border-style:dashed}
 /* classic top bar: dark */
 #navbar #partbar .pb-pill{color:#f3f3f3}

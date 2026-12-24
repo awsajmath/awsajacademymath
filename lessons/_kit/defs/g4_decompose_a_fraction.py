@@ -3,9 +3,9 @@ No White Rose step exists. Sources: the CCSS standard 4.NF.B.3.b (decompose a fr
 same denominator in more than one way, record each by an equation, justify with a visual fraction model:
 3/8 = 1/8 + 1/8 + 1/8; 3/8 = 1/8 + 2/8; 2 1/8 = 1 + 1 + 1/8 = 8/8 + 8/8 + 1/8); the DLM Essential Elements nearest to
 it (models of one half and one fourth; whole versus part) for the
-SPED access notes; the MW4K sheets the site lists (addition sentences from number line hops, missing-addend fraction
+SPED access notes; the MW4K sheets the site lists (addition sentences from number line jumps, missing-addend fraction
 equations), reworded and redrawn. Pictures: fraction bars colored by part so each color matches its addend in the
-equation, and number lines with colored hops."""
+equation, and number lines with colored jumps."""
 import svg
 from lessons import BOX, SBOX, lines, choices, _gd
 from defs._cc_b2 import warm_guide
@@ -75,9 +75,9 @@ L = dict(
                      col(cbar(8, [1, 2], unit=360, h=50), ceq((3, 8), [1, 2], 8, fs=38), gap=8), gap=50),
              work="", a="3/8 = 1/8 + 1/8 + 1/8 and 3/8 = 1/8 + 2/8",
              notes="DO: Point to the first bar: 'Three eighths, each one a different color. 1 eighth plus 1 eighth plus 1 eighth.' Point to the second bar: 'Same 3 eighths, now 1 eighth and 2 eighths.' SAY: 'The denominator stays 8. The numerators add up to 3: 1 + 1 + 1 = 3 and 1 + 2 = 3.'"),
-        dict(prompt="Use the hops. Write 5/6 as a sum.", svg=col(nline(6, w=540, fs=30, hops=[(2, C1, (2, 6)), (3, C2, (3, 6))]), ceq((5, 6), [2, 3], 6, fs=38), gap=4),
+        dict(prompt="Use the jumps. Write 5/6 as a sum.", svg=col(nline(6, w=540, fs=30, hops=[(2, C1, (2, 6)), (3, C2, (3, 6))]), ceq((5, 6), [2, 3], 6, fs=38), gap=4),
              a="5/6 = 2/6 + 3/6",
-             notes="THINK ALOUD: 'The blue hop is 2 sixths. The orange hop is 3 more sixths. Together they land on 5/6.' Write 5/6 = 2/6 + 3/6. 'Check: 2 + 3 = 5. The denominator stays 6.'"),
+             notes="THINK ALOUD: 'The blue jump is 2 sixths. The orange jump is 3 more sixths. Together they land on 5/6.' Write 5/6 = 2/6 + 3/6. 'Check: 2 + 3 = 5. The denominator stays 6.'"),
         dict(prompt="Decompose 2 1/8 into wholes and eighths.",
              svg=col(cbar(8, [8, 8, 1], nb=3, unit=170, h=44), ceq(("m", 2, 1, 8), [8, 8, 1], 8, fs=34), gap=8),
              a="2 1/8 = 1 + 1 + 1/8 = 8/8 + 8/8 + 1/8",
@@ -90,10 +90,10 @@ L = dict(
         dict(prompt="Look at the colors. Complete the sum.", svg=col(cbar(5, [1, 3]), ceq((4, 5), [1, 3], 5, blanks=(0, 1)), gap=10),
              a="4/5 = 1/5 + 3/5",
              notes="ASK: 'How many blue fifths? How many orange fifths?' Write 1/5 + 3/5. 'Check: 1 + 3 = 4.'"),
-        dict(prompt="Use the hops. Find the missing part.", svg=col(nline(10, w=540, fs=30, labels="ends", hops=[(3, C1, (3, 10)), (2, C2, None), (2, C3, (2, 10))]),
+        dict(prompt="Use the jumps. Find the missing part.", svg=col(nline(10, w=540, fs=30, labels="ends", hops=[(3, C1, (3, 10)), (2, C2, None), (2, C3, (2, 10))]),
                                                               ceq((7, 10), [3, 2, 2], 10, blanks=(1,)), gap=4),
              a="7/10 = 3/10 + 2/10 + 2/10",
-             notes="ASK: 'How long is the orange hop? Count the steps.' (2 tenths.) Partner A counts, partner B checks: 3 + 2 + 2 = 7."),
+             notes="ASK: 'How long is the orange jump? Count the steps.' (2 tenths.) Partner A counts, partner B checks: 3 + 2 + 2 = 7."),
         dict(prompt="Complete. Use the bars.", svg=col(cbar(4, [4, 1], nb=2, unit=200, h=46), ceq(("m", 1, 1, 4), [4, 1], 4, blanks=(0,)), gap=8),
              a="1 1/4 = 4/4 + 1/4",
              notes="ASK: 'How many quarters make 1 whole?' (4.) 'So 1 = 4/4.' Choral: '1 and 1 quarter is the same as 4 quarters plus 1 quarter.'"),
@@ -103,7 +103,7 @@ L = dict(
              a="5/8 = 2/8 + 3/8"),
         dict(stars=1, prompt="Look at the colors. Complete the sum.", svg=col(cbar(7, [1, 2, 3]), ceq((6, 7), [1, 2, 3], 7, blanks=(0, 1, 2), fs=36), gap=10),
              a="6/7 = 1/7 + 2/7 + 3/7"),
-        dict(stars=1, prompt="Use the hops. Write 6/10 as a sum.", svg=col(nline(10, w=540, fs=30, labels="ends", hops=[(4, C1, ""), (2, C2, "")]), blank_eq((6, 10), 2), gap=4),
+        dict(stars=1, prompt="Use the jumps. Write 6/10 as a sum.", svg=col(nline(10, w=540, fs=30, labels="ends", hops=[(4, C1, ""), (2, C2, "")]), blank_eq((6, 10), 2), gap=4),
              a="6/10 = 4/10 + 2/10"),
         dict(stars=2, prompt="Write 4/5 as a sum of unit fractions.", svg=col(fbars([R(5, 0)], unit=400, h=52, label=False, write=True), blank_eq((4, 5), 4, fs=34), gap=10),
              a="4/5 = 1/5 + 1/5 + 1/5 + 1/5"),
@@ -133,7 +133,7 @@ L["guide_url"] = ""
 L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A fraction can be broken into smaller fractions with the same denominator in more than one way, and each way is written as an addition: “3/8 is the same as 1/8 + 2/8.”</p>
 <div class="dnm"><b>Do not miss:</b> the denominator never changes when we decompose. Only the numerator is split: 3/8 = 1/8 + 2/8, never 1/4 + 2/4.</div>
-<h4>Key model</h4><p>A fraction bar colored by part, each color matching one addend. Then a number line with colored hops.</p>
+<h4>Key model</h4><p>A fraction bar colored by part, each color matching one addend. Then a number line with colored jumps.</p>
 <h4>Avoid</h4><p>Different denominators in one sum. Adding fractions as a new skill (next lesson): today we split, then check by adding the numerators.</p>
 <h4>Standard</h4><p>4.NF.B.3.b. The site lists no Essential Element for this standard. SPED access starts from halves and fourths, and from telling a whole from a part.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes, easy to hard. 4 minutes. Rotate: divide, fractions, measure, money.</p>""",
@@ -142,7 +142,7 @@ L["guide"] = {
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>decompose</b> = break into parts</li><li><b>unit fraction</b> = 1 on top, like 1/8</li><li><b>sum</b> = the total when you add</li></ul>
 <h4>Teacher words</h4><ul><li>“How many eighths in each color?”</li><li>“Does the denominator change?”</li><li>“Can you find another way?”</li><li>“Check: do the numerators add up to the whole fraction?”</li></ul>
 <h4>Routine</h4><p>Count the parts, color the parts, write each color as a fraction, add the numerators to check.</p>""",
-    "I Do": """<h4>Teaching route</h4><ol><li>3/8 in two ways on colored bars.</li><li>5/6 on a number line with two hops.</li><li>2 1/8 = 1 + 1 + 1/8 = 8/8 + 8/8 + 1/8.</li></ol>
+    "I Do": """<h4>Teaching route</h4><ol><li>3/8 in two ways on colored bars.</li><li>5/6 on a number line with two jumps.</li><li>2 1/8 = 1 + 1 + 1/8 = 8/8 + 8/8 + 1/8.</li></ol>
 <h4>Watch for</h4><ul><li><b>Splits the denominator:</b> “The parts are still eighths. The bottom number stays 8.”</li><li><b>Numerators do not add up:</b> “Check: 1 + 2 = 3?”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partners color the same bar in different ways, then compare: “I colored ___ and ___. You colored ___ and ___. Both make ___.”</p>
 <h4>Watch for</h4><ul><li><b>Thinks there is only one answer:</b> collect different answers on the board; all are right if the numerators add up.</li><li><b>Forgets that 1 whole = d/d:</b> “How many quarters make 1 whole?”</li></ul>
@@ -173,9 +173,9 @@ for p, g in zip(L["ido"], [
     _gd(intro="We decompose 3/8 in 2 ways.", point="3/8 in two ways: 1/8 + 1/8 + 1/8 and 1/8 + 2/8.", say="“How many eighths in each color?”", student="“3/8 is the same as 1/8 + 2/8.”",
         ell="Point to each color, then to its fraction in the equation.", tier2="Color real fraction strips the same way.",
         watch="Writing 1/8 + 2/8 = 3/16. “Are the parts still eighths? The bottom stays 8.”"),
-    _gd(intro="We use the hops to write 5/6 as a sum.", point="Hops on a number line: 5/6 = 2/6 + 3/6.", say="“How many sixths is the blue hop? The orange hop?”", student="“2 sixths and 3 sixths make 5 sixths.”",
-        ell="Trace each hop with a finger and count the steps aloud.", tier2="Jump a counter along the line.",
-        watch="Counting the tick marks instead of the steps (writing 3/6 for a 2-step hop). “Count the jumps, not the lines.”"),
+    _gd(intro="We use the jumps to write 5/6 as a sum.", point="Jumps on a number line: 5/6 = 2/6 + 3/6.", say="“How many sixths is the blue jump? The orange jump?”", student="“2 sixths and 3 sixths make 5 sixths.”",
+        ell="Trace each jump with a finger and count the steps aloud.", tier2="Jump a counter along the line.",
+        watch="Counting the tick marks instead of the steps (writing 3/6 for a 2-step jump). “Count the jumps, not the lines.”"),
     _gd(intro="We decompose 2 1/8.", point="Mixed number: 2 1/8 = 1 + 1 + 1/8 = 8/8 + 8/8 + 1/8.", say="“How many eighths make 1 whole?”", student="“1 whole is 8 eighths.”",
         ell="Frame: “2 and 1 eighth is 1 + 1 + 1 eighth.”", tier2="SPED access: “Is this a whole or a part?” Point to each bar first.",
         watch="Writing 2 1/8 = 2/8 + 1/8. “Each whole bar is 8 eighths, not 1 eighth.”"),
@@ -185,8 +185,8 @@ for p, g in zip(L["wedo"], [
         tier2="Count 5 parts first, mark them, then choose colors.", watch="Coloring 6 parts. “Color only 5 of the 6 parts.”"),
     _gd(intro="We read the colors as a sum.", point="Read a colored bar as a sum: 1/5 + 3/5.", say="“How many blue fifths? How many orange?”", ell="Point to the color, say the fraction.",
         tier2="Cover one color with a hand, count the other.", watch="Writing 1/5 + 4/5. “Count only the orange parts.”"),
-    _gd(intro="We find the missing hop.", point="Missing hop: 7/10 = 3/10 + 2/10 + 2/10.", say="“How long is the orange hop?”", ell="Count the steps aloud together.",
-        tier2="Forced choice: “2/10 or 3/10?”", watch="Writing 4/10 (counting to where the hop lands). “How many steps in this hop only?”"),
+    _gd(intro="We find the missing jump.", point="Missing hop: 7/10 = 3/10 + 2/10 + 2/10.", say="“How long is the orange jump?”", ell="Count the steps aloud together.",
+        tier2="Forced choice: “2/10 or 3/10?”", watch="Writing 4/10 (counting to where the jump lands). “How many steps in this jump only?”"),
     _gd(intro="We write 1 1/4 as a sum.", point="1 whole = 4/4: 1 1/4 = 4/4 + 1/4.", say="“How many quarters make 1 whole?”", ell="Choral: “1 is 4 quarters.”",
         tier2="SPED access: fold a strip into quarters.", watch="Writing 1/4 + 1/4. “The whole bar is 4 quarters.”"),
 ]): p["guide"] = g
@@ -197,9 +197,9 @@ for p, g in zip(L["youdo"], [
     _gd(intro="Look at the colors. Complete the sum.", point="Three parts: 6/7 = 1/7 + 2/7 + 3/7.", steps="1. Count each color. 2. Write each over 7. 3. Check: 1 + 2 + 3 = 6.",
         tell="“Three colors, three fractions.”", ell="Frame: “6/7 is the same as ___ + ___ + ___.”",
         tier2="Cover two colors, count the third.", watch="Writing 3/7 for the first two colors together. “One color at a time.”"),
-    _gd(intro="Use the hops. Write 6/10 as a sum.", point="Hops: 6/10 = 4/10 + 2/10.", steps="1. Count the steps in the blue hop. 2. Count the steps in the orange hop. 3. Write each over 10.",
+    _gd(intro="Use the jumps. Write 6/10 as a sum.", point="Hops: 6/10 = 4/10 + 2/10.", steps="1. Count the steps in the blue jump. 2. Count the steps in the orange jump. 3. Write each over 10.",
         tell="“Count the jumps, not the lines.”", ell="Count aloud: “1 tenth, 2 tenths …”",
-        tier2="Move a counter along each hop.", watch="Writing 5/10 for the first hop (counting tick marks). “Start at 0, count the jumps.”"),
+        tier2="Move a counter along each jump.", watch="Writing 5/10 for the first jump (counting tick marks). “Start at 0, count the jumps.”"),
     _gd(intro="Write 4/5 as a sum of unit fractions.", point="★★ Unit fractions: 4/5 = 1/5 + 1/5 + 1/5 + 1/5.", steps="1. Color 4 fifths, each a new color. 2. Write 1/5 for each color. 3. Count: 4 parts.",
         tell="“A unit fraction has 1 on top. Use four of them.”", ell="Frame: “4 fifths is 1 fifth + 1 fifth + 1 fifth + 1 fifth.”",
         tier2="Use 4 counters in 4 colors.", watch="Writing 1/5 + 3/5. “Unit fractions: 1 on top every time.”"),
@@ -251,19 +251,19 @@ SUP = {
     ],
     "ido": [
         sup([STRIP, "Take 3 eighth pieces in 3 colors: 1 + 1 + 1.", "Put 2 of them together: 1 + 2."], ["Color the bar part by part; write one fraction for each color."], "“Same 3 eighths, split a new way.”", [FB(8, 3)]),
-        sup(["Floor number line 0 to 1 in sixths: hop 2 steps, then 3 steps."], ["Draw the 2 hops on a line in sixths."], "“2 sixths and 3 sixths land on 5 sixths.”", [FL(6, ["5/6"], [[0, 2 / 6, "2/6"], [2 / 6, 5 / 6, "3/6"]])]),
+        sup(["Floor number line 0 to 1 in sixths: jump 2 steps, then 3 steps."], ["Draw the 2 jumps on a line in sixths."], "“2 sixths and 3 sixths land on 5 sixths.”", [FL(6, ["5/6"], [[0, 2 / 6, "2/6"], [2 / 6, 5 / 6, "3/6"]])]),
         sup([STRIP, "Lay 2 whole strips of 8 eighths and 1 more eighth."], ["Draw 3 bars: 2 full, 1 with 1 part shaded."], "“1 whole is 8 eighths.”", [{"k": "mixedfrac", "whole": 2, "num": 1, "den": 8}]),
     ],
     "wedo": [
         sup([STRIP, "Take 5 sixth pieces in 2 colors.", "Try another split."], ["Color 5 of 6 parts in 2 colors."], "“Many splits are right if the parts make 5.”", [FB(6, 5)]),
         sup([STRIP, "Copy the bar: 1 blue fifth, 3 orange fifths."], ["Write the fraction under each color."], "“1 fifth and 3 fifths make 4 fifths.”", [FB(5, 4)]),
-        sup(["Floor line in tenths: hop 3, then hop the missing part, then hop 2: land on 7."], ["Count the steps in each hop."], "“3 + ? + 2 = 7, so the hop is 2 tenths.”", [FL(10, ["7/10"], [[0, 0.3, "3/10"], [0.3, 0.5, "?"], [0.5, 0.7, "2/10"]])]),
+        sup(["Floor line in tenths: jump 3, then jump the missing part, then jump 2: land on 7."], ["Count the steps in each jump."], "“3 + ? + 2 = 7, so the jump is 2 tenths.”", [FL(10, ["7/10"], [[0, 0.3, "3/10"], [0.3, 0.5, "?"], [0.5, 0.7, "2/10"]])]),
         sup([STRIP, "1 whole strip of 4 quarters and 1 more quarter."], ["Draw 2 bars in quarters: 4 shaded and 1 shaded."], "“1 whole is 4 quarters.”", [{"k": "mixedfrac", "whole": 1, "num": 1, "den": 4}]),
     ],
     "youdo": [
         sup([STRIP, "Copy the colors: 2 blue eighths, 3 orange eighths."], ["Write each color as eighths."], "“The parts are eighths, so the bottom stays 8.”", [FB(8, 5)]),
         sup([STRIP, "Copy the 3 colors with sevenths."], ["Write each color as sevenths."], "“1 + 2 + 3 = 6 sevenths.”", [FB(7, 6)]),
-        sup(["Floor line in tenths: hop 4, then hop 2."], ["Count the steps in each hop."], "“Count the jumps, not the lines.”", [FL(10, ["6/10"], [[0, 0.4, "4/10"], [0.4, 0.6, "2/10"]])]),
+        sup(["Floor line in tenths: jump 4, then jump 2."], ["Count the steps in each jump."], "“Count the jumps, not the lines.”", [FL(10, ["6/10"], [[0, 0.4, "4/10"], [0.4, 0.6, "2/10"]])]),
         sup([STRIP, "Take 4 fifth pieces, one at a time."], ["Color 4 parts in 4 colors."], "“Each piece is 1 fifth.”", [FB(5, 4)]),
         sup([STRIP, "Take 5 seventh pieces; split them 1 and 4, then 2 and 3."], ["Draw the bar twice with different colors."], "“Two different splits of 5.”", [FB(7, 5)]),
         sup(["7 counters: take away 2 and 3; how many left?", "9 counters: take away 4."], ["Part-whole model with the numerators."], "“The top numbers must add to the whole.”", [{"k": "partwhole", "whole": 7, "parts": [2, "?", 3]}, {"k": "partwhole", "whole": 9, "parts": ["?", 4]}]),
@@ -287,8 +287,8 @@ L["warm4_guides"] = [
     _gd(intro="In this box we find an equal fraction in eighths.", steps=["Quarters cut in half make eighths.", "Each quarter is 2 eighths.", "3 quarters is 6 eighths."], point="Cutting each part in 2 doubles the parts and the shaded parts: same amount.",
         ell="Frame: “3 quarters is 6 eighths.”", tier2="Fraction strips: quarters over eighths.", watch="Writing 3. Response: “Each quarter is 2 eighths.”", tools=[{"k": "fractionlines", "dens": [4, 8], "marks": ["3/4"]}],
         support=sup(["Lay 3 quarter strips; match them with eighth strips."], ["Draw a bar in quarters, shade 3; cut each part in half."], "“Same length, more parts.”", [FB(4, 3), FB(8, 6)])),
-    _gd(intro="In this box we find the perimeter of a rectangle.", steps=["Sides: 18, 12, 18, 12.", "18 + 18 = 36; 12 + 12 = 24.", "36 + 24 = 60 cm."], point="Perimeter is all the way round: add all 4 sides.",
-        ell="Frame: “The perimeter is 60 cm.”", tier2="Sketch and label all 4 sides.", watch="Writing 30 (2 sides) or 216 (area). Response: “Go all the way round.”", tools=[{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [18, 12, 18, 12], "answer": 60}],
+    _gd(intro="In this box we find the perimeter of a rectangle.", steps=["Sides: 18, 12, 18, 12.", "18 + 18 = 36; 12 + 12 = 24.", "36 + 24 = 60 cm."], point="Perimeter is all the way around: add all 4 sides.",
+        ell="Frame: “The perimeter is 60 cm.”", tier2="Sketch and label all 4 sides.", watch="Writing 30 (2 sides) or 216 (area). Response: “Go all the way around.”", tools=[{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [18, 12, 18, 12], "answer": 60}],
         support=sup(["Make the rectangle with string; lay the string straight along a meter stick."], ["Sketch the rectangle and write each side."], "“Add every side once.”", [{"k": "barmodel", "mode": "partwhole", "whole": "?", "parts": [18, 12, 18, 12], "answer": 60}])),
     _gd(intro="In this box we find the change.", steps=["Count on from QR 37 to QR 40: 3.", "QR 40 to QR 50: 10.", "3 + 10 = QR 13."], point="Change is the difference between what we pay and the price.",
         ell="Frame: “The change is QR 13.”", tier2="Count on with notes.", watch="Writing QR 87 (adding). Response: “We pay more than it costs. Find the difference.”", tools=[{"k": "coins", "bills": [50], "price": "QR 37"}],

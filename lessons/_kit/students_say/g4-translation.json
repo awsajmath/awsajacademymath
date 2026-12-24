@@ -26,6 +26,8 @@
   "434d043bb5": "Going back is / the same squares, / the *opposite way*. | B to A is [3] squares [left] / and [2] squares [up].",
   "7a9198af56": "*Every vertex* moves / right, then down. | [5] squares right / and [3] squares down.",
   "8e6b574f0b": "I count from / the *same vertex*. | A to B is [3] squares [right] / and [4] squares [down].",
-  "d9ce65b49c": "I count / 3 *jumps* down. | A moves [3] squares [down]."
+  "d9ce65b49c": "I count / 3 *jumps* down. | A moves [3] squares [down].",
+  "12eff0a4eb": "I count from / the *same vertex*. | A to B is [4] squares [left] / and [2] squares [up].",
+  "9049ded8fe": "A *translation* keeps / the same size. / B is bigger. | It is not a translation. / I circle [No]."
  }
 }

@@ -1,0 +1,376 @@
+{
+ "id": "K_Full_and_empty",
+ "module": "k_full_and_empty",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Draw the water. Make the cup nearly full.\", svg=eglass(\"cup\", 1.9), a=\"water close to the top, not to the top\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;jug&quot;, &quot;scale&quot;: false, &quot;jugs&quot;: [0.85]}]\"></div><h4>Introduce</h4><p>In this problem we draw nearly full.</p><h4>Teaching point</h4><p>Nearly full: draw the water close to the top, leave a small gap.</p><h4>How to do it</h4><ol><li>Find the top.</li><li>Go down a little.</li><li>Draw a line.</li><li>Color under it.</li></ol><h4>ELL access</h4><p>Students say: “*Nearly full* is / close to the top, / with a small gap. | I draw the water / [close to the top].”</p><h4>Tier 2-3 access</h4><p>Partly done: the top is marked. Student draws the water line a little below it.</p><h4>Watch for</h4><p>Drawing to the top. Response: “Leave a small gap.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;jug&quot;, &quot;scale&quot;: false, &quot;jugs&quot;: [0.85]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Pour water into a clear cup, a little at a time.</li><li>Point to the top of the cup, then the water.</li><li>Stop when you think it is nearly full.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;pour&quot;, &quot;containers&quot;: [&quot;cup&quot;], &quot;levels&quot;: [0], &quot;mode&quot;: &quot;scoops&quot;, &quot;holds&quot;: [8], &quot;scoop&quot;: &quot;cup&quot;}]\"></div><h5>Visual</h5><ol><li>Point to the top of the cup on the slide.</li><li>Point to the bottom of the cup.</li><li>Draw a line for the top of the water.</li><li>Color the water up to that line.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;jug&quot;, &quot;scale&quot;: false, &quot;jugs&quot;: [0]}]\"></div><h5>Teacher words</h5><p>“Nearly full: close to the top, not to the top.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;jug&quot;, &quot;scale&quot;: false, &quot;jugs&quot;: [0.85]}, {&quot;k&quot;: &quot;jug&quot;, &quot;value&quot;: 8, &quot;max&quot;: 10, &quot;step&quot;: 1, &quot;unit&quot;: &quot;cups&quot;}, {&quot;k&quot;: &quot;pour&quot;, &quot;containers&quot;: [&quot;cup&quot;], &quot;levels&quot;: [0.85], &quot;mode&quot;: &quot;pour&quot;}]\" data-meta=\"{&quot;pour&quot;: {&quot;name&quot;: &quot;Pour and compare (capacity)&quot;, &quot;why&quot;: &quot;Fill one container, pour it into another: does it overflow, fit exactly or leave space? Holds more, holds less, full, half full, empty.&quot;, &quot;planned&quot;: true}}\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Use water in the jug to make the cup nearly full.&quot;, &quot;correct_when&quot;: &quot;Builds it: water close to the top, not to the top&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;jug&quot;, &quot;scale&quot;: false, &quot;jugs&quot;: [0.85]}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: where to draw the water to make the cup nearly full.",
+    "steps": [
+     "Find the top of the cup.",
+     "Go down a little.",
+     "Draw a line there. Color under it.",
+     "So the cup is nearly full: close to the top, with a small gap."
+    ],
+    "why": "Nearly full is close to the top, with a small gap.",
+    "say": [
+     "Nearly full is close to the top,",
+     "with a small gap."
+    ],
+    "answer": "Draw water close to the top, but not to the top.",
+    "note": "Any water line close to the top, but not at the top, is right.",
+    "pic": {
+     "make": [
+      [
+       "Take a clear cup and a jug of water.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          -192,
+          8,
+          160,
+          152,
+          "b"
+         ],
+         [
+          "path",
+          "M-194,-18 V162 H-30 V-2 L-16,-18",
+          "n"
+         ],
+         [
+          "path",
+          "M-194,22 q-36,0 -36,36 t36,36",
+          "n"
+         ]
+        ],
+        "crop": [
+         -240,
+         -30,
+         476,
+         206
+        ]
+       }
+      ],
+      [
+       "Pour some water. Is it close to the top yet?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          -192,
+          64.4,
+          160,
+          95.6,
+          "b"
+         ],
+         [
+          "path",
+          "M-194,-18 V162 H-30 V-2 L-16,-18",
+          "n"
+         ],
+         [
+          "path",
+          "M-194,22 q-36,0 -36,36 t36,36",
+          "n"
+         ],
+         [
+          "fill",
+          12,
+          97,
+          148,
+          63,
+          "b"
+         ]
+        ],
+        "crop": [
+         -240,
+         -30,
+         476,
+         206
+        ]
+       }
+      ],
+      [
+       "Pour more, slowly. Leave a small gap at the top.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          -192,
+          64.4,
+          160,
+          95.6,
+          "b"
+         ],
+         [
+          "path",
+          "M-194,-18 V162 H-30 V-2 L-16,-18",
+          "n"
+         ],
+         [
+          "path",
+          "M-194,22 q-36,0 -36,36 t36,36",
+          "n"
+         ],
+         [
+          "fill",
+          12,
+          97,
+          148,
+          63,
+          "b"
+         ],
+         [
+          "line",
+          4,
+          12,
+          168,
+          12,
+          "r"
+         ],
+         [
+          "arrow",
+          86,
+          90,
+          86,
+          56,
+          "b"
+         ],
+         [
+          "t",
+          86,
+          34,
+          "?",
+          "r",
+          34
+         ]
+        ],
+        "crop": [
+         -240,
+         -30,
+         476,
+         206
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the cup. It has no water.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Point to the top of the cup.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "line",
+          4,
+          12,
+          168,
+          12,
+          "r"
+         ]
+        ],
+        "crop": [
+         -4,
+         -8,
+         240,
+         184
+        ]
+       }
+      ],
+      [
+       "Go down a little. Leave a small gap.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "line",
+          4,
+          12,
+          168,
+          12,
+          "r"
+         ],
+         [
+          "arrow",
+          86,
+          12,
+          86,
+          40,
+          "b"
+         ]
+        ],
+        "crop": [
+         -4,
+         -8,
+         240,
+         184
+        ]
+       }
+      ],
+      [
+       "So draw a line there. Color the water under it.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "line",
+          4,
+          12,
+          168,
+          12,
+          "r"
+         ],
+         [
+          "arrow",
+          86,
+          12,
+          86,
+          40,
+          "b"
+         ],
+         [
+          "t",
+          86,
+          104,
+          "?",
+          "b",
+          50
+         ]
+        ],
+        "crop": [
+         -4,
+         -8,
+         240,
+         184
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "line",
+         4,
+         12,
+         168,
+         12,
+         "r"
+        ]
+       ],
+       "crop": [
+        -4,
+        -8,
+        240,
+        184
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "line",
+         4,
+         12,
+         168,
+         12,
+         "r"
+        ],
+        [
+         "arrow",
+         86,
+         12,
+         86,
+         40,
+         "b"
+        ]
+       ],
+       "crop": [
+        -4,
+        -8,
+        240,
+        184
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "line",
+         12,
+         40,
+         160,
+         40,
+         "b"
+        ],
+        [
+         "t",
+         86,
+         104,
+         "?",
+         "b",
+         50
+        ]
+       ],
+       "crop": [
+        -4,
+        -8,
+        240,
+        184
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         12,
+         40,
+         148,
+         120,
+         "b"
+        ],
+        [
+         "line",
+         12,
+         40,
+         160,
+         40,
+         "b"
+        ]
+       ],
+       "crop": [
+        -4,
+        -8,
+        240,
+        184
+       ]
+      }
+     ],
+     "fp": "3dhqux"
+    }
+   },
+   "g3": {
+    "say": "Let's draw nearly full.",
+    "ask": "Where does the water go up to?",
+    "right": "water close to the top, not to the top",
+    "mistake": "Draws water to the top: that is full, not nearly full."
+   },
+   "materials": "1 clear cup"
+  }
+ ]
+}

@@ -86,7 +86,7 @@
    "The bottom number, 4, tells the equal parts. Divide by 4.",
    "12 ÷ 4 = 3. That is 1 part.",
    "The top number, 3, tells the parts we take: 3 × 3 = 9.",
-   "Jassim divides by 3 and multiplies by 4. That is the wrong way round.",
+   "Jassim divides by 3 and multiplies by 4. That is the wrong way around.",
    "So circle Disagree. Divide by 4, then multiply by 3: 9."
   ],
   "why": "3/4 means 3 of 4 equal parts, so we divide by 4 first.",
@@ -379,9 +379,9 @@
  "pre-1": {
   "goal": "We find: 1/3 of 15 = ?",
   "steps": [
-   "1/3 means 3 equal parts.",
-   "Share 15 into 3 equal parts: 15 ÷ 3 = 5.",
-   "So 1/3 of 15 is 5."
+   "1/3 means 3 equal parts. Take 1 part.",
+   "Share 15 into 3 equal parts: 15 ÷ 3.",
+   "So circle 5. 1/3 of 15 is 5."
   ],
   "why": "5 + 5 + 5 = 15, and 1/3 is one part.",
   "say": [
@@ -389,7 +389,8 @@
    "15 ÷ 3 = 5.",
    "1/3 of 15 is 5."
   ],
-  "answer": "1/3 of 15 is 5."
+  "answer": "1/3 of 15 is 5.",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[5, "1/3", "o"], [5, "1/3", "k"], [5, "1/3", "k"]]]], {"top": "15"}]]}, {"k": "gk", "p": [["grp", 3, 5, {}], ["eq", "15 ÷ 3 = [?]", 38]]}, {"k": "gk", "p": [["bar", [["", [[5, "5", "o"], [5, "", "k"], [5, "", "k"]]]], {"top": "15"}], ["eq", "1/3 of 15 = {b:5}", 38], ["opt", ["3", ["5", "now"], "12"], {}]]}]
  },
  "pre-2": {
   "goal": "We find: the denominator of 3/4.",
@@ -405,5 +406,41 @@
    "The denominator is 4."
   ],
   "answer": "The denominator of 3/4 is 4."
+ },
+ "youdo-8": {
+  "goal": "We decide: is Yousef’s way to find 2/3 of 18 right?",
+  "steps": [
+   "The bottom number, 3, tells the equal parts. Divide by 3.",
+   "18 ÷ 3 = 6. That is 1 part.",
+   "The top number is 2. Take 2 parts: 2 × 6 = 12.",
+   "Yousef divides by 2 and multiplies by 3. That is the wrong way round.",
+   "So circle Disagree. 2/3 of 18 is 12."
+  ],
+  "why": "2/3 means 2 of 3 equal parts, so we divide by 3 first.",
+  "say": [
+   "Divide by the bottom number.",
+   "Multiply by the top number.",
+   "I disagree."
+  ],
+  "answer": "Disagree. 2/3 of 18 = 12.",
+  "pic": {"fp": "1l7o65n", "make": [["Take 18 counters. Try Yousef's way. First, divide by 2.", {"k": "arr", "r": 2, "c": 9}], ["Share 18 counters into 2 groups. How many are in each group?", [{"k": "arr", "r": 2, "c": 9}, {"k": "grp", "n": 2, "each": 9, "done": 0, "names": ["?", "?"]}]], ["There are 9 in each group. Then Yousef says: multiply by 3. 9 × 3 = ?", [{"k": "grp", "n": 2, "each": 9}, {"k": "eq", "rows": ["18 ÷ 2 = 9", "9 × 3 = ?"]}]], ["9 × 3 = 27. We have only 18 counters. Can a part of 18 be 27?", [{"k": "grp", "n": 2, "each": 9}, {"k": "eq", "rows": ["18 ÷ 2 = 9", "9 × 3 = 27"]}]]], "see": [["Look at the bar. The whole is 18. 2/3 of the bar is blue.", {"k": "own"}], ["Count all the equal parts of the bar.", {"k": "own", "marks": [["t", 76, 172, "?", "r", 22], ["t", 216, 172, "?", "r", 22], ["t", 356, 172, "?", "r", 22]], "crop": [0, 0, 432, 190]}], ["There are 3 equal parts. The bottom number of 2/3 is 3. 18 ÷ 3 = ?", [{"k": "own", "marks": [["t", 76, 172, "1", "n", 28], ["t", 216, 172, "2", "n", 28], ["t", 356, 172, "3", "n", 28]], "crop": [0, 0, 432, 190], "h": 230}, {"k": "eq", "rows": ["18 ÷ 3 = ?"]}]], ["18 ÷ 3 = 6. There are 6 counters in each part.", [{"k": "own", "marks": [["path", "M6,79 h140 v74 h-140 Z", "r"]], "h": 190}, {"k": "eq", "rows": ["18 ÷ 3 = 6"]}]], ["The top number of 2/3 is 2. We take 2 parts, the blue parts.", [{"k": "own", "marks": [["path", "M6,79 h140 v74 h-140 Z", "r"], ["path", "M146,79 h140 v74 h-140 Z", "r"]], "h": 190}, {"k": "eq", "rows": ["2 × 6 = ?"]}]], ["So compare the 2 ways. Circle Agree or Disagree.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["tbl", [["", "First", "Then"], ["Yousef", "divide by 2", "multiply by 3"], ["The bar", "divide by 3", "multiply by 2"]]], ["opt", ["Agree", "Disagree"], {"per": 2}]]}]]], "first": true, "write": [[{"k": "own", "marks": [["t", 76, 172, "1", "n", 28], ["t", 216, 172, "2", "n", 28], ["t", 356, 172, "3", "n", 28]], "crop": [0, 0, 432, 190], "h": 230}, {"k": "eq", "rows": ["18 ÷ 3 = ?"]}], [{"k": "own", "marks": [["path", "M6,79 h140 v74 h-140 Z", "r"]], "h": 190}, {"k": "eq", "rows": ["18 ÷ 3 = ?"]}], [{"k": "own", "marks": [["path", "M6,79 h140 v74 h-140 Z", "r"], ["path", "M146,79 h140 v74 h-140 Z", "r"]], "h": 190}, {"k": "eq", "rows": ["2 × 6 = ?"]}], [{"k": "own", "h": 170}, {"k": "gk", "p": [["tbl", [["", "First", "Then"], ["Yousef", "divide by 2", "multiply by 3"], ["The bar", "divide by 3", "multiply by 2"]]]]}], [{"k": "own", "h": 150}, {"k": "gk", "p": [["tbl", [["", "First", "Then"], ["Yousef", "divide by 2", "multiply by 3"], ["The bar", "divide by 3", "multiply by 2"]]], ["opt", ["Agree", ["Disagree", "now"]], {"per": 2}]]}]]},
+  "ask": "Yousef says, “To find 2/3 of 18, divide by 2. Then multiply by 3.” Do you agree? {Agree|*Disagree}",
+  "mid": {"2": ["6"], "3": ["12"]}
+ },
+ "youdo-9": {
+  "goal": "We find: 5/6 of 18.",
+  "steps": [
+   "Draw a bar for 18 in 6 equal parts.",
+   "Find 1 part: 18 ÷ 6 = 3.",
+   "5/6 is 5 parts. Count in 3s: 3, 6, 9, 12, 15.",
+   "So 5/6 of 18 = 15."
+  ],
+  "why": "1 part is 3, and 5/6 is 5 parts: 5 × 3 = 15.",
+  "say": [
+   "1 part: 18 ÷ 6 = 3.",
+   "Take 5 parts.",
+   "5/6 of 18 is 15."
+  ],
+  "answer": "5/6 of 18 = 15."
  }
 }

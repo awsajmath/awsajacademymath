@@ -180,19 +180,20 @@
   "answer": "30 hundreds = 3 thousands. The number is 3,000."
  },
  "youdo-5": {
-  "goal": "We find: the hundreds in 6,000 and 8,000, and the number for 50 hundreds.",
+  "goal": "We decide: are all of Reem’s numbers, counting in thousands from 0, even?",
   "steps": [
-   "6,000 is 6 thousands. Each thousand is 10 hundreds. Count in 10s.",
-   "8,000 is 8 thousands. Count 10 hundreds for each one.",
-   "50 hundreds: ring each group of 10 hundreds. Each ring is a thousand.",
-   "So there are 60 hundreds in 6,000. 8,000 = 80 hundreds. 5,000 = 50 hundreds."
+   "Count in thousands: 1,000, 2,000, 3,000.",
+   "Look at the ones digit of each: 0.",
+   "So every multiple of 1,000 ends in 0, and is even."
   ],
-  "why": "Each thousand is 10 hundreds, and every 10 hundreds make 1 thousand.",
+  "why": "A number that ends in 0 is even.",
   "say": [
-   "Each thousand is 10 hundreds.",
-   "10 hundreds make 1 thousand."
+   "Count in thousands.",
+   "Each ends in 0.",
+   "They are even."
   ],
-  "answer": "60 hundreds in 6,000. 8,000 = 80 hundreds. 5,000 = 50 hundreds."
+  "answer": "Yes. Every multiple of 1,000 ends in 0, so it is even.",
+  "pic": {"fp": "avrhjf", "make": [["Reem says 1,000. Make 1,000 with 10 hundreds counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 10}]}], ["Share them into 2 equal groups. Is any counter left over?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"H": 10}]}, {"k": "grp", "n": 2, "each": 1, "as": "txt", "t": "?", "names": ["hundreds", "hundreds"]}]], ["Each group has 5 hundreds. No counter is left over.", {"k": "grp", "n": 2, "each": 5, "names": ["hundreds", "hundreds"]}], ["Now try 3,000. Make it with 30 hundreds counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 30}]}], ["Share the 30 hundreds into 2 equal groups. Is any counter left over?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"H": 30}]}, {"k": "grp", "n": 2, "each": 1, "as": "txt", "t": "?", "names": ["hundreds", "hundreds"]}]]], "see": [["Look at what Reem says. Reem counts in thousands from 0.", {"k": "own"}], ["Count in thousands: 1,000, 2,000, 3,000. What is the ones digit each time?", {"k": "pv", "cols": "Th H T O", "rows": ["1,000", "2,000", "3,000"], "hl": ["O"]}], ["The ones digit is 0 each time. How do we know that a number is even?", {"k": "pv", "cols": "Th H T O", "rows": ["1,000", "2,000", "3,000"], "hl": ["O"], "ring": [[0, "O"], [1, "O"], [2, "O"]]}], ["An even number has 0, 2, 4, 6 or 8 in the ones place.", [{"k": "pv", "cols": "Th H T O", "rows": ["1,000", "2,000", "3,000"], "hl": ["O"], "ring": [[0, "O"], [1, "O"], [2, "O"]]}, {"k": "cards", "items": ["0", "2", "4", "6", "8"]}]], ["So look at the ones digits. Is Reem correct? Circle Yes or No. Say why.", [{"k": "pv", "cols": "Th H T O", "rows": ["1,000", "2,000", "3,000"], "hl": ["O"], "ring": [[0, "O"], [1, "O"], [2, "O"]]}, {"k": "cards", "items": ["Yes", "No"]}]]]}
  },
  "warm-0": {
   "goal": "We find: 6 × 8 = ?",
@@ -322,9 +323,14 @@
     ["A is 4 hundreds. That is 400.", {"k": "own", "marks": [["path", "M-4 34 H104 V142 H-4 Z", "r"], ["t", 50, 186, "400", "r", 26]], "crop": [-8, -4, 412, 212]}],
     ["Now look at B and C. How much is each picture?", {"k": "own", "marks": [["path", "M132 34 H258 V158 H132 Z", "r"], ["path", "M282 34 H398 V152 H282 Z", "r"], ["t", 50, 186, "400", "r", 26], ["t", 195, 186, "?", "r", 24], ["t", 340, 186, "?", "r", 24]], "crop": [-8, -4, 412, 212]}],
     ["So write the number under B and C. Circle each picture that shows 4,000.", {"k": "own", "marks": [["t", 50, 186, "400", "r", 26], ["t", 195, 186, "?", "r", 24], ["t", 340, 186, "?", "r", 24]], "crop": [-8, -4, 412, 212]}]
+   ],
+   "write": [
+    {"k": "own", "marks": [["path", "M-4 34 H104 V142 H-4 Z", "r"], ["t", 50, 186, "400", "r", 26]], "crop": [-8, -4, 412, 212]},
+    {"k": "own", "marks": [["path", "M132 34 H258 V158 H132 Z", "r"], ["t", 50, 186, "400", "r", 26], ["t", 195, 186, "4,000", "b", 26]], "crop": [-8, -4, 412, 212]},
+    {"k": "own", "marks": [["path", "M282 34 H398 V152 H282 Z", "r"], ["t", 50, 186, "400", "r", 26], ["t", 195, 186, "4,000", "b", 26], ["t", 340, 186, "4,000", "b", 26]], "crop": [-8, -4, 412, 212]},
+    {"k": "own", "marks": [["t", 50, 186, "400", "r", 26], ["t", 195, 186, "4,000", "b", 26], ["t", 340, 186, "4,000", "b", 26], ["path", "M128,0 h136 v204 h-136 Z", "b"], ["path", "M276,0 h126 v204 h-126 Z", "b"]], "crop": [-8, -4, 412, 212]}
    ]
-  },
-  "fill": ["4,000", "4,000"]
+  }
  },
  "youdo-0": {
   "goal": "We find: the number the cubes show.",
@@ -391,36 +397,19 @@
   }
  },
  "youdo-6": {
-  "goal": "We decide: are all of Reem’s numbers, counting in thousands from 0, even?",
+  "goal": "We find: the hundreds in 6,000 and 8,000, and the number for 50 hundreds.",
   "steps": [
-   "Count in thousands: 1,000, 2,000, 3,000.",
-   "Look at the ones digit of each: 0.",
-   "So every multiple of 1,000 ends in 0, and is even."
+   "6,000 is 6 thousands. Each thousand is 10 hundreds. Count in 10s.",
+   "8,000 is 8 thousands. Count 10 hundreds for each one.",
+   "50 hundreds: ring each group of 10 hundreds. Each ring is a thousand.",
+   "So there are 60 hundreds in 6,000. 8,000 = 80 hundreds. 5,000 = 50 hundreds."
   ],
-  "why": "A number that ends in 0 is even.",
+  "why": "Each thousand is 10 hundreds, and every 10 hundreds make 1 thousand.",
   "say": [
-   "Count in thousands.",
-   "Each ends in 0.",
-   "They are even."
+   "Each thousand is 10 hundreds.",
+   "10 hundreds make 1 thousand."
   ],
-  "answer": "Yes. Every multiple of 1,000 ends in 0, so it is even.",
-  "pic": {
-   "fp": "avrhjf",
-   "make": [
-    ["Reem says 1,000. Make 1,000 with 10 hundreds counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 10}]}],
-    ["Share them into 2 equal groups. Is any counter left over?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"H": 10}]}, {"k": "grp", "n": 2, "each": 1, "as": "txt", "t": "?", "names": ["hundreds", "hundreds"]}]],
-    ["Each group has 5 hundreds. No counter is left over.", {"k": "grp", "n": 2, "each": 5, "names": ["hundreds", "hundreds"]}],
-    ["Now try 3,000. Make it with 30 hundreds counters.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 30}]}],
-    ["Share the 30 hundreds into 2 equal groups. Is any counter left over?", [{"k": "pv", "cols": "Th H T O", "cnt": [{"H": 30}]}, {"k": "grp", "n": 2, "each": 1, "as": "txt", "t": "?", "names": ["hundreds", "hundreds"]}]]
-   ],
-   "see": [
-    ["Look at what Reem says. Reem counts in thousands from 0.", {"k": "own"}],
-    ["Count in thousands: 1,000, 2,000, 3,000. What is the ones digit each time?", {"k": "pv", "cols": "Th H T O", "rows": ["1,000", "2,000", "3,000"], "hl": ["O"]}],
-    ["The ones digit is 0 each time. How do we know that a number is even?", {"k": "pv", "cols": "Th H T O", "rows": ["1,000", "2,000", "3,000"], "hl": ["O"], "ring": [[0, "O"], [1, "O"], [2, "O"]]}],
-    ["An even number has 0, 2, 4, 6 or 8 in the ones place.", [{"k": "pv", "cols": "Th H T O", "rows": ["1,000", "2,000", "3,000"], "hl": ["O"], "ring": [[0, "O"], [1, "O"], [2, "O"]]}, {"k": "cards", "items": ["0", "2", "4", "6", "8"]}]],
-    ["So look at the ones digits. Is Reem correct? Circle Yes or No. Say why.", [{"k": "pv", "cols": "Th H T O", "rows": ["1,000", "2,000", "3,000"], "hl": ["O"], "ring": [[0, "O"], [1, "O"], [2, "O"]]}, {"k": "cards", "items": ["Yes", "No"]}]]
-   ]
-  }
+  "answer": "60 hundreds in 6,000. 8,000 = 80 hundreds. 5,000 = 50 hundreds."
  },
  "youdo-7": {
   "goal": "We find: the points for Dhiyab’s 9 stickers and for Amir, who has 4 fewer.",
@@ -492,5 +481,41 @@
    ]
   },
   "fill": ["3"]
+ },
+ "youdo-8": {
+  "goal": "We decide: which pictures show 3,000?",
+  "steps": [
+   "A: 3 hundreds = 300.",
+   "B: 3 thousand cubes = 3,000.",
+   "C: 3 thousand counters = 3,000.",
+   "So circle B and C."
+  ],
+  "why": "Read the value on each piece, not just how many there are.",
+  "say": [
+   "Read each value.",
+   "A is 300.",
+   "Circle B and C."
+  ],
+  "answer": "B and C (A is only 300).",
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {"fp": "kfw4oe", "make": [["Look at A. Put 3 counters of 100 in the chart. Which column do they go in?", [{"k": "own", "crop": [-8, -4, 120, 152], "h": 150}, {"k": "pv", "cols": "Th H T O", "rows": [""]}]], ["They go in the hundreds column. A is 3 hundreds.", [{"k": "own", "crop": [-8, -4, 120, 152], "h": 150}, {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 3}]}]], ["Look at B. Put 3 big cubes on the table. Each is 1,000. Which column is this?", [{"k": "own", "crop": [126, -4, 138, 168], "h": 170}, {"k": "pv", "cols": "Th H T O", "rows": [""]}]], ["Look at C. Put out 3 counters. Read the number on them. Which column is this?", [{"k": "own", "crop": [276, -4, 128, 162], "h": 170}, {"k": "pv", "cols": "Th H T O", "rows": [""]}]]], "see": [["Look at A, B and C. Read the numbers. One big cube is 1,000 small cubes.", {"k": "own", "marks": [["ring", 133, 51, 58, 42], ["t", 200, 186, "1 cube = 1,000", "r", 26]], "crop": [-8, -4, 412, 212]}], ["Look at A. It has 3 counters of 100. How much is that?", {"k": "own", "marks": [["path", "M-4 34 H104 V142 H-4 Z", "r"], ["t", 50, 186, "?", "r", 24]], "crop": [-8, -4, 412, 212]}], ["A is 3 hundreds. That is 300.", {"k": "own", "marks": [["path", "M-4 34 H104 V142 H-4 Z", "r"], ["t", 50, 186, "300", "r", 26]], "crop": [-8, -4, 412, 212]}], ["Now look at B and C. How much is each picture?", {"k": "own", "marks": [["path", "M132 34 H258 V158 H132 Z", "r"], ["path", "M282 34 H398 V152 H282 Z", "r"], ["t", 50, 186, "300", "r", 26], ["t", 195, 186, "?", "r", 24], ["t", 340, 186, "?", "r", 24]], "crop": [-8, -4, 412, 212]}], ["So write the number under B and C. Circle each picture that shows 3,000.", {"k": "own", "marks": [["t", 50, 186, "300", "r", 26], ["t", 195, 186, "?", "r", 24], ["t", 340, 186, "?", "r", 24]], "crop": [-8, -4, 412, 212]}]], "write": [{"k": "own", "marks": [["path", "M-4 34 H104 V142 H-4 Z", "r"], ["t", 50, 186, "300", "r", 26]], "crop": [-8, -4, 412, 212]}, {"k": "own", "marks": [["path", "M132 34 H258 V158 H132 Z", "r"], ["t", 50, 186, "300", "r", 26], ["t", 195, 186, "3,000", "b", 26]], "crop": [-8, -4, 412, 212]}, {"k": "own", "marks": [["path", "M282 34 H398 V152 H282 Z", "r"], ["t", 50, 186, "300", "r", 26], ["t", 195, 186, "3,000", "b", 26], ["t", 340, 186, "3,000", "b", 26]], "crop": [-8, -4, 412, 212]}, {"k": "own", "marks": [["t", 50, 186, "300", "r", 26], ["t", 195, 186, "3,000", "b", 26], ["t", 340, 186, "3,000", "b", 26], ["path", "M128,0 h136 v204 h-136 Z", "b"], ["path", "M276,0 h126 v204 h-126 Z", "b"]], "crop": [-8, -4, 412, 212]}]}
+ },
+ "youdo-9": {
+  "goal": "We find: how many hundreds, and how many thousands.",
+  "steps": [
+   "Count the hundreds in tens: 10, 20, 30, 40, 50, 60.",
+   "Ring each group of 10 hundreds. Each ring is a thousand.",
+   "Count the rings.",
+   "So 60 hundreds = 6 thousands."
+  ],
+  "why": "Every 10 hundreds make 1 thousand. 60 hundreds is 6 groups of 10.",
+  "say": [
+   "Ring each 10 hundreds.",
+   "60 hundreds = 6 thousands."
+  ],
+  "answer": "60 hundreds = 6 thousands.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key.",
+  "ask": "Count the hundreds. // [60] hundreds = [6] thousands",
+  "pic": {"fp": "1geb7as", "first": true, "make": [["Put hundred counters in rows of 10. Make 1 row.", {"k": "gk", "p": [["cu", [[10, "g"]], {"per": 10}], ["t", "each counter is 100", "k", 24]]}], ["Make 6 rows. Count in tens: 10, 20, 30 and on.", {"k": "gk", "p": [["cu", [[60, "g"]], {"per": 10}], ["t", "each counter is 100", "k", 24]]}], ["Exchange each row of 10 hundreds for 1 thousand. How many thousands?", "="]], "see": [["Look at the card. Each counter is 100. Each frame holds 10 counters.", {"k": "own", "marks": []}], ["Ring each group of 10 hundreds.", {"k": "own", "marks": [["ring", 1, 1, 126, 54], ["ring", 139, 1, 126, 54], ["ring", 1, 65, 126, 54], ["ring", 139, 65, 126, 54], ["ring", 1, 129, 126, 54], ["ring", 139, 129, 126, 54]]}], ["Each ring is 1 thousand. Count the hundreds in tens. Then count the rings.", "="], ["So write how many hundreds and how many thousands.", "="]], "write": [{"k": "own", "marks": []}, {"k": "own", "marks": [["ring", 1, 1, 126, 54], ["ring", 139, 1, 126, 54], ["ring", 1, 65, 126, 54], ["ring", 139, 65, 126, 54], ["ring", 1, 129, 126, 54], ["ring", 139, 129, 126, 54]]}, {"k": "own", "marks": [["ring", 1, 1, 126, 54], ["fill", 39, 14, 50, 27, "w"], ["t", 64, 28, "1", "r", 24], ["ring", 139, 1, 126, 54], ["fill", 177, 14, 50, 27, "w"], ["t", 202, 28, "2", "r", 24], ["ring", 1, 65, 126, 54], ["fill", 39, 78, 50, 27, "w"], ["t", 64, 92, "3", "r", 24], ["ring", 139, 65, 126, 54], ["fill", 177, 78, 50, 27, "w"], ["t", 202, 92, "4", "r", 24], ["ring", 1, 129, 126, 54], ["fill", 39, 142, 50, 27, "w"], ["t", 64, 156, "5", "r", 24], ["ring", 139, 129, 126, 54], ["fill", 177, 142, 50, 27, "w"], ["t", 202, 156, "6", "r", 24]]}, {"k": "own", "marks": [["ring", 1, 1, 126, 54], ["fill", 39, 14, 50, 27, "w"], ["t", 64, 28, "1", "b", 24], ["ring", 139, 1, 126, 54], ["fill", 177, 14, 50, 27, "w"], ["t", 202, 28, "2", "b", 24], ["ring", 1, 65, 126, 54], ["fill", 39, 78, 50, 27, "w"], ["t", 64, 92, "3", "b", 24], ["ring", 139, 65, 126, 54], ["fill", 177, 78, 50, 27, "w"], ["t", 202, 92, "4", "b", 24], ["ring", 1, 129, 126, 54], ["fill", 39, 142, 50, 27, "w"], ["t", 64, 156, "5", "b", 24], ["ring", 139, 129, 126, 54], ["fill", 177, 142, 50, 27, "w"], ["t", 202, 156, "6", "b", 24]]}]}
  }
 }

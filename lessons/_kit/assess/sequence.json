@@ -2031,7 +2031,7 @@
 },
 {
 "slug": "pk-build-numbers-beyond-10-10-13",
-"name": "Build numbers beyond 10 (10 -13)",
+"name": "Build numbers beyond 10 (10-13)",
 "ccss": [
 "K.CC.B.5",
 "K.NBT.A.1"
@@ -2066,7 +2066,7 @@
 },
 {
 "slug": "pk-build-numbers-beyond-10-10-13",
-"name": "Build numbers beyond 10 (10 -13)",
+"name": "Build numbers beyond 10 (10-13)",
 "ccss": [
 "K.CC.B.5",
 "K.NBT.A.1"
@@ -2095,7 +2095,7 @@
 "essential": [
 {
 "slug": "pk-build-numbers-beyond-10-10-13",
-"name": "Build numbers beyond 10 (10 -13)",
+"name": "Build numbers beyond 10 (10-13)",
 "ccss": [
 "K.CC.B.5",
 "K.NBT.A.1"
@@ -4874,7 +4874,7 @@
 },
 {
 "slug": "k-subtraction-take-away-cross-out-how-many-left",
-"name": "Subtraction - take away cross out (How many left )",
+"name": "Subtraction - take away cross out (How many left)",
 "ccss": [
 "K.OA.A.1"
 ],
@@ -4934,7 +4934,7 @@
 "standard": [
 {
 "slug": "k-subtraction-take-away-how-many-left",
-"name": "Subtraction - take away (How many left )",
+"name": "Subtraction - take away (How many left)",
 "ccss": [
 "K.OA.A.2"
 ],
@@ -4966,7 +4966,7 @@
 "priority": [
 {
 "slug": "k-subtraction-take-away-cross-out-how-many-left",
-"name": "Subtraction - take away cross out (How many left )",
+"name": "Subtraction - take away cross out (How many left)",
 "ccss": [
 "K.OA.A.1"
 ],
@@ -4974,7 +4974,7 @@
 },
 {
 "slug": "k-subtraction-take-away-how-many-left",
-"name": "Subtraction - take away (How many left )",
+"name": "Subtraction - take away (How many left)",
 "ccss": [
 "K.OA.A.2"
 ],
@@ -5060,7 +5060,7 @@
 "essential": [
 {
 "slug": "k-subtraction-take-away-cross-out-how-many-left",
-"name": "Subtraction - take away cross out (How many left )",
+"name": "Subtraction - take away cross out (How many left)",
 "ccss": [
 "K.OA.A.1"
 ],
@@ -21991,7 +21991,7 @@
 },
 {
 "slug": "pk-build-numbers-beyond-10-10-13",
-"title": "Build numbers beyond 10 (10 -13)",
+"title": "Build numbers beyond 10 (10-13)",
 "kind": "core",
 "critical": false,
 "short": true,
@@ -23045,7 +23045,7 @@
 },
 {
 "slug": "k-subtraction-take-away-cross-out-how-many-left",
-"title": "Subtraction - take away cross out (How many left )",
+"title": "Subtraction - take away cross out (How many left)",
 "kind": "core",
 "critical": false,
 "short": false,
@@ -23053,7 +23053,7 @@
 },
 {
 "slug": "k-subtraction-take-away-how-many-left",
-"title": "Subtraction - take away (How many left )",
+"title": "Subtraction - take away (How many left)",
 "kind": "core",
 "critical": true,
 "short": true,
@@ -28150,7 +28150,7 @@
 },
 {
 "slug": "k-subtraction-take-away-how-many-left",
-"title": "Subtraction - take away (How many left )",
+"title": "Subtraction - take away (How many left)",
 "kind": "core",
 "critical": true,
 "short": true,

@@ -1,0 +1,564 @@
+{
+ "warm-0": {
+  "goal": "We find: how many flowers there are.",
+  "steps": [
+   "Look at the flowers.",
+   "Touch each flower. Count. How many?",
+   "So there are 7 flowers."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3, 4, 5, 6, 7.",
+   "7 flowers."
+  ],
+  "answer": "There are 7 flowers.",
+  "pic": {
+   "fp": "11rkjoy",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["t", 36, 36, "1", "k", 26], ["t", 118, 36, "2", "k", 26], ["t", 200, 36, "3", "k", 26], ["t", 282, 36, "4", "k", 26], ["t", 36, 118, "5", "k", 26], ["t", 118, 118, "6", "k", 26], ["t", 200, 118, "?", "k", 26]]},
+    {"k": "own", "marks": [["t", 36, 36, "1", "k", 26], ["t", 118, 36, "2", "k", 26], ["t", 200, 36, "3", "k", 26], ["t", 282, 36, "4", "k", 26], ["t", 36, 118, "5", "k", 26], ["t", 118, 118, "6", "k", 26], ["t", 200, 118, "7", "b", 32]]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: the heavier one.",
+  "steps": [
+   "Look at the balance.",
+   "Find the side that goes down.",
+   "So the brick is heavier. Circle it."
+  ],
+  "why": "The heavier side goes down.",
+  "say": [
+   "The brick side is down.",
+   "The brick is heavier."
+  ],
+  "answer": "The brick is heavier.",
+  "pic": {
+   "fp": "gm2e3n",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 375, 218]},
+    {"k": "own", "crop": [-6, -6, 375, 218], "marks": [["path", "M352 88L352 150M359.7 136.0L352 150L344.3 136.0", "o"]]},
+    {"k": "own", "crop": [-6, -6, 375, 218], "marks": [["path", "M244 108h89a14 14 0 0 1 14 14v40a14 14 0 0 1 -14 14h-89a14 14 0 0 1 -14 -14v-40a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: what comes next in the pattern.",
+  "steps": [
+   "Look at the fruit.",
+   "Say it: apple, banana, apple, banana.",
+   "What comes after banana?",
+   "So an apple comes next. Circle it."
+  ],
+  "why": "A pattern goes again and again.",
+  "say": [
+   "Apple, banana, apple, banana.",
+   "Apple comes next."
+  ],
+  "answer": "An apple comes next.",
+  "pic": {
+   "fp": "1rozpao",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 390, 194]},
+    {"k": "own", "crop": [-6, -6, 390, 194], "marks": [["ring", 4, 0, 146, 76]]},
+    {"k": "own", "crop": [-6, -6, 390, 194], "marks": [["ring", 4, 0, 146, 76], ["ring", 306, 0, 74, 74]]},
+    {"k": "own", "crop": [-6, -6, 390, 194], "marks": [["fill", 314, 8, 58, 58, "w"], ["paint", "M321 40a22 22 0 1 0 44 0a22 22 0 1 0 -44 0Z", "r", 1], ["paint", "M344 19q11.0 -13.2 22 -8.8q-8.8 11.0 -22 8.8Z", "g", 1], ["path", "M93 85h72a14 14 0 0 1 14 14v72a14 14 0 0 1 -14 14h-72a14 14 0 0 1 -14 -14v-72a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the full cup.",
+  "steps": [
+   "Look at the 3 cups.",
+   "Look at the top of each cup. Where is water?",
+   "So the middle cup is full. Circle it."
+  ],
+  "why": "Full means the water goes to the top.",
+  "say": [
+   "Water to the top.",
+   "This cup is full."
+  ],
+  "answer": "The middle cup is full.",
+  "pic": {
+   "fp": "ogezk5",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 402, 132]},
+    {"k": "own", "crop": [-6, -6, 402, 132], "marks": [["ring", 8, 14, 96, 26], ["ring", 140, 14, 96, 26], ["ring", 282, 14, 96, 26]]},
+    {"k": "own", "crop": [-6, -6, 402, 132], "marks": [["path", "M146 8h88a14 14 0 0 1 14 14v88a14 14 0 0 1 -14 14h-88a14 14 0 0 1 -14 -14v-88a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the table seen from above.",
+  "steps": [
+   "A bird looks down. Look at both.",
+   "Find the plates. Where are they round?",
+   "So the right one is from above. Circle it."
+  ],
+  "why": "From above, we see the whole top.",
+  "say": [
+   "A bird sees the top.",
+   "The plates look around."
+  ],
+  "answer": "The picture on the right shows the table from above.",
+  "pic": {
+   "fp": "fjosvs",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 520, 204]},
+    {"k": "own", "crop": [-6, -6, 520, 204], "marks": [["oval", 52, 54, 150, 26], ["oval", 306, 50, 152, 92]]},
+    {"k": "own", "crop": [-6, -6, 520, 204], "marks": [["path", "M276 -3h222a14 14 0 0 1 14 14v170a14 14 0 0 1 -14 14h-222a14 14 0 0 1 -14 -14v-170a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the ball next to the box.",
+  "steps": [
+   "Look at the balls and the boxes.",
+   "Find each ball. Is it in the box?",
+   "So this ball is next to the box. Circle it."
+  ],
+  "why": "Next to means at the side.",
+  "say": [
+   "The ball is at the side.",
+   "It is next to the box."
+  ],
+  "answer": "The ball on the right is next to the box.",
+  "pic": {
+   "fp": "t7qxyv",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 480, 194]},
+    {"k": "own", "crop": [-6, -6, 480, 194], "marks": [["oval", 82, 76, 58, 40], ["oval", 390, 104, 60, 60]]},
+    {"k": "own", "crop": [-6, -6, 480, 194], "marks": [["path", "M257 -3h200a14 14 0 0 1 14 14v160a14 14 0 0 1 -14 14h-200a14 14 0 0 1 -14 -14v-160a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: 1 thing we can see on the map.",
+  "steps": [
+   "A bird looks down on the school.",
+   "Find the slide. What place is it?",
+   "So we can see a playground."
+  ],
+  "why": "A map shows places from above.",
+  "say": [
+   "Find the slide.",
+   "I can see a playground."
+  ],
+  "answer": "I can see a playground.",
+  "pic": {
+   "fp": "wojuu4",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-14, -6, 428, 532], "h": 560},
+    {"k": "own", "crop": [-14, -6, 428, 532], "marks": [["ring", 218, 232, 94, 104]], "h": 560},
+    {"k": "own", "crop": [-14, -6, 428, 532], "marks": [["path", "M216 220h130a14 14 0 0 1 14 14v124a14 14 0 0 1 -14 14h-130a14 14 0 0 1 -14 -14v-124a14 14 0 0 1 14 -14Z", "b"]], "h": 560}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: the place next to the school.",
+  "steps": [
+   "Look at the map.",
+   "Find the school. Put a finger on it.",
+   "Look at its side. What place is there?",
+   "So the playground is next to the school."
+  ],
+  "why": "Next to means at the side.",
+  "say": [
+   "Find the school.",
+   "Look at its side.",
+   "The playground is next to it."
+  ],
+  "answer": "The playground is next to the school.",
+  "pic": {
+   "fp": "11aztiw",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-14, -6, 428, 532], "h": 560},
+    {"k": "own", "crop": [-14, -6, 428, 532], "marks": [["ring", 8, 210, 192, 162]], "h": 560},
+    {"k": "own", "crop": [-14, -6, 428, 532], "marks": [["ring", 8, 210, 192, 162], ["path", "M120 300L262 300M248.0 292.3L262 300L248.0 307.7", "o"]], "h": 560},
+    {"k": "own", "crop": [-14, -6, 428, 532], "marks": [["path", "M120 300L262 300M248.0 292.3L262 300L248.0 307.7", "o"], ["path", "M216 220h130a14 14 0 0 1 14 14v124a14 14 0 0 1 -14 14h-130a14 14 0 0 1 -14 -14v-124a14 14 0 0 1 14 -14Z", "b"]], "h": 560}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: the parking lot on the map.",
+  "steps": [
+   "Look at the map.",
+   "Find the cars. What place is it?",
+   "So we can see a parking lot."
+  ],
+  "why": "Cars stand in a parking lot.",
+  "say": [
+   "Find the cars.",
+   "I can see a parking lot."
+  ],
+  "answer": "I can see a parking lot. It has cars in it.",
+  "pic": {
+   "fp": "1jpnzx5",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-14, -6, 428, 532], "h": 560},
+    {"k": "own", "crop": [-14, -6, 428, 532], "marks": [["ring", 24, 20, 218, 64]], "h": 560},
+    {"k": "own", "crop": [-14, -6, 428, 532], "marks": [["path", "M22 8h224a14 14 0 0 1 14 14v94a14 14 0 0 1 -14 14h-224a14 14 0 0 1 -14 -14v-94a14 14 0 0 1 14 -14Z", "b"]], "h": 560}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: where the parking lot is.",
+  "steps": [
+   "Look at the map.",
+   "Find the road. Put a finger on it.",
+   "Move up the page. What place is there?",
+   "So the parking lot is above the road."
+  ],
+  "why": "Above means higher up on the page.",
+  "say": [
+   "Find the road.",
+   "Move up.",
+   "The parking lot is above the road."
+  ],
+  "answer": "The parking lot is above the road.",
+  "pic": {
+   "fp": "1ojr5rh",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-14, -6, 428, 532], "h": 560},
+    {"k": "own", "crop": [-14, -6, 428, 532], "marks": [["ring", -6, 132, 412, 72]], "h": 560},
+    {"k": "own", "crop": [-14, -6, 428, 532], "marks": [["ring", -6, 132, 412, 72], ["path", "M130 186L130 60M122.3 74.0L130 60L137.7 74.0", "o"]], "h": 560},
+    {"k": "own", "crop": [-14, -6, 428, 532], "marks": [["path", "M130 186L130 60M122.3 74.0L130 60L137.7 74.0", "o"], ["path", "M22 8h224a14 14 0 0 1 14 14v94a14 14 0 0 1 -14 14h-224a14 14 0 0 1 -14 -14v-94a14 14 0 0 1 14 -14Z", "b"]], "h": 560}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the palm trees and what is next to them.",
+  "steps": [
+   "Look at the map.",
+   "Find the palm trees. What place is it?",
+   "Look at its side. What place is there?",
+   "So the garden is next to the parking lot."
+  ],
+  "why": "Next to means at the side.",
+  "say": [
+   "Palm trees are in the garden.",
+   "The parking lot is at its side."
+  ],
+  "answer": "The palm trees are in the garden. The garden is next to the parking lot.",
+  "pic": {
+   "fp": "16xvfvp",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-14, -6, 428, 532], "h": 560},
+    {"k": "own", "crop": [-14, -6, 428, 532], "marks": [["ring", 262, 8, 130, 122]], "h": 560},
+    {"k": "own", "crop": [-14, -6, 428, 532], "marks": [["ring", 262, 8, 130, 122], ["path", "M340 66L196 66M210.0 73.7L196 66L210.0 58.3", "o"]], "h": 560},
+    {"k": "own", "crop": [-14, -6, 428, 532], "marks": [["path", "M340 66L196 66M210.0 73.7L196 66L210.0 58.3", "o"], ["path", "M276 8h102a14 14 0 0 1 14 14v94a14 14 0 0 1 -14 14h-102a14 14 0 0 1 -14 -14v-94a14 14 0 0 1 14 -14Z", "b"]], "h": 560}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: the way from the school to the garden.",
+  "steps": [
+   "Look at the map.",
+   "Put a finger on the dot.",
+   "Follow the line over the road.",
+   "So the line stops at the garden."
+  ],
+  "why": "A map shows the way from place to place.",
+  "say": [
+   "Start at the school door.",
+   "Go along the path.",
+   "Go over the road.",
+   "Stop at the garden."
+  ],
+  "answer": "We go out of the school door, along the path, over the crossing, to the garden.",
+  "pic": {
+   "fp": "3o8l6b",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-14, -6, 428, 532], "h": 560},
+    {"k": "own", "crop": [-14, -6, 428, 532], "marks": [["oval", 86, 200, 36, 36]], "h": 560},
+    {"k": "own", "crop": [-14, -6, 428, 532], "marks": [["path", "M104 206L328 206L328 112", "o"]], "h": 560},
+    {"k": "own", "crop": [-14, -6, 428, 532], "marks": [["path", "M104 206L328 206L328 112", "o"], ["path", "M276 8h102a14 14 0 0 1 14 14v94a14 14 0 0 1 -14 14h-102a14 14 0 0 1 -14 -14v-94a14 14 0 0 1 14 -14Z", "b"]], "h": 560}
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the playground on the map.",
+  "steps": [
+   "Look at the map.",
+   "Find the slide. What place is it?",
+   "So this is the playground. Circle it."
+  ],
+  "why": "A slide is in a playground.",
+  "say": [
+   "Find the slide.",
+   "Circle the playground."
+  ],
+  "answer": "The playground is the orange place with the slide.",
+  "pic": {
+   "fp": "et8trt",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-14, -6, 428, 532], "h": 560},
+    {"k": "own", "crop": [-14, -6, 428, 532], "marks": [["ring", 218, 232, 94, 104]], "h": 560},
+    {"k": "own", "crop": [-14, -6, 428, 532], "marks": [["path", "M216 220h130a14 14 0 0 1 14 14v124a14 14 0 0 1 -14 14h-130a14 14 0 0 1 -14 -14v-124a14 14 0 0 1 14 -14Z", "b"]], "h": 560}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the parking lot on the map.",
+  "steps": [
+   "Look at the map.",
+   "Find the cars. What place is it?",
+   "So this is the parking lot. Circle it."
+  ],
+  "why": "Cars stand in a parking lot.",
+  "say": [
+   "Find the cars.",
+   "Circle the parking lot."
+  ],
+  "answer": "The parking lot is the gray place with the cars, at the top.",
+  "pic": {
+   "fp": "1dov1mx",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-14, -6, 428, 532], "h": 560},
+    {"k": "own", "crop": [-14, -6, 428, 532], "marks": [["ring", 24, 20, 218, 64]], "h": 560},
+    {"k": "own", "crop": [-14, -6, 428, 532], "marks": [["path", "M22 8h224a14 14 0 0 1 14 14v94a14 14 0 0 1 -14 14h-224a14 14 0 0 1 -14 -14v-94a14 14 0 0 1 14 -14Z", "b"]], "h": 560}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the place next to the parking lot.",
+  "steps": [
+   "Look at the map.",
+   "Find the parking lot. Put a finger on it.",
+   "Look at its side. What place is there?",
+   "So the garden is next to it. Circle it."
+  ],
+  "why": "Next to means at the side.",
+  "say": [
+   "Find the parking lot.",
+   "Look at its side.",
+   "The garden is next to it."
+  ],
+  "answer": "The garden with the palm trees is next to the parking lot.",
+  "pic": {
+   "fp": "ka3noq",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-14, -6, 428, 532], "h": 560},
+    {"k": "own", "crop": [-14, -6, 428, 532], "marks": [["ring", 8, 8, 252, 122]], "h": 560},
+    {"k": "own", "crop": [-14, -6, 428, 532], "marks": [["ring", 8, 8, 252, 122], ["path", "M196 66L340 66M326.0 58.3L340 66L326.0 73.7", "o"]], "h": 560},
+    {"k": "own", "crop": [-14, -6, 428, 532], "marks": [["path", "M196 66L340 66M326.0 58.3L340 66L326.0 73.7", "o"], ["path", "M276 8h102a14 14 0 0 1 14 14v94a14 14 0 0 1 -14 14h-102a14 14 0 0 1 -14 -14v-94a14 14 0 0 1 14 -14Z", "b"]], "h": 560}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: a line from the school to the soccer field.",
+  "steps": [
+   "Look at the map.",
+   "Find the school door.",
+   "Go along the path. Then go down.",
+   "So draw the line to the field."
+  ],
+  "why": "A map shows the way from place to place.",
+  "say": [
+   "Start at the school door.",
+   "Go along the path.",
+   "Go down to the field."
+  ],
+  "answer": "The line goes out of the school door, along the path, and down to the soccer field.",
+  "pic": {
+   "fp": "sv2f5s",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-14, -6, 428, 532], "h": 560},
+    {"k": "own", "crop": [-14, -6, 428, 532], "marks": [["oval", 86, 200, 36, 36]], "h": 560},
+    {"k": "own", "crop": [-14, -6, 428, 532], "marks": [["oval", 86, 200, 36, 36], ["path", "M122 206L362 206M348.0 198.3L362 206L348.0 213.7", "o"], ["path", "M375 214L375 390M382.7 376.0L375 390L367.3 376.0", "o"]], "h": 560},
+    {"k": "own", "crop": [-14, -6, 428, 532], "marks": [["path", "M104 218L104 206L375 206L375 440", "b"], ["path", "M375 420L375 452M382.7 438.0L375 452L367.3 438.0", "b"]], "h": 560}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: 1 thing on the map and where the road is.",
+  "steps": [
+   "Look at the map.",
+   "Point to 1 place. What is it?",
+   "Find the road. What is above it?",
+   "So here is 1 way."
+  ],
+  "why": "A map shows where places are.",
+  "say": [
+   "I can see a garden.",
+   "The road is below the parking lot."
+  ],
+  "answer": "I can see a garden. The road is below the parking lot.",
+  "pic": {
+   "fp": "cb4yy4",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-14, -6, 428, 532], "h": 560},
+    {"k": "own", "crop": [-14, -6, 428, 532], "marks": [["ring", 262, 8, 130, 122]], "h": 560},
+    {"k": "own", "crop": [-14, -6, 428, 532], "marks": [["ring", -6, 132, 412, 72], ["path", "M130 186L130 60M122.3 74.0L130 60L137.7 74.0", "o"]], "h": 560},
+    {"k": "own", "crop": [-14, -6, 428, 532], "marks": [["path", "M276 8h102a14 14 0 0 1 14 14v94a14 14 0 0 1 -14 14h-102a14 14 0 0 1 -14 -14v-94a14 14 0 0 1 14 -14Z", "b"], ["path", "M8 132h384a14 14 0 0 1 14 14v44a14 14 0 0 1 -14 14h-384a14 14 0 0 1 -14 -14v-44a14 14 0 0 1 14 -14Z", "b"]], "h": 560}
+   ]
+  },
+  "note": "Any place on the map is a right answer for part 1."
+ },
+ "youdo-4": {
+  "goal": "We find: the school on the map.",
+  "steps": [
+   "Look at the map.",
+   "Find the building with the door.",
+   "So this is the school. Circle it."
+  ],
+  "why": "The school is the building with the door.",
+  "say": [
+   "Find the building.",
+   "Circle the school."
+  ],
+  "answer": "The school is the building with the door, below the road on the left.",
+  "pic": {
+   "fp": "lejswh",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-14, -6, 428, 532], "h": 560},
+    {"k": "own", "crop": [-14, -6, 428, 532], "marks": [["ring", 52, 246, 104, 98]], "h": 560},
+    {"k": "own", "crop": [-14, -6, 428, 532], "marks": [["path", "M22 210h164a14 14 0 0 1 14 14v134a14 14 0 0 1 -14 14h-164a14 14 0 0 1 -14 -14v-134a14 14 0 0 1 14 -14Z", "b"]], "h": 560}
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: the road on the map.",
+  "steps": [
+   "Look at the map.",
+   "Find the white lines. What place is it?",
+   "So this is the road. Circle it."
+  ],
+  "why": "A road has white lines on it.",
+  "say": [
+   "Find the white lines.",
+   "Circle the road."
+  ],
+  "answer": "The road is gray with white lines, across the middle of the map.",
+  "pic": {
+   "fp": "fsxvmd",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-14, -6, 428, 532], "h": 560},
+    {"k": "own", "crop": [-14, -6, 428, 532], "marks": [["ring", 2, 156, 296, 24]], "h": 560},
+    {"k": "own", "crop": [-14, -6, 428, 532], "marks": [["path", "M8 132h384a14 14 0 0 1 14 14v44a14 14 0 0 1 -14 14h-384a14 14 0 0 1 -14 -14v-44a14 14 0 0 1 14 -14Z", "b"]], "h": 560}
+   ]
+  }
+ },
+ "youdo-6": {
+  "goal": "We find: the place below the school.",
+  "steps": [
+   "Look at the map.",
+   "Find the school. Put a finger on it.",
+   "Move down the page. What place is there?",
+   "So the soccer field is below it. Circle it."
+  ],
+  "why": "Below means lower down on the page.",
+  "say": [
+   "Find the school.",
+   "Move down.",
+   "The soccer field is below it."
+  ],
+  "answer": "The soccer field is below the school.",
+  "pic": {
+   "fp": "a4qpew",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-14, -6, 428, 532], "h": 560},
+    {"k": "own", "crop": [-14, -6, 428, 532], "marks": [["ring", 8, 210, 192, 162]], "h": 560},
+    {"k": "own", "crop": [-14, -6, 428, 532], "marks": [["ring", 8, 210, 192, 162], ["path", "M104 340L104 430M111.7 416.0L104 430L96.3 416.0", "o"]], "h": 560},
+    {"k": "own", "crop": [-14, -6, 428, 532], "marks": [["path", "M104 340L104 430M111.7 416.0L104 430L96.3 416.0", "o"], ["path", "M22 376h356a14 14 0 0 1 14 14v108a14 14 0 0 1 -14 14h-356a14 14 0 0 1 -14 -14v-108a14 14 0 0 1 14 -14Z", "b"]], "h": 560}
+   ]
+  }
+ },
+ "youdo-7": {
+  "goal": "We find: the place next to the garden.",
+  "steps": [
+   "Look at the map.",
+   "Find the palm trees. Put a finger on them.",
+   "Look at the side. What place is there?",
+   "So the parking lot is next to it. Circle it."
+  ],
+  "why": "Next to means at the side.",
+  "say": [
+   "Find the palm trees.",
+   "Look at the side.",
+   "The parking lot is next to it."
+  ],
+  "answer": "The parking lot with the cars is next to the garden.",
+  "pic": {
+   "fp": "aak2fe",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-14, -6, 428, 532], "h": 560},
+    {"k": "own", "crop": [-14, -6, 428, 532], "marks": [["ring", 262, 8, 130, 122]], "h": 560},
+    {"k": "own", "crop": [-14, -6, 428, 532], "marks": [["ring", 262, 8, 130, 122], ["path", "M340 66L196 66M210.0 73.7L196 66L210.0 58.3", "o"]], "h": 560},
+    {"k": "own", "crop": [-14, -6, 428, 532], "marks": [["path", "M340 66L196 66M210.0 73.7L196 66L210.0 58.3", "o"], ["path", "M22 8h224a14 14 0 0 1 14 14v94a14 14 0 0 1 -14 14h-224a14 14 0 0 1 -14 -14v-94a14 14 0 0 1 14 -14Z", "b"]], "h": 560}
+   ]
+  }
+ },
+ "youdo-8": {
+  "goal": "We find: a line from the soccer field to the garden.",
+  "steps": [
+   "Look at the map.",
+   "Find the soccer field.",
+   "Go up the side path. Go over the road.",
+   "So draw the line to the garden."
+  ],
+  "why": "A map shows the way from place to place.",
+  "say": [
+   "Start at the soccer field.",
+   "Go up the side path.",
+   "Go over the road.",
+   "Stop at the garden."
+  ],
+  "answer": "The line goes from the soccer field, up the side path, along the path, over the crossing, to the garden.",
+  "pic": {
+   "fp": "1qgsplu",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-14, -6, 428, 532], "h": 560},
+    {"k": "own", "crop": [-14, -6, 428, 532], "marks": [["ring", 8, 376, 384, 136]], "h": 560},
+    {"k": "own", "crop": [-14, -6, 428, 532], "marks": [["ring", 8, 376, 384, 136], ["path", "M348 370L348 224M340.3 238.0L348 224L355.7 238.0", "o"], ["path", "M340 190L340 120M332.3 134.0L340 120L347.7 134.0", "o"]], "h": 560},
+    {"k": "own", "crop": [-14, -6, 428, 532], "marks": [["path", "M375 420L375 206L328 206L328 112", "b"], ["path", "M328 130L328 96M320.3 110.0L328 96L335.7 110.0", "b"]], "h": 560}
+   ]
+  }
+ }
+}

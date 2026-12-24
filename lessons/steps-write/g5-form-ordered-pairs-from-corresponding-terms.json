@@ -47,16 +47,17 @@
  "warm-1": {
   "goal": "We find: 3,452 rounded to the nearest 100.",
   "steps": [
-   "3,452 is between 3,400 and 3,500.",
-   "Mark halfway: 3,450.",
-   "3,452 is after halfway.",
-   "3,452 is nearer 3,500 than 3,400.",
+   "Circle the hundreds digit: 4.",
+   "Underline its neighbor: 5. The neighbor decides.",
+   "Look at 5. Is it 4 or less, or 5 or more? || 5 is 5 or more. Up the score.",
+   "4 hundreds and 1 more is how many? || 5 hundreds.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 3,452 rounds to 3,500."
   ],
   "why": "3,452 is after halfway, 3,450, so it is nearer 3,500.",
   "say": [
-   "3,452 is between 3,400 and 3,500.",
-   "It is after halfway.",
+   "5 is 5 or more.",
+   "Up the score.",
    "3,452 rounds to 3,500."
   ],
   "answer": "3,452 rounds to 3,500."
@@ -606,7 +607,16 @@
    "(0, 0), (2, 6), (4, 12), (6, 18)."
   ],
   "answer": "(0, 0), (2, 6), (4, 12), (6, 18)",
-  "keep": [[{"k": "tab", "rows": [["x", "0", "2", "4", "6"], ["y", "0", "6", "12", "18"]], "first": true, "hc": [1]}, {"k": "gk", "p": [["eq", "(0, 0)", 36]]}], [{"k": "tab", "rows": [["x", "0", "2", "4", "6"], ["y", "0", "6", "12", "18"]], "first": true, "hc": [2]}, {"k": "gk", "p": [["eq", "(0, 0)  (2, 6)", 36]]}], [{"k": "tab", "rows": [["x", "0", "2", "4", "6"], ["y", "0", "6", "12", "18"]], "first": true, "hc": [3]}, {"k": "gk", "p": [["eq", "(0, 0)  (2, 6)  (4, 12)", 36]]}], [{"k": "tab", "rows": [["x", "0", "2", "4", "6"], ["y", "0", "6", "12", "18"]], "first": true, "hc": [4]}, {"k": "gk", "p": [["eq", "(0, 0)  (2, 6)  (4, 12)  {b:(6, 18)}", 34]]}]]
+  "keep": [[{"k": "tab", "rows": [["x", "0", "2", "4", "6"], ["y", "0", "6", "12", "18"]], "first": true, "hc": [1]}, {"k": "gk", "p": [["eq", "(0, 0)", 36]]}], [{"k": "tab", "rows": [["x", "0", "2", "4", "6"], ["y", "0", "6", "12", "18"]], "first": true, "hc": [2]}, {"k": "gk", "p": [["eq", "(0, 0)  (2, 6)", 36]]}], [{"k": "tab", "rows": [["x", "0", "2", "4", "6"], ["y", "0", "6", "12", "18"]], "first": true, "hc": [3]}, {"k": "gk", "p": [["eq", "(0, 0)  (2, 6)  (4, 12)", 36]]}], [{"k": "tab", "rows": [["x", "0", "2", "4", "6"], ["y", "0", "6", "12", "18"]], "first": true, "hc": [4]}, {"k": "gk", "p": [["eq", "(0, 0)  (2, 6)  (4, 12)  {b:(6, 18)}", 34]]}]],
+  "pic": {"fp": "a42xy1", "make": [
+    ["Write the x numbers on a strip. Write the y numbers under them.", {"k": "tab", "rows": [["x", "0", "2", "4", "6"], ["y", "0", "6", "12", "18"]], "first": true}],
+    ["Cut the strips into 4 cards. x is on top, y is under it.", {"k": "gk", "p": [["row", ["tbl", [["0"], ["0"]]], ["tbl", [["2"], ["6"]]], ["tbl", [["4"], ["12"]]], ["tbl", [["6"], ["18"]]], {"gap": 40}]]}],
+    ["Take card 2. x is 2 and y is 6. Which number goes first?", [{"k": "tab", "rows": [["x", "0", "2", "4", "6"], ["y", "0", "6", "12", "18"]], "first": true, "hc": [2]}, {"k": "eq", "rows": ["(x, y)", "(?, ?)"]}]]], "see": [
+    ["There are 4 pairs to write. Each pair has 2 boxes: (x, y).", {"k": "own"}],
+    ["Put x over y in a table. Look at the first column.", [{"k": "tab", "rows": [["x", "0", "2", "4", "6"], ["y", "0", "6", "12", "18"]], "first": true, "hc": [1]}, {"k": "own", "marks": [["t", 42, 26, "?", "o", 30], ["t", 106, 26, "?", "o", 30]], "h": 170}]],
+    ["x is 0 and y is 0: (0, 0). Look at the next column.", [{"k": "tab", "rows": [["x", "0", "2", "4", "6"], ["y", "0", "6", "12", "18"]], "first": true, "hc": [2]}, {"k": "own", "marks": [["t", 42, 26, "0", "b", 30], ["t", 106, 26, "0", "b", 30], ["t", 210, 26, "?", "o", 30], ["t", 274, 26, "?", "o", 30]], "h": 170}]],
+    ["x is 2 and y is 6: (2, 6). Look at the next column.", [{"k": "tab", "rows": [["x", "0", "2", "4", "6"], ["y", "0", "6", "12", "18"]], "first": true, "hc": [3]}, {"k": "own", "marks": [["t", 42, 26, "0", "b", 30], ["t", 106, 26, "0", "b", 30], ["t", 210, 26, "2", "b", 30], ["t", 274, 26, "6", "b", 30], ["t", 42, 92, "?", "o", 30], ["t", 106, 92, "?", "o", 30]], "h": 170}]],
+    ["So write the last 2 pairs. x is first, y is second.", [{"k": "tab", "rows": [["x", "0", "2", "4", "6"], ["y", "0", "6", "12", "18"]], "first": true}, {"k": "own", "marks": [["t", 42, 26, "0", "b", 30], ["t", 106, 26, "0", "b", 30], ["t", 210, 26, "2", "b", 30], ["t", 274, 26, "6", "b", 30], ["t", 42, 92, "?", "o", 30], ["t", 106, 92, "?", "o", 30], ["t", 210, 92, "?", "o", 30], ["t", 274, 92, "?", "o", 30]], "h": 170}]]]}
  },
  "exit-1": {
   "goal": "We find: how many times x is y?",
@@ -623,6 +633,15 @@
    "Each y is 3 times x."
   ],
   "answer": "Each y is 3 times x.",
-  "keep": [{"k": "tab", "rows": [["x", "1", "2", "3"], ["y", "3", "6", "9"]], "first": true}, {"k": "tab", "rows": [["x", "1", "2", "3"], ["y", "3", "6", "9"]], "first": true, "hc": [1], "side": [[0, 1, "× ?"]]}, [{"k": "tab", "rows": [["x", "1", "2", "3"], ["y", "3", "6", "9"]], "first": true, "side": [[0, 1, "× ?"]]}, {"k": "gk", "p": [["eq", "2 × [?] = 6", 38], ["eq", "3 × [?] = 9", 38]]}], [{"k": "tab", "rows": [["x", "1", "2", "3"], ["y", "3", "6", "9"]], "first": true, "side": [[0, 1, "× 3"]]}, {"k": "gk", "p": [["eq", "y = {b:3} times x", 38]]}]]
+  "keep": [{"k": "tab", "rows": [["x", "1", "2", "3"], ["y", "3", "6", "9"]], "first": true}, {"k": "tab", "rows": [["x", "1", "2", "3"], ["y", "3", "6", "9"]], "first": true, "hc": [1], "side": [[0, 1, "× ?"]]}, [{"k": "tab", "rows": [["x", "1", "2", "3"], ["y", "3", "6", "9"]], "first": true, "side": [[0, 1, "× ?"]]}, {"k": "gk", "p": [["eq", "2 × [?] = 6", 38], ["eq", "3 × [?] = 9", 38]]}], [{"k": "tab", "rows": [["x", "1", "2", "3"], ["y", "3", "6", "9"]], "first": true, "side": [[0, 1, "× 3"]]}, {"k": "gk", "p": [["eq", "y = {b:3} times x", 38]]}]],
+  "pic": {"fp": "1920gqt", "make": [
+    ["(1, 3): take 1 cube for x and 3 cubes for y. How many 1s make 3?", {"k": "bar", "rows": [{"n": [1, 1, "", "o"], "lab": "x = 1"}, {"n": [3, 1, "", "g"], "lab": "y = 3"}]}],
+    ["(2, 6): take 2 cubes and 6 cubes. How many 2s make 6?", {"k": "bar", "rows": [{"n": [2, 1, "", "o"], "lab": "x = 2"}, {"n": [6, 1, "", "g"], "lab": "y = 6", "under": [[0, 1, "2"], [2, 3, "2"], [4, 5, "2"]]}]}],
+    ["(3, 9): take 3 cubes and 9 cubes. How many 3s make 9?", {"k": "bar", "rows": [{"n": [3, 1, "", "o"], "lab": "x = 3"}, {"n": [9, 1, "", "g"], "lab": "y = 9", "under": [[0, 2, "3"], [3, 5, "3"], [6, 8, "3"]]}]}]], "see": [
+    ["Look at the 3 pairs. In each pair, x is first and y is second.", {"k": "own"}],
+    ["Put the pairs in a table: x on top, y under it.", [{"k": "own", "h": 60}, {"k": "tab", "rows": [["x", "1", "2", "3"], ["y", "3", "6", "9"]], "first": true}]],
+    ["Look at the first pair, 1 and 3. 1 times what is 3?", [{"k": "tab", "rows": [["x", "1", "2", "3"], ["y", "3", "6", "9"]], "first": true, "hc": [1], "side": [[0, 1, "× ?"]]}, {"k": "eq", "rows": ["1 × ? = 3"]}]],
+    ["Now test the same number with 2 and 6, and with 3 and 9.", [{"k": "tab", "rows": [["x", "1", "2", "3"], ["y", "3", "6", "9"]], "first": true, "hc": [2, 3], "side": [[0, 1, "× ?"]]}, {"k": "eq", "rows": ["2 × ? = 6", "3 × ? = 9"]}]],
+    ["So write the number that works for all 3 pairs.", [{"k": "tab", "rows": [["x", "1", "2", "3"], ["y", "3", "6", "9"]], "first": true, "side": [[0, 1, "× ?"]]}, {"k": "eq", "rows": ["y = ? × x"]}]]]}
  }
 }

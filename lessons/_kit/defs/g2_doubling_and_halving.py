@@ -442,9 +442,9 @@ L["warm4_guides"] = [
                      say="“Count on from the biggest coin.”", ideas="Ask: which coins make 26 another way?",
                      tools=[{"k": "numberline", "from": 0, "to": 30, "step": 1, "labels": "all", "jumps": [[0, 10, "+10"], [10, 20, "+10"], [20, 25, "+5"], [25, 26, "+1"]]}])),
     _gd(intro="In this box we read the time.", steps=["The long hand points to 6: half past.", "The short hand is between 7 and 8.", "Half past 7."],
-        point="The long hand on 6 is half way round: half an hour past 7.", ell="Frame: “It is half past ___.”", tier2="Use a real clock; move the long hand from 12 to 6.",
+        point="The long hand on 6 is half way around: half an hour past 7.", ell="Frame: “It is half past ___.”", tier2="Use a real clock; move the long hand from 12 to 6.",
         watch="Writing half past 8. Response: “The short hand has passed 7, not 8 yet.”", tools=[{"k": "clock", "time": "7:30"}],
-        support=dict(concrete=["Set a clock to 7 o’clock.", "Move the long hand half way round to 6."], visual=["Draw a clock. Shade half the face from 12 to 6."],
+        support=dict(concrete=["Set a clock to 7 o’clock.", "Move the long hand half way around to 6."], visual=["Draw a clock. Shade half the face from 12 to 6."],
                      say="“Half past 7.”", ideas="Fold a paper circle in half to show half an hour.", tools=[{"k": "clock", "time": "7:30"}])),
 ]
 

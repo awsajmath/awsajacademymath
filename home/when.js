@@ -151,7 +151,8 @@
     t = t || today(); since = since || t;   // a late one counts from the day the group was set up (My Teaching's rule)
     var open = all.filter(function (x) { return !x.state && !x.wkSkip; });
     var late = open.filter(function (x) { return x.req && x.date < t && x.date >= since; }), soon = open.filter(function (x) { return x.date >= t; });
-    return late[0] || soon[0] || null;
+    // S02 A (Tim, 23 Dec): the next REQUIRED assessment is the upcoming one; a suggested one only when no required one is coming
+    return late[0] || soon.filter(function (x) { return x.req; })[0] || soon[0] || null;
   }
 
   // the day a strand is first taught in a block of home/calendar.js (B: a grades["G3|Standard"] block): the first day of its
@@ -176,6 +177,8 @@
     (L.s || []).forEach(function (sl) { add({ key: 'strand:' + sl + ':' + L.id, kind: 'strand', name: 'Strand assessment · ' + (sn[sl] || sl), cal: strandDay(grade, L, sl), where: W({ unit: firstUnit(L, sl) }) }); });
     (L.up || []).forEach(function (ui) { var last = ''; (L.l || []).forEach(function (q) { if (q[2] === ui && S[q[1]]) last = S[q[1]]; });
       var own = L.t && un[ui] && S[L.t['upost:' + un[ui][0]]]; if (own) last = own;
+      // S01 B (Tim, 23 Dec): the domain assessment on the domain's last day takes the place of a unit assessment that week
+      if (!own && last && L.t && S[L.t.exam] && weekOf(S[L.t.exam]) === weekOf(last)) return;
       if (last) add({ key: 'upost:' + (un[ui] ? un[ui][0] : ui), kind: 'unit', name: 'End of unit assessment', cal: last, where: W({ unit: uName(ui) }) }); });
     var wks = []; (L.l || []).forEach(function (q) { var d = S[q[1]], w = d ? weekOf(d) : ''; if (w && wks.indexOf(w) < 0) wks.push(w); });
     wks.forEach(function (w) { var d = daysOf(w); if (d.length) add({ key: 'wq:' + grade + ':' + w, kind: 'quiz', name: 'Weekly quiz · Week ' + wn(w), cal: d[d.length - 1], where: W({}) }); });
@@ -204,15 +207,15 @@
   function Tag(h, req, extra) { return h('span', { className: 'aw-tagw' }, h('span', { className: 'aw-rq ' + (req ? 'req' : 'sug'), 'data-aw-req': req ? 1 : 0 }, req ? 'Required' : 'Suggested'), extra ? h('span', { className: 'aw-rqx' }, extra) : null); }
   function Rule(h, key) { return h('p', { className: 'aw-rule', 'data-aw-rule': 1, key: key || 'awrule' }, h('b', null, 'Rule'), h('span', null, RULE)); }
   function Where(h, s) { return s ? h('small', { className: 'aw-where', 'data-aw-where': 1 }, s) : null; }
-  var CSS = '.aw-rq{display:inline-block;font:700 10.5px/1 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;padding:3px 6px 2px;border-radius:3px;vertical-align:middle;white-space:nowrap}' +
+  var CSS = '.aw-rq{display:inline-block;font:700 12px/1 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;padding:3px 6px 2px;border-radius:3px;vertical-align:middle;white-space:nowrap}' +
     '.aw-rq.req{background:#1A1614;color:#fff;border:1.5px solid #1A1614}.aw-rq.sug{background:transparent;color:#5A524A;border:1.5px solid #8E857A}' +
-    '.aw-rqx{font-weight:600;font-size:11.5px;line-height:1.2;color:#5A524A;margin-left:6px;vertical-align:middle}.aw-tagw{display:inline-flex;align-items:center;gap:0;margin-right:6px;vertical-align:middle}' +
+    '.aw-rqx{font-weight:600;font-size:12px;line-height:1.2;color:#5A524A;margin-left:6px;vertical-align:middle}.aw-tagw{display:inline-flex;align-items:center;gap:0;margin-right:6px;vertical-align:middle}' +
     '.aw-rule{display:inline-flex;align-items:center;gap:8px;margin:6px 0;padding:6px 10px 6px 6px;background:#1A1614;color:#fff;border-radius:6px;font-weight:600;font-size:13px;line-height:1.3;max-width:100%;box-shadow:2px 2px 0 #F6C96A}' +
-    '.aw-rule b{background:#F6C96A;color:#1A1614;font:800 10.5px/1 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;padding:4px 6px 3px;border-radius:3px;flex:none}' +
+    '.aw-rule b{background:#F6C96A;color:#1A1614;font:800 12px/1 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;padding:4px 6px 3px;border-radius:3px;flex:none}' +
     '.aw-rule-x{margin:2px 0 6px;font-size:13px;color:#3A332D}' +
     '.aw-where{display:block;font-weight:500;font-size:12px;line-height:1.3;color:#5A524A;margin-top:2px}.aw-dark .aw-where,.aw-where.dk{color:#D9CFBF}' +
     '.aw-dark .aw-rq.req{background:#fff;color:#1A1614;border-color:#fff}.aw-dark .aw-rq.sug{color:#D9CFBF;border-color:#A69C8E}.aw-dark .aw-rule{background:#2A2420;border:1.5px solid #F6C96A;box-shadow:none}' +
-    '.aw-skip{font-weight:600;font-size:12px;line-height:1;background:none;border:0;color:#5A524A;text-decoration:underline;cursor:pointer;padding:4px 6px}.aw-skip[aria-pressed="true"]{color:#1A1614;font-weight:800}';
+    '.aw-skip{font-weight:600;font-size:12px;line-height:1;min-height:32px;background:none;border:0;color:#5A524A;text-decoration:underline;cursor:pointer;padding:4px 6px}.aw-skip[aria-pressed="true"]{color:#1A1614;font-weight:800}';
   function css() { if (document.getElementById('awWhenCss') || !document.head) return; var s = document.createElement('style'); s.id = 'awWhenCss'; s.textContent = CSS; document.head.appendChild(s); }
   css(); if (!document.getElementById('awWhenCss')) document.addEventListener('DOMContentLoaded', css);
 

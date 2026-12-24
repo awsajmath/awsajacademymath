@@ -272,41 +272,26 @@
   "fill": ["÷", "÷"]
  },
  "youdo-6": {
-  "goal": "We find: the car's mass in kg, then in g.",
+  "goal": "We decide: <, > or = for each pair.",
   "steps": [
-   "1 t = 1,000 kg. Big to small: × 1,000.",
-   "1.3 × 1,000: digits move 3 places left. 1.3 t = 1,300 kg.",
-   "1 kg = 1,000 g. × 1,000 again.",
-   "So 1.3 t = 1,300 kg, and 1,300 kg = 1,300,000 g."
+   "1 km = 1,000 m. 300 m < 1,000 m.",
+   "4.2 kg × 1,000 = 4,200 g. Equal.",
+   "5 cm × 10 = 50 mm. 60 mm > 50 mm.",
+   "So the signs are <, = and >."
   ],
-  "why": "Each step is big to small, so multiply by 1,000 twice.",
+  "why": "Change one side so both use the same unit, then compare.",
   "say": [
-   "t to kg: × 1,000.",
-   "kg to g: × 1,000.",
-   "1,300,000 g."
+   "Same unit first.",
+   "Compare the numbers.",
+   "<, =, >."
   ],
-  "answer": "1.3 t = 1,300 kg = 1,300,000 g.",
-  "pic": {
-   "fp": "2xzeud",
-   "make": [
-    ["Make 1.3 t with cards: 1 t and 3 cards of 0.1 t.", {"k": "cards", "items": ["1 t", "0.1 t", "0.1 t", "0.1 t"]}],
-    ["1 t is 1,000 kg. 0.1 t is 100 kg. Write the kg and add.", {"k": "cards", "items": [["1 t", "1,000 kg"], ["0.1 t", "100 kg"], ["0.1 t", "100 kg"], ["0.1 t", "100 kg"]]}],
-    ["Think of 1 bag of 1 kg. It holds 1,000 g. Every kg of the car is 1,000 g.", {"k": "cards", "items": [["1 kg", "1,000 g"], ["1 kg", "1,000 g"], ["1 kg", "1,000 g"], ["more", "?"]], "w": 4}]
-   ],
-   "see": [
-    ["Read the story two times. Circle 1.3 t and 1,000 kg.", {"k": "story", "nums": ["1.3 t", "1 t = 1,000 kg"], "q": "What is the mass in kg? In g?"}],
-    ["Draw the 2 steps: t to kg, then kg to g. Each step is × 1,000.", {"k": "mach", "in": "1.3 t", "ops": ["× 1,000", "× 1,000"], "mid": ["? kg"], "out": "? g"}],
-    ["Step 1: 1.3 × 1,000. Each digit moves 3 places left.", {"k": "pv", "cols": "Th H T O . t", "rows": [["t", "1.3"], ["kg", "1,300"]], "move": [0, 1]}],
-    ["Step 2: 1,300 × 1,000. The 1 moves 3 places left, from Th to M.", {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": [["kg", "1,300"], ["g", "?,???,???"]], "ring": [[0, "Th"]], "hl": ["M"]}],
-    ["So move the 3 too, and fill the empty places with 0. Write the kg and the g.", {"+": 1, "ring": [[0, "H"]], "hl": ["HTh"]}]
-   ],
-   "write": [
-    {"k": "story", "nums": ["1.3 t", "1 t = 1,000 kg"], "q": "What is the mass in kg? In g?"},
-    {"k": "pv", "cols": "Th H T O . t", "rows": [["t", "1.3"], ["kg", "1,300"]], "move": [0, 1]},
-    {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": [["kg", "1,300"], ["g", "?,???,???"]], "ring": [[0, "Th"]], "hl": ["M"]},
-    {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": [["kg", "1,300"], ["g", "1,300,000"]], "ring": [], "hl": []}
-   ]
-  }
+  "answer": "300 m < 1 km, 4,200 g = 4.2 kg and 60 mm > 5 cm.",
+  "pic": {"fp": "10tewko", "make": [["Walk 100 m 10 times to make 1 km. Ring 300 m.", {"k": "grp", "n": 10, "each": 1, "as": "txt", "t": "100 m", "ring": [0, 1, 2]}], ["Make 4,200 g with bags. Each 1,000 g is 1 kg. 200 g is 0.2 kg.", {"k": "cards", "items": [["1,000 g", "1 kg"], ["1,000 g", "1 kg"], ["1,000 g", "1 kg"], ["1,000 g", "1 kg"], ["200 g", "0.2 kg"]]}], ["Lay a strip of 60 mm on a ruler. Find 5 cm. Where does the strip end?", {"k": "rule", "hi": 8, "unit": "cm", "mm": true, "obj": [0, 6, "60 mm"]}]], "see": [["1 km is 1,000 m. Mark 300 m and 1 km.", {"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": "ends", "u": " m", "pts": [[300, "300 m", "o"], [1000, "1 km", "g"]]}], ["4.2 kg × 1,000: each digit moves 3 places left. Read it in g.", {"k": "pv", "cols": "Th H T O . t", "rows": [["kg", "4.2"], ["g", "4,200"]], "move": [0, 1]}], ["1 cm is 10 mm, so 5 cm is 50 mm. Mark 50 mm and 60 mm.", {"k": "line", "lo": 0, "hi": 70, "step": 10, "pts": [[50, "5 cm", "g"], [60, "60 mm", "o"]], "u": ""}], ["So compare the numbers in each pair. Write the 3 signs.", {"k": "eq", "rows": ["300 m ? 1,000 m", "4,200 g ? 4,200 g", "60 mm ? 50 mm"]}]]},
+  "fill": [
+   "<",
+   "=",
+   ">"
+  ]
  },
  "exit-1": {
   "goal": "We decide: which is greater, 15 cm or 1.5 m.",
@@ -326,35 +311,21 @@
   "keep": [{"k": "cards", "items": [["1 m", "100 cm"], ["1.5 m", "? cm"], ["15 cm", "15 cm"]]}, [{"k": "pv", "cols": "H T O . t", "rows": [["m", "1.5"], ["cm", "???"]], "move": [0, 1]}, {"k": "eq", "rows": ["1.5 × 100 = ?"]}], [{"k": "pv", "cols": "H T O . t", "rows": [["m", "1.5"], ["cm", "150"]], "move": [0, 1]}, {"k": "eq", "rows": ["1.5 m = 150 cm", "150 cm > 15 cm"]}]]
  },
  "youdo-4": {
-  "goal": "We decide: <, > or = for each pair.",
+  "goal": "We find: the car's mass in kg, then in g.",
   "steps": [
-   "1 km = 1,000 m. 300 m < 1,000 m.",
-   "4.2 kg × 1,000 = 4,200 g. Equal.",
-   "5 cm × 10 = 50 mm. 60 mm > 50 mm.",
-   "So the signs are <, = and >."
+   "1 t = 1,000 kg. Big to small: × 1,000.",
+   "1.3 × 1,000: digits move 3 places left. 1.3 t = 1,300 kg.",
+   "1 kg = 1,000 g. × 1,000 again.",
+   "So 1.3 t = 1,300 kg, and 1,300 kg = 1,300,000 g."
   ],
-  "why": "Change one side so both use the same unit, then compare.",
+  "why": "Each step is big to small, so multiply by 1,000 twice.",
   "say": [
-   "Same unit first.",
-   "Compare the numbers.",
-   "<, =, >."
+   "t to kg: × 1,000.",
+   "kg to g: × 1,000.",
+   "1,300,000 g."
   ],
-  "answer": "300 m < 1 km, 4,200 g = 4.2 kg and 60 mm > 5 cm.",
-  "pic": {
-   "fp": "10tewko",
-   "make": [
-    ["Walk 100 m 10 times to make 1 km. Ring 300 m.", {"k": "grp", "n": 10, "each": 1, "as": "txt", "t": "100 m", "ring": [0, 1, 2]}],
-    ["Make 4,200 g with bags. Each 1,000 g is 1 kg. 200 g is 0.2 kg.", {"k": "cards", "items": [["1,000 g", "1 kg"], ["1,000 g", "1 kg"], ["1,000 g", "1 kg"], ["1,000 g", "1 kg"], ["200 g", "0.2 kg"]]}],
-    ["Lay a strip of 60 mm on a ruler. Find 5 cm. Where does the strip end?", {"k": "rule", "hi": 8, "unit": "cm", "mm": true, "obj": [0, 6, "60 mm"]}]
-   ],
-   "see": [
-    ["1 km is 1,000 m. Mark 300 m and 1 km.", {"k": "line", "lo": 0, "hi": 1000, "step": 100, "lab": "ends", "u": " m", "pts": [[300, "300 m", "o"], [1000, "1 km", "g"]]}],
-    ["4.2 kg × 1,000: each digit moves 3 places left. Read it in g.", {"k": "pv", "cols": "Th H T O . t", "rows": [["kg", "4.2"], ["g", "4,200"]], "move": [0, 1]}],
-    ["1 cm is 10 mm, so 5 cm is 50 mm. Mark 50 mm and 60 mm.", {"k": "line", "lo": 0, "hi": 70, "step": 10, "pts": [[50, "5 cm", "g"], [60, "60 mm", "o"]], "u": ""}],
-    ["So compare the numbers in each pair. Write the 3 signs.", {"k": "eq", "rows": ["300 m ? 1,000 m", "4,200 g ? 4,200 g", "60 mm ? 50 mm"]}]
-   ]
-  },
-  "fill": ["<", "=", ">"]
+  "answer": "1.3 t = 1,300 kg = 1,300,000 g.",
+  "pic": {"fp": "2xzeud", "make": [["Make 1.3 t with cards: 1 t and 3 cards of 0.1 t.", {"k": "cards", "items": ["1 t", "0.1 t", "0.1 t", "0.1 t"]}], ["1 t is 1,000 kg. 0.1 t is 100 kg. Write the kg and add.", {"k": "cards", "items": [["1 t", "1,000 kg"], ["0.1 t", "100 kg"], ["0.1 t", "100 kg"], ["0.1 t", "100 kg"]]}], ["Think of 1 bag of 1 kg. It holds 1,000 g. Every kg of the car is 1,000 g.", {"k": "cards", "items": [["1 kg", "1,000 g"], ["1 kg", "1,000 g"], ["1 kg", "1,000 g"], ["more", "?"]], "w": 4}]], "see": [["Read the story two times. Circle 1.3 t and 1,000 kg.", {"k": "story", "nums": ["1.3 t", "1 t = 1,000 kg"], "q": "What is the mass in kg? In g?"}], ["Draw the 2 steps: t to kg, then kg to g. Each step is × 1,000.", {"k": "mach", "in": "1.3 t", "ops": ["× 1,000", "× 1,000"], "mid": ["? kg"], "out": "? g"}], ["Step 1: 1.3 × 1,000. Each digit moves 3 places left.", {"k": "pv", "cols": "Th H T O . t", "rows": [["t", "1.3"], ["kg", "1,300"]], "move": [0, 1]}], ["Step 2: 1,300 × 1,000. The 1 moves 3 places left, from Th to M.", {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": [["kg", "1,300"], ["g", "?,???,???"]], "ring": [[0, "Th"]], "hl": ["M"]}], ["So move the 3 too, and fill the empty places with 0. Write the kg and the g.", {"+": 1, "ring": [[0, "H"]], "hl": ["HTh"]}]], "write": [{"k": "story", "nums": ["1.3 t", "1 t = 1,000 kg"], "q": "What is the mass in kg? In g?"}, {"k": "pv", "cols": "Th H T O . t", "rows": [["t", "1.3"], ["kg", "1,300"]], "move": [0, 1]}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": [["kg", "1,300"], ["g", "?,???,???"]], "ring": [[0, "Th"]], "hl": ["M"]}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": [["kg", "1,300"], ["g", "1,300,000"]], "ring": [], "hl": []}]}
  },
  "youdo-5": {
   "goal": "We decide: which equal 1.5 m?",
@@ -561,5 +532,26 @@
     ["So circle the unit for a few liters of water. A paper clip is too light. A car is too heavy.", {"k": "cards", "items": [["g", "paper clip"], ["kg", "liter of water"], ["t", "small car"]]}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We decide: L to mL, divide by 1,000?",
+  "steps": [
+   "1 L = 1,000 mL. A mL is the smaller unit.",
+   "4 L = 4,000 mL. The number of mL is bigger.",
+   "So circle No. Multiply by 1,000: 4 × 1,000 = 4,000, so 4 L = 4,000 mL."
+  ],
+  "why": "There are more mL than L, so the number gets bigger.",
+  "say": [
+   "mL is the smaller unit.",
+   "Big to small: multiply.",
+   "Circle No."
+  ],
+  "answer": "No. L to mL is big to small, so multiply by 1,000 (4 L = 4,000 mL).",
+  "pic": {"fp": "14p33id", "make": [["Pour 100 mL into a bottle 10 times. You poured 1,000 mL. That is 1 L.", {"k": "grp", "n": 10, "each": 1, "as": "txt", "t": "100 mL"}], ["Put 4 cards of 1 L on the table.", {"k": "grp", "n": 4, "each": 1, "as": "txt", "t": "1 L"}], ["Each 1 L is 1,000 mL. Write 1,000 mL under each card. Count the mL.", {"+": 1, "names": "1,000 mL"}]], "see": [["1 L is as much as 1,000 mL. Draw L on top and mL under.", {"k": "dline", "top": ["L", 0, 1, 2, 3, 4], "bot": ["mL", 0, "1,000", "", "", ""]}], ["Count on: 2 L is 2,000 mL, 3 L is 3,000 mL and 4 L is 4,000 mL.", {"+": 1, "bot": ["mL", 0, "1,000", "2,000", "3,000", "4,000"]}], ["Try Yousef's way: 4 ÷ 1,000 = 0.004. Can 4 L be 0.004 mL?", [{"k": "dline", "top": ["L", 0, 1, 2, 3, 4], "bot": ["mL", 0, "1,000", "2,000", "3,000", "4,000"]}, {"k": "eq", "rows": ["Yousef: 4 L = 0.004 mL"]}]], ["Go from L down to mL. Is the number of mL bigger or smaller?", {"k": "tab", "head": ["L", "1", "2", "3", "4"], "rows": [["mL", "1,000", "2,000", "3,000", "4,000"]], "first": true, "hc": [4]}], ["So circle Yes or No. Write × or ÷.", {"k": "eq", "rows": ["4 ? 1,000 = 4,000", "L to mL: ? by 1,000"]}]], "w": [0, 3, 4]},
+  "fill": [
+   "×",
+   "×"
+  ],
+  "ask": "Yousef says: “To change liters to milliliters, I divide by 1,000.” Is Yousef right? Explain why. {Yes|*No}"
  }
 }

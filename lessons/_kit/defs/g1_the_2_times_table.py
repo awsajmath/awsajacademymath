@@ -112,7 +112,7 @@ NL = lambda n: {"k": "numberline", "from": 0, "to": max(10, 2 * n), "step": 1, "
                 "jumps": [[2 * i, 2 * i + 2, "+2"] for i in range(n)]}
 guides(L, "prereq", [
     _gd(intro="In this problem we count in 2s.", steps=["Say 2, 4, 6.", "Add 2 more.", "Write 8."],
-        tools=[NL(4)], point="Count in 2s.", say="“Add 2 each time.”", ell="Clap on each number.", tier2="Hop on a number line.",
+        tools=[NL(4)], point="Count in 2s.", say="“Add 2 each time.”", ell="Clap on each number.", tier2="Jump on a number line.",
         watch="Writing 7. Response: “Add 2, not 1.”", stuck="Gate: if counting in 2s is shaky, count pairs of cubes first."),
     _gd(intro="In this problem we count groups of 2.", steps=["Touch each plate.", "Count the plates: 4."],
         tools=[EG(4)], point="See groups of 2.", say="“How many plates?”", ell="Frame: “___ groups of 2.”", tier2="Use real plates.",
@@ -141,7 +141,7 @@ guides(L, "wedo", [
         tools=[NL(8)], point="The 2 times-table numbers are even.", say="“What do you notice about the numbers?”",
         student="“They end in 0, 2, 4, 6 or 8.”", ell="Frame: “They are all ___.”", tier2="Jump with a finger.", watch="Writing 11. Response: “Jump 2, not 1.”"),
     _gd(intro="In this problem we read an array.", steps=["Each column has 2.", "Count the columns: 5.", "Count in 2s to 10.", "Write 5 × 2 = 10."],
-        tools=[{"k": "array", "rows": 2, "cols": 5, "showTotal": True}], point="Each column has 2, so each column is a group of 2: 4 columns is 4 × 2.", say="“Touch each column.”",
+        tools=[{"k": "array", "rows": 2, "cols": 5, "showTotal": True}], point="Each column has 2, so each column is a group of 2: 5 columns is 5 × 2.", say="“Touch each column.”",
         student="“5 × 2 = 10.”", ell="Gesture: down for column.", tier2="Cover all but one column.", watch="Writing 7. Response: “Count in 2s, not add.”"),
     _gd(intro="In this problem we find how many 2s make 18.", steps=["Count in 2s to 18.", "Put up a finger for each 2.", "Count the fingers: 9."],
         tools=[NL(9), {"k": "multchart", "col": 2}], point="Count in 2s to 18 and count the steps: 9 groups of 2 make 18.", say="“How many 2s make 18?”",
@@ -213,7 +213,7 @@ add_support(L, {
     ],
     "wedo": [
         _t2(7, "shoes (cubes)", "“7 pairs of shoes: 7 × 2 = 14.”"),
-        S(["Make a floor number line.", "Hop 2 at a time. Say each number.", "Fill the gaps: 6, 8, 10, 14, 16."], ["Draw jumps of 2 from 0 to 16."], "“2 more each time.”", [_J2(16), HUND([2, 4, 6, 8, 10, 12, 14, 16])]),
+        S(["Make a floor number line.", "Jump 2 at a time. Say each number.", "Fill the gaps: 6, 8, 10, 14, 16."], ["Draw jumps of 2 from 0 to 16."], "“2 more each time.”", [_J2(16), HUND([2, 4, 6, 8, 10, 12, 14, 16])]),
         _t2(5, arr=True),
         _miss(18),
     ],

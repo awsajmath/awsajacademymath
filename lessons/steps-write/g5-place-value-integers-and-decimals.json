@@ -226,20 +226,26 @@
   "answer": "The number is 50.38."
  },
  "youdo-2": {
-  "goal": "We find: the value of the 8 in 2.381.",
+  "goal": "We find: why Rashid is wrong.",
   "steps": [
-   "Write 2.381 in a place value chart.",
-   "Find the 8. Circle its column: the hundredths.",
-   "Write its value: 0, the point, a 0 for the tenths, then the digit.",
-   "So the 8 is worth 0.08."
+   "4.5 = 4 ones and 5 tenths.",
+   "4.50 = 4 ones, 5 tenths and 0 hundredths.",
+   "0 hundredths adds nothing.",
+   "So 4.5 = 4.50. More digits does not mean a greater number."
   ],
-  "why": "The 8 is in the hundredths column, so it is worth 8 hundredths.",
+  "why": "Compare the places, not how many digits there are.",
   "say": [
-   "Find the 8.",
-   "It is in the hundredths.",
-   "It is worth 0.08."
+   "Both have 4 ones and 5 tenths.",
+   "0 hundredths adds nothing.",
+   "4.5 is equal to 4.50."
   ],
-  "answer": "The 8 in 2.381 is worth 0.08 (8 hundredths)."
+  "answer": "4.5 has 5 tenths. 4.50 has 5 tenths and 0 hundredths. 4.5 = 4.50, so Rashid is wrong.",
+  "pic": {"fp": "32eeta", "make": [["Make 4.5 with counters: 4 ones and 5 tenths.", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 4, "t": 5}]}], ["Make 4.50 under it. The 0 says: no hundredth counters.", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 4, "t": 5}, {"O": 4, "t": 5}]}], ["Compare the 2 rows. Does 4.50 have more counters than 4.5?", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 4, "t": 5}, {"O": 4, "t": 5}], "hl": ["h"]}]], "see": [["Shade 4.5: 4 whole squares and 5 columns.", {"k": "sq100", "n": [100, 100, 100, 100, 50], "names": ["1", "1", "1", "1", "0.5"]}], ["For 4.50, look at the small squares: 5 columns are 50 hundredths. Is the shading different?", [{"k": "sq100", "n": [100, 100, 100, 100, 50], "names": ["1", "1", "1", "1", "0.5"]}, {"k": "sq100", "n": [100, 100, 100, 100, 50], "names": ["1", "1", "1", "1", "0.50"]}]], ["Write both in the chart. Rashid counts digits. We compare each place.", {"k": "pv", "cols": "O . t h", "rows": [["4.5", "4.5"], ["4.50", "4.50"]], "hl": ["t", "h"]}], ["Put both on a number line. They land on the same mark.", {"k": "line", "lo": 4, "hi": 5, "step": 0.1, "lab": [4, 4.5, 5], "pts": [[4.5, "4.5 and 4.50"]]}], ["So write the tenths and hundredths. Then explain what the 0 adds.", {"k": "eq", "rows": ["4.5 = 4 ones and ? tenths", "4.50 = 4 ones, ? tenths and ? hundredths"], "size": 28}]]},
+  "fill": [
+   "5",
+   "5",
+   "0"
+  ]
  },
  "youdo-4": {
   "goal": "We decide: which number has 6 thousandths?",
@@ -276,16 +282,17 @@
  "warm-2": {
   "goal": "We find: 6,451,309 rounded to the nearest 10,000.",
   "steps": [
-   "6,451,309 is between 6,450,000 and 6,460,000.",
-   "Mark halfway: 6,455,000.",
-   "6,451,309 is before halfway.",
-   "6,451,309 is nearer 6,450,000 than 6,460,000.",
+   "Circle the ten thousands digit: 5.",
+   "Underline its neighbor: 1. The neighbor decides.",
+   "Look at 1. Is it 4 or less, or 5 or more? || 1 is 4 or less. Let it rest.",
+   "The ten thousands digit stays the same: 5.",
+   "Every digit to the right of the ten thousands becomes 0.",
    "So 6,451,309 rounds to 6,450,000."
   ],
   "why": "6,451,309 is before halfway, 6,455,000, so it is nearer 6,450,000.",
   "say": [
-   "6,451,309 is between 6,450,000 and 6,460,000.",
-   "It is before halfway.",
+   "1 is 4 or less.",
+   "Let it rest.",
    "6,451,309 rounds to 6,450,000."
   ],
   "answer": "6,451,309 rounds to 6,450,000."
@@ -370,36 +377,20 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: why Rashid is wrong.",
+  "goal": "We find: the value of the 8 in 2.381.",
   "steps": [
-   "4.5 = 4 ones and 5 tenths.",
-   "4.50 = 4 ones, 5 tenths and 0 hundredths.",
-   "0 hundredths adds nothing.",
-   "So 4.5 = 4.50. More digits does not mean a greater number."
+   "Write 2.381 in a place value chart.",
+   "Find the 8. Circle its column: the hundredths.",
+   "Write its value: 0, the point, a 0 for the tenths, then the digit.",
+   "So the 8 is worth 0.08."
   ],
-  "why": "Compare the places, not how many digits there are.",
+  "why": "The 8 is in the hundredths column, so it is worth 8 hundredths.",
   "say": [
-   "Both have 4 ones and 5 tenths.",
-   "0 hundredths adds nothing.",
-   "4.5 is equal to 4.50."
+   "Find the 8.",
+   "It is in the hundredths.",
+   "It is worth 0.08."
   ],
-  "answer": "4.5 has 5 tenths. 4.50 has 5 tenths and 0 hundredths. 4.5 = 4.50, so Rashid is wrong.",
-  "pic": {
-   "fp": "32eeta",
-   "make": [
-    ["Make 4.5 with counters: 4 ones and 5 tenths.", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 4, "t": 5}]}],
-    ["Make 4.50 under it. The 0 says: no hundredth counters.", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 4, "t": 5}, {"O": 4, "t": 5}]}],
-    ["Compare the 2 rows. Does 4.50 have more counters than 4.5?", {"k": "pv", "cols": "O . t h", "cnt": [{"O": 4, "t": 5}, {"O": 4, "t": 5}], "hl": ["h"]}]
-   ],
-   "see": [
-    ["Shade 4.5: 4 whole squares and 5 columns.", {"k": "sq100", "n": [100, 100, 100, 100, 50], "names": ["1", "1", "1", "1", "0.5"]}],
-    ["For 4.50, look at the small squares: 5 columns are 50 hundredths. Is the shading different?", [{"k": "sq100", "n": [100, 100, 100, 100, 50], "names": ["1", "1", "1", "1", "0.5"]}, {"k": "sq100", "n": [100, 100, 100, 100, 50], "names": ["1", "1", "1", "1", "0.50"]}]],
-    ["Write both in the chart. Rashid counts digits. We compare each place.", {"k": "pv", "cols": "O . t h", "rows": [["4.5", "4.5"], ["4.50", "4.50"]], "hl": ["t", "h"]}],
-    ["Put both on a number line. They land on the same mark.", {"k": "line", "lo": 4, "hi": 5, "step": 0.1, "lab": [4, 4.5, 5], "pts": [[4.5, "4.5 and 4.50"]]}],
-    ["So write the tenths and hundredths. Then explain what the 0 adds.", {"k": "eq", "rows": ["4.5 = 4 ones and ? tenths", "4.50 = 4 ones, ? tenths and ? hundredths"], "size": 28}]
-   ]
-  },
-  "fill": ["5", "5", "0"]
+  "answer": "The 8 in 2.381 is worth 0.08 (8 hundredths)."
  },
  "youdo-7": {
   "goal": "We find: the number.",

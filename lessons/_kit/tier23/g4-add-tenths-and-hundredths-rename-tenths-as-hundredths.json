@@ -16,7 +16,7 @@
   "52ec760ab6": "Prerequisite first: 1 tenth = 10 hundredths, so 5 tenths = 50 hundredths. Then add 32 hundredths.",
   "ea9cc7884f": "Point: student points to the tenths first, 1 tenth, and renames it as 10 hundredths. Then adds 9.",
   "931394b8f7": "Prerequisite first: 3 tenths = 30 hundredths. Then add 4 hundredths and compare with Reem.",
-  "2ba6df019d": "Prerequisite first: 1 tenth = 10 hundredths, so 1 tenths = 10 hundredths. Then add 6 hundredths.",
+  "2ba6df019d": "Prerequisite first: 1 tenth = 10 hundredths. Then add 6 hundredths.",
   "325a98df79": "Prerequisite first: 1 tenth = 10 hundredths, so 8 tenths = 80 hundredths. Then add 11 hundredths.",
   "05c206d870": "Fewer: add the tenths only first, 3 tenths + 2 tenths = 5 tenths. Then rename and add 7 hundredths.",
   "461c730665": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
@@ -34,6 +34,7 @@
   "c197aa9691": "Prerequisite first: 1 tenth = 10 hundredths, so 4 tenths = 40 hundredths. Then add 3 hundredths.",
   "d918c63f6d": "Point: student points to the tenths first, 6 tenths, and renames them as 60 hundredths. Then adds 15.",
   "9ca75648b4": "Give the first step: 3 tenths = 30 hundredths is written. Student finds 30 + ? = 52.",
-  "23fbaec8cd": "Give the first step: 4 tenths = 40 hundredths is written. Student adds 35 hundredths."
+  "23fbaec8cd": "Give the first step: 4 tenths = 40 hundredths is written. Student adds 35 hundredths.",
+  "3df81ac8e7": "Prerequisite first: 5 tenths = 50 hundredths. Then add 3 hundredths and compare with Aisha."
  }
 }

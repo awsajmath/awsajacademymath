@@ -78,16 +78,17 @@
  "warm-2": {
   "goal": "We find: 6,750 rounded to the nearest 1,000.",
   "steps": [
-   "6,750 is between 6,000 and 7,000.",
-   "Mark halfway: 6,500.",
-   "6,750 is after halfway.",
-   "6,750 is nearer 7,000 than 6,000.",
+   "Circle the thousands digit: 6.",
+   "Underline its neighbor: 7. The neighbor decides.",
+   "Look at 7. Is it 4 or less, or 5 or more? || 7 is 5 or more. Up the score.",
+   "6 thousands and 1 more is how many? || 7 thousands.",
+   "Every digit to the right of the thousands becomes 0.",
    "So 6,750 rounds to 7,000."
   ],
   "why": "6,750 is after halfway, 6,500, so it is nearer 7,000.",
   "say": [
-   "6,750 is between 6,000 and 7,000.",
-   "It is after halfway.",
+   "7 is 5 or more.",
+   "Up the score.",
    "6,750 rounds to 7,000."
   ],
   "answer": "6,750 rounds to 7,000."
@@ -710,6 +711,50 @@
    "Both are × 4: equivalent."
   ],
   "answer": "× 4 and × 4. Yes, 3/4 = 12/16.",
-  "keep": [{"k": "own", "marks": [["t", 182, 24, "?", "g", 34]]}, {"k": "own", "marks": [["t", 182, 24, "4", "b", 34], ["t", 182, 210, "?", "g", 34]]}, [{"k": "own", "h": 230, "marks": [["t", 182, 24, "4", "b", 34], ["t", 182, 210, "4", "b", 34]]}, {"k": "frac", "items": [[3, 4, "3/4"], [12, 16, "12/16"]]}], {"k": "own", "marks": [["t", 182, 24, "4", "b", 34], ["t", 182, 210, "4", "b", 34], ["ring", 330, 54, 98, 62]]}]
+  "keep": [{"k": "own", "marks": [["t", 182, 24, "?", "g", 34]]}, {"k": "own", "marks": [["t", 182, 24, "4", "b", 34], ["t", 182, 210, "?", "g", 34]]}, [{"k": "own", "h": 230, "marks": [["t", 182, 24, "4", "b", 34], ["t", 182, 210, "4", "b", 34]]}, {"k": "frac", "items": [[3, 4, "3/4"], [12, 16, "12/16"]]}], {"k": "own", "marks": [["t", 182, 24, "4", "b", 34], ["t", 182, 210, "4", "b", 34], ["ring", 330, 54, 98, 62]]}],
+  "pic": {"fp": "1yyz7o5", "make": [
+    ["Make 3/4: a strip in 4 equal parts, 3 colored.", {"k": "frac", "items": [[3, 4, "3/4"]]}],
+    ["Make 12/16: a strip of the same length in 16 parts, 12 colored.", {"k": "frac", "items": [[3, 4, "3/4"], [12, 16, "12/16", "g"]]}],
+    ["Cut each fourth into 4 small parts. How many small parts are colored?", {"k": "frac", "items": [[3, 4, "3/4", "o", 4], [12, 16, "12/16", "g"]]}],
+    ["Look where the color ends. Is it the same length?", [{"k": "frac", "items": [[3, 4, "3/4", "o", 4], [12, 16, "12/16", "g"]]}, {"k": "gk", "p": [["opt", ["same length", "not the same"], {"per": 2}]]}]]], "see": [
+    ["Look at 3/4 and 12/16. There is × on the top and the bottom.", {"k": "own"}],
+    ["Top numbers: 3 times what is 12?", {"k": "own", "marks": [["ring", 58, 68, 44, 46], ["ring", 222, 68, 56, 46], ["t", 182, 27, "?", "o", 34]]}],
+    ["3 × 4 = 12. Write 4. Bottom numbers: 4 times what is 16?", {"k": "own", "marks": [["t", 182, 27, "4", "b", 34], ["ring", 58, 121, 44, 46], ["ring", 222, 121, 56, 46], ["t", 182, 213, "?", "o", 34]]}],
+    ["Draw both. Cut each fourth into 4. Is the same amount shaded?", [{"k": "own", "marks": [["t", 182, 27, "4", "b", 34], ["t", 182, 213, "?", "o", 34]], "h": 200}, {"k": "frac", "items": [[3, 4, "3/4", "o", 4], [12, 16, "12/16", "g"]]}]],
+    ["So write the bottom number. Is it the same as the top? Circle.", {"k": "own", "marks": [["t", 182, 27, "4", "b", 34], ["t", 182, 213, "?", "o", 34], ["ring", 330, 54, 98, 62], ["ring", 330, 120, 98, 62]]}]]}
+ },
+ "youdo-8": {
+  "goal": "We find: the missing numbers. Then we say if 2/5 and 6/15 are equivalent.",
+  "steps": [
+   "Look at the top: 2 × 3 = 6.",
+   "Look at the bottom: 5 × 3 = 15.",
+   "Is it the same number? Yes, × 3 and × 3.",
+   "So 2/5 = 6/15. Circle Yes."
+  ],
+  "why": "The top and the bottom are multiplied by the same number, so the amount stays the same.",
+  "say": [
+   "The top is times 3.",
+   "The bottom is times 3.",
+   "They are equivalent."
+  ],
+  "answer": "× 3 and × 3. Yes, 2/5 = 6/15.",
+  "pic": {"first": true, "make": [["Fold a strip into 5 equal parts. Color 2 parts. This is 2/5.", {"k": "frac", "items": [[2, 5, "2/5", "o"]]}], ["Cut every part into 3 equal parts. Count all the parts and the colored parts.", {"k": "frac", "items": [[2, 5, "2/5", "o"], [6, 15, "6/15", "g"]]}], ["Look at the colored parts. Are they the same length?", {"k": "frac", "items": [[2, 5, "2/5", "o"], [6, 15, "6/15", "g"]]}]], "see": [["Look at the top numbers. 2 times what makes 6?", [{"k": "own", "marks": []}, {"k": "eq", "rows": ["2 × ? = 6"]}]], ["Look at the bottom numbers. 5 times what makes 15?", [{"k": "own", "marks": []}, {"k": "eq", "rows": ["5 × ? = 15"]}]], ["So is it the same number? Look at the 2 bars. Circle Yes or No.", {"k": "frac", "items": [[2, 5, "2/5", "o"], [6, 15, "6/15", "g"]]}]], "write": [[{"k": "own", "marks": []}, {"k": "eq", "rows": ["2 × ? = 6"]}], [{"k": "own", "marks": []}, {"k": "eq", "rows": ["5 × ? = 15"]}], {"k": "eq", "rows": ["2 × ? = 6", "5 × ? = 15"]}, {"k": "frac", "items": [[2, 5, "2/5", "o"], [6, 15, "6/15", "g"]]}]}
+ },
+ "youdo-9": {
+  "goal": "We find: the missing numbers. Then we say if 15/24 and 5/6 are equivalent.",
+  "steps": [
+   "Look at the top: 15 ÷ 3 = 5.",
+   "Look at the bottom: 24 ÷ 4 = 6.",
+   "Is it the same number? No, ÷ 3 and ÷ 4.",
+   "So 15/24 and 5/6 are not equivalent. Circle No."
+  ],
+  "why": "The top and the bottom must be divided by the same number. Check: 15/24 = 5/8, not 5/6.",
+  "say": [
+   "The top is divided by 3.",
+   "The bottom is divided by 4.",
+   "They are not equivalent."
+  ],
+  "answer": "÷ 3 and ÷ 4. No.",
+  "pic": {"first": true, "make": [["Take a strip in 24 equal parts. Color 15 parts. This is 15/24.", {"k": "frac", "items": [[15, 24, "15/24", "o"]]}], ["Take an equal strip in 6 equal parts. Color 5 parts. This is 5/6.", {"k": "frac", "items": [[15, 24, "15/24", "o"], [5, 6, "5/6", "g"]]}], ["Look at the colored parts. Are they the same length?", {"k": "frac", "items": [[15, 24, "15/24", "o"], [5, 6, "5/6", "g"]]}]], "see": [["Look at the top numbers. 15 divided by what makes 5?", [{"k": "own", "marks": []}, {"k": "eq", "rows": ["15 ÷ ? = 5"]}]], ["Look at the bottom numbers. 24 divided by what makes 6?", [{"k": "own", "marks": []}, {"k": "eq", "rows": ["24 ÷ ? = 6"]}]], ["So is it the same number? Look at the 2 bars. Circle Yes or No.", {"k": "frac", "items": [[15, 24, "15/24", "o"], [5, 6, "5/6", "g"]]}]], "write": [[{"k": "own", "marks": []}, {"k": "eq", "rows": ["15 ÷ ? = 5"]}], [{"k": "own", "marks": []}, {"k": "eq", "rows": ["24 ÷ ? = 6"]}], {"k": "eq", "rows": ["15 ÷ ? = 5", "24 ÷ ? = 6"]}, {"k": "frac", "items": [[15, 24, "15/24", "o"], [5, 6, "5/6", "g"]]}]}
  }
 }

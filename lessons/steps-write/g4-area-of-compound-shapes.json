@@ -165,9 +165,9 @@
   "goal": "We find: the area of the shape.",
   "steps": [
    "Draw a line to split the shape into 2 rectangles, A and B.",
-   "A is 8 rows of 2: 2 × 8 = 16 cm².",
-   "B is 5 rows of 6: 6 × 5 = 30 cm².",
-   "So 16 + 30 = 46. The area is 46 cm²."
+   "A is 8 rows of 3: 3 × 8 = 24 cm².",
+   "B is 4 rows of 5: 5 × 4 = 20 cm².",
+   "So 24 + 20 = 44. The area is 44 cm²."
   ],
   "why": "The 2 rectangles cover the whole shape. Add the 2 areas.",
   "say": [
@@ -175,9 +175,9 @@
    "Find each area.",
    "Add the 2 areas."
   ],
-  "answer": "The area is 46 cm².",
-  "note": "The answer key is empty. The answer (46 cm²) is worked out from the card's numbers.",
-  "keep": [{"k": "own", "marks": [["line", 172.2, 146.4, 172.2, 296.4, "r"], ["t", 142.2, 180, "A", "k", 34], ["t", 262, 222, "B", "k", 34]]}, [{"k": "own", "h": 260, "marks": [["fill", 112.2, 56.4, 60, 240, "o"], ["line", 172.2, 146.4, 172.2, 296.4, "r"], ["t", 142.2, 180, "A", "k", 34], ["t", 262, 222, "B", "k", 34]]}, {"k": "eq", "rows": ["A: 2 × 8 = 16 cm²"]}], [{"k": "own", "h": 260, "marks": [["fill", 112.2, 56.4, 60, 240, "o"], ["fill", 172.2, 146.4, 180, 150, "g"], ["line", 172.2, 146.4, 172.2, 296.4, "r"], ["t", 142.2, 180, "A", "k", 34], ["t", 262, 222, "B", "k", 34]]}, {"k": "eq", "rows": ["B: 6 × 5 = 30 cm²"]}], [{"k": "own", "h": 260, "marks": [["fill", 112.2, 56.4, 60, 240, "o"], ["fill", 172.2, 146.4, 180, 150, "g"], ["line", 172.2, 146.4, 172.2, 296.4, "r"], ["t", 142.2, 180, "A", "k", 34], ["t", 262, 222, "B", "k", 34]]}, {"k": "eq", "rows": ["16 + 30 = 46 cm²"]}]]
+  "answer": "The area is 44 cm².",
+  "note": "The answer key is empty. The answer (44 cm²) is worked out from the card's numbers.",
+  "keep": [{"k": "shape", "shapes": [{"p": [[0, 0], [8, 0], [8, 4], [3, 4], [3, 8], [0, 8]], "sides": ["8 cm", "4 cm", "5 cm", "4 cm", "3 cm", "8 cm"], "cut": [[3, 0, 3, 4]]}]}, [{"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 8], [0, 8]], "sides": ["3 cm", "8 cm", "", ""], "in": "A"}]}, {"k": "eq", "rows": ["3 × 8 = 24"]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [5, 4], [0, 4]], "sides": ["5 cm", "4 cm", "", ""], "in": "B"}]}, {"k": "eq", "rows": ["5 × 4 = 20"]}], {"k": "eq", "rows": ["24 + 20 = 44"]}]
  },
  "exit-1": {
   "goal": "We find: the area of the shape.",
@@ -457,5 +457,24 @@
     ["So work out each one. Circle all that match the area of the shape.", [{"k": "own"}, {"k": "cards", "items": ["3 × 8 + 4 × 3", "7 × 3 + 3 × 5", "7 × 8 − 4 × 5", "7 × 8"], "w": 2}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We decide: which calculation finds the area of the shape.",
+  "steps": [
+   "Split the shape into 2 rectangles.",
+   "Rectangle A is 3 by 8: 3 × 8.",
+   "Rectangle B is 7 by 5: 7 × 5.",
+   "10 × 8 counts the empty corner too.",
+   "So circle b) 3 × 8 + 7 × 5."
+  ],
+  "why": "The 2 rectangles cover the shape with no gap and no extra corner.",
+  "say": [
+   "A is 3 × 8.",
+   "B is 7 × 5.",
+   "I circle b."
+  ],
+  "answer": "b) 3 × 8 + 7 × 5.",
+  "ask": "Which calculation finds the area of this shape? Circle it. // {a) 3 × 8 + 10 × 5|*b) 3 × 8 + 7 × 5|c) 10 × 8}",
+  "pic": {"fp": "t1ihs7", "first": true, "make": [["Draw the shape on squared paper. 1 square is 1 square meter.", {"k": "shape", "shapes": [{"p": [[0, 0], [10, 0], [10, 5], [3, 5], [3, 8], [0, 8]], "grid": true}]}], ["Cut it into 2 rectangles.", {"k": "shape", "shapes": [{"p": [[0, 0], [10, 0], [10, 5], [3, 5], [3, 8], [0, 8]], "grid": true, "cut": [[3, 0, 3, 5]]}]}], ["Look at A and B. How wide is each one? How tall?", {"k": "shape", "shapes": [{"p": [[0, 0], [3, 0], [3, 8], [0, 8]], "grid": true, "t": "A"}, {"p": [[0, 0], [7, 0], [7, 5], [0, 5]], "grid": true, "t": "B"}]}]], "see": [["Look at the shape. Read the length of each side.", {"k": "own", "marks": []}], ["Draw a line to make 2 rectangles, A and B.", {"k": "own", "marks": [["line", 183.7, 146.4, 183.7, 296.4, "r"], ["t", 138.7, 180, "A", "r", 34], ["t", 288, 222, "B", "b", 34]]}], ["Look at A. How wide is it? How tall is it?", {"k": "own", "marks": [["line", 183.7, 146.4, 183.7, 296.4, "r"], ["t", 138.7, 180, "A", "r", 34], ["t", 288, 222, "B", "b", 34], ["path", "M93.7,56.4 H183.7 V296.4 H93.7 Z", "r"]]}], ["Look at B. It does not go under A. How wide is it? How tall?", {"k": "own", "marks": [["line", 183.7, 146.4, 183.7, 296.4, "r"], ["t", 138.7, 180, "A", "r", 34], ["t", 288, 222, "B", "b", 34], ["path", "M183.7,146.4 H393.7 V296.4 H183.7 Z", "b"]]}], ["So circle the calculation that adds the area of A and the area of B.", {"k": "own", "marks": [["line", 183.7, 146.4, 183.7, 296.4, "r"], ["t", 138.7, 180, "A", "r", 34], ["t", 288, 222, "B", "b", 34]]}]], "write": [{"k": "own", "marks": [["line", 183.7, 146.4, 183.7, 296.4, "r"], ["t", 138.7, 180, "A", "r", 34], ["t", 288, 222, "B", "b", 34]]}, {"k": "own", "marks": [["path", "M93.7,56.4 H183.7 V296.4 H93.7 Z", "r"], ["t", 138.7, 180, "A", "r", 34], ["t", 138.7, 222, "3 × 8", "r", 26], ["line", 183.7, 146.4, 183.7, 296.4, "r"]]}, {"k": "own", "marks": [["line", 183.7, 146.4, 183.7, 296.4, "r"], ["path", "M183.7,146.4 H393.7 V296.4 H183.7 Z", "b"], ["t", 138.7, 180, "A", "r", 34], ["t", 138.7, 222, "3 × 8", "r", 26], ["t", 288, 200, "B", "b", 34], ["t", 288, 242, "7 × 5", "b", 26]]}, {"k": "own", "marks": [["line", 183.7, 146.4, 183.7, 296.4, "r"], ["t", 138.7, 180, "A", "r", 34], ["t", 288, 222, "B", "b", 34], ["path", "M183.7,56.4 H393.7 V146.4 H183.7 Z", "o"]]}, {"k": "own", "marks": [["line", 183.7, 146.4, 183.7, 296.4, "r"], ["path", "M93.7,56.4 H183.7 V296.4 H93.7 Z", "r"], ["path", "M183.7,146.4 H393.7 V296.4 H183.7 Z", "b"], ["t", 138.7, 180, "A", "r", 34], ["t", 138.7, 222, "3 × 8", "r", 26], ["t", 288, 200, "B", "b", 34], ["t", 288, 242, "7 × 5", "b", 26]]}]}
  }
 }

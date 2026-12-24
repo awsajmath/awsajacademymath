@@ -212,7 +212,7 @@
     function read(el) {
       if (!el) return null;
       const c = el.cloneNode(true), pic = [];
-      c.querySelectorAll('style, script, .badge, .wtag, .st, .ps-btn, .psb, .pm, .np-strip, .bar').forEach(x => x.remove());
+      c.querySelectorAll('style, script, .badge, .pp-n, .wtag, .st, .ps-btn, .psb, .pm, .np-strip, .bar, .ms-n, .ms-ck, .ms-key, .wk').forEach(x => x.remove());
       [...c.querySelectorAll('svg')].filter(v => !v.parentElement || !v.parentElement.closest('svg')).forEach(v => { v.querySelectorAll('text').forEach(t => pic.push(t.textContent.trim())); v.remove(); });
       c.querySelectorAll('.svgx').forEach(v => { pic.push(...(v.dataset.t || '').split('|').filter(Boolean)); v.remove(); });   // (tests: a picture kept as its words)
       // the ends of a drawn number line come before the sum: "0 1 3 8 + 4 8" is 3/8 + 4/8 on a line from 0 to 1, not 1 3/8
@@ -1069,7 +1069,7 @@
       const Fp = Ip.filter(x => !x.int), F0 = F.length ? F : Fp.length < 5 ? Fp : [];
       if (F0.length && (AF.length || bx.length) && !ch.length) {
         const X = F0.slice(0, 4), dec = DEC(X), mixed = X.some(x => x.mix), o = { dec, mixed, on: /\bcount on\b/i.test(raw) }, C = [], sumOf = L => { const D = L.reduce((a, x) => lcm(a, x.d), 1); return Object.assign(item(L.map(x => x.t).join(' + '), D, L.reduce((a, x) => a + x.c * D / x.d, 0), { dec, mix: false }), L.length > 1 ? { L: L.map(x => x.t) } : {}); };
-        const less = /\b(left|remains?|remaining|than|difference|gives?|gave|eats?|ate|uses?|used|cuts?|spills?|takes?|pours?|loses?|further|rest|still|other part|subtract|take away|count back|away|how (?:many|much) more)\b/i.test(q), more = /\b(total|altogether|in all|sum|add|adds|then|and|count on|start|how far|how long|how much|part-whole|join|both|together)\b/i.test(q) || RP.some(r => r.op.includes('+')), times = /\b(each|every|times|per|needs?|altogether|for 1|packs?|groups?|same)\b/i.test(q) || RP.some(r => r.op.includes('×'));
+        const less = /\b(left|remains?|remaining|than|difference|gives?|gave|eats?|ate|uses?|used|cuts?|spills?|takes?|pours?|loses?|further|farther|rest|still|other part|subtract|take away|count back|away|how (?:many|much) more)\b/i.test(q), more = /\b(total|altogether|in all|sum|add|adds|then|and|count on|start|how far|how long|how tall|grows|how much|part-whole|join|both|together)\b/i.test(q) || RP.some(r => r.op.includes('+')), times = /\b(each|every|times|per|needs?|altogether|for 1|packs?|groups?|same)\b/i.test(q) || RP.some(r => r.op.includes('×'));
         if (X.length >= 2) { const s = () => pAdd(X, o), t = () => X.length > 2 ? pSub(X[0], sumOf(X.slice(1)), o) : X[0].v >= X[1].v ? pSub(X[0], X[1], o) : pSub(X[1], X[0], o); C.push(...(less ? (more ? [t, s] : [t]) : more ? [s] : [])); if (less) C.push(() => pMiss(sumOf(X), item('1', 1, 1), o)); }
         if (X.length < 3) N.filter(x => x.c > 1 && x.c <= 12).slice(0, 2).forEach(n => { C.push(...(less ? [() => pSub(n, X[0], o)] : []), ...(more && X.length === 1 ? [() => pAdd([X[0], n], o)] : []), () => (dec || !times ? null : pMul(X[0], n.c, { first: 'n', mixed })), () => (dec || X[0].mix || !/share|equal|each|split|divid/i.test(q) ? null : pDivF(X[0], n.c)), () => (dec || !/each|how many/i.test(q) ? null : pDivW(n.c, X[0]))); });
         if (X[0].v < 1 && X.length === 1 && (less || /whole|complement|make 1/i.test(q)) && !/(is|are) shaded/i.test(q)) C.push(() => pMiss(X[0], item('1', 1, 1), o));

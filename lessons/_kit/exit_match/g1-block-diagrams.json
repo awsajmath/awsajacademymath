@@ -1,0 +1,145 @@
+{
+ "id": "G1_Block_diagrams",
+ "module": "g1_block_diagrams",
+ "new": {
+  "exit-0": {
+   "item": "dict(prompt=\"Find how many more like yellow than red.\", svg=blocks([\"yellow\", \"red\"], [10, 3], top=12, cw=110, bh=20, cols=[\"#ffd84d\", \"#ef7f6c\"]), work=big(\"{B} more\"), a=\"10 − 3 = 7 more\")",
+   "num": {
+    "11": "10",
+    "5": "3",
+    "6": "7"
+   },
+   "fix": [
+    [
+     "Writing 16",
+     "Writing 13"
+    ]
+   ],
+   "g3": {
+    "ask": "How many more like yellow than red?",
+    "right": "1: 10 − 3 = 7 more · 2: 3",
+    "mistake": "Writes 13, adding the columns."
+   },
+   "keep": [
+    {
+     "k": "own"
+    },
+    {
+     "k": "own"
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "bar",
+       [
+        [
+         "yellow",
+         [
+          [
+           10,
+           "10",
+           "y"
+          ]
+         ]
+        ],
+        [
+         "red",
+         [
+          [
+           3,
+           "3",
+           "r"
+          ]
+         ]
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "bar",
+       [
+        [
+         "yellow",
+         [
+          [
+           10,
+           "10",
+           "y"
+          ]
+         ]
+        ],
+        [
+         "red",
+         [
+          [
+           3,
+           "3",
+           "r"
+          ],
+          [
+           7,
+           "?",
+           "e"
+          ]
+         ]
+        ]
+       ]
+      ],
+      [
+       "eq",
+       "10 − 3 = [?]",
+       38
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "bar",
+       [
+        [
+         "yellow",
+         [
+          [
+           10,
+           "10",
+           "y"
+          ]
+         ]
+        ],
+        [
+         "red",
+         [
+          [
+           3,
+           "3",
+           "r"
+          ],
+          [
+           7,
+           "7",
+           "e"
+          ]
+         ]
+        ]
+       ]
+      ],
+      [
+       "eq",
+       "10 − 3 = {b:7}",
+       38
+      ]
+     ]
+    }
+   ],
+   "line": "Yellow 10, red 3: 7 more. Finds the gap.",
+   "materials": "13 linking cubes"
+  }
+ }
+}

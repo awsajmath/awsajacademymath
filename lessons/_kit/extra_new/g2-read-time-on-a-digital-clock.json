@@ -1,0 +1,458 @@
+{
+ "id": "G2_Read_time_on_a_digital_clock",
+ "module": "g2_read_time_on_a_digital_clock",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Draw the hands. Show the time.\", svg=drawd(\"1:50\"), work=\"\", a=\"minute hand on 10; hour hand between 1 and 2\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;1:50&quot;, &quot;digital&quot;: true, &quot;hands&quot;: true}]\"></div><h4>Introduce</h4><p>In this problem we draw the hands.</p><h4>Teaching point</h4><p>1:50: minute hand on 10; hour hand past 1, nearer 2.</p><h4>How to do it</h4><ol><li>Minutes 50: count in 5s to 10.</li><li>Hour hand past 1.</li><li>Draw both.</li></ol><h4>ELL access</h4><p>Students say: “Each number is / *5 more minutes*. / 50 minutes: long hand on [10]. | Long hand on [10]. / Short hand between [1 and 2].”</p><h4>Tier 2-3 access</h4><p>Fewer: draw the long hand only (count in 5s to 50). Then the short hand.</p><h4>Watch for</h4><p>Minute hand on 5 (50 read as 5). Response: “Count in 5s to 50.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;1:50&quot;, &quot;digital&quot;: true, &quot;hands&quot;: true}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Read 1:50: 50 minutes past 1.</li><li>Count in 5s around a toy clock to 50.</li><li>Stop the long hand there.</li><li>Move the short hand past the hour number.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;hands&quot;: true, &quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;12:00&quot;}]\"></div><h5>Visual</h5><ol><li>Count in 5s around the slide clock to 50.</li><li>Draw the long hand there.</li><li>Draw the short hand past the hour number.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;hands&quot;: true, &quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;12:00&quot;}]\"></div><h5>Teacher words</h5><p>“Long hand: minutes. Short hand: hours.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;1:50&quot;, &quot;digital&quot;: true, &quot;hands&quot;: true}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 60, &quot;step&quot;: 5, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [50], &quot;jumps&quot;: [[0, 5, &quot;+5&quot;], [5, 10, &quot;+5&quot;], [10, 15, &quot;+5&quot;], [15, 20, &quot;+5&quot;], [20, 25, &quot;+5&quot;], [25, 30, &quot;+5&quot;], [30, 35, &quot;+5&quot;], [35, 40, &quot;+5&quot;], [40, 45, &quot;+5&quot;], [45, 50, &quot;+5&quot;]]}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 10, &quot;each&quot;: 5, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 50}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Use the clock to show the time.&quot;, &quot;correct_when&quot;: &quot;Builds it: minute hand on 10; hour hand between 1 and 2&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;1:50&quot;, &quot;digital&quot;: true, &quot;hands&quot;: true}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: where the hands go for 1:50.",
+    "steps": [
+     "Read the digital clock: 1:50. The hour is before the :. The minutes are after it.",
+     "1:50 is 50 minutes past 1.",
+     "Count in 5s from 12: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50. Stop there.",
+     "The short hand has gone more than half way to the next number.",
+     "So draw both hands: the long hand points to 10, and the short hand is between 1 and 2."
+    ],
+    "why": "50 minutes past 1: the long hand counts the minutes, and the short hand has gone past 1.",
+    "say": [
+     "The long hand shows the minutes.",
+     "The short hand shows the hour.",
+     "Draw 1:50."
+    ],
+    "answer": "The long hand points to 10. The short hand is between 1 and 2."
+   },
+   "g3": {
+    "say": "Count in 5s to find 50 minutes on the clock.",
+    "ask": "Where does the minute hand go?",
+    "right": "minute hand on 10; hour hand between 1 and 2",
+    "mistake": "Puts the minute hand on 5: reads 50 minutes as 5."
+   },
+   "materials": "1 clock"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(prompt=\"Hamad writes 25 past 7 as 25:7. Circle True or False.\", svg=None, work=TF + DIG, a=\"False. 7:25\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;7:25&quot;, &quot;digital&quot;: true, &quot;hands&quot;: true}]\"></div><h4>Introduce</h4><p>In this problem we check Hamad.</p><h4>Teaching point</h4><p>The hour comes first: 7:25.</p><h4>How to do it</h4><ol><li>Hour first.</li><li>Circle False.</li><li>Write 7 : 25.</li></ol><h4>ELL access</h4><p>Students say: “The *hour* comes first, / then the minutes. | 25:7 is [false]. / 25 past 7 is [7:25].”</p><h4>Tier 2-3 access</h4><p>Pair it: 7:00, then 7:25. Ask, which number comes first?</p><h4>Watch for</h4><p>Agreeing with Hamad. Response: “Which comes first?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;7:25&quot;, &quot;digital&quot;: true, &quot;hands&quot;: true}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Set a toy clock to 25 past 7.</li><li>Find the hour.</li><li>Find the minutes.</li><li>Write the hour first, then the minutes.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;digital&quot;: false, &quot;hands&quot;: true, &quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;7:25&quot;}]\"></div><h5>Visual</h5><ol><li>Draw a digital box.</li><li>Label the hour side and the minutes side.</li><li>Write each number on its side.</li><li>Compare your time with 25:7.</li></ol><h5>Teacher words</h5><p>“Hour first, then minutes.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;7:00&quot;, &quot;task&quot;: {&quot;t&quot;: &quot;list&quot;, &quot;at&quot;: &quot;7:00&quot;, &quot;rows&quot;: [[&quot;hour&quot;, &quot;7&quot;], [&quot;minutes&quot;, &quot;25&quot;]], &quot;steps&quot;: [{&quot;say&quot;: &quot;We want 25 past 7. The short hand is past [o:7]. The hour is 7.&quot;, &quot;at&quot;: &quot;7:25&quot;, &quot;upto&quot;: 0, &quot;hi&quot;: 0}, {&quot;say&quot;: &quot;Count in 5s to the long hand: 5, 10, 15, 20, 25. The minutes are [g:25].&quot;, &quot;at&quot;: &quot;7:25&quot;, &quot;upto&quot;: 1, &quot;hi&quot;: 1}, {&quot;say&quot;: &quot;The hour goes first: [a:7:25]. Hamad wrote the minutes first. It is [a:False].&quot;, &quot;at&quot;: &quot;7:25&quot;, &quot;upto&quot;: 1, &quot;wins&quot;: [0, 1], &quot;why&quot;: &quot;A digital clock shows hour, then minutes.&quot;, &quot;echo&quot;: &quot;Hour first: *7:25*.&quot;}], &quot;ans&quot;: [&quot;7:25&quot;], &quot;h&quot;: &quot;25 past 7:&quot;, &quot;show&quot;: &quot;7:25&quot;}}, {&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;Hour&quot;, &quot;Minutes&quot;], &quot;rows&quot;: [&quot;Hamad&quot;, &quot;25 past 7&quot;], &quot;data&quot;: [[&quot;25&quot;, &quot;7&quot;], [&quot;7&quot;, &quot;?&quot;]], &quot;corner&quot;: &quot;Time&quot;, &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Time&quot;, &quot;Hour&quot;, &quot;Minutes&quot;], &quot;rows&quot;: [[&quot;Hamad&quot;, &quot;25&quot;, &quot;7&quot;], [&quot;25 past 7&quot;, &quot;7@1&quot;, &quot;25@2&quot;]], &quot;hl&quot;: [0, 1, 1], &quot;say&quot;: [&quot;Hamad wrote {25:7}. Hamad put 25 in the hour place.&quot;, &quot;A digital clock shows the hour first. The hour is |7|.&quot;, &quot;25 past means 25 minutes. Write [7:25]. Hamad is not right: [False]. // Hour first, then minutes. // 25 past 7 is *7:25*.&quot;], &quot;eq&quot;: [&quot;25 past 7:&quot;, &quot;7:25&quot;]}}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Show true or false.&quot;, &quot;choices&quot;: [&quot;true&quot;, &quot;false&quot;], &quot;answer&quot;: &quot;false&quot;, &quot;correct_when&quot;: &quot;Shows false: False. 7:25&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;7:25&quot;, &quot;digital&quot;: true, &quot;hands&quot;: true}, &quot;pics&quot;: {&quot;true&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M18 52 L42 76 L84 26\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;false&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M24 24 L76 76 M76 24 L24 76\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is 25 past 7 written 25:7?",
+    "steps": [
+     "The hour comes first: 7.",
+     "Then the minutes: 25.",
+     "25:7 has the minutes first.",
+     "So circle False. The time is 7:25."
+    ],
+    "why": "A digital clock shows the hour, then the minutes.",
+    "say": [
+     "The hour comes first.",
+     "Then the minutes.",
+     "25 past 7 is 7:25."
+    ],
+    "answer": "False. 25 past 7 is 7:25.",
+    "ask": "Hamad writes 25 past 7 as 25:7. Circle True or False. {True|*False} // [7] : [25]",
+    "pic": {
+     "fp": "k1q488",
+     "first": true,
+     "make": [
+      [
+       "Set a clock to 25 past 7.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "clk",
+          7,
+          25,
+          {
+           "r": 100,
+           "lab": "25 past 7"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Read the hour. Then read the minutes.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "clk",
+           7,
+           25,
+           {
+            "r": 88,
+            "lab": "25 past 7"
+           }
+          ],
+          [
+           "col",
+           [
+            "pv",
+            [
+             "Hour",
+             "Minutes"
+            ],
+            [
+             [
+              "?",
+              "?"
+             ]
+            ],
+            {}
+           ]
+          ],
+          {
+           "gap": 40
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at what Hamad writes. Which number comes first?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "clk",
+           7,
+           25,
+           {
+            "r": 88,
+            "lab": "25 past 7"
+           }
+          ],
+          [
+           "col",
+           [
+            "t",
+            "Hamad writes:",
+            "k",
+            24
+           ],
+           [
+            "dig",
+            "25:7"
+           ]
+          ],
+          {
+           "gap": 40
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "A digital clock has the hour first, then the minutes.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "pv",
+          [
+           "Hour",
+           "Minutes"
+          ],
+          [
+           [
+            "",
+            ""
+           ]
+          ],
+          {}
+         ]
+        ]
+       }
+      ],
+      [
+       "The time is 25 past 7. Which number is the hour?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "t",
+          "25 past 7",
+          "b",
+          34
+         ],
+         [
+          "pv",
+          [
+           "Hour",
+           "Minutes"
+          ],
+          [
+           [
+            "?",
+            ""
+           ]
+          ],
+          {}
+         ]
+        ]
+       }
+      ],
+      [
+       "Which number is the minutes?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "t",
+          "25 past 7",
+          "b",
+          34
+         ],
+         [
+          "pv",
+          [
+           "Hour",
+           "Minutes"
+          ],
+          [
+           [
+            "?",
+            "?"
+           ]
+          ],
+          {}
+         ]
+        ]
+       }
+      ],
+      [
+       "So write the hour, then the minutes. Is it 25:7? Circle True or False.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "pv",
+           [
+            "Hour",
+            "Minutes"
+           ],
+           [
+            [
+             "?",
+             "?"
+            ]
+           ],
+           {}
+          ],
+          [
+           "col",
+           [
+            "t",
+            "Hamad writes:",
+            "k",
+            24
+           ],
+           [
+            "dig",
+            "25:7"
+           ]
+          ],
+          {
+           "gap": 40
+          }
+         ],
+         [
+          "opt",
+          [
+           "True",
+           "False"
+          ],
+          {
+           "per": 2
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "t",
+         "25 past 7",
+         "b",
+         34
+        ],
+        [
+         "pv",
+         [
+          "Hour",
+          "Minutes"
+         ],
+         [
+          [
+           "7",
+           ""
+          ]
+         ],
+         {}
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "t",
+         "25 past 7",
+         "b",
+         34
+        ],
+        [
+         "pv",
+         [
+          "Hour",
+          "Minutes"
+         ],
+         [
+          [
+           "7",
+           "25"
+          ]
+         ],
+         {}
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "pv",
+          [
+           "Hour",
+           "Minutes"
+          ],
+          [
+           [
+            "7",
+            "25"
+           ]
+          ],
+          {}
+         ],
+         [
+          "col",
+          [
+           "t",
+           "Hamad writes:",
+           "k",
+           24
+          ],
+          [
+           "dig",
+           "25:7"
+          ]
+         ],
+         {
+          "gap": 40
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "pv",
+          [
+           "Hour",
+           "Minutes"
+          ],
+          [
+           [
+            "7",
+            "25"
+           ]
+          ],
+          {}
+         ],
+         [
+          "dig",
+          "7:25"
+         ],
+         {
+          "gap": 40
+         }
+        ],
+        [
+         "opt",
+         [
+          "True",
+          "False"
+         ],
+         {
+          "per": 2
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Think about which number goes first on a digital clock.",
+    "ask": "Is Hamad right?",
+    "right": "False. 7:25",
+    "mistake": "Circles True: writes the numbers in the order we say them."
+   },
+   "materials": "1 clock"
+  },
+  {
+   "for": "wedo-2",
+   "k": 7,
+   "item": "dict(prompt=\"Draw the hands. Show the time.\", svg=drawd(\"8:20\"), work=\"\", a=\"minute hand on 4; hour hand between 8 and 9\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;8:20&quot;, &quot;digital&quot;: true, &quot;hands&quot;: true}]\"></div><h4>Introduce</h4><p>In this problem we draw the hands.</p><h4>Teaching point</h4><p>8:20: minute hand on 4, hour hand nearer 8.</p><h4>How to do it</h4><ol><li>Minute hand on 4.</li><li>Hour hand past 8.</li></ol><h4>ELL access</h4><p>Students say: “Each number is / *5 more minutes*. / 20 minutes: long hand on [4]. | Long hand on [4]. / Short hand between [8 and 9].” Read the question aloud.</p><h4>Tier 2-3 access</h4><p>Fewer: draw the long hand only (count in 5s to 20). Then the short hand.</p><h4>Watch for</h4><p>Minute hand on 2. Note it.</p><h4>This shows</h4><p>Draws a digital time.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;8:20&quot;, &quot;digital&quot;: true, &quot;hands&quot;: true}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Read 8:20: 20 minutes past 8.</li><li>Count in 5s around a toy clock to 20.</li><li>Stop the long hand there.</li><li>Move the short hand past the hour number.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;hands&quot;: true, &quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;12:00&quot;}]\"></div><h5>Visual</h5><ol><li>Count in 5s around the slide clock to 20.</li><li>Draw the long hand there.</li><li>Draw the short hand past the hour number.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;hands&quot;: true, &quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;12:00&quot;}]\"></div><h5>Teacher words</h5><p>“Long hand: minutes. Short hand: hours.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;8:20&quot;, &quot;digital&quot;: true, &quot;hands&quot;: true}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 60, &quot;step&quot;: 5, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [20], &quot;jumps&quot;: [[0, 5, &quot;+5&quot;], [5, 10, &quot;+5&quot;], [10, 15, &quot;+5&quot;], [15, 20, &quot;+5&quot;]]}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 4, &quot;each&quot;: 5, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 20}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Use the clock to show the time.&quot;, &quot;correct_when&quot;: &quot;Builds it: minute hand on 4; hour hand between 8 and 9&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;8:20&quot;, &quot;digital&quot;: true, &quot;hands&quot;: true}, &quot;key&quot;: &quot;exit-1&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: where the hands go for 8:20.",
+    "steps": [
+     "Read the digital clock: 8:20. The hour is before the :. The minutes are after it.",
+     "8:20 is 20 minutes past 8.",
+     "Count in 5s from 12: 5, 10, 15, 20. Stop there.",
+     "The short hand has gone less than half way to the next number.",
+     "So draw both hands: the long hand points to 4, and the short hand is between 8 and 9."
+    ],
+    "why": "20 minutes past 8: the long hand counts the minutes, and the short hand has gone past 8.",
+    "say": [
+     "The long hand shows the minutes.",
+     "The short hand shows the hour.",
+     "Draw 8:20."
+    ],
+    "answer": "The long hand points to 4. The short hand is between 8 and 9."
+   },
+   "g3": {
+    "say": "Count in 5s to find 20 minutes on the clock.",
+    "ask": "Where does the minute hand go?",
+    "right": "minute hand on 4; hour hand between 8 and 9",
+    "mistake": "Puts the minute hand on 2: reads 20 minutes as 2."
+   },
+   "materials": "1 clock"
+  }
+ ],
+ "drop": [
+  "exit-1"
+ ]
+}

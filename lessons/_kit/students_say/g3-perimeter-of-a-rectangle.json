@@ -25,6 +25,8 @@
   "00811fd7c3": "7 + 3 is only [half] / the way around. | 7 + 3: [False]. / 2 × (7 + 3): [True]. / 20 cm: [True].",
   "a362d1a54e": "Length + width, / then *double*. | a: [20], b: [20], / c: [22], d: [20]. / I circle [a], [b] and [d].",
   "2eb4640399": "*Different* shapes can have / the same perimeter. | 6 + 4 = [10]. / 8 + 2 = [10]. / A and B are both [20] cm.",
-  "403314de54": "Take away the 2 lengths, / then *halve*. | 2 × 11 = [22]. / 30 − [22] = [8]. / [8] ÷ 2 = [4] cm."
+  "403314de54": "Take away the 2 lengths, / then *halve*. | 2 × 11 = [22]. / 30 − [22] = [8]. / [8] ÷ 2 = [4] cm.",
+  "d8de4c7552": "Perimeter needs / 2 lengths and *2 widths*. | 2 × (9 + 5) / = [28] cm. / I circle [d].",
+  "2a0dacc8aa": "A square has / 4 *equal* sides. | 4 × 7 = [28] m. / It is [False]."
  }
 }

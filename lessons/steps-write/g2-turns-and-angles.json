@@ -105,7 +105,7 @@
    "Move 1 letter clockwise: N to E.",
    "So Aisha faces E."
   ],
-  "why": "N, E, S and W go round the circle, and each quarter turn moves 1 letter.",
+  "why": "N, E, S and W go around the circle, and each quarter turn moves 1 letter.",
   "say": [
    "Start at N.",
    "Quarter turn clockwise: 1 letter.",
@@ -137,7 +137,7 @@
   "goal": "We decide: which turn is N to E.",
   "steps": [
    "The gray arrow points N: the start. The red arrow points E: the end.",
-   "Go round the short way: N to E. Count the quarters: 1.",
+   "Go around the short way: N to E. Count the quarters: 1.",
    "It goes the way clock hands go: clockwise.",
    "So circle a) quarter turn clockwise."
   ],
@@ -174,7 +174,7 @@
    "Move 2 letters: 1 to E, 2 to S.",
    "So the arrow faces S."
   ],
-  "why": "N, E, S and W go round the circle, and a half turn moves 2 letters.",
+  "why": "N, E, S and W go around the circle, and a half turn moves 2 letters.",
   "say": [
    "A half turn is 2 quarters.",
    "N to E to S.",
@@ -240,7 +240,7 @@
    "Move 1 letter clockwise: E to S.",
    "So the arrow faces S."
   ],
-  "why": "N, E, S and W go round the circle, and each quarter turn moves 1 letter.",
+  "why": "N, E, S and W go around the circle, and each quarter turn moves 1 letter.",
   "say": [
    "Start at E.",
    "Quarter turn clockwise: 1 letter.",
@@ -274,7 +274,7 @@
    "2 quarters make a half turn. Clock hands always turn clockwise.",
    "So circle b) half turn clockwise."
   ],
-  "why": "The clock has 4 quarters, and 12 to 6 is 2 of them: halfway round.",
+  "why": "The clock has 4 quarters, and 12 to 6 is 2 of them: halfway around.",
   "say": [
    "12 to 3, 6.",
    "That is 2 quarters.",
@@ -331,7 +331,9 @@
    "A full turn faces the same way.",
    "2 quarters make a half turn."
   ],
-  "answer": "True, True, False. 2 quarter turns make a half turn."
+  "answer": "True, True, False. 2 quarter turns make a half turn.",
+  "keep": [0, 1, {"k": "gk", "p": [["row", ["turn", 0, 180, "2 quarter turns: half turn"], ["turn", 0, 270, "three-quarter turn"], {"gap": 40}]]}, {"k": "gk", "p": [["tbl", [["Sentence", "True or false"], ["4 quarter turns = 1 full turn", "?"], ["full turn: same way", "?"], ["2 quarter turns = three-quarter turn", "?"]], {}]]}],
+  "fill": ["True", "True", "False"]
  },
  "pre-2": {
   "goal": "We find: how many quarters make 1 whole circle.",

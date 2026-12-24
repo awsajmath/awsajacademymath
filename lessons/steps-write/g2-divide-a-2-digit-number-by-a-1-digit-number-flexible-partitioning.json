@@ -329,7 +329,8 @@
    "27 is a multiple of 3.",
    "Both parts divide by 3."
   ],
-  "answer": "a) 60 and 27 are multiples of 3."
+  "answer": "a) 60 and 27 are multiples of 3.",
+  "keep": [{"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "group 1"}], ["b10", 0, 2, 0, {"lab": "group 2"}], ["b10", 0, 2, 0, {"lab": "group 3"}], {"gap": 40}], ["eq", "60 ÷ 3 = {b:20}", 32]]}, {"k": "gk", "p": [["grp", 3, 9, {}], ["eq", "27 ÷ 3 = {b:9}", 32]]}, 1, 2, {"k": "gk", "p": [["opt", [["a) 60 and 27 are multiples of 3", "now"], ["b) 60 and 27 are even", "dim"], ["c) 87 is big", "dim"]], {"per": 1, "z": 24}], ["eq", "60 ÷ 3 = 20       27 ÷ 3 = 9", 26], ["eq", "20 + 9 = {b:29}", 30]]}]
  },
  "wedo-2": {
   "goal": "We find: the parts that help with 54 ÷ 3.",
@@ -346,7 +347,8 @@
    "30 and 24 are multiples of 3.",
    "10 + 8 = 18."
   ],
-  "answer": "b) 30 and 24. Both are multiples of 3."
+  "answer": "b) 30 and 24. Both are multiples of 3.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["opt", ["a) 50 and 4", "b) 30 and 24", "c) 40 and 14"], {"z": 26, "w": 640}], ["eq", "30 ÷ 3 = 10       24 ÷ 3 = 8", 28], ["eq", "10 + 8 = {b:18}", 32]]}]
  },
  "wedo-3": {
   "goal": "We decide: is 78 ÷ 3 = 25 true?",
@@ -382,7 +384,8 @@
    "40 and 24: yes.",
    "32 and 32: yes."
   ],
-  "answer": "b) 40 and 24, and c) 32 and 32."
+  "answer": "b) 40 and 24, and c) 32 and 32.",
+  "keep": [{"k": "gk", "p": [["nl", 0, 64, 4, {"l": 4}], ["t", "multiples of 4", "k", 24]]}, 0, 1, 2, 3, {"k": "gk", "p": [["opt", ["a) 54 and 10", "b) 40 and 24", "c) 32 and 32", "d) 50 and 14"], {"per": 2, "z": 26}], ["eq", "40 ÷ 4 + 24 ÷ 4 = 10 + 6 = {b:16}", 26], ["eq", "32 ÷ 4 + 32 ÷ 4 = 8 + 8 = {b:16}", 26]]}]
  },
  "youdo-7": {
   "goal": "We find: a better way to split 75 for ÷ 3.",

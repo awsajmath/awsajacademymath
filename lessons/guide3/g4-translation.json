@@ -174,7 +174,7 @@
   },
   {
    "n": 20,
-   "say": "A translation only slides: same shape, same way round.",
+   "say": "A translation only slides: same shape, same way around.",
    "ask": "Which shapes face the same way as A?",
    "look_for": {
     "right": "B and D (C is flipped)",
@@ -222,16 +222,16 @@
    "say": "Check if B is to the left or right of A.",
    "ask": "How far, and which way?",
    "look_for": {
-    "right": "3 left; 1 up",
+    "right": "4 left; 2 up",
     "mistake": "Circles right: reads the way wrong."
    }
   },
   {
    "n": 26,
    "say": "Compare A and B, and check how far each vertex moves.",
-   "ask": "Is Dana right?",
+   "ask": "Is Noor right?",
    "look_for": {
-    "right": "No. B is bigger. Every vertex must move 3 squares.",
+    "right": "No. B is bigger. Every vertex must move 5 squares.",
     "mistake": "Circles Yes: does not check the size."
    }
   },

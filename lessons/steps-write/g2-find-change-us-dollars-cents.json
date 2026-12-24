@@ -47,21 +47,21 @@
   "answer": "5 × 10 = 50."
  },
  "exit-0": {
-  "goal": "We find: QR 10 − QR 6 = ?",
+  "goal": "We find: QR 10 − QR 3 = ?",
   "steps": [
-   "Draw a number line from QR 6 to QR 10.",
-   "Jump from QR 6 to QR 10. Count on: 7, 8, 9, 10.",
-   "So the jump is QR 4. 10 − 6 = 4. The change is QR 4."
+   "Draw a number line from QR 3 to QR 10.",
+   "Jump from QR 3 to QR 10. Count on: 4, 5, 6, 7, 8, 9, 10.",
+   "So the jump is QR 7. 10 − 3 = 7. The change is QR 7."
   ],
   "why": "Change is the gap from the price up to the money paid.",
   "say": [
-   "Start at QR 6.",
+   "Start at QR 3.",
    "Count up to QR 10.",
-   "The change is QR 4."
+   "The change is QR 7."
   ],
-  "answer": "QR 4",
+  "answer": "QR 7",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers.",
-  "keep": [{"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "jumps": [], "pts": [[6, "cap", "r"], [10, "pay", "b"]]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "jumps": [[6, 7, "+1"], [7, 8, "+1"], [8, 9, "+1"], [9, 10, "+1"]], "pts": []}, [{"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "jumps": [[6, 10, "QR 4"]], "pts": [[6, "cap", "r"], [10, "pay", "b"]]}, {"k": "eq", "rows": ["QR 10 − QR 6 = QR 4"]}]]
+  "keep": [{"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "jumps": [], "pts": [[3, "cap", "r"], [10, "pay", "b"]]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "jumps": [[3, 4, "+1"], [4, 5, "+1"], [5, 6, "+1"], [6, 7, "+1"], [7, 8, "+1"], [8, 9, "+1"], [9, 10, "+1"]], "pts": []}, [{"k": "line", "lo": 0, "hi": 10, "step": 1, "lab": 1, "jumps": [[3, 10, "QR 7"]], "pts": [[3, "cap", "r"], [10, "pay", "b"]]}, {"k": "eq", "rows": ["QR 10 − QR 3 = QR 7"]}]]
  },
  "exit-1": {
   "goal": "We find: the change from QR 5 for QR 1 and 30 dh.",
@@ -322,7 +322,8 @@
    "Start with the greatest place.",
    "512 is less than 521."
   ],
-  "answer": "512 < 521."
+  "answer": "512 < 521.",
+  "keep": [{"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["5", "1", "2"], ["5", "2", "1"]], {"names": ["", ""], "hl": 0}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["5", "1", "2"], ["5", "2", "1"]], {"names": ["", ""], "hl": 1}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["5", "1", "2"], ["5", "2", "1"]], {"names": ["", ""], "hl": 1}], ["eq", "512 {b:<} 521", 46]]}]
  },
  "wedo-2": {
   "goal": "We decide: is QR 5 and 25 dh + 75 dh the same as QR 6?",
@@ -338,7 +339,8 @@
    "100 dh is QR 1.",
    "QR 5 + QR 1 = QR 6."
   ],
-  "answer": "True. QR 5 and 25 dh + 75 dh = QR 6."
+  "answer": "True. QR 5 and 25 dh + 75 dh = QR 6.",
+  "keep": [{"k": "gk", "p": [["row", ["mon", ["c25"], {"lab": "25 dh"}], ["mon", ["c25", "c25", "c25"], {"lab": "75 dh change"}], {"gap": 40}], ["eq", "25 + 75 = 100 dh", 32]]}, {"k": "gk", "p": [["row", ["mon", ["c25", "c25", "c25", "c25"], {}], ["eq", "=", 40], ["mon", ["n1"], {}], {"gap": 20}], ["eq", "100 dh = QR 1", 32]]}, {"k": "gk", "p": [["mon", ["n5", "n1"], {}], ["eq", "QR 5 + QR 1 = QR 6", 32]]}, {"k": "gk", "p": [["row", ["mon", ["n5", "c25"], {"lab": "cost"}], ["mon", ["c25", "c25", "c25"], {"lab": "change"}], {"gap": 40}], ["eq", "QR 5 and 25 dh + {b:75 dh} = QR 6", 28], ["opt", ["True", "False"], {}]]}]
  },
  "wedo-3": {
   "goal": "We find: QR 5 − QR 3 and 40 dh = ?",

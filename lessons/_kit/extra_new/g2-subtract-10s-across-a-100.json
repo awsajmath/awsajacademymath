@@ -1,0 +1,36 @@
+{
+ "id": "G2_Subtract_10s_across_a_100",
+ "module": "g2_subtract_10s_across_a_100",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Yousef says 648 − 70 = 641. Is Yousef right?\", work=choices([\"Yes\", \"No\"]) + fr(f\"648 − 70 = {BOX}\"), a=\"No. Yousef took away 7 ones. 648 − 70 = 578\", notes=\"ASK: “70 is 7 what?” (tens). SAY: “Take away tens. The ones digit stays 8.” 648 − 40 = 608, 608 − 30 = 578.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 648, &quot;show&quot;: &quot;hidden&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 578, &quot;to&quot;: 648, &quot;step&quot;: 10, &quot;labels&quot;: [578, 608, 648], &quot;jumps&quot;: [[648, 608, &quot;\\u221240&quot;], [608, 578, &quot;\\u221230&quot;]]}]\"></div><h4>Introduce</h4><p>In this problem we check Yousef: 648 − 70 = 641.</p><h4>Teaching point</h4><p>Yousef took 7 ones. 70 is 7 tens: 648 − 40 = 608, 608 − 30 = 578.</p><h4>How to do it</h4><ol><li>70 is 7 tens.</li><li>648 − 40 = 608.</li><li>608 − 30 = 578.</li><li>Circle No.</li></ol><h4>ELL access</h4><p>Students say: “70 is *7 tens*, / not 7 ones. | 648 − 40 = [608]. / [608] − 30 = [578]. / Yousef is wrong. I circle [No].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: show 641 and 578. Ask, which takes 7 tens?</p><h4>Watch for</h4><p>Agreeing with Yousef. Response: “Which digit is the tens?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 578, &quot;to&quot;: 648, &quot;step&quot;: 10, &quot;labels&quot;: [578, 608, 648], &quot;jumps&quot;: [[648, 608, &quot;\\u221240&quot;], [608, 578, &quot;\\u221230&quot;]]}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 648, &quot;show&quot;: &quot;hidden&quot;}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 70, &quot;parts&quot;: [40, 30]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 648: 6 flats, 4 rods, 8 cubes.</li><li>Take away 4 rods to make 608.</li><li>Exchange 1 flat for 10 rods.</li><li>Take away 3 more rods.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 648, &quot;b&quot;: 70, &quot;op&quot;: &quot;-&quot;}]\"></div><h5>Visual</h5><ol><li>Draw an empty line with 648.</li><li>Jump back 40 to 608.</li><li>Jump back 30 more.</li><li>Write the number you land on.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 568, &quot;to&quot;: 648, &quot;step&quot;: 10, &quot;labels&quot;: [608, 648], &quot;jumps&quot;: [[648, 608, &quot;\\u221240&quot;]]}]\"></div><h5>Teacher words</h5><p>“70 is 40 and 30. The first jump stops at 608.” “The ones stay 8.”</p><h5>More ideas</h5><p>Yousef took 7 cubes. Take 7 rods instead.</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 648, &quot;b&quot;: 70, &quot;op&quot;: &quot;-&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 648, &quot;show&quot;: &quot;hidden&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 578, &quot;to&quot;: 648, &quot;step&quot;: 10, &quot;labels&quot;: [578, 608, 648], &quot;jumps&quot;: [[648, 608, &quot;\\u221240&quot;], [608, 578, &quot;\\u221230&quot;]]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is Yousef right?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;no&quot;, &quot;correct_when&quot;: &quot;Shows no: No. Yousef took away 7 ones. 648 \\u2212 70 = 578&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 648, &quot;b&quot;: 70, &quot;op&quot;: &quot;-&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is 648 − 70 = 641 right?",
+    "steps": [
+     "70 is 7 tens, not 7 ones. Yousef took 7 ones.",
+     "648 has 4 tens. Jump − 40: 608.",
+     "Split 70 into 40 and 30. Jump − 30: 578.",
+     "So circle No. 648 − 70 = 578."
+    ],
+    "why": "70 is 7 tens, so the tens and hundreds change, not the ones.",
+    "say": [
+     "70 is 7 tens.",
+     "648 − 70 = 578.",
+     "Yousef is not right."
+    ],
+    "answer": "No. 648 − 70 = 578.",
+    "ask": "Yousef says 648 − 70 = 641. Is Yousef right? {Yes|*No} // 648 − 70 = [578]"
+   },
+   "g3": {
+    "say": "Let's check which digit Yousef changed.",
+    "ask": "Is Yousef right?",
+    "right": "No. Yousef took away 7 ones. 648 − 70 = 578",
+    "mistake": "Circles Yes: takes away 7 ones like Yousef, not 7 tens."
+   },
+   "materials": "6 base 10 flats, 10 base 10 rods, 8 base 10 unit cubes"
+  }
+ ]
+}

@@ -75,15 +75,16 @@
     // two letters must not show the same action: give a later letter the next free action
     const used = [];
     order.forEach(x => { if (used.includes(lc(acts[x]))) acts[x] = ['clap', 'stamp', 'tap', 'jump', 'tap head'].find(a => !used.includes(a)); used.push(lc(acts[x])); });
-    const reps = Math.max(1, Math.min(6, Math.round(+cfg.repeats || 2))), nb = Math.max(0, Math.min(6, Math.round(+cfg.blanks || 0)));
+    const reps = Math.max(1, Math.min(6, Math.round(+cfg.repeats || 2))), nb = Math.max(0, Math.min(6, Math.round(+cfg.next || +cfg.blanks || 0))), len = Math.round(+cfg.len || 0);
     const row = []; for (let r = 0; r < reps; r++) L.forEach(x => row.push(x));
+    if (len) { row.length = 0; for (let i = 0; i < len; i++) row.push(L[i % L.length]); }
     const blanks = []; for (let i = 0; i < nb; i++) blanks.push({ w: L[(row.length + i) % L.length], g: null });
     let mis = null;
     const mk = Math.round(+cfg.mistake || 0);
     if (mk >= 1 && mk <= row.length && order.length > 1) { mis = mk - 1; const j = order.indexOf(row[mis]); row[mis] = order[(j + 1) % order.length]; }
     return { pat, L, order, acts, reps, row, blanks, mis, letters: lc(cfg.show) === 'letters', lit: [], hiAll: false, fin: false, want: row.map((x, i) => L[i % L.length]) };
   }
-  const nameOf = (s, x) => s.acts[x], asPat = s => ({ pat: s.pat, set: 'objects', names: s.order.map(x => s.acts[x]), row: s.row.map((_, i) => s.L[i % s.L.length]), bl: s.blanks, mis: s.mis });
+  const nameOf = (s, x) => s.acts[x], asPat = s => ({ pat: s.pat, set: 'objects', names: s.order.map(x => s.acts[x]), row: s.row.map((_, i) => s.L[i % s.L.length]), bl: s.blanks, mis: s.mis, len: s.len, things: s.things, next: s.next });
   const unitWords = s => s.L.map(x => nameOf(s, x));
 
   /* ---------------- geometry: one row (two rows when long), the tray under it */
@@ -104,7 +105,7 @@
     key: 'actionpattern', title: 'Action pattern', icon: '👏', place: 'tab', kit: 'Cards', fluid: 'both', headH: 0, winId: 'p-actionpattern', ctrlAt: 'under',
     winW: (ctx, AW) => Math.min(AW * 0.72, 1040),
     init(cfg) {
-      const s = parse(cfg || {}); s.k = (cfg || {}).k; s.rev = {};
+      const s = parse(cfg || {}); s.k = (cfg || {}).k; s.rev = {}; s.cols = (cfg || {}).cols || null; s.len = +(cfg || {}).len || 0; s.next = +(cfg || {}).next || 0; s.things = Array.isArray((cfg || {}).things) ? cfg.things.map(String) : null;      // the colors and the length of the row in the problem's own picture
       // the problem names its own things (duck, fish): they go on the cards, not clap and stamp
       const A = window.AwsajPattern; if (A) try { const T = A.thingsOf(asPat(s)); if (T) s.order.forEach(x => { if (T[x]) s.acts[x] = T[x]; }); } catch (e) { /* the set-up's own actions */ }
       return s;
@@ -196,7 +197,7 @@
     let g = `<g ${o.attr}${o.pulse ? ' class="ap-pulse"' : ''}><rect class="w2-hit" x="${x - 4}" y="${y - 4}" width="${cw + 8}" height="${ch + 8}" rx="16" fill="transparent"/>` +
       `<rect x="${x}" y="${y}" width="${cw}" height="${ch}" rx="14" fill="${o.fill}" stroke="${o.stroke}" stroke-width="${o.sw}"/>`;
     if (k) g += `<svg x="${x + (cw - pz) / 2}" y="${y + 6}" width="${pz}" height="${pz}" viewBox="0 0 100 100" pointer-events="none">${PIC[k]()}</svg>`;
-    else if (window.AwsajThing && window.AwsajThing.known(w)) g += `<g pointer-events="none">${window.AwsajThing.svg(w, x + cw / 2, y + 6 + pz / 2, pz * .9)}</g>`;
+    else if (window.AwsajThing && window.AwsajThing.known(w)) g += `<g pointer-events="none">${window.AwsajThing.svg((s.cols && s.cols[w] ? s.cols[w] + ' ' : '') + w, x + cw / 2, y + 6 + pz / 2, pz * .9)}</g>`;
     else g += `<text x="${x + cw / 2}" y="${y + 6 + ph / 2 + fs * 0.5}" text-anchor="middle" font-size="${Math.min(cw * 0.5, 40)}" font-weight="800" fill="${C_OB}" pointer-events="none">♪</text>`;
     g += `<text x="${x + cw / 2}" y="${y + ch - lh - 10}" text-anchor="middle" font-size="${fs}" font-weight="800" fill="${o.ink || INK}" pointer-events="none">${esc(w)}</text>`;
     if (lh) g += `<rect x="${x + 8}" y="${y + ch - lh - 2}" width="${cw - 16}" height="1.5" fill="#d5dae1" pointer-events="none"/><text x="${x + cw / 2}" y="${y + ch - 8}" text-anchor="middle" font-size="24" font-weight="800" fill="${GREY}" pointer-events="none">${esc(o.letter)}</text>`;
@@ -231,6 +232,9 @@
     return { eq: d => `<span class="eq-op">The part that repeats is</span>${EQ.a(unitTxt, d)}`, steps, hint: 'Tap each card and do the action.', hidden: true };
   }
 
+/*TRY*/
+  if (window.AwsajDataTap) window.AwsajDataTap.tool(def, c => c.D.row && window.AwsajPattern && window.AwsajPattern.tryIt ? window.AwsajPattern.tryIt(c) : null);   // Try it, one step at a time: tk/patternmaker.js
+/*END TRY*/
   TK.define(def);
   window.LESSON_TOOLS_EXTRA = Object.assign(window.LESSON_TOOLS_EXTRA || {}, { actionpattern: ['👏 Action pattern', c => TK.open('actionpattern', c)] });
 })();

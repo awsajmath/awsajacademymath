@@ -128,7 +128,7 @@
   "steps": [
    "Each rod is 1 ten. Count the rods.",
    "Each cube is 1 one. Count the cubes.",
-   "So there are 1 ten and 3 ones."
+   "So there is 1 ten and 3 ones."
   ],
   "why": "The rods are the tens. The cubes are the ones.",
   "say": [
@@ -136,7 +136,7 @@
    "Then count the ones.",
    "1 ten and 3 ones."
   ],
-  "answer": "There are 1 ten and 3 ones.",
+  "answer": "There is 1 ten and 3 ones.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-0": {
@@ -177,7 +177,7 @@
    "The 10 red beads are 1 ten.",
    "Count the white beads: they are the ones.",
    "Write 1 for the ten, then the ones digit.",
-   "So there are 1 ten and 2 ones. There are 12."
+   "So there is 1 ten and 2 ones. There are 12."
   ],
   "why": "10 and 2 more is 12.",
   "say": [
@@ -243,7 +243,7 @@
    "The 10 red beads are 1 ten.",
    "Count the white beads: they are the ones.",
    "Write 1 for the ten, then the ones digit.",
-   "So there are 1 ten and 3 ones. There are 13."
+   "So there is 1 ten and 3 ones. There are 13."
   ],
   "why": "10 and 3 more is 13.",
   "say": [
@@ -496,5 +496,22 @@
    ]
   },
   "fill": ["0"]
+ },
+ "youdo-10": {
+  "goal": "We decide: is 1 ten and 2 ones 102?",
+  "steps": [
+   "Look: 1 ten and 2 ones.",
+   "102 is 1 hundred and 2 ones. It is too big.",
+   "Write 1 for the ten.",
+   "So write 2 next to the 1. It is 12. Circle False."
+  ],
+  "why": "1 ten is written as 1 in the tens place, not as 10.",
+  "say": [
+   "1 ten and 2 ones.",
+   "Write 1, then 2.",
+   "It is 12."
+  ],
+  "answer": "False. It is 12.",
+  "pic": {"fp": "1af38tw", "make": [["Fill 1 ten frame. This is 1 ten.", {"k": "gk", "p": [["tf", 10, 0]]}], ["Put 2 counters in the next frame. These are 2 ones.", {"k": "gk", "p": [["tf", 10, 2]]}], ["The full frame is 10. Count on: 11 ...", {"k": "gk", "p": [["tf", 10, 2], ["trk", ["10", "11", "?"], {"j": "+1"}]]}]], "see": [["Point to 1 ten. Point to 2 ones.", {"k": "own", "crop": [-4, -4, 558, 116], "marks": [["path", "M1,1 h256 v106 h-256 Z", "b"], ["path", "M293,1 h106 v52 h-106 Z", "g"]]}], ["Look at 102 below. Is it the same as the top?", [{"k": "own", "crop": [-4, -4, 558, 116], "h": 130}, {"k": "gk", "p": [["b10", 1, 0, 2, {"lab": "102"}]]}]], ["Now count the top. Start at 10. Count on: 11 ...", {"k": "own", "crop": [-4, -4, 558, 160], "marks": [["path", "M1,1 h256 v106 h-256 Z", "b"], ["t", 129, 130, "10", "b", 36], ["t", 321, 29, "11", "k", 22], ["t", 371, 29, "?", "k", 22]]}], ["Write 1 for the ten. What goes next to it?", [{"k": "own", "crop": [-4, -4, 558, 116], "h": 130}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["1", "?"]]]]}]], ["So circle True or False. Write the number.", [{"k": "own", "crop": [-4, -4, 558, 116], "h": 130}, {"k": "gk", "p": [["opt", ["True", "False"]], ["eq", "It is [?].", 36]]}]]], "first": true, "write": [{"k": "own", "crop": [-4, -4, 558, 116], "marks": [["path", "M1,1 h256 v106 h-256 Z", "b"], ["path", "M293,1 h106 v52 h-106 Z", "g"]]}, [{"k": "own", "crop": [-4, -4, 558, 116], "h": 130}, {"k": "gk", "p": [["b10", 1, 0, 2, {"lab": "102"}]]}], [{"k": "own", "crop": [-4, -4, 558, 116], "h": 130}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["1", "?"]]]]}], [{"k": "own", "crop": [-4, -4, 558, 116], "h": 130}, {"k": "gk", "p": [["opt", ["True", ["False", "now"]]], ["eq", "It is {b:12}.", 36]]}]]}
  }
 }

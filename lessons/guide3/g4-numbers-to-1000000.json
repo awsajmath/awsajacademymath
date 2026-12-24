@@ -147,11 +147,11 @@
   },
   {
    "n": 17,
-   "say": "There are no ones, so the last digit is 0.",
-   "ask": "How many ones are there?",
+   "say": "Find the place first.",
+   "ask": "What is the value of the 4 in 124,306?",
    "look_for": {
-    "right": "241,320",
-    "mistake": "Writes 24,132: leaves out the 0 in the ones place."
+    "right": "c) 4,000",
+    "mistake": "Circles d) 40,000: counts the places wrong."
    }
   },
   {
@@ -159,8 +159,8 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: 215,403 · 2: 132,051 · 3: 241,320",
-    "mistake": "Leaves out a 0 placeholder."
+    "right": "1: 215,403 · 2: 132,051 · 3: c) 4,000",
+    "mistake": "Circles 4 or 400 in problem 3: does not count the places from the right."
    }
   },
   {
@@ -174,11 +174,11 @@
   },
   {
    "n": 20,
-   "say": "Find the place first.",
-   "ask": "What is the value of the 4 in 124,306?",
+   "say": "There are no ones, so the last digit is 0.",
+   "ask": "How many ones are there?",
    "look_for": {
-    "right": "c) 4,000",
-    "mistake": "Circles d) 40,000: counts the places wrong."
+    "right": "241,320",
+    "mistake": "Writes 24,132: leaves out the 0 in the ones place."
    }
   },
   {

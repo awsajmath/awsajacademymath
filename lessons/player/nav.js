@@ -25,12 +25,14 @@
   const barOf = s => ((s.querySelector('.bar span') || {}).textContent || '').trim();
   const XP0 = slides.findIndex(s => /Extra Practice/i.test(barOf(s)));
   const isXpSlide = i => XP0 >= 0 && i >= XP0 && /Extra Practice/i.test(barOf(slides[i]));
+  // Mastery Practice (mastery.js): its slides and its exit ticket, after Extra Practice
+  const isMsSlide = i => !!(slides[i] && slides[i].dataset.ms);
   const PROB_SEL = '.wcell, .acell, .ccell, .ylist > li, .ecell';
   const GP = L.guideProblems || {}, SMAP = L.sheetMap || [];
   // a page that is not a lesson (the paper player, lessons/paper/) names its own parts; ONE: parts with one problem per slide
   const PARTS = L.parts || [['Warm-up', 'Warm-up', 'warm'], ['Where we are', 'Where we are', 'where'], ['Check', 'Check', 'pre'], ['Learn', 'Learn', 'learn'], ['I Do', 'I Do', 'ido'],
     ['We Do', 'We Do', 'wedo'], ['You Do', 'You Do', 'youdo'], ['Exit', 'Exit ticket', 'exit']];
-  const COLORS = { 'Warm-up': '#D9731A', 'Where we are': '#1F4E8C', Check: '#6A4C93', Learn: '#1E8C80', 'I Do': '#1F5FA8', 'We Do': '#2E7D32', 'You Do': '#B8860B', Exit: '#C0392B', XP: '#8E3B8E' };
+  const COLORS = { 'Warm-up': '#D9731A', 'Where we are': '#1F4E8C', Check: '#6A4C93', Learn: '#1E8C80', 'I Do': '#1F5FA8', 'We Do': '#2E7D32', 'You Do': '#B8860B', Exit: '#C0392B', XP: '#8E3B8E', HW: '#1E6B2E' };
   const isXpLabel = l => /^Extra Practice/i.test(l || '');
   const num = k => +((k.match(/-(\d+)$/) || [])[1] || 0);
   const cleanText = el => { if (!el) return ''; const c = el.cloneNode(true); c.querySelectorAll('.badge, .aval, .a, svg, img').forEach(x => x.remove());
@@ -40,10 +42,12 @@
   const colorOf = (name, idx) => { const s = slides[idx]; const b = s && s.querySelector('.bar'); return (b && b.style.background) || COLORS[name] || '#455'; };
   const smapOf = q => SMAP.find(m => m.q === q) || null;
 
+  // Homework (homework.js): its slides, the lesson's last part
+  const isHwSlide = i => !!(slides[i] && slides[i].dataset.sec === 'Homework');
   function build() {
     const toc = [];
     PARTS.forEach(([sec, title, pfx]) => {
-      const idx = slides.map((s, i) => i).filter(i => slides[i].dataset.sec === sec && !isXpSlide(i));
+      const idx = slides.map((s, i) => i).filter(i => slides[i].dataset.sec === sec && !isXpSlide(i) && !isMsSlide(i));
       const probSlide = idx.find(i => slides[i].querySelectorAll(PROB_SEL).length);
       const keys = Object.keys(GP).filter(k => k.startsWith(pfx + '-') && !isXpLabel(GP[k].label)).sort((a, b) => num(a) - num(b));
       const items = [];
@@ -77,6 +81,19 @@
       for (let k = 0; k < n; k++) { const key = xk[k];
         items.push({ label: key ? GP[key].label : `Extra Practice ${k + 1}`, key, slide: xs[k] != null ? xs[k] : xs[0], xp: true, text: xs[k] != null ? slideText(xs[k]) : '' }); }
       toc.push({ sec: 'XP', title: 'Extra Practice', pfx: 'xp', color: xs.length ? colorOf('XP', xs[0]) : COLORS.XP, slide: xs.length ? xs[0] : null, slides: xs, items, xp: true });
+    }
+    // Mastery Practice: one entry per problem; its place in the PDF view is known once its pages are loaded there
+    const ms = slides.map((s, i) => i).filter(isMsSlide);
+    if (ms.length) {
+      const items = ms.map(i => { const d = slides[i].dataset, key = d.msq || d.msc;
+        return { label: d.msc ? 'Anchor chart ' + key.slice(7) : (GP[key] || {}).label || key, key, slide: i, get sheet() { return smapOf(key); }, text: slideText(i) }; });
+      toc.push({ sec: 'MP', title: 'Mastery Practice', pfx: 'mastery', color: colorOf('MP', ms[0]), slide: ms[0], slides: ms, items, get sheet() { return items[0].sheet; }, ms: true });
+    }
+    const hs = slides.map((s, i) => i).filter(isHwSlide);
+    if (hs.length) {
+      const items = hs.map(i => { const key = slides[i].dataset.q;
+        return { label: (GP[key] || {}).label || key, key, slide: i, get sheet() { return smapOf(key); }, text: cleanText(slides[i].querySelector('.pp-pr')) }; });
+      toc.push({ sec: 'HW', title: 'Homework', pfx: 'hw', color: COLORS.HW, slide: hs[0], slides: hs, items, get sheet() { return items[0].sheet; }, hw: true });
     }
     return toc;
   }
@@ -124,7 +141,7 @@
         `<span class="dot"></span>${esc(p.title)}${p.xp && v === 'sheet' ? ' <small>(opens the Extra Practice PDF)</small>' : ''}${here ? ' <small class="you">◀ you are here</small>' : ''}</button>`;
       if (p.items.length) html += '<div class="ntis">' + p.items.map((it, ii) => {
         const ok = v === 'slides' ? it.slide != null : (p.xp ? !!extraUrl : !!it.sheet);
-        const lab = it.label.replace(/^(Warm-up|Check|I Do|We Do|You Do|Exit|Extra Practice) /, '');
+        const lab = it.label.replace(/^(Warm-up|Check|I Do|We Do|You Do|Exit|Extra Practice|Homework) /, '');
         return `<button class="nti${h.item === it ? ' here' : ''}" data-p="${pi}" data-i="${ii}" ${ok ? '' : 'disabled'} title="${esc(it.label + (it.text ? ': ' + it.text : ''))}">${esc(lab)}</button>`;
       }).join('') + '</div>';
       html += '</div>';
@@ -255,6 +272,11 @@
       // the builder (regenbtns.js): a new sheet from this lesson's problem types, each at its own level
       const RG = window.AwsajRegen;
       if (RG && RG.list && RG.list.length) h += `<button class="pm-build" data-build="1">${LU('sparkles')}<span><b>Build an Extra Practice sheet</b><small>Pick this lesson's problem types, easier or harder, new numbers</small></span>${LU('chevron-right', 'lu-s')}</button>`;
+      // Mastery Practice (mastery.js): its pages open in a new tab, to print there; the answer key is at the foot of the panel
+      if (L.masteryHtml) h += `<a class="pm-build" style="text-decoration:none" href="${esc(L.masteryHtml)}" target="_blank" rel="noopener">${LU('file-text')}<span><b>Mastery Practice</b><small>Charts, practice front and back, exit ticket</small></span>${LU('external-link', 'lu-s')}</a>`;
+      // Homework (homework.js): the paper opens in a new tab, to print there
+      const HW = window.AwsajHomework, hw = HW && HW.print;
+      if (hw) h += `<a class="pm-build" style="text-decoration:none" href="${esc(hw)}" target="_blank" rel="noopener">${LU('house')}<span><b>Homework</b><small>The homework paper, to send home</small></span>${LU('external-link', 'lu-s')}</a>`;
       const mps = MP() ? MP().forLesson(L) : [];
       h += row('cards', 'hand', 'Cards and manipulatives', [L.cards ? 'Answer cards' : '', mps.length ? mps.slice(0, 2).map(m => m.name.toLowerCase()).join(', ') : '', 'materials list'].filter(Boolean).join(', '), 'Choose',
         () => `<div class="pm-chips">${ST_SUP.filter(r => r[4]()).map(([k, , t]) => sw(k, k === 'nowrite' ? 'Answer cards' : 'Concrete and visual pages')).join('')}` +
@@ -270,8 +292,12 @@
       h += row('mats', 'list', 'Materials list', 'What to get ready: manipulatives and how many', '', null);
     }
     const n = PPARTS.filter(([k]) => pick[k] && canPart(k)).length;
-    h += `<button class="pp-go" data-go="1" ${n ? '' : 'disabled'}>${LU('printer')} Print what is ticked<small>${n ? 'Opens in a new tab: print or save as PDF there' : 'Tick at least one row'}</small></button>`;
+    h += `<button class="pp-go" data-go="1" ${n ? '' : 'disabled'}>${LU('printer')} Print what is ticked<small>${n ? (POP ? 'See the pages, then print or save as PDF' : 'Opens in a new tab: print or save as PDF there') : 'Tick at least one row'}</small></button>`;
     h += `<div class="pp-more">Open the PDF: ${open(L.sheet, 'Student sheet')}${extraUrl ? ' · ' + open(extraUrl, 'Extra Practice') : ''}</div>`;
+    // the warm-up and exit ticket as papers of their own (partbar.js finds them); the lesson's own are in the Student sheet's Parts
+    if (L.warmPaper || L.exitPaper) h += `<div class="pp-more">On their own: ${[open(L.warmPaper, 'Quick facts warm-up'), open(L.exitPaper, 'Exit ticket')].filter(Boolean).join(' · ')}</div>`;
+    if (L.masteryHtml) h += `<div class="pp-more">For the teacher: ${open(L.masteryHtml + '&key', 'Mastery Practice answer key')}</div>`;
+    { const HW = window.AwsajHomework; if (HW && HW.print) h += `<div class="pp-more">Homework: ${HW.support ? open(HW.support, 'Support level') + ' · ' : ''}${open(HW.printKey, 'Answer key')}</div>`; }
     if (sheetMode && document.getElementById('printBtn')) h += `<div class="npi-row"><button class="npi" data-a="marked" role="menuitem"><span class="ic">${LU('pen-line')}</span><span><b>Student sheet with my writing</b><small>What is drawn on the sheet here, printed or saved as a PDF</small></span></button></div>`;
     printBox.innerHTML = h + '</div>';
   }
@@ -286,7 +312,7 @@
   printBox.addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;
     /* teacher wording presets */ if (b.dataset.twpre) { twPreset(b.dataset.twpre); return renderPrint(); }
-    if (b.dataset.x) return closeAll();
+    if (b.dataset.x) return POP ? POP.close() : closeAll();
     if (b.dataset.shortgo) { closeAll(); return window.AwsajShort.print(b.dataset.shortgo); }
     if (b.dataset.shortset) { closeAll(); return window.AwsajShort.open(); }
     if (b.dataset.build) { closeAll(); return window.AwsajRegen && window.AwsajRegen.xpBuilder(); }
@@ -297,6 +323,27 @@
     const a = b.dataset.a; closeAll();
     if (a === 'marked') $('printBtn').click();
   });
+
+  /* ---------- the Print menu on its own, on the site's own page (?printpop=1, home/printpop.js; Tim 24 Dec) ----------
+     A lesson row's Print opens this lesson in a frame over the lessons page: only the Print menu shows, and the document
+     to print opens in the same frame, with a Back button. POP is the site page's side of it. */
+  const POP = /[?&]printpop=1/.test(location.search) && window.parent !== window ? (() => { try { return window.parent.AwsajPrintPop || null; } catch (e) { return null; } })() : null;
+  const popDoc = on => { const d = $('ppDoc'); if (d) d.remove(); if (POP) POP.doc(!!on); };
+  if (POP) {
+    document.documentElement.classList.add('printpop');
+    POP.back = () => popDoc(false);
+    const tabOpen = window.open.bind(window);
+    // an iPad or iPhone prints the whole page and not the frame, so there the document keeps its own tab
+    const ios = /iPad|iPhone/.test(navigator.userAgent) || (/Mac/.test(navigator.platform) && navigator.maxTouchPoints > 1);
+    window.open = function (u, ...a) {               // every print document (here, regenbtns.js, short.js) starts as an empty new tab
+      if (u || ios) return tabOpen(u, ...a);
+      popDoc(true);
+      const f = document.createElement('iframe'); f.id = 'ppDoc'; f.title = 'The pages to print'; document.body.appendChild(f);
+      const w = f.contentWindow; w.close = () => popDoc(false);
+      f.addEventListener('load', () => w.addEventListener('keydown', POP.key, true));   // after the pages are written: writing them clears the window's listeners
+      return w;
+    };
+  }
 
   /* ---------- one document from the ticked parts ---------- */
   const lessonBase = () => new URL('.', location.href).href;
@@ -801,7 +848,7 @@ ${main}${tw}</body></html>`;
   function teacherParts(which, layout, opt) {
     which = which || 'lesson'; layout = layout === 'table' ? 'table' : 'cards'; opt = opt || {};
     twCur = opt.tw && typeof opt.tw === 'object' ? opt.tw : null;     // the print panel's switches (default: everything on)
-    const parts_ = TOC.filter(p => (which === 'both' || (which === 'xp' ? p.xp : !p.xp)) && !(opt.warm === false && (p.sec === 'Warm-up' || p.sec === 'Check')) && twOn(TW_SEC[p.sec] || ''));
+    const parts_ = TOC.filter(p => !p.ms && !p.hw && (which === 'both' || (which === 'xp' ? p.xp : !p.xp)) && !(opt.warm === false && (p.sec === 'Warm-up' || p.sec === 'Check')) && twOn(TW_SEC[p.sec] || ''));
     const what = which === 'xp' ? 'Extra Practice' : which === 'both' ? 'Lesson and Extra Practice' : 'Lesson';
     let body = '';
     const THEAD = '<thead><tr><th>Problem</th><th class="do">Do</th><th class="say">Say</th><th class="watch">Watch for</th><th class="ell">ELL access / Tier 2-3 access</th></tr></thead>';
@@ -859,7 +906,7 @@ ${body || '<p class="none">No teacher wording for this part yet.</p>'}`;
   }
 
   /* ---------- open / close, where am I ---------- */
-  function closeAll() { tocBox.classList.remove('open'); printBox.classList.remove('open'); $('navToc').classList.remove('on'); $('navPrint').classList.remove('on'); }
+  function closeAll() { if (POP) return; tocBox.classList.remove('open'); printBox.classList.remove('open'); $('navToc').classList.remove('on'); $('navPrint').classList.remove('on'); }
   function toggle(which) {
     // the new layout (A+, aplus.js) has Contents as a tab of its side deck
     if (which === 'toc' && window.AwsajAplus && window.AwsajAplus.ready) { closeAll(); window.AwsajAplus.activate('contents'); return; }
@@ -885,6 +932,7 @@ ${body || '<p class="none">No teacher wording for this part yet.</p>'}`;
   window.addEventListener('keydown', e => {
     const t = e.target; if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
     if ($('fbm') && $('fbm').classList.contains('open')) return;
+    if (POP) return;                                 // home/printpop.js has the Escape key
     if (e.key === 'Escape' && (tocBox.classList.contains('open') || printBox.classList.contains('open'))) { e.stopImmediatePropagation(); e.preventDefault(); closeAll(); return; }
     if (e.ctrlKey || e.metaKey || e.altKey) return;
     if (e.key === 'c' || e.key === 'C') { e.preventDefault(); e.stopImmediatePropagation(); toggle('toc'); }
@@ -908,7 +956,7 @@ ${body || '<p class="none">No teacher wording for this part yet.</p>'}`;
   const n = nav(); if (n && n.fit) n.fit(); else window.dispatchEvent(new Event('resize'));
 
   // lessons/<slug>/#print (the site's READY popup: 🖨 Print) opens the print checklist
-  if (/(^#|&)print\b/.test(location.hash)) setTimeout(() => toggle('print'), 400);
+  if (/(^#|&)print\b/.test(location.hash)) setTimeout(() => { toggle('print'); if (POP) POP.ready(); }, 400);
   // lessons/<slug>/#extra (the site's Extra Practice link) opens the lesson at its first Extra Practice slide, in the presentation
   if (/(^#|&)extra\b/.test(location.hash)) setTimeout(() => { const n = nav(); if (XP0 >= 0 && n) n.go(XP0, -1); else if (extraUrl) location.replace(extraUrl); }, 300);
   // the Extra Practice page's own problems (extra.html) for the builder's "also add" (regenbtns.js): scoped CSS + pages

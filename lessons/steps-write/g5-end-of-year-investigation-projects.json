@@ -136,7 +136,8 @@
    "3 × 2 = 6.",
    "6 × 2 = 12 cm³."
   ],
-  "answer": "The volume is 12 cm³."
+  "answer": "The volume is 12 cm³.",
+  "keep": [[{"k": "box", "l": 3, "w": 2, "h": 1, "cubes": true}, {"k": "eq", "rows": ["3 × 2 = 6"], "size": 36}], [{"k": "box", "l": 3, "w": 2, "h": 2, "cubes": true}, {"k": "eq", "rows": ["6 × 2 = ?"], "size": 36}], [{"k": "box", "l": 3, "w": 2, "h": 2, "cubes": true}, {"k": "eq", "rows": ["6 × 2 = 12"], "size": 34}]]
  },
  "pre-0": {
   "goal": "We find: QR 2.50 × 4.",
@@ -270,7 +271,7 @@
     ["So write the 3 numbers for each box.", {"k": "eq", "rows": ["3 × 2 × ? = 24", "6 × 1 × ? = 24"]}]
    ]
   },
-  "note": "Many answers are right: any 3 whole numbers that multiply to 24, such as 2 × 2 × 6 or 1 × 3 × 8. 2 × 3 × 4 and 4 × 3 × 2 are the same box turned round."
+  "note": "Many answers are right: any 3 whole numbers that multiply to 24, such as 2 × 2 × 6 or 1 × 3 × 8. 2 × 3 × 4 and 4 × 3 × 2 are the same box turned around."
  },
  "pre-2": {
   "goal": "We find: what fraction 6 is of 24.",
@@ -444,36 +445,21 @@
   }
  },
  "youdo-6": {
-  "goal": "We find: how tall the plant is in week 5.",
+  "goal": "We find: the fraction that chose apples.",
   "steps": [
-   "Find the jumps: 5 − 2 = 3 and 9 − 5 = 4.",
-   "Each jump is 1 more. The next jumps are 5 and 6.",
-   "Week 4: 9 + 5 = 14 cm.",
-   "So week 5 is 14 + 6 = 20 cm."
+   "4 of the 24 students chose apples. That is 4/24.",
+   "Put the 24 students in groups of 4: 24 ÷ 4 = 6 equal groups.",
+   "1 of the 6 groups chose apples. Write it as a fraction.",
+   "So 4/24 = 1/6. 1/6 of the students chose apples."
   ],
-  "why": "The plant grows 1 cm more each week than the week before.",
+  "why": "4 goes into 24 six times, so 4 is one sixth of 24.",
   "say": [
-   "The jumps grow by 1.",
-   "Week 5 grows 6 cm."
+   "4 out of 24 is 4/24.",
+   "24 ÷ 4 = 6.",
+   "1/6 chose apples."
   ],
-  "answer": "In week 5 the plant is 20 cm tall.",
-  "pic": {
-   "fp": "13xl0ik",
-   "make": [
-    ["Put cubes in a row for each week: 2, 5 and 9. 1 cube is 1 cm.", {"k": "bar", "rows": [{"lab": "week 1", "n": [2, 1, "", "o"]}, {"lab": "week 2", "n": [5, 1, "", "o"]}, {"lab": "week 3", "n": [9, 1, "", "o"]}]}],
-    ["Look at the new cubes each week. The plant grows 3, then 4.", {"k": "bar", "rows": [{"lab": "week 1", "parts": [[2, "2", "o"]]}, {"lab": "week 2", "parts": [[2, "2", "o"], [3, "+3", "g"]]}, {"lab": "week 3", "parts": [[5, "5", "o"], [4, "+4", "g"]]}]}],
-    ["Each time it grows 1 cube more. Next it grows 5. Make week 4.", {"k": "bar", "rows": [{"lab": "week 1", "parts": [[2, "2", "o"]]}, {"lab": "week 2", "parts": [[2, "2", "o"], [3, "+3", "g"]]}, {"lab": "week 3", "parts": [[5, "5", "o"], [4, "+4", "g"]]}, {"lab": "week 4", "parts": [[9, "9", "o"], [5, "+5", "g"]]}]}],
-    ["Next it grows 6. Make week 5. Count all its cubes.", {"k": "bar", "rows": [{"lab": "week 1", "parts": [[2, "2", "o"]]}, {"lab": "week 2", "parts": [[2, "2", "o"], [3, "+3", "g"]]}, {"lab": "week 3", "parts": [[5, "5", "o"], [4, "+4", "g"]]}, {"lab": "week 4", "parts": [[9, "9", "o"], [5, "+5", "g"]]}, {"lab": "week 5", "parts": [[14, "14", "o"], [6, "+6", "g"]]}]}]
-   ],
-   "see": [
-    ["Write the weeks and the heights in a table.", {"k": "tab", "first": true, "head": ["week", "1", "2", "3", "4", "5"], "rows": [["cm", "2", "5", "9", "", ""]]}],
-    ["Find each jump: 2 to 5 is + 3. 5 to 9 is + 4.", {"+": 1, "top": [[1, 2, "+ 3"], [2, 3, "+ 4"]]}],
-    ["The jumps grow by 1. The next jump is + 5. 9 + 5 = 14.", {"+": 1, "rows": [["cm", "2", "5", "9", "14", ""]], "top": [[1, 2, "+ 3"], [2, 3, "+ 4"], [3, 4, "+ 5"]]}],
-    ["The jump after that is 1 more again: + 6.", {"+": 1, "rows": [["cm", "2", "5", "9", "14", "?"]], "top": [[1, 2, "+ 3"], [2, 3, "+ 4"], [3, 4, "+ 5"], [4, 5, "+ 6"]]}],
-    ["So add 6 to week 4. Write the height in week 5.", [{"k": "tab", "first": true, "head": ["week", "1", "2", "3", "4", "5"], "rows": [["cm", "2", "5", "9", "14", "?"]], "top": [[1, 2, "+ 3"], [2, 3, "+ 4"], [3, 4, "+ 5"], [4, 5, "+ 6"]]}, {"k": "eq", "rows": ["14 + 6 = ?"]}]]
-   ]
-  },
-  "fill": ["20", "20"]
+  "answer": "1/6 (4/24 = 1/6)",
+  "keep": [[{"k": "gk", "p": [["cu", [[4, "r"], [20, "b"]], {"per": 10}]]}, {"k": "gk", "p": [["t", "4 apples out of 24 students", "k", 28]]}], [{"k": "gk", "p": [["grp", 6, 4, {"c": ["r", "b", "b", "b", "b", "b"], "k": "ring"}]]}, {"k": "gk", "p": [["eq", "24 ÷ 4 = 6 groups", 32]]}], [{"k": "gk", "p": [["grp", 6, 4, {"c": ["r", "b", "b", "b", "b", "b"], "k": "ring"}]]}, {"k": "gk", "p": [["eq", "4/24 = 1/?", 38]]}], [{"k": "gk", "p": [["grp", 6, 4, {"c": ["r", "b", "b", "b", "b", "b"], "k": "ring"}]]}, {"k": "gk", "p": [["eq", "4/24 = {b:1/6}", 38]]}]]
  },
  "youdo-7": {
   "goal": "We find: the bed of 24 m² with the shortest fence.",

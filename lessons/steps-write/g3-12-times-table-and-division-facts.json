@@ -51,15 +51,17 @@
  "warm-3": {
   "goal": "We find: 467 rounded to the nearest 10.",
   "steps": [
-   "467 is between 460 and 470.",
-   "Look at the ones digit: 7.",
-   "7 is 5 or more, so round up.",
+   "Circle the tens digit: 6.",
+   "Underline its neighbor: 7. The neighbor decides.",
+   "Look at 7. Is it 4 or less, or 5 or more? || 7 is 5 or more. Up the score.",
+   "6 tens and 1 more is how many? || 7 tens.",
+   "The digit to the right of the tens becomes 0.",
    "So 467 rounds to 470."
   ],
   "why": "467 is 3 away from 470 and 7 away from 460.",
   "say": [
-   "467 is between 460 and 470.",
-   "7 ones. Round up.",
+   "7 is 5 or more.",
+   "Up the score.",
    "467 rounds to 470."
   ],
   "answer": "467 rounds to 470."
@@ -269,22 +271,6 @@
   "answer": "4 × 10 = 40, 4 × 2 = 8, 4 × 12 = 48."
  },
  "youdo-2": {
-  "goal": "We find: how many boxes for 36 eggs?",
-  "steps": [
-   "We know: 36 eggs. 12 eggs in each box.",
-   "Make groups of 12: 36 ÷ 12.",
-   "Count in 12s: 12, 24, 36. That is 3 groups.",
-   "So we need 3 boxes."
-  ],
-  "why": "3 boxes of 12 make 36: 3 × 12 = 36.",
-  "say": [
-   "36 eggs. 12 in each box.",
-   "Count in 12s: 12, 24, 36.",
-   "We need 3 boxes."
-  ],
-  "answer": "We need 3 boxes."
- },
- "youdo-3": {
   "goal": "We find: all the facts that equal 96.",
   "steps": [
    "8 × 12 = 80 + 16 = 96. Circle it.",
@@ -300,6 +286,22 @@
    "Circle a and b."
   ],
   "answer": "We circle a) 8 × 12 and b) 12 × 8."
+ },
+ "youdo-3": {
+  "goal": "We find: how many boxes for 36 eggs?",
+  "steps": [
+   "We know: 36 eggs. 12 eggs in each box.",
+   "Make groups of 12: 36 ÷ 12.",
+   "Count in 12s: 12, 24, 36. That is 3 groups.",
+   "So we need 3 boxes."
+  ],
+  "why": "3 boxes of 12 make 36: 3 × 12 = 36.",
+  "say": [
+   "36 eggs. 12 in each box.",
+   "Count in 12s: 12, 24, 36.",
+   "We need 3 boxes."
+  ],
+  "answer": "We need 3 boxes."
  },
  "youdo-4": {
   "goal": "We find: 9 × 12 = 9 × 10 + 9 × 2 = ?",
@@ -325,8 +327,8 @@
    "We know: 6 packs, 12 pens in each. 20 go to Class A.",
    "Find all the pens: 6 × 12.",
    "6 × 10 = 60. 6 × 2 = 12. 60 + 12 = 72.",
-   "Take away the pens given: 72 − 20 = 52.",
-   "So there are 52 pens left."
+   "Take away the pens given: 72 − 20.",
+   "So there are 52 pens left. 72 − 20 = 52."
   ],
   "why": "6 packs of 12 is 72 pens, and 72 − 20 = 52.",
   "say": [
@@ -334,7 +336,8 @@
    "6 × 12 = 72.",
    "72 − 20 = 52."
   ],
-  "answer": "There are 52 pens left."
+  "answer": "There are 52 pens left.",
+  "keep": [1, 2, {"k": "gk", "p": [["bar", [["", [[12, "12", "r"], [12, "12", "r"], [12, "12", "r"], [12, "12", "r"], [12, "12", "r"], [12, "12", "r"]]]], {"top": "72 pens"}], ["eq", "60 + 12 = {b:72}", 36]]}, {"k": "gk", "p": [["bar", [["", [[20, "20", "b"], [52, "?", "e"]]]], {"top": "72 pens"}], ["eq", "72 − 20 = [?]", 36]]}, {"k": "gk", "p": [["bar", [["", [[20, "20 to Class A", "b"], [52, "52 left", "g"]]]], {"top": "72 pens"}], ["eq", "72 − 20 = {b:52}", 36]]}]
  },
  "youdo-6": {
   "goal": "We find: 13 × 12 = 13 × 10 + 13 × 2 = ?",
@@ -342,7 +345,7 @@
    "Use Luay's method: split 12 into 10 and 2.",
    "13 × 10 = 130.",
    "13 × 2 = 26.",
-   "130 + 26 = 156.",
+   "Add the 2 parts: 130 + 26.",
    "So 13 × 12 = 130 + 26 = 156."
   ],
   "why": "13 groups of 12 is 13 tens and 13 twos: 130 + 26 = 156.",
@@ -352,7 +355,8 @@
    "13 × 2 = 26.",
    "130 + 26 = 156."
   ],
-  "answer": "13 × 12 = 130 + 26 = 156."
+  "answer": "13 × 12 = 130 + 26 = 156.",
+  "keep": [0, {"k": "gk", "p": [["row", ["arr", 13, 12, {"v": 10}], ["col", ["eq", "{r:13 × 10} = {r:130}", 34], ["eq", "{b:13 × 2} = [?]", 34]], {"gap": 30}]]}, {"k": "gk", "p": [["row", ["arr", 13, 12, {"v": 10}], ["col", ["eq", "{r:13 × 10} = {r:130}", 34], ["eq", "{b:13 × 2} = {b:26}", 34]], {"gap": 30}]]}, {"k": "gk", "p": [["row", ["arr", 13, 12, {"v": 10}], ["col", ["eq", "{r:13 × 10} = {r:130}", 34], ["eq", "{b:13 × 2} = {b:26}", 34], ["eq", "{r:130} + {b:26} = [?]", 34]], {"gap": 30}]]}, {"k": "gk", "p": [["row", ["arr", 13, 12, {"v": 10}], ["col", ["eq", "{r:13 × 10} = {r:130}", 34], ["eq", "{b:13 × 2} = {b:26}", 34], ["eq", "{r:130} + {b:26} = {b:156}", 34]], {"gap": 30}]]}]
  },
  "youdo-7": {
   "goal": "We find: 3 × QR 12, then the change from QR 50.",

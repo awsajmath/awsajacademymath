@@ -1,0 +1,741 @@
+{
+ "id": "G2_Divide_by_3",
+ "module": "g2_divide_by_3",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"33 is shared into 3 equal parts. Complete the bar model.\", svg=uniq(bar_model(3, total=\"33\", part_lab=\"?\", w=460)),\n work=fr(\"33 ÷ 3 = {B}\"), a=\"11 in each part. 33 ÷ 3 = 11.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 33, &quot;groups&quot;: 3, &quot;each&quot;: 11}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 33, &quot;groups&quot;: 3, &quot;each&quot;: 11}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 3, &quot;each&quot;: 11, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 33}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 11}]\"></div><h4>Introduce</h4><p>In this problem we use a bar model.</p><h4>Teaching point</h4><p>The bar is 33 shared into 3 equal parts: each part is 11, because 3 × 11 = 33.</p><h4>How to do it</h4><ol><li>The whole is 33.</li><li>3 equal parts.</li><li>Each part: 11.</li></ol><h4>ELL access</h4><p>Students say: “33 shared into / 3 *equal parts*. | 3 × [11] = 33. / Each part is [11].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: 3 tens ÷ 3 = 1 ten and 3 ones ÷ 3 = 1 one. Then 33 ÷ 3.</p><h4>Watch for</h4><p>Writing 30 (took away 3). Response: “Are the 3 parts equal?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 33, &quot;groups&quot;: 3, &quot;each&quot;: 11}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 3, &quot;each&quot;: 11}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Take 33 counters and a mat with 3 parts.</li><li>Give 1 to each part, again and again.</li><li>Count 1 part.</li></ol><h5>Visual</h5><ol><li>Point to the bar of 33 on the slide.</li><li>Point to the 3 equal parts.</li><li>Try the same number in each part.</li><li>Check that the 3 parts make 33.</li></ol><h5>Teacher words</h5><p>“33 shared into 3 equal groups is 11 in each, because 11 × 3 = 33.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show the answer to 33 \\u00f7 3 with your number cards.&quot;, &quot;choices&quot;: [10, 11, 12], &quot;answer&quot;: 11, &quot;correct_when&quot;: &quot;Shows 11 (number cards): 11 in each part. 33 \\u00f7 3 = 11.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 33, &quot;groups&quot;: 3, &quot;each&quot;: 11}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how much is in each part when we share 33 into 3 equal parts.",
+    "steps": [
+     "The whole bar is 33.",
+     "It has 3 equal parts.",
+     "33 is 3 tens and 3 ones. Put 1 ten and 1 one in each part.",
+     "So each part is 11. 33 ÷ 3 = 11."
+    ],
+    "why": "3 parts of 11 make 33. 3 × 11 = 33.",
+    "say": [
+     "33 is 3 tens and 3 ones.",
+     "1 ten and 1 one in each part.",
+     "Each part is 11.",
+     "33 ÷ 3 = 11."
+    ],
+    "answer": "Each part is 11.",
+    "ask": "33 is shared into 3 equal parts. Complete the bar model. // 33 ÷ 3 = [11]",
+    "pic": {
+     "fp": "1sk7wpm",
+     "first": true,
+     "make": [
+      [
+       "Build 33: 3 rods and 3 cubes.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          3,
+          3,
+          {
+           "lab": "33"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Share the rods into 3 equal parts. 1 rod in each.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           1,
+           0,
+           {}
+          ],
+          [
+           "b10",
+           0,
+           1,
+           0,
+           {}
+          ],
+          [
+           "b10",
+           0,
+           1,
+           0,
+           {}
+          ],
+          {
+           "gap": 70
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Now share the cubes too. How much is in each part?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           1,
+           1,
+           {
+            "lab": "?"
+           }
+          ],
+          [
+           "b10",
+           0,
+           1,
+           1,
+           {
+            "lab": "?"
+           }
+          ],
+          [
+           "b10",
+           0,
+           1,
+           1,
+           {
+            "lab": "?"
+           }
+          ],
+          {
+           "gap": 70
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the bar. The whole bar is 33.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          196,
+          2,
+          68,
+          34
+         ]
+        ]
+       }
+      ],
+      [
+       "The bar has 3 equal parts. How much is in each part?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          86,
+          88,
+          "?",
+          "r",
+          30
+         ],
+         [
+          "t",
+          230,
+          88,
+          "?",
+          "r",
+          30
+         ],
+         [
+          "t",
+          374,
+          88,
+          "?",
+          "r",
+          30
+         ]
+        ]
+       }
+      ],
+      [
+       "Share the 3 tens. Each part gets 1 ten.",
+       [
+        {
+         "k": "own",
+         "h": 150,
+         "marks": [
+          [
+           "t",
+           86,
+           88,
+           "?",
+           "r",
+           30
+          ],
+          [
+           "t",
+           230,
+           88,
+           "?",
+           "r",
+           30
+          ],
+          [
+           "t",
+           374,
+           88,
+           "?",
+           "r",
+           30
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "b10",
+            0,
+            1,
+            0,
+            {}
+           ],
+           [
+            "b10",
+            0,
+            1,
+            0,
+            {}
+           ],
+           [
+            "b10",
+            0,
+            1,
+            0,
+            {}
+           ],
+           {
+            "gap": 70
+           }
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So share the 3 ones too. Write the same number in each box.",
+       [
+        {
+         "k": "own",
+         "h": 150,
+         "marks": [
+          [
+           "t",
+           86,
+           88,
+           "?",
+           "r",
+           30
+          ],
+          [
+           "t",
+           230,
+           88,
+           "?",
+           "r",
+           30
+          ],
+          [
+           "t",
+           374,
+           88,
+           "?",
+           "r",
+           30
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "b10",
+            0,
+            1,
+            1,
+            {}
+           ],
+           [
+            "b10",
+            0,
+            1,
+            1,
+            {}
+           ],
+           [
+            "b10",
+            0,
+            1,
+            1,
+            {}
+           ],
+           {
+            "gap": 70
+           }
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "ring",
+         196,
+         2,
+         68,
+         34
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M14 56H446V120H14Z",
+         "y"
+        ]
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "h": 150
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           1,
+           1,
+           {}
+          ],
+          [
+           "b10",
+           0,
+           1,
+           1,
+           {}
+          ],
+          [
+           "b10",
+           0,
+           1,
+           1,
+           {}
+          ],
+          {
+           "gap": 70
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 150,
+        "marks": [
+         [
+          "t",
+          86,
+          88,
+          "11",
+          "b",
+          30
+         ],
+         [
+          "t",
+          230,
+          88,
+          "11",
+          "b",
+          30
+         ],
+         [
+          "t",
+          374,
+          88,
+          "11",
+          "b",
+          30
+         ]
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           1,
+           1,
+           {}
+          ],
+          [
+           "b10",
+           0,
+           1,
+           1,
+           {}
+          ],
+          [
+           "b10",
+           0,
+           1,
+           1,
+           {}
+          ],
+          {
+           "gap": 70
+          }
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Share 33 into 3 equal parts.",
+    "ask": "What is 33 ÷ 3?",
+    "right": "11 in each part. 33 ÷ 3 = 11.",
+    "mistake": "Writing 30: taking away 3."
+   },
+   "materials": "33 counters, 1 sharing mat (3 parts)"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(wide=True, prompt=\"Circle True or False.\", work=tf_rows(\"21 ÷ 3 = 6\", \"12 ÷ 3 = 4\", \"27 ÷ 3 = 9\"), a=\"False (21 ÷ 3 = 7). True. True.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 27, &quot;step&quot;: 1, &quot;labels&quot;: [0, 3, 6, 9, 12, 15, 18, 21, 24, 27], &quot;jumps&quot;: [[0, 3, &quot;3&quot;], [3, 6, &quot;3&quot;], [6, 9, &quot;3&quot;], [9, 12, &quot;3&quot;], [12, 15, &quot;3&quot;], [15, 18, &quot;3&quot;], [18, 21, &quot;3&quot;], [21, 24, &quot;3&quot;], [24, 27, &quot;3&quot;]]}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 27, &quot;step&quot;: 1, &quot;labels&quot;: [0, 3, 6, 9, 12, 15, 18, 21, 24, 27], &quot;jumps&quot;: [[0, 3, &quot;3&quot;], [3, 6, &quot;3&quot;], [6, 9, &quot;3&quot;], [9, 12, &quot;3&quot;], [12, 15, &quot;3&quot;], [15, 18, &quot;3&quot;], [18, 21, &quot;3&quot;], [21, 24, &quot;3&quot;], [24, 27, &quot;3&quot;]]}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 9, &quot;each&quot;: 3, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 27}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 9, &quot;cols&quot;: 3}]\"></div><h4>Introduce</h4><p>In this problem we check 3 equations.</p><h4>Teaching point</h4><p>21 ÷ 3 = 7, so 6 is false; 12 ÷ 3 = 4 true; 27 ÷ 3 = 9 true.</p><h4>How to do it</h4><ol><li>Read one equation.</li><li>Check with a 3 times fact.</li><li>Circle True or False.</li></ol><h4>ELL access</h4><p>Students say: “*Divide undoes multiply*. / I check with 3 times facts. | [False], [true], [true]. / 21 ÷ 3 = [7], not 6.” Teach True = right, False = not right.</p><h4>Tier 2-3 access</h4><p>Fewer: check 12 ÷ 3 = 4 only. Then 21 ÷ 3 = 6, count in 3s to 21.</p><h4>Watch for</h4><p>Circling True for 21 ÷ 3 = 6. Response: “6 × 3 = ?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 27, &quot;step&quot;: 1, &quot;labels&quot;: [0, 3, 6, 9, 12, 15, 18, 21, 24, 27], &quot;jumps&quot;: [[0, 3, &quot;3&quot;], [3, 6, &quot;3&quot;], [6, 9, &quot;3&quot;], [9, 12, &quot;3&quot;], [12, 15, &quot;3&quot;], [15, 18, &quot;3&quot;], [18, 21, &quot;3&quot;], [21, 24, &quot;3&quot;], [24, 27, &quot;3&quot;]]}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;group&quot;, &quot;total&quot;: 21, &quot;each&quot;: 3, &quot;groups&quot;: 7}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 21, 12 and 27 with towers of 3.</li><li>Count the towers each time.</li></ol><h5>Visual</h5><ol><li>Draw a number line from 0 to 27 in jumps of 3.</li><li>Count the jumps to 12, 21 and 27.</li></ol><h5>Teacher words</h5><p>“21 is 7 jumps of 3, not 6, so 21 ÷ 3 = 6 is false.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Show true or false for each one, one at a time.&quot;, &quot;steps&quot;: [{&quot;prompt&quot;: &quot;15 \\u00f7 3 = 5&quot;, &quot;choices&quot;: [&quot;true&quot;, &quot;false&quot;], &quot;answer&quot;: &quot;true&quot;, &quot;card&quot;: &quot;word&quot;}, {&quot;prompt&quot;: &quot;27 \\u00f7 3 = 8&quot;, &quot;choices&quot;: [&quot;true&quot;, &quot;false&quot;], &quot;answer&quot;: &quot;false&quot;, &quot;card&quot;: &quot;word&quot;}, {&quot;prompt&quot;: &quot;30 \\u00f7 3 = 10&quot;, &quot;choices&quot;: [&quot;true&quot;, &quot;false&quot;], &quot;answer&quot;: &quot;true&quot;, &quot;card&quot;: &quot;word&quot;}], &quot;correct_when&quot;: &quot;Shows false, true, true: False (21 \\u00f7 3 = 7). True. True.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 27, &quot;step&quot;: 1, &quot;labels&quot;: [0, 3, 6, 9, 12, 15, 18, 21, 24, 27], &quot;jumps&quot;: [[0, 3, &quot;3&quot;], [3, 6, &quot;3&quot;], [6, 9, &quot;3&quot;], [9, 12, &quot;3&quot;], [12, 15, &quot;3&quot;], [15, 18, &quot;3&quot;], [18, 21, &quot;3&quot;], [21, 24, &quot;3&quot;], [24, 27, &quot;3&quot;]]}, &quot;choices&quot;: [&quot;true&quot;, &quot;false&quot;], &quot;answer&quot;: &quot;false&quot;, &quot;pics&quot;: {&quot;true&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M18 52 L42 76 L84 26\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;false&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M24 24 L76 76 M76 24 L24 76\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: True or False for each one.",
+    "steps": [
+     "Row 1: 6 × 3 = 18. We need 21, so 6 is too small.",
+     "Row 2: 4 × 3 = 12. It fits.",
+     "Row 3: 9 × 3 = 27. It fits.",
+     "So circle False, True, True."
+    ],
+    "why": "4 × 3 = 12 and 9 × 3 = 27. 7 × 3 = 21, so 21 ÷ 3 is 7, not 6.",
+    "say": [
+     "Check with 3 times facts.",
+     "False, true, true.",
+     "21 ÷ 3 = 7, not 6."
+    ],
+    "answer": "False (21 ÷ 3 = 7). True. True.",
+    "ask": "Circle True or False.   21 ÷ 3 = 6 {True|*False} // 12 ÷ 3 = 4 {*True|False}   27 ÷ 3 = 9 {*True|False}",
+    "pic": {
+     "fp": "8dra3c",
+     "first": true,
+     "make": [
+      [
+       "Take 21 counters. Make groups of 3. How many groups?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "grp",
+          7,
+          3,
+          {
+           "k": "ring"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Take 12 counters. Make groups of 3. How many groups?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "grp",
+          4,
+          3,
+          {
+           "k": "ring"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Take 27 counters. Make groups of 3. How many groups?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "grp",
+          9,
+          3,
+          {
+           "k": "ring"
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Here are 21 counters in groups of 3. Count the groups. Is it 6?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "grp",
+          7,
+          3,
+          {
+           "k": "ring"
+          }
+         ],
+         [
+          "eq",
+          "21 ÷ 3 = [?]",
+          36
+         ]
+        ]
+       }
+      ],
+      [
+       "Here are 12 counters in groups of 3. Is it 4 groups?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "grp",
+          4,
+          3,
+          {
+           "k": "ring"
+          }
+         ],
+         [
+          "eq",
+          "12 ÷ 3 = [?]",
+          36
+         ]
+        ]
+       }
+      ],
+      [
+       "Here are 27 counters in groups of 3. Is it 9 groups?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "grp",
+          9,
+          3,
+          {
+           "k": "ring"
+          }
+         ],
+         [
+          "eq",
+          "27 ÷ 3 = [?]",
+          36
+         ]
+        ]
+       }
+      ],
+      [
+       "So check each row with a 3 times fact. Circle True or False.",
+       {
+        "k": "eq",
+        "rows": [
+         "? × 3 = 21",
+         "? × 3 = 12",
+         "? × 3 = 27"
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "grp",
+         6,
+         3,
+         {
+          "k": "ring"
+         }
+        ],
+        [
+         "eq",
+         "6 × 3 = 18",
+         36
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "grp",
+         4,
+         3,
+         {
+          "k": "ring"
+         }
+        ],
+        [
+         "eq",
+         "4 × 3 = 12",
+         36
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "grp",
+         9,
+         3,
+         {
+          "k": "ring"
+         }
+        ],
+        [
+         "eq",
+         "9 × 3 = 27",
+         36
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "col",
+         [
+          "row",
+          [
+           "eq",
+           "21 ÷ 3 = 6",
+           32
+          ],
+          [
+           "opt",
+           [
+            "True",
+            [
+             "False",
+             "now"
+            ]
+           ],
+           {
+            "z": 24
+           }
+          ],
+          {
+           "gap": 30
+          }
+         ],
+         [
+          "row",
+          [
+           "eq",
+           "12 ÷ 3 = 4",
+           32
+          ],
+          [
+           "opt",
+           [
+            [
+             "True",
+             "now"
+            ],
+            "False"
+           ],
+           {
+            "z": 24
+           }
+          ],
+          {
+           "gap": 30
+          }
+         ],
+         [
+          "row",
+          [
+           "eq",
+           "27 ÷ 3 = 9",
+           32
+          ],
+          [
+           "opt",
+           [
+            [
+             "True",
+             "now"
+            ],
+            "False"
+           ],
+           {
+            "z": 24
+           }
+          ],
+          {
+           "gap": 30
+          }
+         ]
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Check each one with groups of 3.",
+    "ask": "Is 21 ÷ 3 = 6 true or false?",
+    "right": "False (21 ÷ 3 = 7). True. True.",
+    "mistake": "Circles True for 21 ÷ 3 = 6: counts in 3s and stops one jump short."
+   },
+   "materials": "27 linking cubes"
+  }
+ ]
+}

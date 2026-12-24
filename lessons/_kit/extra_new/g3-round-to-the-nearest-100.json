@@ -1,0 +1,327 @@
+{
+ "id": "G3_Round_to_the_nearest_100",
+ "module": "g3_round_to_nearest_100",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(wide=True, prompt=\"Round 850 to the nearest 100.\", svg=rline(800, 900, 10, value=850, end_boxes=True), work=RF(850),\n             a=\"850 is exactly halfway. It goes to the next hundred: 900.\",\n             notes=\"ASK: 'Where is 850?' (on the red halfway mark). SAY: 'Halfway goes to the next hundred, like 75 went to 80.' Students say: '850 rounded to the nearest 100 is 900.'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 800, &quot;to&quot;: 900, &quot;step&quot;: 10, &quot;labels&quot;: [800, 850, 900], &quot;marks&quot;: [850]}]\"></div><h4>Introduce</h4><p>In this problem we round 850. It is exactly halfway.</p><h4>Teaching point</h4><p>Halfway (850) goes to the next hundred: 900.</p><h4>How to do it</h4><ol><li>Find the 2 hundreds: 800 and 900.</li><li>850 is on the halfway mark.</li><li>Halfway goes to the next hundred: 900.</li></ol><h4>Teacher words</h4><p>“It is on the red mark. Halfway goes to the next hundred.”</p><h4>ELL access</h4><p>Students say: “850 is *halfway*. / Halfway goes / to the next hundred. | 850 rounds to [900].”</p><h4>Tier 2-3 access</h4><p>Say it first: halfway goes to the next hundred. Pair it: 85 rounds to 90, so 850 rounds to 900.</p><h4>Watch for</h4><p>Answering 800 or “both”. Response: “The rule: halfway goes to the next one.”</p><h4>If stuck</h4><p>Reteach the prerequisite: halfway. On a 0 to 100 line, 50 is in the middle. Halfway goes to the next hundred.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 800, &quot;to&quot;: 900, &quot;step&quot;: 10, &quot;labels&quot;: [800, 850, 900], &quot;marks&quot;: [850]}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 850, &quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put a counter on 850 on your desk number line.</li><li>It is exactly on halfway.</li><li>Slide it to the hundred that halfway rounds up to.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;from&quot;: 800, &quot;k&quot;: &quot;numberline&quot;, &quot;labels&quot;: [810, 820, 830, 840, 850, 860, 870, 880, 890], &quot;marks&quot;: [850], &quot;step&quot;: 10, &quot;to&quot;: 900}]\"></div><h5>Visual</h5><ol><li>Point to 850 on the number line on the slide.</li><li>Write the hundred before and the hundred after in the end boxes.</li><li>850 is on the halfway mark.</li><li>Circle the hundred that halfway rounds up to.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;from&quot;: 800, &quot;k&quot;: &quot;numberline&quot;, &quot;labels&quot;: [810, 820, 830, 840, 850, 860, 870, 880, 890], &quot;marks&quot;: [850], &quot;step&quot;: 10, &quot;to&quot;: 900}]\"></div><h5>Teacher words</h5><p>“Find the 2 hundreds. Which is nearer?”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 800, &quot;to&quot;: 900, &quot;step&quot;: 10, &quot;labels&quot;: [800, 850, 900], &quot;marks&quot;: [850]}, {&quot;k&quot;: &quot;zoomline&quot;, &quot;n&quot;: 850, &quot;from&quot;: 800, &quot;to&quot;: 900, &quot;showHalf&quot;: true, &quot;round&quot;: &quot;100&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 850, &quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}]\"></div>",
+   "steps": {
+    "goal": "We find: 850 rounded to the nearest 100.",
+    "steps": [
+     "850 is between 800 and 900.",
+     "Mark halfway: 850.",
+     "850 is exactly halfway.",
+     "Halfway rounds up to 900.",
+     "So 850 is between 800 and 900. It rounds to 900."
+    ],
+    "why": "850 is exactly halfway between 800 and 900, and halfway rounds up.",
+    "say": [
+     "850 is between 800 and 900.",
+     "It is exactly halfway.",
+     "Halfway rounds up.",
+     "850 rounds to 900."
+    ],
+    "answer": "850 is between 800 and 900. It rounds to 900.",
+    "ask": "Round 850 to the nearest 100. // 850 is between [800] and [900]. 850 rounds to [900]."
+   },
+   "g3": {
+    "say": "Let's find where 850 is on the number line.",
+    "ask": "Which way does halfway go?",
+    "right": "850 is halfway, so it rounds to 900.",
+    "mistake": "Writes 800: rounds halfway down."
+   },
+   "materials": "1 counter, 1 desk number line"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(prompt=\"Round 27 to the nearest 100.\", svg=half(0, 100, 27), work=RS(27), a=\"0 (27 is closer to 0 than 100)\",\n             notes=\"ASK: 'Which two hundreds is 27 between?' (0 and 100). 'Is 0 a multiple of 100?' (yes). '27 is before 50, so it rounds to 0.'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;labels&quot;: [0, 50, 100], &quot;marks&quot;: [27]}]\"></div><h4>Introduce</h4><p>In this problem we round 27 to the nearest 100.</p><h4>Teaching point</h4><p>Numbers under 50 round to 0.</p><h4>How to do it</h4><ol><li>Find the 2 hundreds: 0 and 100.</li><li>27 is before 50.</li><li>It rounds to 0.</li></ol><h4>Teacher words</h4><p>“Is 0 a multiple of 100?”</p><h4>ELL access</h4><p>Students say: “27 is between 0 and 100. / It is *closer* to 0. | 27 rounds to [0].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: 0 or 100. Prerequisite first: 0 is a multiple of 100.</p><h4>Watch for</h4><p>Saying it cannot be rounded, or 100. Response: “27 is before halfway, so 0.”</p><h4>If stuck</h4><p>Reteach the prerequisite: 0 is a multiple of 100. Count back in 100s on a line: 300, 200, 100, 0.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;labels&quot;: [0, 50, 100], &quot;marks&quot;: [27]}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 27, &quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put a counter on 27 on your desk number line, 0 to 100.</li><li>Check if it is before or past halfway, 50.</li><li>Slide it to the nearer hundred.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;labels&quot;: [0, 50, 100], &quot;marks&quot;: [27]}]\"></div><h5>Visual</h5><ol><li>Point to 27 on the number line on the slide.</li><li>Point to the halfway mark, 50.</li><li>Look at the tens digit: 2.</li><li>Circle the closer hundred.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;labels&quot;: [0, 50, 100], &quot;marks&quot;: [27]}]\"></div><h5>Teacher words</h5><p>“Find the 2 hundreds. Which is nearer?”</p><h5>More ideas</h5><p>27 is between 0 and 100.</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 100, &quot;step&quot;: 10, &quot;labels&quot;: [0, 50, 100], &quot;marks&quot;: [27]}, {&quot;k&quot;: &quot;zoomline&quot;, &quot;n&quot;: 27, &quot;from&quot;: 0, &quot;to&quot;: 100, &quot;showHalf&quot;: true, &quot;round&quot;: &quot;100&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 27, &quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}]\"></div>",
+   "steps": {
+    "goal": "We find: 27 rounded to the nearest 100.",
+    "steps": [
+     "27 is between 0 and 100.",
+     "Mark halfway: 50.",
+     "27 is before halfway.",
+     "27 is closer to 0 than 100.",
+     "So 27 rounds to 0."
+    ],
+    "why": "27 is before halfway, 50, so it is closer to 0.",
+    "say": [
+     "27 is between 0 and 100.",
+     "It is before halfway.",
+     "27 rounds to 0."
+    ],
+    "answer": "27 rounds to 0."
+   },
+   "g3": {
+    "say": "27 is between 0 and 100.",
+    "ask": "Is 27 before or after 50?",
+    "right": "0",
+    "mistake": "Writes 100: thinks a number cannot round to 0."
+   },
+   "materials": "1 counter, 1 desk number line"
+  },
+  {
+   "for": "wedo-4",
+   "k": 2,
+   "item": "dict(prompt=\"Aisha says 842 rounded to the nearest 100 is 840. Is Aisha correct?\", work=yes_no() + RS(842),\n             a=\"No. 840 is the nearest 10. To the nearest 100 it is 800.\",\n             notes=\"ASK: 'Does 840 end in 00?' (no). 'So it is not a multiple of 100.' 842 is between 800 and 900, before 850: 800. Partners say: 'Aisha rounded to the nearest 10.'\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 800, &quot;to&quot;: 900, &quot;step&quot;: 10, &quot;labels&quot;: [800, 850, 900], &quot;marks&quot;: [842]}]\"></div><h4>Introduce</h4><p>In this problem we check Aisha. Aisha says 842 rounds to 840.</p><h4>Teaching point</h4><p>Aisha rounded to the nearest 10, not 100.</p><h4>How to do it</h4><ol><li>Does 840 end in 00? No.</li><li>842 is between 800 and 900.</li><li>Before 850: it rounds to 800.</li></ol><h4>Teacher words</h4><p>“Does 840 end in 00?”</p><h4>Students say</h4><p>“840 does not end in 00. 842 is closer to 800. 842 rounds to 800. Aisha is not right.”</p><h4>ELL access</h4><p>Students say: “840 does not end in 00. / 842 is *closer* to 800. | 842 rounds to [800]. / Aisha is [not right].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: 800 or 900. Ask first, does 840 end in 00?</p><h4>Watch for</h4><p>Agreeing with Aisha. Response: “Which hundreds is it between?”</p><h4>If stuck</h4><p>Reteach the prerequisite: a multiple of 100 ends in 00. Count in 100s and look at the last 2 digits.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 800, &quot;to&quot;: 900, &quot;step&quot;: 10, &quot;labels&quot;: [800, 850, 900], &quot;marks&quot;: [842]}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 842, &quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put a counter on 842 on your desk number line, 800 to 900.</li><li>Check if it is before or past halfway, 850.</li><li>Slide it to the nearer hundred.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 800, &quot;to&quot;: 900, &quot;step&quot;: 10, &quot;labels&quot;: [800, 850, 900], &quot;marks&quot;: [842]}]\"></div><h5>Visual</h5><ol><li>Draw a number line.</li><li>Mark 800, 850 and 900.</li><li>Mark 842.</li><li>Circle the closer hundred.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 800, &quot;to&quot;: 900, &quot;step&quot;: 10, &quot;labels&quot;: [800, 850, 900], &quot;marks&quot;: [842]}]\"></div><h5>Teacher words</h5><p>“Find the 2 hundreds. Which is nearer?”</p><h5>More ideas</h5><p>840 is the nearest 10, not the nearest 100.</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 800, &quot;to&quot;: 900, &quot;step&quot;: 10, &quot;labels&quot;: [800, 850, 900], &quot;marks&quot;: [842]}, {&quot;k&quot;: &quot;zoomline&quot;, &quot;n&quot;: 842, &quot;from&quot;: 800, &quot;to&quot;: 900, &quot;showHalf&quot;: true, &quot;round&quot;: &quot;100&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 842, &quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}]\"></div>",
+   "steps": {
+    "goal": "We decide: is Aisha right that 842 rounds to 840?",
+    "steps": [
+     "We round to the nearest 100, so the answer has 00 at the end. 840 does not.",
+     "842 is between 800 and 900.",
+     "Mark halfway: 850. 842 is before halfway.",
+     "So circle No. 842 rounds to 800."
+    ],
+    "why": "840 is 842 to the nearest 10. To the nearest 100, 842 is nearer 800.",
+    "say": [
+     "842 is between 800 and 900.",
+     "It is before halfway.",
+     "842 rounds to 800."
+    ],
+    "answer": "No. 842 rounds to 800.",
+    "ask": "Aisha says 842 rounded to the nearest 100 is 840. Is Aisha correct? {Yes|*No} // 842 rounds to [800]",
+    "pic": {
+     "fp": "13pjdte",
+     "first": true,
+     "make": [
+      [
+       "Make a paper strip from 800 to 900.",
+       {
+        "k": "line",
+        "lo": 800,
+        "hi": 900,
+        "step": 10,
+        "pts": [],
+        "lab": "ends"
+       }
+      ],
+      [
+       "Fold it in half. The fold is halfway: 850.",
+       {
+        "k": "line",
+        "lo": 800,
+        "hi": 900,
+        "step": 10,
+        "pts": [],
+        "lab": [
+         800,
+         850,
+         900
+        ],
+        "half": 850
+       }
+      ],
+      [
+       "Put a counter on 842. Is it before or after the fold?",
+       {
+        "k": "line",
+        "lo": 800,
+        "hi": 900,
+        "step": 10,
+        "pts": [
+         [
+          842,
+          "842",
+          "r"
+         ]
+        ],
+        "lab": [
+         800,
+         850,
+         900
+        ],
+        "half": 850
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read what Aisha says. Is 840 a hundred? Hundreds end in 00.",
+       {
+        "k": "cards",
+        "items": [
+         [
+          "840",
+          "ends in ?"
+         ],
+         [
+          "800",
+          "ends in 00"
+         ],
+         [
+          "900",
+          "ends in 00"
+         ]
+        ]
+       }
+      ],
+      [
+       "Draw a line from 800 to 900. These are the 2 hundreds.",
+       {
+        "k": "line",
+        "lo": 800,
+        "hi": 900,
+        "step": 10,
+        "pts": [],
+        "lab": "ends"
+       }
+      ],
+      [
+       "Mark halfway: 850. Mark 842.",
+       {
+        "k": "line",
+        "lo": 800,
+        "hi": 900,
+        "step": 10,
+        "pts": [
+         [
+          842,
+          "842",
+          "r"
+         ]
+        ],
+        "lab": [
+         800,
+         850,
+         900
+        ],
+        "half": 850
+       }
+      ],
+      [
+       "Is 842 before or after halfway? Which hundred is nearer?",
+       "="
+      ],
+      [
+       "So write the nearer hundred. Circle Yes or No.",
+       [
+        {
+         "k": "line",
+         "lo": 800,
+         "hi": 900,
+         "step": 10,
+         "pts": [
+          [
+           842,
+           "842",
+           "r"
+          ]
+         ],
+         "lab": [
+          800,
+          850,
+          900
+         ],
+         "half": 850
+        },
+        {
+         "k": "cards",
+         "items": [
+          "Yes",
+          "No"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "cards",
+       "items": [
+        [
+         "840",
+         "ends in 40"
+        ],
+        [
+         "800",
+         "ends in 00"
+        ],
+        [
+         "900",
+         "ends in 00"
+        ]
+       ],
+       "dim": [
+        0
+       ]
+      },
+      {
+       "k": "line",
+       "lo": 800,
+       "hi": 900,
+       "step": 10,
+       "pts": [
+        [
+         842,
+         "842",
+         "r"
+        ]
+       ],
+       "lab": "ends"
+      },
+      {
+       "k": "line",
+       "lo": 800,
+       "hi": 900,
+       "step": 10,
+       "pts": [
+        [
+         842,
+         "842",
+         "r"
+        ]
+       ],
+       "lab": [
+        800,
+        850,
+        900
+       ],
+       "half": 850
+      },
+      {
+       "k": "line",
+       "lo": 800,
+       "hi": 900,
+       "step": 10,
+       "pts": [
+        [
+         842,
+         "842",
+         "r"
+        ]
+       ],
+       "lab": [
+        800,
+        850,
+        900
+       ],
+       "half": 850,
+       "jumps": [
+        [
+         842,
+         800,
+         ""
+        ]
+       ],
+       "ring": [
+        800
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Aisha says 842 rounds to 840.",
+    "ask": "Is Aisha correct?",
+    "right": "No: 840 is the nearest 10; to the nearest 100 it is 800.",
+    "mistake": "Says yes: rounds to the nearest 10."
+   },
+   "materials": "1 counter, 1 desk number line"
+  }
+ ]
+}

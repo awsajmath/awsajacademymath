@@ -478,5 +478,42 @@
    ]
   },
   "note": "Four answers: pencil, book and ball (QR 8); cap, pencil and ball (QR 9); cap, pencil and book (QR 10); pencil, bag and ball (QR 10)."
+ },
+ "youdo-8": {
+  "goal": "We find: 70 dh − 30 dh = ?",
+  "steps": [
+   "Dana has 70 dh. The ruler is 30 dh. Take away 30 dh.",
+   "Start at 70 on the number line.",
+   "Jump back 30 in 10s: 60, 50 ...",
+   "So 70 dh − 30 dh = 40 dh. Dana has 40 dh left."
+  ],
+  "why": "Spending takes money away. We take the money spent away.",
+  "say": [
+   "Start at 70 dh.",
+   "Jump back 30 dh.",
+   "40 dh is left."
+  ],
+  "answer": "40 dh",
+  "pic": {"fp": "11llk17", "first": true, "write": [{"k": "own", "marks": [["ring", 250, 82, 84, 42]]}, {"k": "line", "lo": 0, "hi": 70, "step": 10, "pts": [[70]]}, {"k": "line", "lo": 0, "hi": 70, "step": 10, "pts": [[70]], "jumps": [[70, 60, "−10"], [60, 50, "−10"], [50, 40, "−10"]], "ask": [40]}, [{"k": "line", "lo": 0, "hi": 70, "step": 10, "pts": [[70]], "jumps": [[70, 60, "−10"], [60, 50, "−10"], [50, 40, "−10"]], "ring": [40]}, {"k": "gk", "p": [["eq", "70 dh − 30 dh = {b:40} dh", 34]]}]], "see": [["Dana has 70 dh. The ruler is 30 dh.", {"k": "own", "marks": [["ring", 250, 82, 84, 42]]}], ["Start at 70 on the number line.", {"k": "line", "lo": 0, "hi": 70, "step": 10, "pts": [[70]]}], ["Jump back 30 in 10s: 60, 50 ... Where do you stop?", {"k": "line", "lo": 0, "hi": 70, "step": 10, "pts": [[70]], "jumps": [[70, 60, "−10"], [60, 50, "−10"], [50, 40, "−10"]], "ask": [40]}], ["So write how much money is left.", [{"k": "line", "lo": 0, "hi": 70, "step": 10, "pts": [[70]], "jumps": [[70, 60, "−10"], [60, 50, "−10"], [50, 40, "−10"]], "ask": [40]}, {"k": "gk", "p": [["eq", "70 dh − 30 dh = [?] dh", 34]]}]]], "make": [["Put down 70 dh: seven 10 dh coins.", {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c10", "c10", "c10", "c10"]]]}], ["The ruler is 30 dh. Take away three 10 dh coins.", {"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c10", "c10", "c10", "c10"], {"x": [4, 5, 6]}]]}], ["Count the money left in 10s. How much is it?", [{"k": "gk", "p": [["mon", ["c10", "c10", "c10", "c10", "c10", "c10", "c10"], {"x": [4, 5, 6]}]]}, {"k": "gk", "p": [["eq", "70 dh − 30 dh = [?] dh", 34]]}]]]},
+  "ask": "Dana has 70 dh. Dana buys a ruler. How much money is left? // 70 dh − 30 dh = [40] dh"
+ },
+ "youdo-9": {
+  "goal": "We find: 2 things Lulwa can buy with QR 8.",
+  "steps": [
+   "Try the ball and the bag: 3 + 7 = 10.",
+   "10 is more than 8. It is too much.",
+   "Keep the ball. Try the book for QR 5.",
+   "So 3 + 5 = 8. Lulwa can buy the ball and the book."
+  ],
+  "why": "The 2 prices together must be 8 or less.",
+  "say": [
+   "Add the 2 prices.",
+   "Is it 8 or less?",
+   "Then Lulwa can buy them."
+  ],
+  "answer": "Lulwa can buy the ball and the book: QR 8.",
+  "pic": {"fp": "hlpwq9", "make": [["Put out QR 8 for Lulwa.", {"k": "gk", "p": [["mon", ["n5", "n1", "n1", "n1"]]]}], ["Pick 2 things. Try the ball and the bag.", {"k": "own", "marks": [["ring", 4, 2, 86, 122], ["ring", 108, 2, 88, 122]]}], ["Use counters: 3 for the ball, 7 for the bag. Compare with 8.", {"k": "gk", "p": [["cu", [[3, "r"], [7, "g"]], {"per": 10, "lab": "ball and bag"}], ["cu", [[8, "b"], [2, "e"]], {"per": 10, "lab": "Lulwa: 8"}]]}], ["It is too much. Put the bag back. Pick another thing.", {"k": "own", "marks": [["ring", 4, 2, 86, 122], ["x", 112, 4, 80, 118]]}]], "see": [["Read it two times. Teacher reads, class says it back. Point to each price.", {"k": "own"}], ["Lulwa has QR 8. Draw a bar for QR 8.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"lab": "Lulwa", "parts": [[8, "QR 8", "g"]]}]}]], ["Try the ball and the bag. Is the bar too long?", [{"k": "own", "h": 150, "marks": [["ring", 4, 2, 86, 122], ["ring", 110, 2, 84, 122]]}, {"k": "bar", "rows": [{"lab": "Lulwa", "parts": [[8, "QR 8", "g"]]}, {"lab": "Buy", "parts": [[3, "ball 3"], [7, "bag 7", "p"]]}]}]], ["Too long. Keep the ball. Find a price that fits the gap.", [{"k": "own", "marks": [["ring", 4, 2, 86, 122]], "h": 150}, {"k": "bar", "rows": [{"lab": "Lulwa", "parts": [[8, "QR 8", "g"]]}, {"lab": "Buy", "parts": [[3, "ball 3"], [5, "?", "w", "d"]]}]}]], ["So circle 2 things that make QR 8 or less.", {"k": "own"}]], "first": true, "write": [[{"k": "own", "h": 150, "marks": [["ring", 4, 2, 86, 122], ["ring", 110, 2, 84, 122]]}, {"k": "bar", "rows": [{"lab": "Lulwa", "parts": [[8, "QR 8", "g"]]}, {"lab": "Buy", "parts": [[3, "ball 3"], [7, "bag 7", "p"]]}]}], [{"k": "own", "h": 150, "marks": [["ring", 4, 2, 86, 122], ["ring", 110, 2, 84, 122]]}, {"k": "bar", "rows": [{"lab": "Lulwa", "parts": [[8, "QR 8", "g"]]}, {"lab": "Buy", "parts": [[3, "ball 3"], [7, "bag 7", "p"]]}]}], [{"k": "own", "h": 150, "marks": [["ring", 4, 2, 86, 122], ["ring", 322, 2, 86, 122]]}, {"k": "bar", "rows": [{"lab": "Lulwa", "parts": [[8, "QR 8", "g"]]}, {"lab": "Buy", "parts": [[3, "ball 3"], [5, "book 5", "b"]]}]}], [{"k": "own", "h": 150, "marks": [["ring", 4, 2, 86, 122, "b"], ["ring", 322, 2, 86, 122, "b"]]}, {"k": "bar", "rows": [{"lab": "Lulwa", "parts": [[8, "QR 8", "g"]]}, {"lab": "Buy", "parts": [[3, "ball 3"], [5, "book 5", "b"]]}]}]]},
+  "note": "Many answers: ball and pencil (QR 4), ball and book (QR 8), bag and pencil (QR 8), pencil and book (QR 6).",
+  "ask": "Lulwa has QR 8. Find 2 things Lulwa can buy together. Circle them."
  }
 }

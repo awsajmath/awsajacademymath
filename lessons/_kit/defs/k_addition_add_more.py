@@ -186,7 +186,7 @@ for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we put 2 groups together.",
         steps=["Count the red: 4.", "Count on the yellow: 5, 6, 7.", "Write 7."],
         tools=[{"k": "tenframe", "count": 7}, {"k": "counters", "n": 4, "color": "red"}],
-        point="Add 2 groups together (last lesson): the whole is both colors.", say="“How many red? How many yellow? How many in all?”", ell="Point and say “red”, “yellow”, “in all” (sweep your hand round both). Frame: “There are ___ in all.”",
+        point="Add 2 groups together (last lesson): the whole is both colors.", say="“How many red? How many yellow? How many in all?”", ell="Point and say “red”, “yellow”, “in all” (sweep your hand around both). Frame: “There are ___ in all.”",
         tier2="Put real red and yellow counters on the frame and touch each one once.", watch="Saying only one part (4). Response: “That is the red part. Count the yellow too. How many in all?”",
         stuck="Revisit the last lesson: combine 2 groups on a ten frame."),
     _gd(intro="In this problem we find 1 more than 5.",
@@ -215,7 +215,7 @@ for p, g in zip(L["ido"], [
         steps=["Put your finger on 4.", "Make 2 jumps: “1, 2.”", "Read where you land: 6.", "Write 4 + 2 = 6."],
         tools=[NL(4, 6), {"k": "numbertrack", "from": 0, "to": 10, "marker": 4}],
         point="Number line: start on the first number, then jump. Each jump is 1 more.", say="“Find 4. Make 2 jumps. Where do you land?”", student="“4 + 2 = 6.”",
-        ell="Make a hop with your hand for each jump and say “jump”. Frame: “I start on 4. I land on 6.”", tier2="Use a floor number line: a student stands on 4 and takes 2 big steps.",
+        ell="Make a jump with your hand for each jump and say “jump”. Frame: “I start on 4. I land on 6.”", tier2="Use a floor number line: a student stands on 4 and takes 2 big steps.",
         watch="Starting at 0: 2 jumps from 0 land on 2, not 6. Response: “Point to 4 first.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
@@ -261,8 +261,8 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we start on 3 and jump 4 more.",
         point="★★ Number line: draw the jumps from 3. Each jump adds 1.", steps="1. Put your finger on 3. 2. Draw 4 jumps, saying “1, 2, 3, 4.” 3. Read where you land: 7. 4. Write 7.",
         tools=[NL(3, 7), {"k": "tenframe", "count": 3}],
-        tell="“Start on 3, not on 0. Count the jumps, not the numbers.”", ell="Make a hop with your hand for each jump. Frame: “I start on 3. I land on ___.”",
-        tier2="Use a floor number line or a counter that hops along the line first.", watch="Jumping from 0 and landing on 4. Response: “Put your finger on 3 first.”"),
+        tell="“Start on 3, not on 0. Count the jumps, not the numbers.”", ell="Make a jump with your hand for each jump. Frame: “I start on 3. I land on ___.”",
+        tier2="Use a floor number line or a counter that jumps along the line first.", watch="Jumping from 0 and landing on 4. Response: “Put your finger on 3 first.”"),
     _gd(intro="In this problem Mo has 4 coins. Bilal gives Mo 5 more coins.",
         point="★★ Story with coins: count on from 4. Each 1 dh coin is 1 more.", ell="Read the story aloud twice. Point to Mo's coins, then Bilal's. Frame: “Now Mo has ___ coins.”", tier2="Use real 1 dh coins or counters.",
         steps="1. How many first? Mo has 4. 2. How many more? Bilal gives 5. 3. Count on from 4: “5, 6, 7, 8, 9.” 4. Write 4 + 5 = 9.",
@@ -271,7 +271,7 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem we start on 6 and jump 3 more.",
         point="★★ Number line: draw the jumps from 6. The first jump lands on 7.", steps="1. Put your finger on 6. 2. Draw 3 jumps, saying “1, 2, 3.” 3. Read where you land: 9. 4. Write 9.",
         tools=[NL(6, 9), {"k": "tenframe", "count": 6}],
-        tell="“The first jump goes to 7. Do not count 6 as a jump.”", ell="Students say each jump aloud with a hop gesture: “1, 2, 3.”",
+        tell="“The first jump goes to 7. Do not count 6 as a jump.”", ell="Students say each jump aloud with a jump gesture: “1, 2, 3.”",
         tier2="Cover the numbers before 6 with a card so they start in the right place.", watch="Counting 6 as the first jump, landing on 8. Response: “The first jump lands on 7. Count the jumps.”"),
     _gd(intro="In this problem Khadija has 3 coins. Mom gives Khadija more. Now Khadija has 8.",
         point="★★★ Missing amount: draw more to make 8. The new counters show how many Mom gave.", tier2="Add counters one at a time, counting on: 4, 5, 6, 7, 8.", reveals="Can find how many were added. Skip if overloaded.",
@@ -297,7 +297,7 @@ for p, g in zip(L["exit"], [
         steps=["Put your finger on 5.", "Jump 3: “1, 2, 3.”", "Write where you land: 8."],
         tools=[NL(5, 8)],
         point="Number line: jump from the start, not from 0.", reveals="Lands on 8. Students who answer 3 started at 0.",
-        ell="Read “start on 5” and “jump 3” aloud and show the hop gesture once.", tier2="Read aloud; allow a finger on the line for each jump.",
+        ell="Read “start on 5” and “jump 3” aloud and show the jump gesture once.", tier2="Read aloud; allow a finger on the line for each jump.",
         watch="Answering 3 or 7 (started at 0 or counted 5 as a jump). Note it for tomorrow's pre-teach."),
 ]): p["guide"] = g
 
@@ -333,7 +333,7 @@ def add_support(L, cards):
 TFA = lambda a, b: {"k": "dotcards", "n": a + b, "layout": "frame", "parts": [a, b]}
 add_support(L, {
     "prereq": [
-        S(["Build a tower of 6 cubes. Say 6.", "Add 1 cube: 7. Add 1 more: 8."], ["Draw the track 6, 7, ___.", "Hop on 1 box: 8."],
+        S(["Build a tower of 6 cubes. Say 6.", "Add 1 cube: 7. Add 1 more: 8."], ["Draw the track 6, 7, ___.", "Jump on 1 box: 8."],
           "“6 is already counted. We say the next numbers: 7, 8.”", [{"k": "numbertrack", "from": 6, "to": 8, "hide": [8], "marker": 6}]),
         S(["Put 4 red counters on a ten frame.", "Add 3 yellow counters.", "Touch each one once: 7."], ["Draw 4 red dots and 3 yellow dots.", "Count all the dots: 7."],
           "“Both colors together make the whole: 7.”", [TFA(4, 3)]),
@@ -393,7 +393,7 @@ L["warm4_guides"] = [
         point="A triangle has 3 straight sides and 3 corners.", ell="Frame: “This is a triangle. It has 3 sides.”",
         tier2="Trace each shape with a finger.", watch="Circling the rectangle. Response: “Count the sides: 3 or 4?”",
         tools=[{"k": "shapes2d", "shapes": ["square", "rectangle", "triangle"], "hideNames": True}],
-        support=S(["Hold a square, a rectangle and a triangle block.", "Run a finger round each. Count the sides."], ["Draw a triangle.", "Number its 3 sides."],
+        support=S(["Hold a square, a rectangle and a triangle block.", "Run a finger around each. Count the sides."], ["Draw a triangle.", "Number its 3 sides."],
                   "“3 straight sides: a triangle.”", [{"k": "shapes2d", "shapes": ["square", "rectangle", "triangle"], "show": ["sides"]}])),
     _gd(intro="In this box we find the greater number: 7 or 4.", steps=["Find 4 on the number track.", "Find 7 on the number track.", "7 comes later, so 7 is greater. Circle 7."],
         point="On a number track the number that comes later is greater.", ell="Frame: “7 is greater than 4.”",

@@ -159,7 +159,7 @@ for p, g in zip(L["wedo"], [
     _gd(point="Read an array both ways: 5 × 3 = 3 × 5.", say="“Rows or columns? Same total?”", student="“5 × 3 = 15 and 3 × 5 = 15.”",
         ell="Pre-teach “row” (arm sweeps across) and “column” (arm sweeps down). Partners say both facts.",
         tier2="Cover all but one row with paper, then turn the paper round to show columns.",
-        watch="“6 × 3 and 3 × 6 are different.” Response: “Turn the array. Same counters, same total.”"),
+        watch="“5 × 3 and 3 × 5 are different.” Response: “Turn the array. Same counters, same total.”"),
     _gd(point="Each jump is 3; count the jumps.", say="“How many jumps of 3 to get to 27?”",
         ell="Say “jump” with a jump of the hand. Frame: “9 jumps of 3 is ___.”",
         tier2="Students jump a finger along the line and say each number before writing.",
@@ -341,10 +341,10 @@ L["warm4_guides"] = [
          ell="Frame: “There are 55 dirhams.”", tier2="Paper coins to touch.", watch="Writing 4 (counts coins). Response: “Read each coin.”", tools=[{"k": "coins", "coins": [25, 10, 10, 10]}],
          support=dict(concrete=["Lay out 25 dh and three 10 dh.", "Touch and count on: 25, 35, 45, 55."], visual=["Draw a number line from 25.", "Jump 10 three times."], say="“Count on from the biggest coin.”",
                       tools=[{"k": "numberline", "from": 20, "to": 60, "step": 5, "labels": "all", "jumps": [[25, 35, "+10"], [35, 45, "+10"], [45, 55, "+10"]]}])),
-    _G26(intro="In this box we read the time.", steps=["The long hand is on 6: half past.", "The short hand is past 5.", "Circle half past 5."], point="The long hand on 6 is half way round the clock, so it is half past.",
+    _G26(intro="In this box we read the time.", steps=["The long hand is on 6: half past.", "The short hand is past 5.", "Circle half past 5."], point="The long hand on 6 is half way around the clock, so it is half past.",
          ell="Frame: “It is half past 5.”", tier2="A geared clock to turn.", watch="Choosing 5 o'clock. Response: “Where is the long hand?”", tools=[{"k": "clock", "time": "5:30"}],
-         support=dict(concrete=["Set a geared clock to 5:00.", "Turn the long hand half way round to 6.", "The short hand moves past 5."], visual=["Shade half of a clock face.", "The long hand ends on 6."],
-                      say="“Half way round is half past.”", tools=[{"k": "clock", "time": "5:00", "to": "5:30"}])),
+         support=dict(concrete=["Set a geared clock to 5:00.", "Turn the long hand half way around to 6.", "The short hand moves past 5."], visual=["Shade half of a clock face.", "The long hand ends on 6."],
+                      say="“Half way around is half past.”", tools=[{"k": "clock", "time": "5:00", "to": "5:30"}])),
 ]
 
 # ---------- best tools (best-tools wave G2; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------

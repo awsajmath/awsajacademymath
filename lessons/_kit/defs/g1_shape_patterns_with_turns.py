@@ -39,7 +39,7 @@ L = dict(
         dict(q=wq("Draw the next shape.", mixpat([("tri", 0), ("arrow", 0), ("tri", 0)], blanks=1, s=50)), a="an arrow", slide="Triangle, arrow, triangle. What comes next?"),
     ],
     intro=dict(
-        vocab=[("turn", "spin round a point"), ("clockwise", "the way clock hands go"), ("counterclockwise", "the other way")],
+        vocab=[("turn", "spin around a point"), ("clockwise", "the way clock hands go"), ("counterclockwise", "the other way")],
         svg=tpat("arrow", [0, 90, 180, 270], s=80),
         rule="It is the same arrow each time. It makes a quarter turn clockwise each time. The next arrow points up again.",
         stem="The shape makes a ___ turn ___ each time.",
@@ -87,7 +87,7 @@ L = dict(
     ],
 )
 L["student_intro"] = "In this lesson we will make patterns by turning one shape. We say how far it turns and which way."
-finish_warm(L, WARM4, "Make 10 first with cubes; set half past 9 on a pupil clock; fold a paper circle into 4; take 2 rods away from 5 rods.")
+finish_warm(L, WARM4, "Make 10 first with cubes; set half past 9 on a student clock; fold a paper circle into 4; take 2 rods away from 5 rods.")
 
 L["guide_src"] = "Guide D · WRM Y2 · Summer · Block 4 · Step 5 · Shape patterns with turns"
 L["guide_url"] = "https://drive.google.com/file/d/1btJ_E1Y8Y_w5k-55l7czaqImEhWOcMDp/view"
@@ -99,7 +99,7 @@ L["guide"] = guide(
     strands=["addition (fluency)", "time (last week)", "fractions (last term)", "subtracting tens (last month)"],
     checks=["A half turn.", "A clockwise turn goes the way clock hands go.", "Triangle, arrow, triangle: next is an arrow."],
     gate="if naming turns and clockwise / counterclockwise is not secure, recap the last step (describe turns) first: the whole lesson rests on it.",
-    vocab=[("turn", "spin round a point"), ("clockwise", "the way clock hands go"), ("counterclockwise", "the other way")],
+    vocab=[("turn", "spin around a point"), ("clockwise", "the way clock hands go"), ("counterclockwise", "the other way")],
     words=["“Is it a new shape, or the same shape turned?”", "“How far does it turn? Which way?”", "“Turn it again. What comes next?”",
            "“Can you say the same turn another way?”"],
     routine="See it, turn it (a cut-out), say the rule, draw it.",
@@ -133,7 +133,7 @@ attach(L, {
           "Frame: “It is a half turn.”", "Turn your body from facing front to facing back.", "Circling quarter. Response: “Is it facing the other way?”", tools=[{"k": "turns", "start": "up", "turn": "half", "end": True}],
           stuck="Gate: if naming turns is not secure, recap the last step first."),
         N("In this problem we find a clockwise turn.", "Clockwise goes the same way as clock hands.", ["Trace each blue arrow.", "Which goes like a clock?", "Circle A."],
-          "Frame: “A is clockwise.”", "Trace round a clock face with a finger.", "Circling B. Response: “Which way do clock hands go?”", tools=[{"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise", "end": True}]),
+          "Frame: “A is clockwise.”", "Trace around a clock face with a finger.", "Circling B. Response: “Which way do clock hands go?”", tools=[{"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise", "end": True}]),
         N("In this problem we continue a pattern of 2 shapes.", "Triangle, arrow, triangle: the 2 shapes take turns.", ["Say the pattern aloud.", "What comes after triangle?", "Draw an arrow."],
           "Frame: “Next is an arrow.”", "Use shape cards.", "Drawing a triangle. Response: “Say it: triangle, arrow, triangle ...”", tools=[PM("AB")]),
     ],
@@ -162,7 +162,7 @@ attach(L, {
           "Drawing the triangle the same way as before. Response: “Does it turn each time?”", tools=[{"k": "turns", "start": "up", "turn": "quarter", "dir": "clockwise"}, PM("AB")]),
     ],
     "youdo": [
-        N("In this problem the arrow makes half turns.", "Up, down, up, down: the next arrow points down.", ["Find the rule: a half turn.", "The last arrow points down.", "Draw it pointing up."],
+        N("In this problem the arrow makes half turns.", "Up, down, up, down: the next arrow points up.", ["Find the rule: a half turn.", "The last arrow points down.", "Draw it pointing up."],
           "Frame: “The arrow makes a half turn each time.”", "Turn a cut-out arrow.", "Drawing it down. Response: “Turn the last arrow.”",
           tell="“Look at the LAST shape. Turn it.”", tools=[{"k": "turns", "start": "down", "turn": "half"}]),
         N("In this problem we choose the next half circle.", "Quarter turns clockwise: up, right, down, then left: A.", ["Find the rule.", "Turn the last one once more.", "Circle A."],
@@ -257,10 +257,10 @@ L["warm4_guides"] = [
           support=S(["Put 7 counters on a ten frame.", "Add 6: 3 fill the frame, 3 go on the next.", "10 and 3 is 13."], ["Draw a number line 5 to 15.", "Jump 3 to 10, then 3 to 13."],
                     "“Make 10 first.”", [{"k": "tenframe", "count": 10, "frames": 2, "count2": 3}, {"k": "numberline", "from": 5, "to": 15, "jumps": [[7, 10, "+3"], [10, 13, "+3"]]}])),
     _gd_s(intro="In this box we read half past 9.", steps=["Minute hand on 6: half past.", "Hour hand passed 9.", "Write 9."],
-          point="The minute hand went half way round, so it is half past. The hour hand has passed 9.", ell="Frame: “It is half past ___.”",
-          tier2="Set half past 9 on a pupil clock.", watch="Writing 10. Response: “Has the hour hand reached 10?”", tools=[{"k": "clock", "time": "9:30"}],
+          point="The minute hand went half way around, so it is half past. The hour hand has passed 9.", ell="Frame: “It is half past ___.”",
+          tier2="Set half past 9 on a student clock.", watch="Writing 10. Response: “Has the hour hand reached 10?”", tools=[{"k": "clock", "time": "9:30"}],
           support=S(["Set a geared clock to 9 o’clock.", "Turn the long hand to 6.", "The short hand moves half way to 10."], ["Draw a clock. Shade the right half.", "Draw the short hand between 9 and 10."],
-                    "“Half way round: half past 9.”", [{"k": "clock", "time": "9:30"}])),
+                    "“Half way around: half past 9.”", [{"k": "clock", "time": "9:30"}])),
     _gd_s(intro="In this box we check if 1 quarter is shaded.", steps=["Count the equal parts: 4.", "Count the shaded parts: 1.", "Circle yes."],
           point="A quarter is 1 of 4 equal parts.", ell="Frame: “1 of 4 equal parts is 1 quarter.”", tier2="Fold a paper circle into 4.",
           watch="Circling no. Response: “How many equal parts? How many shaded?”", tools=[{"k": "fractionbar", "den": 4, "shaded": 1}],

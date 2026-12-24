@@ -124,7 +124,8 @@
    "58 and 42 make 100.",
    "42 cm is 0.42 m."
   ],
-  "answer": "42 cm is left: 0.42 m."
+  "answer": "42 cm is left: 0.42 m.",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[100, "100 cm", "r"]]]], {"top": "1 m"}], ["eq", "1 cm = 0.01 m", 32]]}, {"k": "gk", "p": [["bar", [["", [[36, "36 cm", "r"], [22, "22 cm", "b"], [42, "?", "e"]]]], {"top": "100 cm"}], ["eq", "36 + 22 = {b:58} cm", 32]]}, {"k": "gk", "p": [["nl", 50, 100, 10, {"j": [[58, 100, "+?"]], "m": {"58": "r", "100": "k"}, "l": [50, 70, 80, 90]}], ["eq", "58 + [?] = 100", 32]]}, {"k": "gk", "p": [["bar", [["", [[58, "58 cm", "p"], [42, "42 cm", "b"]]]], {"top": "100 cm = 1 m"}], ["eq", "42 cm = {b:0.42} m", 36]]}]
  },
  "youdo-0": {
   "goal": "We find: the shaded part and the white part as decimals.",
@@ -342,7 +343,7 @@
   "steps": [
    "Add the tens: 40 + 30 = 70.",
    "Add the ones: 5 + 8 = 13.",
-   "Put them together: 70 + 13 = 83.",
+   "Put them together: 70 + 13.",
    "So 45 + 38 = 83."
   ],
   "why": "Add tens to tens and ones to ones.",
@@ -350,7 +351,8 @@
    "Add the tens.",
    "45 + 38 = 83."
   ],
-  "answer": "45 + 38 = 83."
+  "answer": "45 + 38 = 83.",
+  "keep": [{"k": "gk", "p": [["pv", ["Tens", "Ones"], [["4", "5"], ["3", "8"]], {"names": [" ", "+"], "hl": 0}], ["eq", "40 + 30 = {b:70}", 36]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["4", "5"], ["3", "8"]], {"names": [" ", "+"], "hl": 1}], ["eq", "5 + 8 = {b:13}", 36]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["4", "5"], ["3", "8"]], {"names": [" ", "+"], "hl": [0, 1]}], ["eq", "70 + 13 = [?]", 36]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["4", "5"], ["3", "8"], ["8", "3"]], {"names": [" ", "+", "="]}], ["eq", "45 + 38 = {b:83}", 36]]}]
  },
  "pre-0": {
   "goal": "We find: 60 + ? = 100",
@@ -365,5 +367,23 @@
    "60 + 40 = 100."
   ],
   "answer": "60 + 40 = 100."
+ },
+ "youdo-8": {
+  "goal": "We find: how much string is left, in cm and m.",
+  "steps": [
+   "1 m is 100 cm. 1 cm is 1 hundredth of 1 m.",
+   "Sara cuts 28 cm and 34 cm: 28 + 34 = 62 cm.",
+   "Count on from 62 cm to 100 cm.",
+   "So 38 cm is left: 0.38 m."
+  ],
+  "why": "62 cm and 38 cm make 100 cm, 1 m.",
+  "say": [
+   "1 m is 100 cm.",
+   "62 and 38 make 100.",
+   "38 cm is 0.38 m."
+  ],
+  "answer": "38 cm is left: 0.38 m.",
+  "ask": "Sara has 1 m of string (100 cm). Sara cuts 28 cm for Dana. Sara cuts 34 cm for Ali. How much string is left? // [38] cm = [0.38] m",
+  "pic": {"fp": "1xgnn4r", "first": true, "make": [["Take a string of 1 m. It is 100 cm long.", {"k": "bar", "rows": [{"parts": [[100, "", "o"]], "top": "1 m = 100 cm"}]}], ["Cut off 28 cm for Dana.", {"k": "bar", "rows": [{"parts": [[28, "28 cm", "o"], [72, "", "w"]], "top": "1 m = 100 cm"}]}], ["Cut off 34 cm for Ali. How much string is left?", {"k": "bar", "rows": [{"parts": [[28, "28 cm", "o"], [34, "34 cm", "b"], [38, "?", "w", "d"]], "top": "1 m = 100 cm"}]}]], "see": [["Draw a bar for the string. The whole is 1 m, or 100 cm.", {"k": "bar", "rows": [{"parts": [[100, "", "w"]], "top": "1 m = 100 cm"}]}], ["Mark Dana's 28 cm and Ali's 34 cm. The rest is what is left.", {"k": "bar", "rows": [{"parts": [[28, "28 cm", "o"], [34, "34 cm", "b"], [38, "?", "w", "d"]], "top": "1 m = 100 cm"}]}], ["Join the 2 parts that Sara cut. How long are they together?", {"k": "bar", "rows": [{"parts": [[28, "28 cm", "o"], [34, "34 cm", "b"], [38, "?", "w", "d"]], "top": "1 m = 100 cm", "under": [[0, 1, "?"]]}]}], ["So take that away from 100 cm. Write what is left in cm and in m.", [{"k": "bar", "rows": [{"parts": [[28, "28 cm", "o"], [34, "34 cm", "b"], [38, "?", "w", "d"]], "top": "1 m = 100 cm"}]}, {"k": "eq", "rows": ["? cm = ? m"]}]]], "write": [[{"k": "bar", "rows": [{"parts": [[100, "", "w"]], "top": "1 m = 100 cm"}]}, {"k": "eq", "rows": ["1 cm = 1/100 m = 0.01 m"]}], [{"k": "bar", "rows": [{"parts": [[28, "28 cm", "o"], [34, "34 cm", "b"], [38, "?", "w", "d"]], "top": "1 m = 100 cm"}]}, {"k": "eq", "rows": ["28 + 34 = 62"]}], [{"k": "bar", "rows": [{"parts": [[62, "62 cm", "p"], [38, "?", "w", "d"]], "top": "1 m = 100 cm"}]}, {"k": "eq", "rows": ["62 + ? = 100"]}], [{"k": "bar", "rows": [{"parts": [[62, "62 cm", "p"], [38, "38 cm", "g"]], "top": "1 m = 100 cm"}]}, {"k": "eq", "rows": ["38 cm = 0.38 m"]}]]}
  }
 }

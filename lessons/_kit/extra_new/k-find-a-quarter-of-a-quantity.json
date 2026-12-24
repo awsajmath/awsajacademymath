@@ -1,0 +1,319 @@
+{
+ "id": "K_Find_a_quarter_of_a_quantity",
+ "module": "k_find_a_quarter_of_a_quantity",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Complete the sentence.\", svg=cbar(4, whole=24, num=[\"?\", None, None, None]), work=QOF(24), a=\"6\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 24, &quot;parts&quot;: [6, 6, 6, 6]}]\"></div><h4>Introduce</h4><p>In this problem the bar is 24 in 4 equal parts.</p><h4>Teaching point</h4><p>Each part is the same: 6.</p><h4>How to do it</h4><ol><li>The whole: 24.</li><li>1 part is 6.</li><li>Write 6.</li></ol><h4>ELL access</h4><p>Students say: “24 in 4 *equal* parts. / Each part is the same. | 1 part is [6]. / A fourth of 24 is [6].”</p><h4>Tier 2-3 access</h4><p>Give the first step: 6 cubes are on 1 part. Student checks each part has 6.</p><h4>Watch for</h4><p>Writing 24. Response: “1 part only.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 24, &quot;parts&quot;: [6, 6, 6, 6]}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 4, &quot;each&quot;: 6, &quot;total&quot;: 24, &quot;item&quot;: &quot;counters&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put 24 cubes on a strip folded into 4.</li><li>Share them out: 1 in each part, again and again.</li><li>Count the cubes in 1 part.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;sharemat&quot;, &quot;total&quot;: 24, &quot;groups&quot;: 4, &quot;mode&quot;: &quot;share&quot;, &quot;answer&quot;: 6}]\"></div><h5>Visual</h5><ol><li>Point to the bar of 24 on the slide: 4 equal parts.</li><li>Draw 24 dots: 1 in each part, again and again.</li><li>Count the dots in 1 part.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;share&quot;, &quot;total&quot;: 24, &quot;groups&quot;: 4, &quot;each&quot;: &quot;?&quot;}]\"></div><h5>Teacher words</h5><p>“The 4 parts are equal. 1 part of 24 is 6.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;fractionofset&quot;, &quot;total&quot;: 24, &quot;num&quot;: 1, &quot;den&quot;: 4, &quot;answer&quot;: 6}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 24, &quot;parts&quot;: [6, 6, 6, 6]}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 4, &quot;each&quot;: 6, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 24}]\" data-meta=\"{&quot;fractionofset&quot;: {&quot;name&quot;: &quot;Fraction of an amount&quot;, &quot;why&quot;: &quot;Share counters into equal groups to find a fraction of a number (3/4 of 12), with the bar model under it.&quot;, &quot;planned&quot;: true}}\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show the number with your fingers or a card.&quot;, &quot;choices&quot;: [5, 6, 7], &quot;answer&quot;: 6, &quot;correct_when&quot;: &quot;Shows 6 (fingers or the 6 card): 6&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 24, &quot;parts&quot;: [6, 6, 6, 6]}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: a fourth of 24.",
+    "steps": [
+     "The whole bar is 24.",
+     "The bar has 4 equal parts.",
+     "Count 1 part: 6.",
+     "So a fourth of 24 is 6."
+    ],
+    "why": "24 in 4 equal parts is 6 in each part, and 1 part is a fourth.",
+    "say": [
+     "24 in 4 equal parts.",
+     "Each part is the same.",
+     "1 part is 6."
+    ],
+    "answer": "A fourth of 24 is 6.",
+    "pic": {
+     "fp": "12eo31p",
+     "first": true,
+     "make": [
+      [
+       "Count out 24 counters. Put out 4 plates.",
+       [
+        {
+         "k": "gk",
+         "p": [
+          [
+           "cu",
+           [
+            [
+             24,
+             "r"
+            ]
+           ],
+           {
+            "per": 12
+           }
+          ]
+         ]
+        },
+        {
+         "k": "grp",
+         "n": 4,
+         "each": 0,
+         "as": "dot"
+        }
+       ]
+      ],
+      [
+       "Share the counters, 1 at a time, until none are left.",
+       {
+        "k": "grp",
+        "n": 4,
+        "each": 6,
+        "as": "dot"
+       }
+      ],
+      [
+       "Count 1 plate. 1 plate is a fourth.",
+       {
+        "k": "grp",
+        "n": 4,
+        "each": 6,
+        "as": "dot",
+        "ring": [
+         0
+        ],
+        "names": [
+         "?",
+         "",
+         "",
+         ""
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the whole bar. It is 24.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         -26,
+         312,
+         140
+        ]
+       }
+      ],
+      [
+       "The bar has 4 equal parts. 1 part is a fourth.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         -26,
+         312,
+         140
+        ],
+        "marks": [
+         [
+          "ring",
+          4,
+          46,
+          76,
+          64
+         ]
+        ]
+       }
+      ],
+      [
+       "Share 24 dots into the 4 parts. Count 1 part.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          0,
+          -26,
+          312,
+          140
+         ],
+         "h": 170,
+         "marks": [
+          [
+           "ring",
+           4,
+           46,
+           76,
+           64
+          ]
+         ]
+        },
+        {
+         "k": "grp",
+         "n": 4,
+         "each": 6,
+         "as": "dot",
+         "ring": [
+          0
+         ]
+        }
+       ]
+      ],
+      [
+       "So write how many are in 1 part.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          0,
+          -26,
+          312,
+          140
+         ],
+         "marks": [
+          [
+           "ring",
+           4,
+           46,
+           76,
+           64
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "eq",
+           "A fourth of 24 is [?]",
+           36
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "crop": [
+        0,
+        -26,
+        312,
+        140
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        0,
+        -26,
+        312,
+        140
+       ],
+       "marks": [
+        [
+         "ring",
+         4,
+         46,
+         76,
+         64
+        ]
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "crop": [
+         0,
+         -26,
+         312,
+         140
+        ],
+        "h": 170,
+        "marks": [
+         [
+          "ring",
+          4,
+          46,
+          76,
+          64
+         ],
+         [
+          "fill",
+          14,
+          60,
+          56,
+          40,
+          "w"
+         ],
+         [
+          "t",
+          42,
+          78,
+          "6",
+          "b",
+          34
+         ]
+        ]
+       },
+       {
+        "k": "grp",
+        "n": 4,
+        "each": 6,
+        "as": "dot",
+        "ring": [
+         0
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "crop": [
+         0,
+         -26,
+         312,
+         140
+        ],
+        "marks": [
+         [
+          "ring",
+          4,
+          46,
+          76,
+          64
+         ],
+         [
+          "fill",
+          14,
+          60,
+          56,
+          40,
+          "w"
+         ],
+         [
+          "t",
+          42,
+          78,
+          "6",
+          "b",
+          34
+         ]
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "eq",
+          "A fourth of 24 is {b:6}",
+          36
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    "ask": "Complete the sentence. // A fourth of 24 is [6]."
+   },
+   "g3": {
+    "say": "The bar is 24 in 4 equal parts.",
+    "ask": "What is a fourth of 24?",
+    "right": "6",
+    "mistake": "Writes 24: gives the whole bar."
+   },
+   "materials": "24 linking cubes, 1 paper strip"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "id": "G4_Order_and_compare_decimals_same_number_of_decimal_places",
+ "module": "g4_order_and_compare_decimals_same_number_of_decimal_places",
+ "swap": [
+  [
+   "youdo-3",
+   "youdo-4"
+  ]
+ ],
+ "answers3": {
+  "mistake": "Puts 2.212 km before 2.002 km: does not compare the tenths first."
+ }
+}

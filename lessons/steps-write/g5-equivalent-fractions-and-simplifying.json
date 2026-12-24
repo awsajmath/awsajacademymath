@@ -17,7 +17,16 @@
   ],
   "answer": "No, 7/10 cannot be simplified.",
   "note": "Answer key is empty; the answer (No, only 1 is a common factor) is taken from the guide.",
-  "keep": [{"k": "tab", "rows": [["7", "1", "", "", "7", ""], ["10", "", "", "", "", ""]], "first": true, "ring": []}, {"k": "tab", "rows": [["7", "1", "", "", "7", ""], ["10", "1", "2", "5", "", "10"]], "first": true, "ring": []}, {"k": "tab", "rows": [["7", "1", "", "", "7", ""], ["10", "1", "2", "5", "", "10"]], "first": true, "ring": [[0, 1], [1, 1]]}, [{"k": "tab", "rows": [["7", "1", "", "", "7", ""], ["10", "1", "2", "5", "", "10"]], "first": true, "ring": [[0, 1], [1, 1]]}, {"k": "gk", "p": [["eq", "7/10 = simplest form", 30]]}], [{"k": "tab", "rows": [["7", "1", "", "", "7", ""], ["10", "1", "2", "5", "", "10"]], "first": true, "ring": [[0, 1], [1, 1]]}, {"k": "gk", "p": [["opt", ["Yes", ["No", "now"]], {"per": 4, "z": 34}]]}]]
+  "keep": [{"k": "tab", "rows": [["7", "1", "", "", "7", ""], ["10", "", "", "", "", ""]], "first": true, "ring": []}, {"k": "tab", "rows": [["7", "1", "", "", "7", ""], ["10", "1", "2", "5", "", "10"]], "first": true, "ring": []}, {"k": "tab", "rows": [["7", "1", "", "", "7", ""], ["10", "1", "2", "5", "", "10"]], "first": true, "ring": [[0, 1], [1, 1]]}, [{"k": "tab", "rows": [["7", "1", "", "", "7", ""], ["10", "1", "2", "5", "", "10"]], "first": true, "ring": [[0, 1], [1, 1]]}, {"k": "gk", "p": [["eq", "7/10 = simplest form", 30]]}], [{"k": "tab", "rows": [["7", "1", "", "", "7", ""], ["10", "1", "2", "5", "", "10"]], "first": true, "ring": [[0, 1], [1, 1]]}, {"k": "gk", "p": [["opt", ["Yes", ["No", "now"]], {"per": 4, "z": 34}]]}]],
+  "pic": {"fp": "1omtvtj", "make": [
+    ["Take a strip of 10 equal parts. Color 7 parts.", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "lab": "7/10"}]}],
+    ["Make groups of 2. Does the color stop at the end of a group?", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "lab": "7/10", "under": [[0, 1, "2"], [2, 3, "2"], [4, 5, "2"], [6, 7, "2"], [8, 9, "2"]]}]}],
+    ["No. Make groups of 5. Does the color stop at the end of a group?", {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "w"], [1, "", "w"], [1, "", "w"]], "lab": "7/10", "under": [[0, 4, "5"], [5, 9, "5"]]}]}]], "see": [
+    ["Look at the 2 lists: factors of 7 and factors of 10.", {"k": "own"}],
+    ["7 has 2 factors: 1 and 7. Is 1 also in the list for 10?", {"k": "own", "marks": [["ring", 277, 7, 36, 40], ["ring", 328, 7, 36, 40]]}],
+    ["Yes, 1 is in both lists. Is 7 in the list for 10?", {"k": "own", "marks": [["ring", 277, 7, 36, 40], ["ring", 234, 68, 36, 40]]}],
+    ["No. The only common factor is 1. Divide by 1: what changes?", [{"k": "own", "marks": [["ring", 277, 7, 36, 40], ["ring", 234, 68, 36, 40]], "h": 150}, {"k": "eq", "rows": ["7 ÷ 1 = ?", "10 ÷ 1 = ?"]}]],
+    ["So circle Yes or No: can 7/10 be simplified?", [{"k": "own", "marks": [["ring", 277, 7, 36, 40], ["ring", 234, 68, 36, 40]], "h": 150}, {"k": "gk", "p": [["opt", ["No", "Yes"], {"per": 2}]]}]]]}
  },
  "warm-2": {
   "goal": "We decide: which number is prime?",

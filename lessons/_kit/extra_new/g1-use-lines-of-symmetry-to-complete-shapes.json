@@ -1,0 +1,502 @@
+{
+ "id": "G1_Use_lines_of_symmetry_to_complete_shapes",
+ "module": "g1_use_lines_of_symmetry_to_complete_shapes",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Draw a line of symmetry on each shape.\", wide=True, svg=DRAW_LINE((PENT, \"green\"), (KITE, \"blue\"), (SQUARE, \"orange\")), work=\"\",\n a=\"a vertical line down the middle of each shape\",\n notes=\"ASK: “Where is the middle? Straight up and down.” Draw with a ruler. Fold to check.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 6, &quot;rows&quot;: 6}]\"></div><h4>Introduce</h4><p>In this problem we draw a line of symmetry on each shape.</p><h4>Teaching point</h4><p>The line goes straight down the middle, so both halves match.</p><h4>How to do it</h4><ol><li>Find the middle.</li><li>Draw a vertical line with a ruler.</li><li>Fold to check.</li></ol><h4>ELL access</h4><p>Students say: “The *line of symmetry* / goes down the middle. / Both halves match. | I draw a [vertical line] / down the middle.”</p><h4>Tier 2-3 access</h4><p>Fewer: do 1 shape only. Fold it first, then draw on the fold.</p><h4>Watch for</h4><p>A line off the middle. Response: “Are both sides the same?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;pentagon&quot;, &quot;kite&quot;, &quot;square&quot;], &quot;show&quot;: [&quot;symmetry&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Fold a paper copy of each shape so the halves match.</li><li>Open it: the fold is the line of symmetry.</li><li>Draw on the fold with a ruler.</li></ol><h5>Visual</h5><ol><li>Point to each shape on the slide.</li><li>Find where it would fold into 2 matching halves.</li><li>Draw that line with a ruler.</li></ol><h5>Teacher words</h5><p>“The line goes where the fold makes both halves match.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Use squares on the grid to show a line of symmetry on each shape.&quot;, &quot;correct_when&quot;: &quot;Builds it: a vertical line down the middle of each shape&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 6, &quot;rows&quot;: 6}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: a line of symmetry on each shape.",
+    "steps": [
+     "Pentagon: fold it straight across. The halves do not fit.",
+     "Kite: fold it straight across. The halves do not fit.",
+     "Square: this fold fits. We want 1 kind of fold for all 3 shapes.",
+     "Now fold each shape left over right. The halves fit every time.",
+     "So draw a vertical line down the middle of each shape."
+    ],
+    "why": "A line of symmetry is a fold line. The 2 halves match exactly.",
+    "say": [
+     "I try each fold.",
+     "Both halves must match.",
+     "I draw a vertical line."
+    ],
+    "answer": "A vertical line down the middle of each shape.",
+    "ask": "Draw a line of symmetry on each shape.",
+    "pic": {
+     "fp": "1musfs2",
+     "first": true,
+     "make": [
+      [
+       "Trace each shape. Cut it out.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         476,
+         176
+        ]
+       }
+      ],
+      [
+       "Fold each shape top over bottom. Do the halves fit?",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         476,
+         176
+        ],
+        "marks": [
+         [
+          "line",
+          18,
+          70,
+          128,
+          70,
+          "r"
+         ],
+         [
+          "line",
+          204,
+          56,
+          271.7,
+          56,
+          "r"
+         ],
+         [
+          "line",
+          348,
+          73,
+          458,
+          73,
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "Open it. Now fold left over right. Do the halves fit?",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         476,
+         176
+        ],
+        "marks": [
+         [
+          "path",
+          "M39 80Q73 36 107 80 M95 74L107 80L107 66",
+          "o"
+         ],
+         [
+          "path",
+          "M369 80Q403 36 437 80 M425 74L437 80L437 66",
+          "o"
+         ],
+         [
+          "path",
+          "M216 66Q238 34 260 66 M249 60L260 66L261 53",
+          "o"
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at each shape. Where can it fold in half?",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         476,
+         176
+        ]
+       }
+      ],
+      [
+       "Try a fold straight across. Do the top and bottom match?",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         476,
+         176
+        ],
+        "marks": [
+         [
+          "line",
+          18,
+          70,
+          128,
+          70,
+          "r"
+         ],
+         [
+          "line",
+          204,
+          56,
+          271.7,
+          56,
+          "r"
+         ],
+         [
+          "line",
+          348,
+          73,
+          458,
+          73,
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "The pentagon and the kite do not match this way.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         476,
+         176
+        ],
+        "marks": [
+         [
+          "line",
+          18,
+          70,
+          128,
+          70,
+          "r"
+         ],
+         [
+          "line",
+          204,
+          56,
+          271.7,
+          56,
+          "r"
+         ],
+         [
+          "t",
+          73,
+          160,
+          "does not fit",
+          "r",
+          24
+         ],
+         [
+          "t",
+          238,
+          160,
+          "does not fit",
+          "r",
+          24
+         ]
+        ]
+       }
+      ],
+      [
+       "Try left over right. Do the 2 sides match?",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         476,
+         176
+        ],
+        "marks": [
+         [
+          "path",
+          "M39 80Q73 36 107 80 M95 74L107 80L107 66",
+          "o"
+         ],
+         [
+          "path",
+          "M369 80Q403 36 437 80 M425 74L437 80L437 66",
+          "o"
+         ],
+         [
+          "path",
+          "M216 66Q238 34 260 66 M249 60L260 66L261 53",
+          "o"
+         ]
+        ]
+       }
+      ],
+      [
+       "So draw a line on each shape where the 2 sides match.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         476,
+         176
+        ],
+        "marks": [
+         [
+          "t",
+          73,
+          75,
+          "?",
+          "r",
+          30
+         ],
+         [
+          "t",
+          238,
+          75,
+          "?",
+          "r",
+          30
+         ],
+         [
+          "t",
+          403,
+          75,
+          "?",
+          "r",
+          30
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "crop": [
+        0,
+        0,
+        476,
+        176
+       ],
+       "marks": [
+        [
+         "line",
+         18,
+         70,
+         128,
+         70,
+         "r"
+        ],
+        [
+         "t",
+         73,
+         160,
+         "does not fit",
+         "r",
+         24
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        0,
+        0,
+        476,
+        176
+       ],
+       "marks": [
+        [
+         "line",
+         18,
+         70,
+         128,
+         70,
+         "r"
+        ],
+        [
+         "t",
+         73,
+         160,
+         "does not fit",
+         "r",
+         24
+        ],
+        [
+         "line",
+         204,
+         56,
+         271.7,
+         56,
+         "r"
+        ],
+        [
+         "t",
+         238,
+         160,
+         "does not fit",
+         "r",
+         24
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        0,
+        0,
+        476,
+        176
+       ],
+       "marks": [
+        [
+         "line",
+         18,
+         70,
+         128,
+         70,
+         "r"
+        ],
+        [
+         "t",
+         73,
+         160,
+         "does not fit",
+         "r",
+         24
+        ],
+        [
+         "line",
+         204,
+         56,
+         271.7,
+         56,
+         "r"
+        ],
+        [
+         "t",
+         238,
+         160,
+         "does not fit",
+         "r",
+         24
+        ],
+        [
+         "line",
+         348,
+         73,
+         458,
+         73,
+         "r"
+        ],
+        [
+         "t",
+         403,
+         160,
+         "fits",
+         "g",
+         24
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        0,
+        0,
+        476,
+        176
+       ],
+       "marks": [
+        [
+         "path",
+         "M39 80Q73 36 107 80 M95 74L107 80L107 66",
+         "o"
+        ],
+        [
+         "path",
+         "M369 80Q403 36 437 80 M425 74L437 80L437 66",
+         "o"
+        ],
+        [
+         "path",
+         "M216 66Q238 34 260 66 M249 60L260 66L261 53",
+         "o"
+        ],
+        [
+         "t",
+         73,
+         160,
+         "fits",
+         "g",
+         24
+        ],
+        [
+         "t",
+         238,
+         160,
+         "fits",
+         "g",
+         24
+        ],
+        [
+         "t",
+         403,
+         160,
+         "fits",
+         "g",
+         24
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        0,
+        0,
+        476,
+        176
+       ],
+       "marks": [
+        [
+         "line",
+         73,
+         6,
+         73,
+         136,
+         "b"
+        ],
+        [
+         "line",
+         237.8,
+         6,
+         237.8,
+         140,
+         "b"
+        ],
+        [
+         "line",
+         403,
+         6,
+         403,
+         140,
+         "b"
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Find the middle of each shape and draw the line.",
+    "ask": "Where does the line of symmetry go?",
+    "right": "A vertical line down the middle of each shape.",
+    "mistake": "Draws the line off center, so the halves do not match."
+   }
+  }
+ ]
+}

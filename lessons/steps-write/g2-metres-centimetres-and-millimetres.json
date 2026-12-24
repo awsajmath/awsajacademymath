@@ -50,7 +50,7 @@
    "Count in 10s to 10. Count the jumps.",
    "So 10 mm = 1 cm. That is 1 jump of 10."
   ],
-  "why": "1 groups of 10 mm make 10 mm.",
+  "why": "1 group of 10 mm makes 10 mm.",
   "say": [
    "10 mm = 1 cm.",
    "Count in 10s.",
@@ -250,37 +250,19 @@
   }
  },
  "youdo-1": {
-  "goal": "We decide: the best unit for an eraser.",
+  "goal": "We find: 6 cm in mm, and the longer length.",
   "steps": [
-   "Think of a real eraser. It fits in your hand.",
-   "1 mm is tiny. We need too many.",
-   "1 m is much too long.",
-   "So circle cm. An eraser is a few cm long."
+   "1 cm = 10 mm, so 6 cm = 60 mm.",
+   "Compare 60 mm and 50 mm.",
+   "So 6 cm = 60 mm. Circle 6 cm. It is longer."
   ],
-  "why": "An eraser is a few cm long, so cm fits.",
+  "why": "60 mm is more than 50 mm.",
   "say": [
-   "An eraser is short.",
-   "It is a few cm.",
-   "Circle cm."
+   "6 cm = 60 mm.",
+   "60 is more than 50.",
+   "Circle 6 cm."
   ],
-  "answer": "Circle cm.",
-  "pic": {
-   "fp": "6b9946",
-   "make": [
-    ["Take an eraser and a ruler. Hold the eraser in your hand.", [{"k": "own", "h": 170}, {"k": "rule", "hi": 6, "unit": "cm", "mm": true}]],
-    ["Lay the eraser on the ruler. The small spaces are mm. About how many mm is it?", {"k": "rule", "hi": 6, "unit": "cm", "mm": true, "obj": [0, 5, "eraser"], "mark": [[5, "? mm"]]}],
-    ["It is about 50 mm. That is many. Now count the big spaces. How many cm is it?", {"k": "rule", "hi": 6, "unit": "cm", "mm": true, "obj": [0, 5, "eraser"], "mark": [[5, "? cm"]]}],
-    ["It is about 5 cm. Now lay the eraser next to a meter stick. Compare them.", {"k": "bar", "rows": [{"lab": "1 m", "parts": [[100, "1 meter stick", "y"]]}, {"lab": "eraser", "parts": [[5, "", "r"]]}]}]
-   ],
-   "see": [
-    ["Look at the eraser. Think of a real eraser in your hand.", {"k": "own"}],
-    ["Try 1 mm. It is 1 small space. Does the eraser need a few or many?", [{"k": "own", "h": 130}, {"k": "rule", "hi": 6, "unit": "cm", "mm": true, "obj": [0, 5, "eraser"], "mark": [[0.1, "1 mm"]]}]],
-    ["It needs many mm. Try 1 cm. It is 1 big space. A few or many?", [{"k": "own", "h": 130}, {"k": "rule", "hi": 6, "unit": "cm", "mm": true, "obj": [0, 5, "eraser"], "mark": [[1, "1 cm"]]}]],
-    ["It needs only a few cm. Try 1 m. Is the eraser longer or shorter than 1 m?", [{"k": "own", "h": 130}, {"k": "bar", "rows": [{"lab": "1 m", "parts": [[100, "1 meter stick", "y"]]}, {"lab": "eraser", "parts": [[5, "", "r"]]}]}]],
-    ["It is much shorter than 1 m.", [{"k": "own", "h": 130}, {"k": "bar", "rows": [{"lab": "1 m", "parts": [[100, "too long", "y"]]}, {"lab": "eraser", "parts": [[5, "", "r"]]}]}]],
-    ["So which unit gives a small, easy number? Circle it.", [{"k": "own"}, {"k": "cards", "items": ["mm", "cm", "m"]}]]
-   ]
-  }
+  "answer": "6 cm = 60 mm. Circle 6 cm. It is longer."
  },
  "youdo-2": {
   "goal": "We decide: <, > or = for 1 cm and 1 mm.",
@@ -361,19 +343,21 @@
   "answer": "The order is 2 cm, 98 cm, 3 m."
  },
  "youdo-5": {
-  "goal": "We find: 6 cm in mm, and the longer length.",
+  "goal": "We decide: the best unit for an eraser.",
   "steps": [
-   "1 cm = 10 mm, so 6 cm = 60 mm.",
-   "Compare 60 mm and 50 mm.",
-   "So 6 cm = 60 mm. Circle 6 cm. It is longer."
+   "Think of a real eraser. It fits in your hand.",
+   "1 mm is tiny. We need too many.",
+   "1 m is much too long.",
+   "So circle cm. An eraser is a few cm long."
   ],
-  "why": "60 mm is more than 50 mm.",
+  "why": "An eraser is a few cm long, so cm fits.",
   "say": [
-   "6 cm = 60 mm.",
-   "60 is more than 50.",
-   "Circle 6 cm."
+   "An eraser is short.",
+   "It is a few cm.",
+   "Circle cm."
   ],
-  "answer": "6 cm = 60 mm. Circle 6 cm. It is longer."
+  "answer": "Circle cm.",
+  "pic": {"fp": "6b9946", "make": [["Take an eraser and a ruler. Hold the eraser in your hand.", [{"k": "own", "h": 170}, {"k": "rule", "hi": 6, "unit": "cm", "mm": true}]], ["Lay the eraser on the ruler. The small spaces are mm. About how many mm is it?", {"k": "rule", "hi": 6, "unit": "cm", "mm": true, "obj": [0, 5, "eraser"], "mark": [[5, "? mm"]]}], ["It is about 50 mm. That is many. Now count the big spaces. How many cm is it?", {"k": "rule", "hi": 6, "unit": "cm", "mm": true, "obj": [0, 5, "eraser"], "mark": [[5, "? cm"]]}], ["It is about 5 cm. Now lay the eraser next to a meter stick. Compare them.", {"k": "bar", "rows": [{"lab": "1 m", "parts": [[100, "1 meter stick", "y"]]}, {"lab": "eraser", "parts": [[5, "", "r"]]}]}]], "see": [["Look at the eraser. Think of a real eraser in your hand.", {"k": "own"}], ["Try 1 mm. It is 1 small space. Does the eraser need a few or many?", [{"k": "own", "h": 130}, {"k": "rule", "hi": 6, "unit": "cm", "mm": true, "obj": [0, 5, "eraser"], "mark": [[0.1, "1 mm"]]}]], ["It needs many mm. Try 1 cm. It is 1 big space. A few or many?", [{"k": "own", "h": 130}, {"k": "rule", "hi": 6, "unit": "cm", "mm": true, "obj": [0, 5, "eraser"], "mark": [[1, "1 cm"]]}]], ["It needs only a few cm. Try 1 m. Is the eraser longer or shorter than 1 m?", [{"k": "own", "h": 130}, {"k": "bar", "rows": [{"lab": "1 m", "parts": [[100, "1 meter stick", "y"]]}, {"lab": "eraser", "parts": [[5, "", "r"]]}]}]], ["It is much shorter than 1 m.", [{"k": "own", "h": 130}, {"k": "bar", "rows": [{"lab": "1 m", "parts": [[100, "too long", "y"]]}, {"lab": "eraser", "parts": [[5, "", "r"]]}]}]], ["So which unit gives a small, easy number? Circle it.", [{"k": "own"}, {"k": "cards", "items": ["mm", "cm", "m"]}]]]}
  },
  "youdo-7": {
   "goal": "We decide: is Khawla right about a door in mm?",

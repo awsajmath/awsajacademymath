@@ -16,7 +16,7 @@ const sums = t => { const out = []; t = t.replace(/,(?=\d{3})/g, '').replace(/âˆ
   await c.addInitScript(() => { try { localStorage.clear(); } catch (e) { return; } localStorage.setItem('awsajPlayer:layout', 'aplus'); localStorage.setItem('awsajPlayer:toolTips', '0'); });
   await c.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.fulfill({ status: 204, body: '' }));
   for (const L of Object.keys(byL).filter(PART)) {
-    const p = await c.newPage(), errs = []; p.on('pageerror', e => errs.push(String(e)));
+    const p = await c.newPage(), errs = []; await p.addInitScript(() => { window.AWSAJ_ASK_OFF = true; }); p.on('pageerror', e => errs.push(String(e)));
     await p.goto(`http://127.0.0.1:${port}/lessons/${L}/index.html?layout=aplus&bar=simple`);
     await p.waitForFunction(() => window.AwsajAplus && AwsajAplus.ready, null, { timeout: 30000 }); await p.waitForTimeout(400);
     for (const r of byL[L]) {

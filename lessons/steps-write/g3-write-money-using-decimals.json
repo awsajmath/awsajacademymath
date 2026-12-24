@@ -146,17 +146,17 @@
  "warm-3": {
   "goal": "We find: 345 rounded to the nearest 10.",
   "steps": [
-   "345 is between 340 and 350.",
-   "Mark halfway: 345.",
-   "345 is exactly halfway.",
-   "Halfway rounds up to 350.",
+   "Circle the tens digit: 4.",
+   "Underline its neighbor: 5. The neighbor decides.",
+   "Look at 5. Is it 4 or less, or 5 or more? || 5 is 5 or more. Up the score.",
+   "4 tens and 1 more is how many? || 5 tens.",
+   "The digit to the right of the tens becomes 0.",
    "So 345 rounds to 350."
   ],
   "why": "345 is exactly halfway between 340 and 350, and halfway rounds up.",
   "say": [
-   "345 is between 340 and 350.",
-   "It is exactly halfway.",
-   "Halfway rounds up.",
+   "5 is 5 or more.",
+   "Up the score.",
    "345 rounds to 350."
   ],
   "answer": "345 rounds to 350."
@@ -174,7 +174,8 @@
    "12 × 5 = 60.",
    "1 hour is 60 minutes."
   ],
-  "answer": "There are 60 minutes in 1 hour."
+  "answer": "There are 60 minutes in 1 hour.",
+  "keep": [0, 1, {"k": "gk", "p": [["row", ["clk", 12, 0, {"lab": "all the way around"}], ["col", ["trk", ["5", "10", "15", "20", "25", "30", "35", "40", "45", "50", "55", "60"], {"per": 6}], ["eq", "1 hour = {b:60} minutes", 32]], {"gap": 40}]]}]
  },
  "wedo-1": {
   "goal": "We find: QR 8 and 60 dh, and QR 8 and 6 dh, as decimals.",
@@ -190,7 +191,8 @@
    "6 dh is 6 hundredths.",
    "QR 8.60 and QR 8.06."
   ],
-  "answer": "QR 8 and 60 dh = QR 8.60. QR 8 and 6 dh = QR 8.06."
+  "answer": "QR 8 and 60 dh = QR 8.60. QR 8 and 6 dh = QR 8.06.",
+  "keep": [{"k": "gk", "p": [["pv", ["Ones", "Tenths", "Hundredths"], [["8", "?", "?"], ["8", "?", "?"]], {"names": ["QR 8 and 60 dh", "QR 8 and 6 dh"], "pt": 0, "hl": 0}]]}, {"k": "gk", "p": [["pv", ["Ones", "Tenths", "Hundredths"], [["8", "6", "0"], ["8", "?", "?"]], {"names": ["QR 8 and 60 dh", "QR 8 and 6 dh"], "pt": 0, "hl": [1, 2]}]]}, {"k": "gk", "p": [["pv", ["Ones", "Tenths", "Hundredths"], [["8", "6", "0"], ["8", "0", "6"]], {"names": ["QR 8 and 60 dh", "QR 8 and 6 dh"], "pt": 0, "hl": [1, 2]}]]}, {"k": "gk", "p": [["pv", ["Ones", "Tenths", "Hundredths"], [["8", "6", "0"], ["8", "0", "6"]], {"names": ["QR 8 and 60 dh", "QR 8 and 6 dh"], "pt": 0, "hl": []}], ["eq", "QR 8 and 60 dh = QR {b:8.60}", 32], ["eq", "QR 8 and 6 dh = QR {b:8.06}", 32]]}]
  },
  "wedo-3": {
   "goal": "We decide: is QR 1 and 1 dh = QR 1.1?",
@@ -258,7 +260,8 @@
    "QR 0.25 is 25 dh.",
    "QR 0.52 is 52 dh."
   ],
-  "answer": "a) and b) show 25 dirhams."
+  "answer": "a) and b) show 25 dirhams.",
+  "keep": [{"k": "gk", "p": [["opt", ["a) QR 0.25", "b) 25 hundredths of QR 1", "c) QR 25", "d) QR 0.52"], {"per": 2}]]}, 0, 1, 2, 3, {"k": "gk", "p": [["t", "a) and b) are 25 dh. c) is 25 riyals. d) is 52 dh.", "n", 24], ["opt", ["a) QR 0.25", "b) 25 hundredths of QR 1", "c) QR 25", "d) QR 0.52"], {"per": 2, "z": 24}]]}]
  },
  "youdo-6": {
   "goal": "We find: Ahmed's money first, and after the 0.50 coin.",

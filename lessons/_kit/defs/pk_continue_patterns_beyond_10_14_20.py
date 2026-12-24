@@ -72,7 +72,7 @@ L = dict(
     ],
     exit=[
         dict(wide=True, prompt="Find the missing tower. Say: “___ comes after ___.”", svg=stairs(11, 15, missing=(13,), s=20, gap=60), work="", multistep=False,
-             a="13: “13 comes after 12 and before 14.” Then: after 18 is 19; before 16 is 15"),
+             a="13: “13 comes after 12 and before 14.”"),
     ],
 )
 

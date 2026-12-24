@@ -74,21 +74,22 @@
   "answer": "1 fourth (quarter) is shaded."
  },
  "exit-0": {
-  "goal": "We find: 8 + 5 + 2 = ?",
+  "goal": "We find: 6 + 8 + 4 = ?",
   "steps": [
-   "8 and 2 make 10. Add them first.",
-   "Start on 8 on the number track. Jump 2 to 10.",
-   "Then jump 5 more from 10.",
-   "So 10 + 5 = 15. 8 + 5 + 2 = 15."
+   "6 and 4 make 10. Add them first.",
+   "Start on 6 on the number track. Jump 4 to 10.",
+   "Then jump 8 more from 10.",
+   "So 10 + 8 = 18. 6 + 8 + 4 = 18."
   ],
-  "why": "We can add in any order. We make 10 first. Then we add 5 to 10.",
+  "why": "We can add in any order. We make 10 first. Then we add 8 to 10.",
   "say": [
-   "8 and 2 make 10.",
-   "Then add 5.",
-   "10 + 5 = 15."
+   "6 and 4 make 10.",
+   "Then add 8.",
+   "10 + 8 = 18."
   ],
-  "answer": "8 + 5 + 2 = 15.",
-  "note": "Exit key is empty on the card; the answer 15 is from the teaching point (8 and 2 make 10, 10 + 5 = 15)."
+  "answer": "6 + 8 + 4 = 18.",
+  "note": "Exit key is empty on the card; the answer 18 is from the teaching point (6 and 4 make 10, 10 + 8 = 18).",
+  "keep": [{"k": "gk", "p": [["tf", 6, 4], ["eq", "{r:6} + 8 + {b:4}", 38]]}, {"k": "gk", "p": [["nl", 5, 19, 1, {"j": [[6, 10, "+4"]], "m": {"6": "r"}, "l": 1}], ["eq", "6 + 8 + 4 = [?]", 38]]}, {"k": "gk", "p": [["nl", 5, 19, 1, {"j": [[6, 10, "+4", 0], [10, 18, "+8"]], "m": {"6": "r", "18": "?"}, "l": 1}], ["eq", "6 + 8 + 4 = [?]", 38]]}, {"k": "gk", "p": [["nl", 5, 19, 1, {"j": [[6, 10, "+4", 0], [10, 18, "+8", 0]], "m": {"6": "r", "18": "b"}, "l": 1}], ["eq", "6 + 8 + 4 = {b:18}", 38]]}]
  },
  "exit-1": {
   "goal": "We find: 8 + ? = 15",
@@ -109,21 +110,20 @@
   "keep": [{"k": "gk", "p": [["pw", "15", ["8", "?"]]]}, {"k": "line", "lo": 7, "hi": 16, "step": 1, "lab": [7, 8, 9, 10, 11, 12, 13, 14, 15, 16], "jumps": [[8, 9, "1"], [9, 10, "2"], [10, 11, "3"], [11, 12, "4"], [12, 13, "5"], [13, 14, "6"], [14, 15, "7"]], "ring": [8]}, [{"k": "line", "lo": 7, "hi": 16, "step": 1, "lab": [7, 8, 9, 10, 11, 12, 13, 14, 15, 16], "jumps": [[8, 15, "?"]], "ring": [15]}, {"k": "gk", "p": [["eq", "8 + [?] = 15", 36]]}], {"k": "gk", "p": [["pw", "15", ["8", "7"]], ["eq", "8 + {b:7} = 15", 36]]}]
  },
  "youdo-4": {
-  "goal": "We find: 9 + ? = 14",
+  "goal": "We find: 9 + 2 + 3.",
   "steps": [
-   "Draw a part-whole model. The whole is 14. One part is 9.",
-   "Start at 9. Jump to 14, 1 at a time. Count the jumps.",
-   "The jumps are the other part.",
-   "So 9 + 5 = 14. The missing number is 5."
+   "No 2 numbers make 10. Start on 9 on the number track.",
+   "Make 2 jumps of 1. 9 + 2 = 11.",
+   "Start on 11. Make 3 jumps of 1. Say each number.",
+   "So 11 + 3 = 14. 9 + 2 + 3 = 14."
   ],
-  "why": "9 and 5 make 14. Check: 14 − 9 = 5.",
+  "why": "No 2 numbers make 10. We add 2 numbers first, then count on the last one.",
   "say": [
-   "The whole is 14.",
-   "One part is 9.",
-   "9 and 5 make 14."
+   "Add 9 + 2 first.",
+   "9 + 2 = 11.",
+   "Then count on 3."
   ],
-  "answer": "9 + 5 = 14. The missing number is 5.",
-  "keep": [0, {"k": "line", "lo": 8, "hi": 15, "jumps": [[9, 10, "1"], [10, 11, "2"], [11, 12, "3"], [12, 13, "4"], [13, 14, "5"]], "pts": [[9, "start", "r"]]}, [{"k": "gk", "p": [["pw", "14", ["9", "?"]]]}, {"k": "eq", "rows": ["9 + ? = 14"]}], [{"k": "gk", "p": [["pw", "14", ["9", "5"]]]}, {"k": "eq", "rows": ["9 + 5 = 14"]}]]
+  "answer": "9 + 2 + 3 = 14."
  },
  "warm-2": {
   "goal": "We find: the greater number, 56 or 65.",
@@ -266,20 +266,21 @@
   "answer": "6 + 4 + 7 = 17."
  },
  "youdo-3": {
-  "goal": "We find: 9 + 2 + 3.",
+  "goal": "We find: 9 + ? = 14",
   "steps": [
-   "No 2 numbers make 10. Start on 9 on the number track.",
-   "Make 2 jumps of 1. 9 + 2 = 11.",
-   "Start on 11. Make 3 jumps of 1. Say each number.",
-   "So 11 + 3 = 14. 9 + 2 + 3 = 14."
+   "Draw a part-whole model. The whole is 14. One part is 9.",
+   "Start at 9. Jump to 14, 1 at a time. Count the jumps.",
+   "The jumps are the other part.",
+   "So 9 + 5 = 14. The missing number is 5."
   ],
-  "why": "No 2 numbers make 10. We add 2 numbers first, then count on the last one.",
+  "why": "9 and 5 make 14. Check: 14 − 9 = 5.",
   "say": [
-   "Add 9 + 2 first.",
-   "9 + 2 = 11.",
-   "Then count on 3."
+   "The whole is 14.",
+   "One part is 9.",
+   "9 and 5 make 14."
   ],
-  "answer": "9 + 2 + 3 = 14."
+  "answer": "9 + 5 = 14. The missing number is 5.",
+  "keep": [0, {"k": "line", "lo": 8, "hi": 15, "jumps": [[9, 10, "1"], [10, 11, "2"], [11, 12, "3"], [12, 13, "4"], [13, 14, "5"]], "pts": [[9, "start", "r"]]}, [{"k": "gk", "p": [["pw", "14", ["9", "?"]]]}, {"k": "eq", "rows": ["9 + ? = 14"]}], [{"k": "gk", "p": [["pw", "14", ["9", "5"]]]}, {"k": "eq", "rows": ["9 + 5 = 14"]}]]
  },
  "ido-1": {
   "goal": "We find: 1 + 5 + 9 and 9 + 1 + 5.",
@@ -311,7 +312,8 @@
    "Both sides are 13.",
    "It is True."
   ],
-  "answer": "True. Both sides are 13."
+  "answer": "True. Both sides are 13.",
+  "keep": [{"k": "gk", "p": [["row", ["tf", 4, 6], ["cu", [[3, "y"]], {}], {"gap": 40}], ["eq", "{r:4} + 3 + {b:6} = 13", 38]]}, {"k": "gk", "p": [["row", ["tf", 6, 4], ["cu", [[3, "y"]], {}], {"gap": 40}], ["eq", "{r:6} + 3 + {b:4} = 13", 38]]}, {"k": "gk", "p": [["eq", "4 + 3 + 6 = {b:13}", 38], ["eq", "6 + 3 + 4 = {b:13}", 38]]}, {"k": "gk", "p": [["eq", "4 + 3 + 6 = 6 + 3 + 4", 38], ["eq", "{b:13} = {b:13}", 38], ["opt", ["True", "False"], {}]]}]
  },
  "youdo-6": {
   "goal": "We decide: true or false, for each one.",

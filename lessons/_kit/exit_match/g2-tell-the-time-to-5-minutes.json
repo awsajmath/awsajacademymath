@@ -1,0 +1,96 @@
+{
+ "id": "G2_Tell_the_time_to_5_minutes",
+ "module": "g2_tell_the_time_to_5_minutes",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Draw the hands. Show 8:20.\", svg=show_w(8, 20, r=95), a=\"Long hand on 4. Short hand between 8 and 9.\")",
+   "num": {
+    "10": "8",
+    "40": "20",
+    "8": "4",
+    "11": "9"
+   },
+   "fix": [
+    [
+     "Short hand nearly at 9",
+     "Short hand a little past 8"
+    ],
+    [
+     "It is more than half way to 9.",
+     "It is a little past 8."
+    ],
+    [
+     "Long hand on 4 or 8",
+     "Long hand on 2 or 8"
+    ],
+    [
+     "5, 8, 15, 20, 25, 30, 35, 20",
+     "5, 10, 15, 20"
+    ]
+   ],
+   "g3": {
+    "ask": "Where do the hands go for 8:20?",
+    "right": "Long hand on 4. Short hand between 8 and 9.",
+    "mistake": "Puts the long hand on 2: thinks 20 minutes means the number 2."
+   },
+   "keep": [
+    {
+     "k": "own"
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "clk",
+       12,
+       20,
+       {
+        "a": [
+         0,
+         20
+        ],
+        "lab": "20 minutes past",
+        "r": 100
+       }
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "clk",
+       8,
+       20,
+       {
+        "lab": "a little past 8",
+        "r": 100
+       }
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "row",
+       [
+        "clk",
+        8,
+        20,
+        {
+         "r": 100
+        }
+       ],
+       [
+        "dig",
+        "8:20"
+       ]
+      ]
+     ]
+    }
+   ],
+   "line": "8:20: long hand on 4, short hand between 8 and 9."
+  }
+ }
+}

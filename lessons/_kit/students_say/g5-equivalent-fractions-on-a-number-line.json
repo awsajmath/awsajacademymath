@@ -14,7 +14,7 @@
   "837ea7e7a9": "Same point, / same length from 0. / *Equivalent* fractions. | [1 third] = [3 ninths].",
   "d4db06c801": "Same point, / same length from 0. / *Equivalent* fractions. | [3 fourths] = [6 eighths].",
   "7028e407ef": "Same point, / same length from 0. / *Equivalent* fractions. | [2 fifths] = [4 tenths].",
-  "b36a081792": "Each hop adds *3 fifths*. / 5 fifths make 1 whole. | [3 fifths], / [6 fifths] = [1 and 1 fifth], / [9 fifths] = [1 and 4 fifths].",
+  "cb1766cf85": "Each jump adds *3 fifths*. / 5 fifths make 1 whole. | [3 fifths], / [6 fifths] = [1 and 1 fifth], / [9 fifths] = [1 and 4 fifths].",
   "06a608366b": "I count the *gaps*, / not the marks. | There are [5] gaps. / The point is [3 fifths]. / Amal is [not right].",
   "e767df6dc5": "Same point, / same length from 0. / *Equivalent* fractions. | [2 fourths] = [1 half].",
   "6da6306ab7": "Same point, / same length from 0. / *Equivalent* fractions. | [2 thirds] = [4 sixths].",
@@ -24,7 +24,8 @@
   "f0dd2b1e25": "2 is a *common factor*. | 6 ÷ 2 = [3]. / 10 ÷ 2 = [5]. / 6 tenths = [3 fifths].",
   "23665c1217": "8 equal parts. / I divide top and bottom / by a *common factor*, 2. | The point is [2 eighths]. / 2 eighths = [1 fourth].",
   "ebc97940ec": "10 equal parts. / I divide top and bottom / by a *common factor*, 2. | The point is [8 tenths]. / 8 tenths = [4 fifths].",
-  "0d7f542157": "Each hop adds *2 thirds*. / 3 thirds make 1 whole. | [2 thirds], / [4 thirds] = [1 and 1 third], / [6 thirds] = [2].",
-  "eb9d5a61b0": "Each eighth is / *2 sixteenths*. | 1 eighth = [2] sixteenths. / 2 eighths = [4] sixteenths. / 3 sixteenths is [halfway between]."
+  "72af6bead7": "Each jump adds *2 thirds*. / 3 thirds make 1 whole. | [2 thirds], / [4 thirds] = [1 and 1 third], / [6 thirds] = [2].",
+  "eb9d5a61b0": "Each eighth is / *2 sixteenths*. | 1 eighth = [2] sixteenths. / 2 eighths = [4] sixteenths. / 3 sixteenths is [halfway between].",
+  "90a22e4c9e": "Same point, / same length from 0. / *Equivalent* fractions. | [6 ninths] = [2 thirds]."
  }
 }

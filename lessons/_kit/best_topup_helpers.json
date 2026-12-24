@@ -17917,7 +17917,7 @@
     }
    ],
    "why": [
-    "add countingstick: count in 5s round the clock, 12 marks, the end ? (60)"
+    "add countingstick: count in 5s around the clock, 12 marks, the end ? (60)"
    ],
    "by": "helper"
   },
@@ -28768,7 +28768,7 @@
    "src": "best",
    "ctx": [
     "In this problem we count in 5s.",
-    "5s are the minutes round the clock."
+    "5s are the minutes around the clock."
    ],
    "old": [
     {
@@ -28864,7 +28864,7 @@
    "q": "ido[0]",
    "src": "best",
    "ctx": [
-    "In this problem we count round the clock.",
+    "In this problem we count around the clock.",
     "Each number is 5 minutes, so 12 numbers"
    ],
    "old": [
@@ -28959,7 +28959,7 @@
    "src": "best",
    "ctx": [
     "In this problem we find three quarters.",
-    "Three quarters of the way round is to th"
+    "Three quarters of the way around is to th"
    ],
    "old": [
     {
@@ -29011,7 +29011,7 @@
     }
    ],
    "why": [
-    "add fractioncircles: 3 of 4 quarters shaded = three quarters of the way round (to the 9)"
+    "add fractioncircles: 3 of 4 quarters shaded = three quarters of the way around (to the 9)"
    ],
    "by": "helper"
   },
@@ -29945,7 +29945,7 @@
     }
    ],
    "why": [
-    "add fractioncircles: 1 of 2 halves shaded = the minute hand has gone half way round",
+    "add fractioncircles: 1 of 2 halves shaded = the minute hand has gone half way around",
     "add turns: a half turn from 12 to 6 = half past"
    ],
    "by": "helper"
@@ -30760,7 +30760,7 @@
    "src": "tools",
    "ctx": [
     "In this box we read half past 5.",
-    "The minute hand went half way round, so"
+    "The minute hand went half way around, so"
    ],
    "old": [
     {
@@ -30792,7 +30792,7 @@
     }
    ],
    "why": [
-    "add fractioncircles: 1 of 2 halves shaded = the minute hand has gone half way round",
+    "add fractioncircles: 1 of 2 halves shaded = the minute hand has gone half way around",
     "add turns: a half turn from 12 to 6 = half past"
    ],
    "by": "helper"
@@ -30912,7 +30912,7 @@
     }
    ],
    "why": [
-    "add fractioncircles: 1 of 2 halves shaded = the minute hand has gone half way round",
+    "add fractioncircles: 1 of 2 halves shaded = the minute hand has gone half way around",
     "add turns: a half turn from 12 to 6 = half past"
    ],
    "by": "helper"
@@ -30991,7 +30991,7 @@
     }
    ],
    "why": [
-    "add fractioncircles: 1 quarter shaded = from 12 round to 3",
+    "add fractioncircles: 1 quarter shaded = from 12 around to 3",
     "add partition: the clock face cut in 4 quarters, the first quarter (12 to 3) shaded",
     "add turns: a quarter turn clockwise from 12 lands on 3 (right side)"
    ],
@@ -35322,7 +35322,7 @@
     }
    ],
    "why": [
-    "add fractioncircles: half the circle shaded: the minute hand has gone half way round",
+    "add fractioncircles: half the circle shaded: the minute hand has gone half way around",
     "add timeline: 3:00 to 3:30, half an hour past"
    ],
    "by": "helper"
@@ -35410,7 +35410,7 @@
     }
    ],
    "why": [
-    "add fractioncircles: a quarter shaded (a quarter of the way round from 12)",
+    "add fractioncircles: a quarter shaded (a quarter of the way around from 12)",
     "add timeline: 4:00 to 4:15, a quarter hour past 4"
    ],
    "by": "helper"
@@ -35940,7 +35940,7 @@
    "src": "tools",
    "ctx": [
     "In this box we read quarter past.",
-    "A quarter of the way round from 12 is qu"
+    "A quarter of the way around from 12 is qu"
    ],
    "old": [
     {
@@ -35960,7 +35960,7 @@
     }
    ],
    "why": [
-    "add fractioncircles: a quarter shaded (a quarter of the way round from 12)",
+    "add fractioncircles: a quarter shaded (a quarter of the way around from 12)",
     "add timeline: 9:00 to 9:15, a quarter hour past 9"
    ],
    "by": "helper"
@@ -36058,7 +36058,7 @@
     }
    ],
    "why": [
-    "add fractioncircles: a quarter shaded (a quarter of the way round from 12)",
+    "add fractioncircles: a quarter shaded (a quarter of the way around from 12)",
     "add timeline: 6:00 to 6:15, a quarter hour past 6"
    ],
    "by": "helper"
@@ -36598,7 +36598,7 @@
     }
    ],
    "why": [
-    "add fractioncircles: a quarter shaded (a quarter of the way round from 12)",
+    "add fractioncircles: a quarter shaded (a quarter of the way around from 12)",
     "add timeline: 9:00 to 9:15, a quarter hour past 9"
    ],
    "by": "helper"
@@ -36634,7 +36634,7 @@
     }
    ],
    "why": [
-    "add fractioncircles: half the circle shaded: the minute hand has gone half way round",
+    "add fractioncircles: half the circle shaded: the minute hand has gone half way around",
     "add timeline: 7:00 to 7:30, half an hour past"
    ],
    "by": "helper"
@@ -36754,7 +36754,7 @@
     }
    ],
    "why": [
-    "add fractioncircles: half the circle shaded: the minute hand has gone half way round",
+    "add fractioncircles: half the circle shaded: the minute hand has gone half way around",
     "add timeline: 4:00 to 4:30, half an hour past"
    ],
    "by": "helper"
@@ -39122,7 +39122,7 @@
    ],
    "why": [
     "add countingstick step 5: count 7, 8, 11 ... fives on the stick (same add for all 3 rows: identical current)",
-    "add numberline 0-60 in 5s: hop the fives to compare and find missing numbers"
+    "add numberline 0-60 in 5s: jump the fives to compare and find missing numbers"
    ],
    "by": "helper"
   },
@@ -39159,7 +39159,7 @@
    ],
    "why": [
     "add countingstick step 5: count 7, 8, 11 ... fives on the stick (same add for all 3 rows: identical current)",
-    "add numberline 0-60 in 5s: hop the fives to compare and find missing numbers"
+    "add numberline 0-60 in 5s: jump the fives to compare and find missing numbers"
    ],
    "by": "helper"
   },
@@ -39196,7 +39196,7 @@
    ],
    "why": [
     "add countingstick step 5: count 7, 8, 11 ... fives on the stick (same add for all 3 rows: identical current)",
-    "add numberline 0-60 in 5s: hop the fives to compare and find missing numbers"
+    "add numberline 0-60 in 5s: jump the fives to compare and find missing numbers"
    ],
    "by": "helper"
   },
@@ -41167,7 +41167,7 @@
    "q": "warm3",
    "src": "tools",
    "ctx": [
-    "The minute hand goes round once in 1 hou"
+    "The minute hand goes around once in 1 hou"
    ],
    "old": [
     {
@@ -66591,7 +66591,7 @@
    ],
    "why": [
     "add countingstick: count in 5s to the 6th mark ? (30)",
-    "add fractioncircles: half way round is half an hour"
+    "add fractioncircles: half way around is half an hour"
    ],
    "by": "helper"
   },
@@ -66938,7 +66938,7 @@
    ],
    "why": [
     "add countingstick: count in 5s to the 6th mark ? (30)",
-    "add fractioncircles: half way round is half an hour"
+    "add fractioncircles: half way around is half an hour"
    ],
    "by": "helper"
   },
@@ -67350,7 +67350,7 @@
     }
    ],
    "why": [
-    "add fractioncircles: half past = half way round",
+    "add fractioncircles: half past = half way around",
     "add countingstick: long hand on 6, count in 5s, the 6th mark ? (30 minutes)"
    ],
    "by": "helper"
@@ -77960,7 +77960,7 @@
     }
    ],
    "why": [
-    "add fractioncircles: half a circle, the long hand has gone half way round = half past"
+    "add fractioncircles: half a circle, the long hand has gone half way around = half past"
    ],
    "by": "helper"
   },
@@ -78617,7 +78617,7 @@
     }
    ],
    "why": [
-    "add fractioncircles: half way round = half past",
+    "add fractioncircles: half way around = half past",
     "add countingstick: count in 5s to the 6 = 30 minutes"
    ],
    "by": "helper"
@@ -82985,7 +82985,7 @@
     }
    ],
    "why": [
-    "add partition: circle cut in 2 halves, half past = long hand half way round"
+    "add partition: circle cut in 2 halves, half past = long hand half way around"
    ],
    "by": "helper"
   }
@@ -83095,7 +83095,7 @@
     }
    ],
    "why": [
-    "add countingstick: count in 5s round 12 marks to 60 (answer hidden)"
+    "add countingstick: count in 5s around 12 marks to 60 (answer hidden)"
    ],
    "by": "helper"
   },
@@ -87488,7 +87488,7 @@
     }
    ],
    "why": [
-    "add partition: half way round = half past; hour hand half way"
+    "add partition: half way around = half past; hour hand half way"
    ],
    "by": "helper"
   },
@@ -90072,7 +90072,7 @@
    "src": "tools",
    "ctx": [
     "In this problem we remember the minutes in an hour.",
-    "The long hand goes all the way round in"
+    "The long hand goes all the way around in"
    ],
    "old": [
     {
@@ -93461,7 +93461,7 @@
     }
    ],
    "why": [
-    "add countingstick: count in 5s round the hour, the 12th mark (60) is ?"
+    "add countingstick: count in 5s around the hour, the 12th mark (60) is ?"
    ],
    "by": "helper"
   },
@@ -95457,7 +95457,7 @@
    "src": "best",
    "ctx": [
     "In this problem we count in 5s.",
-    "The minute hand counts in 5s round the c"
+    "The minute hand counts in 5s around the c"
    ],
    "old": [
     {
@@ -97465,7 +97465,7 @@
    "src": "tools",
    "ctx": [
     "In this box we read the time.",
-    "Count the minutes in 5s round the clock."
+    "Count the minutes in 5s around the clock."
    ],
    "old": [
     {
@@ -99411,7 +99411,7 @@
     }
    ],
    "why": [
-    "add shapes2d (other_tools): a closed shape to trace all the way round, for contrast"
+    "add shapes2d (other_tools): a closed shape to trace all the way around, for contrast"
    ],
    "by": "helper"
   }
@@ -115754,7 +115754,7 @@
    ],
    "why": [
     "add convert: 1 hour = 60 minutes tap-to-show",
-    "add countingstick: count in 5s 12 times round the clock, 60 hidden"
+    "add countingstick: count in 5s 12 times around the clock, 60 hidden"
    ],
    "by": "helper"
   },
@@ -135819,7 +135819,7 @@
     }
    ],
    "why": [
-    "add countingstick: count in 5s round 12 numbers, 12th mark ? (60)",
+    "add countingstick: count in 5s around 12 numbers, 12th mark ? (60)",
     "add convert: 1 hour = ? minutes"
    ],
    "by": "helper"
@@ -153296,7 +153296,7 @@
    "src": "best",
    "ctx": [
     "In this problem we name a reflex angle.",
-    "The mark goes the long way round, past a"
+    "The mark goes the long way around, past a"
    ],
    "old": [
     {
@@ -156885,7 +156885,7 @@
    "src": "tools",
    "ctx": [
     "In this box we remember how many minutes are in 1 hour.",
-    "The minute hand goes round once in 1 hou"
+    "The minute hand goes around once in 1 hou"
    ],
    "old": [
     {
@@ -156918,7 +156918,7 @@
     }
    ],
    "why": [
-    "add countingstick: count the 5s round the clock, 5 ... 60 at the ?",
+    "add countingstick: count the 5s around the clock, 5 ... 60 at the ?",
     "add convert: 1 hour = ? minutes, tap to show 60"
    ],
    "by": "helper"
@@ -157482,7 +157482,7 @@
     }
    ],
    "why": [
-    "add numbertrack: −6 to 6, marker on 0: hop to check each statement (1 less than −3, 5 jumps to −5)"
+    "add numbertrack: −6 to 6, marker on 0: jump to check each statement (1 less than −3, 5 jumps to −5)"
    ],
    "by": "helper"
   },
@@ -157996,7 +157996,7 @@
    ],
    "why": [
     "add partwhole: split 5 into 2 and ? (3)",
-    "add numbertrack: hop back 5 squares at a time from 2 through 0, −3, −8, −13 hidden"
+    "add numbertrack: jump back 5 squares at a time from 2 through 0, −3, −8, −13 hidden"
    ],
    "by": "helper"
   },
@@ -158214,7 +158214,7 @@
    ],
    "why": [
     "add countingstick: from −7 in 3s: −4, −1, 2, 5",
-    "add numbertrack: −7 to 5, marker on −7, hop 3 squares each time"
+    "add numbertrack: −7 to 5, marker on −7, jump 3 squares each time"
    ],
    "by": "helper"
   },
@@ -161132,7 +161132,7 @@
    "src": "best",
    "ctx": [
     "In this box we find the perimeter of a rectangle.",
-    "Perimeter is all the way round"
+    "Perimeter is all the way around"
    ],
    "old": [
     {
@@ -161212,8 +161212,8 @@
    "q": "ido[1]",
    "src": "best",
    "ctx": [
-    "We use the hops to write 5",
-    "Hops on a number line"
+    "We use the jumps to write 5",
+    "Jumps on a number line"
    ],
    "old": [
     {
@@ -161292,8 +161292,8 @@
    "q": "wedo[2]",
    "src": "best",
    "ctx": [
-    "We find the missing hop.",
-    "Missing hop"
+    "We find the missing jump.",
+    "Missing jump"
    ],
    "old": [
     {
@@ -161382,7 +161382,7 @@
    "q": "youdo[2]",
    "src": "best",
    "ctx": [
-    "Use the hops. Write 6"
+    "Use the jumps. Write 6"
    ],
    "old": [
     {
@@ -165632,7 +165632,7 @@
     }
    ],
    "why": [
-    "add geoboard: a 7 by 7 square, go round all 4 sides",
+    "add geoboard: a 7 by 7 square, go around all 4 sides",
     "add barmodel: 7 + 7 + 7 + 7 = ? (not 49 or 14)"
    ],
    "by": "helper"
@@ -171846,7 +171846,7 @@
     }
    ],
    "why": [
-    "add geoboard: a square with 5-unit sides, walk round it, perimeter tap-to-show"
+    "add geoboard: a square with 5-unit sides, walk around it, perimeter tap-to-show"
    ],
    "by": "helper"
   },
@@ -174526,7 +174526,7 @@
     }
    ],
    "why": [
-    "add countingstick: counts round in 5s, 12 jumps, the 12th mark hidden as ? = 60 minutes"
+    "add countingstick: counts around in 5s, 12 jumps, the 12th mark hidden as ? = 60 minutes"
    ],
    "by": "helper"
   },
@@ -179939,7 +179939,7 @@
     }
    ],
    "why": [
-    "add countingstick: counts round in 5s, 12 jumps, the 12th mark hidden as ? = 60 minutes"
+    "add countingstick: counts around in 5s, 12 jumps, the 12th mark hidden as ? = 60 minutes"
    ],
    "by": "helper"
   }
@@ -183310,7 +183310,7 @@
    "src": "best",
    "ctx": [
     "In this box we find the minutes in 1 hour.",
-    "The minute hand goes once round the cloc"
+    "The minute hand goes once around the cloc"
    ],
    "old": [
     {
@@ -186182,7 +186182,7 @@
    ],
    "why": [
     "add barmodel: 6 sides of 4 cm, total ?",
-    "add countingstick: count round in 4s, 6th mark ?"
+    "add countingstick: count around in 4s, 6th mark ?"
    ],
    "by": "helper"
   },
@@ -201946,8 +201946,8 @@
    "q": "ido[2]",
    "src": "best",
    "ctx": [
-    "We count hops of 1",
-    "Each whole is 5 hops of 1"
+    "We count jumps of 1",
+    "Each whole is 5 jumps of 1"
    ],
    "old": [
     {
@@ -202094,7 +202094,7 @@
    "q": "youdo[3]",
    "src": "best",
    "ctx": [
-    "We count hops of 1"
+    "We count jumps of 1"
    ],
    "old": [
     {
@@ -202255,7 +202255,7 @@
     }
    ],
    "why": [
-    "add array: 4 wholes in rows of 3 thirds: 4 × 3 hops"
+    "add array: 4 wholes in rows of 3 thirds: 4 × 3 jumps"
    ],
    "by": "helper"
   },
@@ -202263,7 +202263,7 @@
    "q": "youdo[8]",
    "src": "best",
    "ctx": [
-    "We count hops of 1"
+    "We count jumps of 1"
    ],
    "old": [
     {
@@ -202464,7 +202464,7 @@
     }
    ],
    "why": [
-    "add array: 2 wholes in rows of 8 eighths: 2 × 8 hops"
+    "add array: 2 wholes in rows of 8 eighths: 2 × 8 jumps"
    ],
    "by": "helper"
   }
@@ -209267,7 +209267,7 @@
     }
    ],
    "why": [
-    "add perimeter: the square with each side 9 (Tier 2-3 drawing), all the way round",
+    "add perimeter: the square with each side 9 (Tier 2-3 drawing), all the way around",
     "add functionmachine: t = 9 into × 4, P = ? (36)"
    ],
    "by": "helper"
@@ -215894,7 +215894,7 @@
     }
    ],
    "why": [
-    "add numbertrack: marker on -3, hop 5 to the hidden 2",
+    "add numbertrack: marker on -3, jump 5 to the hidden 2",
     "add partwhole: 5 = 3 (to 0) + ? more"
    ],
    "by": "helper"
@@ -215969,7 +215969,7 @@
     }
    ],
    "why": [
-    "add numbertrack: marker on -3, hop 5 more to the hidden 2",
+    "add numbertrack: marker on -3, jump 5 more to the hidden 2",
     "add partwhole: 5 = 3 (to 0) + ? more"
    ],
    "by": "helper"
@@ -216183,7 +216183,7 @@
     }
    ],
    "why": [
-    "add numbertrack counting down from floor 3: hop 5 to the hidden floor -2",
+    "add numbertrack counting down from floor 3: jump 5 to the hidden floor -2",
     "add partwhole: 5 floors = 3 (to 0) + ? below"
    ],
    "by": "helper"
@@ -216359,7 +216359,7 @@
    ],
    "why": [
     "add numberline from other_tools: 2 back to 0, then on to -4",
-    "add numbertrack: marker on 2, hop back past 0 to hidden -4"
+    "add numbertrack: marker on 2, jump back past 0 to hidden -4"
    ],
    "by": "helper"
   },
@@ -224143,7 +224143,7 @@
    "src": "tools",
    "ctx": [
     "In this problem we find the greatest number.",
-    "200 g is 4 lots of 50 g. Each lot makes"
+    "200 g is 4 lots of 50 g. Each group makes"
    ],
    "old": [
     {
@@ -235190,7 +235190,7 @@
     }
    ],
    "why": [
-    "add geoboard: an L with 1-square and 2-square sides on a big board; students go round it and build the doubled L",
+    "add geoboard: an L with 1-square and 2-square sides on a big board; students go around it and build the doubled L",
     "add ruletable: 1 → 2 and 2 → 4, every side × 2"
    ],
    "by": "helper"
@@ -235564,7 +235564,7 @@
     }
    ],
    "why": [
-    "add barmodel: B's 4 sides 12, 6, 12, 6 joined into the perimeter ? (all the way round)",
+    "add barmodel: B's 4 sides 12, 6, 12, 6 joined into the perimeter ? (all the way around)",
     "add ruletable: A's perimeter 12 × 3, to compare with B's 36"
    ],
    "by": "helper"
@@ -238728,7 +238728,7 @@
     }
    ],
    "why": [
-    "add numberline: the car at 0, hop to the goal, 3 hops of 1, so the start square is not counted"
+    "add numberline: the car at 0, jump to the goal, 3 jumps of 1, so the start square is not counted"
    ],
    "by": "helper"
   },
@@ -238803,7 +238803,7 @@
    ],
    "why": [
     "add numbertrack: same track as the grid, marker on the bus's square, count on to the goal",
-    "add numberline: 2 hops of 1 from start to goal"
+    "add numberline: 2 jumps of 1 from start to goal"
    ],
    "by": "helper"
   },
@@ -238886,7 +238886,7 @@
     }
    ],
    "why": [
-    "add numberline: 2 hops of 1 to the left from the car's square, matching the grid"
+    "add numberline: 2 jumps of 1 to the left from the car's square, matching the grid"
    ],
    "by": "helper"
   },
@@ -238974,7 +238974,7 @@
     }
    ],
    "why": [
-    "add numberline: 3 hops of 1 from the car's square to the dot; the start square is 0 hops"
+    "add numberline: 3 jumps of 1 from the car's square to the dot; the start square is 0 jumps"
    ],
    "by": "helper"
   }
@@ -239104,7 +239104,7 @@
     }
    ],
    "why": [
-    "add numberline: 5, 6, 7 with hops of 1, the next number 8 hidden as ?",
+    "add numberline: 5, 6, 7 with jumps of 1, the next number 8 hidden as ?",
     "add tenframe: 7 counters, add 1 more to see 8"
    ],
    "by": "helper"

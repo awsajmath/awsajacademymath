@@ -1,0 +1,528 @@
+{
+ "id": "G4_Area_of_compound_shapes",
+ "module": "g4_area_of_compound_shapes",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Which calculation finds the area of this shape? Circle it.\", svg=tri([(0, 0), (3, 0), (3, 3), (10, 3), (10, 8), (0, 8)], s=30, fs=32, labels=[\"3 m\", \"3 m\", \"7 m\", \"5 m\", \"10 m\", \"8 m\"]), work=mc([\"3 × 8 + 10 × 5\", \"3 × 8 + 7 × 5\", \"10 × 8\"]),\n             a=\"b) 3 × 8 + 7 × 5\", notes=\"A is 3 by 8. B is only 7 m wide (10 − 3), 5 m tall. 10 × 8 counts the empty corner.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 8, &quot;cols&quot;: 3, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 5, &quot;cols&quot;: 7, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 10, &quot;rows&quot;: 8}]\"></div><h4>Introduce</h4><p>In this problem we choose the calculation.</p><h4>Teaching point</h4><p>A is 3 by 8; B is 7 by 5. 10 × 8 includes the empty corner.</p><h4>How to do it</h4><ol><li>A: 3 × 8.</li><li>B: 7 × 5.</li><li>Circle b).</li></ol><h4>ELL access</h4><p>Students say: “Each part is / a *rectangle*. / 10 × 8 counts the empty corner. | 3 × 8 + 7 × 5. / I circle [b].” Read each choice aloud.</p><h4>Tier 2-3 access</h4><p>Choice of 2: show only b) and 10 × 8. Ask, which counts the empty corner?</p><h4>Watch for</h4><p>Circling c). Response: “Is the corner filled?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 8, &quot;cols&quot;: 3, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 5, &quot;cols&quot;: 7, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 10, &quot;rows&quot;: 8}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Cut this shape out of grid paper.</li><li>Cut it into a 3 by 8 piece and a 7 by 5 piece.</li><li>Lay a 10 by 8 sheet over it: the empty corner shows 10 × 8 is too big.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 10, &quot;rows&quot;: 8}]\"></div><h5>Visual</h5><ol><li>Write 3 × 8 inside A and 7 × 5 inside B.</li><li>Match each part of b) to the picture.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 8, &quot;cols&quot;: 3, &quot;showTotal&quot;: true}]\"></div><h5>Teacher words</h5><p>“Each number in the calculation must match a side of a rectangle.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;rectangle&quot;], &quot;task&quot;: {&quot;t&quot;: &quot;rects&quot;, &quot;pts&quot;: [[0, 0], [3, 0], [3, 3], [10, 3], [10, 8], [0, 8]], &quot;parts&quot;: [[0, 0, 3, 8], [3, 3, 7, 5]], &quot;opt&quot;: &quot;b&quot;, &quot;labs&quot;: [[1.5, -0.9, &quot;3 m&quot;], [4.2, 1.5, &quot;3 m&quot;], [6.5, 2.1, &quot;7 m&quot;], [11.2, 5.5, &quot;5 m&quot;], [5, 8.9, &quot;10 m&quot;], [-1.2, 4, &quot;8 m&quot;]], &quot;use&quot;: [[0, 5], [2, 3]], &quot;why&quot;: &quot;10 \\u00d7 5 counts part of A twice.&quot;}}, {&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;Width&quot;, &quot;Height&quot;, &quot;Area&quot;], &quot;rows&quot;: [&quot;A&quot;, &quot;B&quot;], &quot;data&quot;: [[&quot;3 m&quot;, &quot;8 m&quot;, &quot;?&quot;], [&quot;7 m&quot;, &quot;5 m&quot;, &quot;?&quot;]], &quot;corner&quot;: &quot;Rectangle&quot;, &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Rectangle&quot;, &quot;Width&quot;, &quot;Height&quot;, &quot;Area&quot;], &quot;rows&quot;: [[&quot;A&quot;, &quot;3 m&quot;, &quot;8 m&quot;, &quot;3 \\u00d7 8@1&quot;], [&quot;B&quot;, &quot;7 m&quot;, &quot;5 m&quot;, &quot;7 \\u00d7 5@2&quot;]], &quot;hl&quot;: [-1, 0, 1, -1], &quot;say&quot;: [&quot;Cut the shape into {2 rectangles}, A and B.&quot;, &quot;A is 3 m wide and 8 m tall: |3 \\u00d7 8|.&quot;, &quot;B is 7 m wide and 5 m tall: ~7 \\u00d7 5~.&quot;, &quot;Add them: [3 \\u00d7 8 + 7 \\u00d7 5]. Circle [b)]. // 10 \\u00d7 8 counts the empty corner too. // Cut. Find each area. *Add*.&quot;], &quot;eq&quot;: [&quot;The calculation:&quot;, &quot;b) 3 \\u00d7 8 + 7 \\u00d7 5&quot;]}}]\"></div>",
+   "steps": {
+    "goal": "We decide: which calculation finds the area of the shape.",
+    "steps": [
+     "Split the shape into 2 rectangles.",
+     "Rectangle A is 3 by 8: 3 × 8.",
+     "Rectangle B is 7 by 5: 7 × 5.",
+     "10 × 8 counts the empty corner too.",
+     "So circle b) 3 × 8 + 7 × 5."
+    ],
+    "why": "The 2 rectangles cover the shape with no gap and no extra corner.",
+    "say": [
+     "A is 3 × 8.",
+     "B is 7 × 5.",
+     "I circle b."
+    ],
+    "answer": "b) 3 × 8 + 7 × 5.",
+    "ask": "Which calculation finds the area of this shape? Circle it. // {a) 3 × 8 + 10 × 5|*b) 3 × 8 + 7 × 5|c) 10 × 8}",
+    "pic": {
+     "fp": "t1ihs7",
+     "first": true,
+     "make": [
+      [
+       "Draw the shape on squared paper. 1 square is 1 square meter.",
+       {
+        "k": "shape",
+        "shapes": [
+         {
+          "p": [
+           [
+            0,
+            0
+           ],
+           [
+            10,
+            0
+           ],
+           [
+            10,
+            5
+           ],
+           [
+            3,
+            5
+           ],
+           [
+            3,
+            8
+           ],
+           [
+            0,
+            8
+           ]
+          ],
+          "grid": true
+         }
+        ]
+       }
+      ],
+      [
+       "Cut it into 2 rectangles.",
+       {
+        "k": "shape",
+        "shapes": [
+         {
+          "p": [
+           [
+            0,
+            0
+           ],
+           [
+            10,
+            0
+           ],
+           [
+            10,
+            5
+           ],
+           [
+            3,
+            5
+           ],
+           [
+            3,
+            8
+           ],
+           [
+            0,
+            8
+           ]
+          ],
+          "grid": true,
+          "cut": [
+           [
+            3,
+            0,
+            3,
+            5
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Look at A and B. How wide is each one? How tall?",
+       {
+        "k": "shape",
+        "shapes": [
+         {
+          "p": [
+           [
+            0,
+            0
+           ],
+           [
+            3,
+            0
+           ],
+           [
+            3,
+            8
+           ],
+           [
+            0,
+            8
+           ]
+          ],
+          "grid": true,
+          "t": "A"
+         },
+         {
+          "p": [
+           [
+            0,
+            0
+           ],
+           [
+            7,
+            0
+           ],
+           [
+            7,
+            5
+           ],
+           [
+            0,
+            5
+           ]
+          ],
+          "grid": true,
+          "t": "B"
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the shape. Read the length of each side.",
+       {
+        "k": "own",
+        "marks": []
+       }
+      ],
+      [
+       "Draw a line to make 2 rectangles, A and B.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "line",
+          183.7,
+          146.4,
+          183.7,
+          296.4,
+          "r"
+         ],
+         [
+          "t",
+          138.7,
+          180,
+          "A",
+          "r",
+          34
+         ],
+         [
+          "t",
+          288,
+          222,
+          "B",
+          "b",
+          34
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at A. How wide is it? How tall is it?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "line",
+          183.7,
+          146.4,
+          183.7,
+          296.4,
+          "r"
+         ],
+         [
+          "t",
+          138.7,
+          180,
+          "A",
+          "r",
+          34
+         ],
+         [
+          "t",
+          288,
+          222,
+          "B",
+          "b",
+          34
+         ],
+         [
+          "path",
+          "M93.7,56.4 H183.7 V296.4 H93.7 Z",
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at B. It does not go under A. How wide is it? How tall?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "line",
+          183.7,
+          146.4,
+          183.7,
+          296.4,
+          "r"
+         ],
+         [
+          "t",
+          138.7,
+          180,
+          "A",
+          "r",
+          34
+         ],
+         [
+          "t",
+          288,
+          222,
+          "B",
+          "b",
+          34
+         ],
+         [
+          "path",
+          "M183.7,146.4 H393.7 V296.4 H183.7 Z",
+          "b"
+         ]
+        ]
+       }
+      ],
+      [
+       "So circle the calculation that adds the area of A and the area of B.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "line",
+          183.7,
+          146.4,
+          183.7,
+          296.4,
+          "r"
+         ],
+         [
+          "t",
+          138.7,
+          180,
+          "A",
+          "r",
+          34
+         ],
+         [
+          "t",
+          288,
+          222,
+          "B",
+          "b",
+          34
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "line",
+         183.7,
+         146.4,
+         183.7,
+         296.4,
+         "r"
+        ],
+        [
+         "t",
+         138.7,
+         180,
+         "A",
+         "r",
+         34
+        ],
+        [
+         "t",
+         288,
+         222,
+         "B",
+         "b",
+         34
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M93.7,56.4 H183.7 V296.4 H93.7 Z",
+         "r"
+        ],
+        [
+         "t",
+         138.7,
+         180,
+         "A",
+         "r",
+         34
+        ],
+        [
+         "t",
+         138.7,
+         222,
+         "3 × 8",
+         "r",
+         26
+        ],
+        [
+         "line",
+         183.7,
+         146.4,
+         183.7,
+         296.4,
+         "r"
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "line",
+         183.7,
+         146.4,
+         183.7,
+         296.4,
+         "r"
+        ],
+        [
+         "path",
+         "M183.7,146.4 H393.7 V296.4 H183.7 Z",
+         "b"
+        ],
+        [
+         "t",
+         138.7,
+         180,
+         "A",
+         "r",
+         34
+        ],
+        [
+         "t",
+         138.7,
+         222,
+         "3 × 8",
+         "r",
+         26
+        ],
+        [
+         "t",
+         288,
+         200,
+         "B",
+         "b",
+         34
+        ],
+        [
+         "t",
+         288,
+         242,
+         "7 × 5",
+         "b",
+         26
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "line",
+         183.7,
+         146.4,
+         183.7,
+         296.4,
+         "r"
+        ],
+        [
+         "t",
+         138.7,
+         180,
+         "A",
+         "r",
+         34
+        ],
+        [
+         "t",
+         288,
+         222,
+         "B",
+         "b",
+         34
+        ],
+        [
+         "path",
+         "M183.7,56.4 H393.7 V146.4 H183.7 Z",
+         "o"
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "line",
+         183.7,
+         146.4,
+         183.7,
+         296.4,
+         "r"
+        ],
+        [
+         "path",
+         "M93.7,56.4 H183.7 V296.4 H93.7 Z",
+         "r"
+        ],
+        [
+         "path",
+         "M183.7,146.4 H393.7 V296.4 H183.7 Z",
+         "b"
+        ],
+        [
+         "t",
+         138.7,
+         180,
+         "A",
+         "r",
+         34
+        ],
+        [
+         "t",
+         138.7,
+         222,
+         "3 × 8",
+         "r",
+         26
+        ],
+        [
+         "t",
+         288,
+         200,
+         "B",
+         "b",
+         34
+        ],
+        [
+         "t",
+         288,
+         242,
+         "7 × 5",
+         "b",
+         26
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Find the calculation that splits the shape into 2 rectangles.",
+    "ask": "Which calculation finds the area?",
+    "right": "b) 3 × 8 + 7 × 5",
+    "mistake": "Picks c) 10 × 8: treats the shape as one big rectangle."
+   },
+   "materials": "2 sheets of grid paper"
+  }
+ ]
+}

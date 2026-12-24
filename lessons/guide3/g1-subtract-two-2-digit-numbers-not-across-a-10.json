@@ -23,7 +23,7 @@
   {"n": 21, "say": "The top bar is the whole.", "ask": "What is 7 − 3?", "look_for": {"right": "87 − 53 = 34", "mistake": "Writes 140, adding."}},
   {"n": 22, "say": "Find the gap between 59 and 33.", "ask": "What is 9 − 3?", "look_for": {"right": "59 − 33 = 26", "mistake": "Writes 92, adding."}},
   {"n": 23, "say": "Check by adding.", "ask": "What is 4 − 4?", "look_for": {"right": "54 − 24 = 30 · 24 + 30 = 54", "mistake": "Writes 78, adding."}},
-  {"n": 24, "say": "Tamim gives some away, so he has fewer.", "ask": "What is 7 − 6?", "look_for": {"right": "47 − 16 = 31 stickers", "mistake": "Writes 63, adding."}},
-  {"n": 25, "say": "Start at 1 star and go as far as you can.", "ask": "What is 38 − 15?", "look_for": {"right": "97 − 62 = 35", "mistake": "For 3 stars, picks digits that are not 3 apart."}},
+  {"n": 24, "say": "Khalid gives some away, so Khalid has fewer.", "ask": "What is 5 − 3?", "look_for": {"right": "65 − 23 = 42 shells", "mistake": "Writes 88, adding."}},
+  {"n": 25, "say": "The whole is on top. A part is missing, so subtract.", "ask": "What is 86 − 35?", "look_for": {"right": "86 − 35 = 51", "mistake": "Writes 121, adding 86 and 35."}},
   {"n": 26, "say": "Find Tariq first, then find how many in all.", "ask": "What is 25 − 11?", "look_for": {"right": "Tariq has 14 · altogether 39", "mistake": "Writes 36 for altogether, adding 25 and 11."}}
  ]}

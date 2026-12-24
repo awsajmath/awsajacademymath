@@ -440,5 +440,21 @@
     ["So circle the whole cookie. Whole means all of it.", {"k": "own"}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We decide: is half of the rectangle shaded?",
+  "steps": [
+   "Look at the shaded part.",
+   "Look at the white part.",
+   "Compare: they are not the same size.",
+   "So circle No. Half is not shaded."
+  ],
+  "why": "The shaded part and the white part are not the same size, so they are not halves.",
+  "say": [
+   "Halves are 2 equal parts.",
+   "The parts are not equal.",
+   "I circle No."
+  ],
+  "answer": "No, half of the rectangle is not shaded."
  }
 }

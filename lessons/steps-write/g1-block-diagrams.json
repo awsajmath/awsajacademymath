@@ -66,20 +66,20 @@
   "steps": [
    "Find the yellow column and the red column. Each shaded block is 1.",
    "Count the shaded blocks in each column.",
-   "Yellow is 11 and red is 5.",
+   "Yellow is 10 and red is 3.",
    "Subtract to find how many more.",
-   "So 11 − 5 = 6. 6 more like yellow than red."
+   "So 10 − 3 = 7. 7 more like yellow than red."
   ],
   "why": "The difference between the two numbers tells how many more.",
   "say": [
-   "Yellow is 11.",
-   "Red is 5.",
-   "11 − 5 = 6.",
-   "6 more like yellow than red."
+   "Yellow is 10.",
+   "Red is 3.",
+   "10 − 3 = 7.",
+   "7 more like yellow than red."
   ],
-  "answer": "6 more like yellow than red.",
+  "answer": "7 more like yellow than red.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's picture.",
-  "keep": [{"k": "own", "marks": [["ring", 50, 278, 102, 24], ["ring", 160, 278, 102, 24]]}, {"k": "own", "marks": [["t", 101, 255.5, "1", "k", 22], ["t", 101, 235.5, "2", "k", 22], ["t", 101, 215.5, "3", "k", 22], ["t", 101, 195.5, "4", "k", 22], ["t", 101, 175.5, "5", "k", 22], ["t", 101, 155.5, "6", "k", 22], ["t", 101, 135.5, "7", "k", 22], ["t", 101, 115.5, "8", "k", 22], ["t", 101, 95.5, "9", "k", 22], ["t", 101, 75.5, "10", "k", 22], ["t", 101, 55.5, "11", "k", 22], ["t", 211, 255.5, "1", "k", 22], ["t", 211, 235.5, "2", "k", 22], ["t", 211, 215.5, "3", "k", 22], ["t", 211, 195.5, "4", "k", 22], ["t", 211, 175.5, "5", "k", 22]]}, {"k": "own", "marks": [["ring", 47, 45, 108, 220], ["ring", 157, 165, 108, 100], ["t", 101, 155, "11", "b", 40], ["t", 211, 215, "5", "b", 40]]}, [{"k": "own", "h": 300, "marks": [["ring", 47, 45, 108, 120], ["t", 101, 105, "?", "r", 44], ["t", 101, 215, "5", "k", 32], ["t", 211, 215, "5", "k", 32]]}, {"k": "gk", "p": [["eq", "11 − 5 = [?]", 36]]}], [{"k": "own", "h": 300, "marks": [["ring", 47, 45, 108, 120], ["t", 101, 105, "6 more", "b", 32], ["t", 101, 215, "5", "k", 32], ["t", 211, 215, "5", "k", 32]]}, {"k": "gk", "p": [["eq", "11 − 5 = {b:6}", 36]]}]]
+  "keep": [{"k": "own"}, {"k": "own"}, {"k": "gk", "p": [["bar", [["yellow", [[10, "10", "y"]]], ["red", [[3, "3", "r"]]]]]]}, {"k": "gk", "p": [["bar", [["yellow", [[10, "10", "y"]]], ["red", [[3, "3", "r"], [7, "?", "e"]]]]], ["eq", "10 − 3 = [?]", 38]]}, {"k": "gk", "p": [["bar", [["yellow", [[10, "10", "y"]]], ["red", [[3, "3", "r"], [7, "7", "e"]]]]], ["eq", "10 − 3 = {b:7}", 38]]}]
  },
  "exit-1": {
   "goal": "We find: how many children chose mint.",

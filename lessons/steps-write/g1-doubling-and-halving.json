@@ -418,5 +418,22 @@
    ]
   },
   "fill": ["12"]
+ },
+ "youdo-8": {
+  "goal": "We find: double 4 and double 40.",
+  "steps": [
+   "Double 4 is 4 + 4.",
+   "40 is 4 tens. Draw 4 sticks. Draw the same again.",
+   "Count 4 tens and 4 tens more.",
+   "So 4 + 4 = 8 and 40 + 40 = 80."
+  ],
+  "why": "Doubling tens works like doubling ones: 4 tens doubled is 8 tens.",
+  "say": [
+   "Double tens like ones.",
+   "4 + 4 = 8.",
+   "4 tens doubled is 8 tens."
+  ],
+  "answer": "4 + 4 = 8, so 40 + 40 = 80.",
+  "keep": [0, 1, {"k": "gk", "p": [["b10", 0, 4, 0, {"a": [0, 4, 0]}], ["eq", "{r:4 tens} + {b:4 tens} = [?]", 36]]}, {"k": "gk", "p": [["row", ["cu", [[4, "r"], [4, "b"]], {"per": 4}], ["b10", 0, 4, 0, {"a": [0, 4, 0]}]], ["eq", "{r:4} + {b:4} = [8]", 36], ["eq", "{r:40} + {b:40} = [80]", 36]]}]
  }
 }

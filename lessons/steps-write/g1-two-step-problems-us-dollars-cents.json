@@ -334,8 +334,8 @@
   "goal": "We find: how much more the book and the game cost than the cap.",
   "steps": [
    "Step 1: the book and the game cost 6 + 12 = 18.",
-   "Step 2: compare with the cap: 18 − 9 = 9.",
-   "So the book and the game cost QR 9 more."
+   "Step 2: compare with the cap. Find 18 − 9.",
+   "So the book and the game cost QR 9 more. 18 − 9 = 9."
   ],
   "why": "The gap between the 2 bars is how much more.",
   "say": [
@@ -343,7 +343,8 @@
    "18 − 9 = 9.",
    "QR 9 more."
   ],
-  "answer": "The book and the game cost QR 9 more than the cap."
+  "answer": "The book and the game cost QR 9 more than the cap.",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[6, "6", "r"], [12, "12", "b"]]]], {"top": "18"}], ["eq", "6 + 12 = 18", 38]]}, {"k": "gk", "p": [["bar", [["book, game", [[6, "6", "r"], [12, "12", "b"]]], ["cap", [[9, "9", "g"], [9, "?", "e"]]]], {"top": "18"}], ["eq", "18 − 9 = [?]", 38]]}, {"k": "gk", "p": [["bar", [["book, game", [[6, "6", "r"], [12, "12", "b"]]], ["cap", [[9, "9", "g"], [9, "9 more", "y"]]]], {"top": "18"}], ["eq", "18 − 9 = {b:9}", 38]]}]
  },
  "pre-2": {
   "goal": "We find: the other part of QR 10.",
@@ -437,5 +438,25 @@
    ]
   },
   "fill": ["10", "10"]
+ },
+ "youdo-8": {
+  "goal": "We find: QR 73 − QR 46 = ?",
+  "steps": [
+   "Write 73 above 46. Line up the ones.",
+   "Ones: 3 − 6? Not enough. Exchange 1 ten for 10 ones.",
+   "Ones: 13 − 6 = 7.",
+   "Tens: 6 − 4 = 2.",
+   "So QR 73 − QR 46 = QR 27. Khalid has QR 27 left."
+  ],
+  "why": "There were not enough ones. 1 ten is 10 ones, and the exchange gives more ones.",
+  "say": [
+   "3 take 6: not enough.",
+   "Exchange 1 ten for 10 ones.",
+   "QR 27 is left."
+  ],
+  "answer": "QR 27",
+  "keep": [{"k": "col", "op": "−", "rows": ["73", "46"], "ans": "??", "heads": true}, {"k": "col", "op": "−", "rows": ["73", "46"], "ans": "??", "heads": true, "hi": [0, 1], "ex": {"0": "13", "1": "6"}}, {"k": "col", "op": "−", "rows": ["73", "46"], "ans": "?7", "heads": true, "hi": [0], "ex": {"0": "13", "1": "6"}}, {"k": "col", "op": "−", "rows": ["73", "46"], "ans": "?7", "heads": true, "hi": [1], "ex": {"0": "13", "1": "6"}}, {"k": "col", "op": "−", "rows": ["73", "46"], "ans": "27", "heads": true, "ex": {"0": "13", "1": "6"}}],
+  "seePics": [-1, {"k": "col", "op": "−", "rows": ["73", "46"], "ans": "??", "heads": true, "hi": [0], "ex": {"0": "13", "1": "6"}}, {"k": "col", "op": "−", "rows": ["73", "46"], "ans": "?7", "heads": true, "hi": [1], "ex": {"0": "13", "1": "6"}}],
+  "makePics": [{"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10", "n10", "n10", "n10", "n1", "n1", "n1"], {}]]}, {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10", "n10", "n10", "n10", "n1", "n1", "n1"], {}]]}, {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10", "n10", "n10", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1"], {}]]}, {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10", "n10", "n10", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1", "n1"], {"x": [13, 14, 15, 16, 17, 18]}]]}, {"k": "gk", "p": [["mon", ["n10", "n10", "n10", "n10", "n10", "n10", "n1", "n1", "n1", "n1", "n1", "n1", "n1"], {"x": [2, 3, 4, 5]}]]}, {"k": "gk", "p": [["mon", ["n10", "n10", "n1", "n1", "n1", "n1", "n1", "n1", "n1"], {}]]}]
  }
 }

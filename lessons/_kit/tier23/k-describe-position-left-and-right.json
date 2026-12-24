@@ -21,10 +21,11 @@
   "5a336fada2": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "38c11dbccc": "Partly done: a dot is drawn right of the star. Student draws the square on the dot.",
   "840ef3e4d8": "Smaller: move the triangle 1 square first. Then 3.",
-  "c151665cd0": "Smaller: count 1 hop first. Then hop to the dot: 1, 2, 3.",
+  "c151665cd0": "Smaller: count 1 jump first. Then jump to the dot: 1, 2, 3.",
   "6b51301b1e": "Fewer: do the 3 to the right only. Then 1 back to the left.",
   "ffc69098bb": "Fewer: cover the left side. Ask about one shape at a time: right side, yes or no?",
   "13f4954238": "Smaller: move the triangle 1 square first. Then 2.",
-  "d7f00c79ac": "Smaller: count 1 hop first. Then hop to the dot: 1, 2, 3."
+  "e5d02d88ca": "Smaller: count 1 jump first. Then jump to the dot: 1, 2, 3.",
+  "fd0f9dfd42": "Prerequisite first: point to the heart, then the star. Ask, left or right? Then true or false."
  }
 }

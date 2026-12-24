@@ -113,7 +113,7 @@ L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>A calculation with more than one operation is not always done left to right: brackets first, then × and ÷, then + and −. “Which operation has greater priority? Do that part first.”</p>
 <div class="dnm"><b>Do not miss:</b> operations have a priority order, and brackets change what you do first. × and ÷ share a level; + and − share a level: on one level, work left to right.</div>
 <h4>Key model</h4><p>WRM's priority pyramid (brackets, powers, × ÷, + −) with counter arrays. Orange step badges under the signs show the order: 1 first.</p>
-<h4>Avoid</h4><p>Teaching “BODMAS” as a rule; treating ÷ before × or − before +. Powers are on the pyramid but not practiced (not in CCSS 5.OA.A.1).</p>""",
+<h4>Avoid</h4><p>Teaching “PEMDAS” as a rule; treating ÷ before × or − before +. Powers are on the pyramid but not practiced (not in CCSS 5.OA.A.1).</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>Students do one side: ★ Try this or ★★ Challenge. 4 minutes. Rotate: number, add and subtract, measurement, fractions.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Read an array as a multiplication: 2 × 4 = 8.</li><li>Build 5 × 4, then add 4: 24.</li><li>Same level, left to right: 8 − 3 + 2 = 7.</li></ul>
 <div class="dnm"><b>Gate:</b> if students cannot build an array for a multiplication, stay here. Run the instructional assistant pre-teach: build 5 × 4 and add 4; then build 6 × 3 and take 3 away.</div>""",
@@ -181,7 +181,7 @@ for p, g in zip(L["wedo"], [
     _gd(point="+ and − share a level: left to right.", say="“Same level: left to right.”",
         ell="Gesture: finger sweeps left to right. Frame: “+ and − are on the same level, so I go left to right.”",
         tier2="Point to the + − level on the pyramid: both signs are on one step.",
-        watch="10 − 7 = 3 (doing + first, from BODMAS).", stuck="Use a number line: start at 10, back 3, on 4."),
+        watch="10 − 7 = 3 (doing + first, from PEMDAS).", stuck="Use a number line: start at 10, back 3, on 4."),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [
     _gd(point="★ × before +.",
@@ -216,10 +216,10 @@ for p, g in zip(L["youdo"], [
         tier2="Ring 24 ÷ 4 and 2 × 3 in two colors. Write each answer under it.",
         watch="Working left to right: 24 ÷ 4 = 6, 6 + 2 = 8, 8 × 3 = 24."),
     _gd(point="★★ Insert brackets to make the calculation correct.",
-        steps="1. Work it out with no brackets. 2. Try brackets round two numbers. 3. Work it out again. 4. Keep the brackets that make it true.",
-        tell="“Try, then check. Look out: brackets go round the part you want first.”",
+        steps="1. Work it out with no brackets. 2. Try brackets around two numbers. 3. Work it out again. 4. Keep the brackets that make it true.",
+        tell="“Try, then check. Look out: brackets go around the part you want first.”",
         ell="Frame: “I put brackets round ___ so it is ___.”",
-        tier2="Forced choice: “Brackets round 3 + 2, or round 2 × 4?” Then check.",
+        tier2="Forced choice: “Brackets around 3 + 2, or round 2 × 4?” Then check.",
         say="“Where do brackets make it true? Work it out to check.”", watch="Putting brackets anywhere without checking."),
     _gd(point="★★★ Write one calculation for a story: 35 − 3 × 7.",
         steps="1. Start with 35 stickers. 2. 3 friends get 7 each: 3 × 7. 3. Take it away: 35 − 3 × 7. 4. × first: 21. Then 35 − 21 = 14.",
@@ -241,7 +241,7 @@ for p, g in zip(L["exit"], [
     _gd(point="Brackets control the order: (5 + 5) × 5 = 50.",
         ell="Read “make it correct” aloud once.",
         tier2="Remind: “Try brackets, then check.”",
-        watch="Brackets round 5 × 5 (gives 30). Note who does not check.",
+        watch="Brackets around 5 × 5 (gives 30). Note who does not check.",
         reveals="Uses brackets to control the order."),
 ]): p["guide"] = g
 
@@ -315,10 +315,10 @@ upgrade(L, {
              watch="45 ÷ 17 first, or ignoring brackets: 45 ÷ 17 does not work. Response: “Brackets are at the top of the pyramid.”",
              tools=[MC(9)]),
         dict(intro="In this problem we draw brackets to make it true.", point="★★ Brackets change the order: (35 − 27) ÷ 2 = 8 ÷ 2 = 4; (3 + 2) × 4 = 20.",
-             steps="1. Work it out with no brackets. 2. Try brackets round two numbers. 3. Work it out again. 4. Keep the brackets that make it true.",
-             tell="“Try, then check. Brackets go round the part you want first.”", ell="Frame: “I put brackets round ___ so it is ___.”",
-             tier2="Forced choice: “Brackets round 35 − 27, or round 27 ÷ 2?” Then check.",
-             watch="Brackets round 27 ÷ 2 (not a whole number). Response: “Work it out. Is it 4?”"),
+             steps="1. Work it out with no brackets. 2. Try brackets around two numbers. 3. Work it out again. 4. Keep the brackets that make it true.",
+             tell="“Try, then check. Brackets go around the part you want first.”", ell="Frame: “I put brackets round ___ so it is ___.”",
+             tier2="Forced choice: “Brackets around 35 − 27, or around 27 ÷ 2?” Then check.",
+             watch="Brackets around 27 ÷ 2 (not a whole number). Response: “Work it out. Is it 4?”"),
         dict(intro="In this problem Amna gives stickers to friends.", tools=[ARR(3, 7)]),
         dict(intro="In this problem Dana spends riyals on books.",
              steps="1. Start: QR 100. 2. Gets more: + 25. 3. Books: 7 × 5. 4. One calculation: 100 + 25 − 7 × 5. 5. × first: 35. 6. 125 − 35 = QR 90.",
@@ -392,7 +392,7 @@ _add_support(L, {
         _S(["Take 12 counters. Share them into 4 groups: 3 each.", "Start with 20 counters. Take away 3: 17."], ["Bar of 12 in 4 parts: 3.", "Number line: 20 back 3 to 17."],
            "“÷ is higher than −. Do 12 ÷ 4 first.”", [{"k": "barmodel", "mode": "share", "total": 12, "groups": 4, "each": "?", "answer": 3}, NLJ(10, 20, [[20, 17, "− 3"]])]),
         _S(["Make 2 rows of 6 counters: 12. Add 10: 22.", "Now make 2 rows of (10 + 6): 32.", "Only the brackets make 32."], ["Draw 10 + 2 × 6 and 2 × 16 side by side.", "22 and 32."],
-           "“× first gives 22. Brackets round 10 + 6 give 32.”", [A_(2, 6), A_(2, 16)]),
+           "“× first gives 22. Brackets around 10 + 6 give 32.”", [A_(2, 6), A_(2, 16)]),
         _S(["Put 10 counters in a line.", "Take 3 away: 7.", "Add 4: 11."], ["Number line 0 to 12.", "Start at 10, back 3, on 4."],
            "“Same level: left to right.”", [NLJ(0, 12, [[10, 7, "− 3"], [7, 11, "+ 4"]])]),
     ],
@@ -404,7 +404,7 @@ _add_support(L, {
         _S(["Make 5 rows. Put 4 red and 3 blue counters in each.", "Each row is 7.", "5 rows of 7: 35."], ["Draw 5 rows of 4 + 3.", "5 × 7 = 35."],
            "“Brackets first: 4 + 3 = 7. Then 5 rows of 7.”", [A_(5, 7)]),
         _S(["Take 35 counters. Take 27 away: 8.", "Share 8 into 2 groups: 4.", "Make 5 rows of 4 for (3 + 2) × 4: 20."], ["Write each with brackets in blue.", "Check: 8 ÷ 2 = 4; 5 × 4 = 20."],
-           "“Brackets go round the part we do first.”", [{"k": "barmodel", "mode": "partwhole", "whole": 35, "parts": [27, "?"], "answer": 8}, A_(4, 5)],
+           "“Brackets go around the part we do first.”", [{"k": "barmodel", "mode": "partwhole", "whole": 35, "parts": [27, "?"], "answer": 8}, A_(4, 5)],
            pt=[{"k": "barmodel", "mode": "partwhole", "whole": 35, "parts": [27, "?"], "answer": 8}, A_(4, 5)]),
         _S(["Make 2 rows of 6 counters: 12.", "Take 12 from 18 counters: 6 left.", "6 is not 96: False."], ["Draw 18 dots. Cross out 2 rows of 6.", "6 dots are left."],
            "“× first: 2 × 6 = 12. 18 − 12 = 6.”", [A_(2, 6), NLJ(0, 18, [[18, 6, "− 12"]])]),
@@ -419,7 +419,7 @@ _add_support(L, {
         _S(["Make 9 rows of 13 with base 10: 9 tens and 27 ones = 117.", "Add 25: 142."], ["Area model: 9 by 10 + 3 = 90 + 27.", "117 + 25 = 142."],
            "“× first: 9 × 13. Then add 25.”", [A_(9, 13), {"k": "column", "op": "+", "a": 117, "b": 25}], pt=[{"k": "column", "op": "×", "a": 13, "b": 9}, {"k": "column", "op": "+", "a": 117, "b": 25}]),
         _S(["Make 5 rows of (5 + 5) counters: 50.", "Check: 5 + 5 × 5 is 5 + 25 = 30."], ["Draw 5 rows of 10.", "(5 + 5) × 5 = 50."],
-           "“Brackets go round 5 + 5.”", [A_(5, 10), A_(5, 5)], pt=[A_(5, 10)]),
+           "“Brackets go around 5 + 5.”", [A_(5, 10), A_(5, 5)], pt=[A_(5, 10)]),
     ],
 })
 

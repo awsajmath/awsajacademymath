@@ -195,7 +195,7 @@ DAY = "Lay a day time line strip on the desk: 12 midnight, 12 noon, 12 midnight.
 
 
 def _ap(t, clue, half):
-    return _S([DAY, f"Put the {clue} picture card on it.", f"Is the card before or after 12 noon? So {half}."],
+    return _S([DAY, f"Put the {clue} picture card on it.", f"Is the card before or after 12 noon? So {half}"],
               ["Draw the day line. Color the a.m. half yellow and the p.m. half blue.", f"Draw a dot for {t} ({clue}) on the right half."],
               f"“{clue.capitalize()} is {'before' if half == 'a.m.' else 'after'} noon, so it is {half}.”", [CL(t), TL])
 
@@ -209,7 +209,7 @@ def _order(times, first="earliest"):
 _add_support(L, {
     "prereq": [
         _S(["Set a geared clock to 3:00.", "Turn the minute hand to 2, counting 5, 10.", "Read 3:10."], ["Draw a clock. Write 5, 10 by the 1 and the 2."], "“Short hand: hour. Long hand: count in 5s.”", [CL("3:10")]),
-        _S(["Turn the hour hand of a clock once round: 12 hours.", "Turn it round again: 12 more.", "12 + 12 = 24."], ["Draw the day line: 12 hours, then 12 hours."], "“The hour hand goes round 2 times a day.”", [TL]),
+        _S(["Turn the hour hand of a clock once around: 12 hours.", "Turn it around again: 12 more.", "12 + 12 = 24."], ["Draw the day line: 12 hours, then 12 hours."], "“The hour hand goes around 2 times a day.”", [TL]),
         _S(["Give picture cards: breakfast, bed.", "Put them on a day line strip.", "Breakfast is near the start of the day."], ["Draw a sun by breakfast and a moon by bed."], "“Morning is the start of the day.”", [CL("7:00"), TL]),
     ],
     "ido": [_ap("7:00", "the sun is up", "a.m."), _ap("3:10", "school ends", "p.m."), _order(["10:00", "2:00", "8:00"])],
@@ -239,7 +239,7 @@ L["warm4_guides"] = [
          support=_S(["Make 46 and 37 with base 10.", "13 ones: swap 10 for a rod.", "8 tens, 3 ones: 83."], ["Number line: 46, jump 30 to 76, jump 7 to 83."], "“10 ones make 1 ten.”",
                     [{"k": "numberline", "from": 40, "to": 90, "step": 5, "labels": "all", "jumps": [[46, 76, "+30"], [76, 83, "+7"]]}])),
     _gd0(intro="Box 4: we tell the time.", steps=["Short hand past 4.", "Long hand on 7: count in 5s, 35.", "4:35."], point="The long hand moves 5 minutes from one number to the next, so 7 numbers is 35 minutes.",
-         ell="Frame: “It is ___.”", tier2="Count in 5s round a clock.", watch="Writing 7:20 (hands mixed). Response: “The short hand is the hour.”", tools=[CL("4:35")],
+         ell="Frame: “It is ___.”", tier2="Count in 5s around a clock.", watch="Writing 7:20 (hands mixed). Response: “The short hand is the hour.”", tools=[CL("4:35")],
          support=_S(["Set a geared clock to 4:00.", "Turn the long hand to 7: 5, 10 ... 35."], ["Draw a clock. Write 5 to 35 by the numbers 1 to 7."], "“Count in 5s to the long hand.”", [CL("4:35")])),
 ]
 

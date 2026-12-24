@@ -31,16 +31,17 @@
  "warm-3": {
   "goal": "We find: 7,350 rounded to the nearest 1,000.",
   "steps": [
-   "7,350 is between 7,000 and 8,000.",
-   "Mark halfway: 7,500.",
-   "7,350 is before halfway.",
-   "7,350 is nearer 7,000 than 8,000.",
+   "Circle the thousands digit: 7.",
+   "Underline its neighbor: 3. The neighbor decides.",
+   "Look at 3. Is it 4 or less, or 5 or more? || 3 is 4 or less. Let it rest.",
+   "The thousands digit stays the same: 7.",
+   "Every digit to the right of the thousands becomes 0.",
    "So 7,350 rounds to 7,000."
   ],
   "why": "7,350 is before halfway, 7,500, so it is nearer 7,000.",
   "say": [
-   "7,350 is between 7,000 and 8,000.",
-   "It is before halfway.",
+   "3 is 4 or less.",
+   "Let it rest.",
    "7,350 rounds to 7,000."
   ],
   "answer": "7,350 rounds to 7,000."
@@ -143,7 +144,8 @@
    "4 × 3 = 12.",
    "12 × 2 = 24 cm³."
   ],
-  "answer": "The volume is 24 cm³."
+  "answer": "The volume is 24 cm³.",
+  "keep": [[{"k": "box", "l": 4, "w": 3, "h": 1, "cubes": true}, {"k": "eq", "rows": ["4 × 3 = 12"], "size": 36}], [{"k": "box", "l": 4, "w": 3, "h": 2, "cubes": true}, {"k": "eq", "rows": ["12 × 2 = ?"], "size": 36}], [{"k": "box", "l": 4, "w": 3, "h": 2, "cubes": true}, {"k": "eq", "rows": ["12 × 2 = 24"], "size": 34}]]
  },
  "ido-1": {
   "goal": "We find: the size of the angle in degrees.",

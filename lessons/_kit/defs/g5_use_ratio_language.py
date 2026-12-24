@@ -4,7 +4,7 @@ teaching guide (Curriculum Hub). Ratio compares two amounts by multiplying, not 
 there are ___.” Say it both ways; ring the objects into equal "for every" groups; simplify by dividing both amounts by
 a common factor; a double number line shows the ratio staying the same. No ratio symbol (:) yet (next step).
 Test formats: circle 1 answer (a, b, c, d), True / False, "Explain". Pictures are our own: counters and shapes in
-rows, red rings round each group, double number lines. Year build yb63."""
+rows, red rings around each group, double number lines. Year build yb63."""
 from defs._yb63 import (N, attach, finish_warm, guide, gd, vis, big, fr, frs, choices, TF, wq, Wm, calc, mc, tf_rows,
                         finish, groups, crow, mixed, dnl2, RED, BLU, YEL, GRN, ORANGE, PURP)
 
@@ -106,7 +106,7 @@ L["guide"] = guide(
     words=["“How can you describe the number of A and the number of B?”", "“For every ___, how many ___ are there?”",
            "“How can you ring the counters to make the ratio simpler?”", "“What common factor can you divide both by?”"],
     routine="Count both amounts, ring equal groups, say “for every”, simplify by a common factor, say it the other way.",
-    route=["4 apples, 2 pears: say the sentence.", "Say it the other way round.", "Ring 1 blue + 2 orange groups.",
+    route=["4 apples, 2 pears: say the sentence.", "Say it the other way around.", "Ring 1 blue + 2 orange groups.",
            "Divide both by a common factor (12 and 6 by 6).", "Double number line: the ratio stays the same."],
     ido_watch=["<b>“1 more blue”:</b> “For every red, how MANY blue? Ring them.”", "<b>Swaps the order:</b> “Read the first word first.”"],
     talk="Partner A rings the groups; partner B says the “for every” sentence. Swap and say it the other way.",
@@ -204,7 +204,7 @@ def _fe(a, an, b, bn, ga=None):
     g = ga or 1
     return _S([f"Put {a * g} {an} counters and {b * g} {bn} counters on the table.", f"Make cups with {a} {an} and {b} {bn} in each. Keep going until none are left.",
                f"Every cup is the same: for every {a} {an}, there {'is' if b == 1 else 'are'} {b} {bn}."],
-              [f"Draw rings round each group of {a} {an} and {b} {bn}.", "Check: nothing is left outside a ring."], "“For every ___, there are ___. Count inside 1 ring.”",
+              [f"Draw rings around each group of {a} {an} and {b} {bn}.", "Check: nothing is left outside a ring."], "“For every ___, there are ___. Count inside 1 ring.”",
               [EQG(g, a + b), CNT(g * (a + b))])
 
 

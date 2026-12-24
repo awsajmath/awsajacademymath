@@ -35,8 +35,10 @@
     var dGiven = A.all.some(function (x) { return x.kind === "domain" && !x.prev && x.state === "g"; });
     var ckey = g.id + "|" + (v.cal ? v.cal.id : "") + "|" + (v.C ? v.C.id : "");
     var ended = !!v.C && (v.C.z < td || dGiven || !!v.next) && !((s.chk || {})[ckey]);
-    var up = A.up, due = !!(up && up.date <= td && up.kind !== "quiz");
-    var step = ended ? 0 : (due && /unit|domain|strand2/.test(up.kind)) || (!left && v.C) ? 5 : 4;
+    // S02: the step goes by the next one by date (A.first, a suggested unit assessment due today too); the Next line names the
+    // next REQUIRED one (A.up, required on top)
+    var up = A.up, f1 = A.first || up, due = !!(f1 && f1.date <= td && f1.kind !== "quiz");
+    var step = ended ? 0 : (due && /unit|domain|strand2/.test(f1.kind)) || (!left && v.C) ? 5 : 4;
     var next = step === 0 ? "Next: where we are in the year, then the strand assessment"
       : step === 5 ? "Next: a new domain. Back to step 2."
       : up ? "Next: " + up.name + " \u00b7 " + nice(up.date) : "Next: the unit and domain assessments";
@@ -72,7 +74,7 @@
 
   var CSS = ".hm2-dots i.todo{background:#FFF6DD;border-color:#E0A526;color:#6B4A00;box-shadow:0 0 0 2px rgba(246,201,106,.55)}" +
     ".hm2-dots i.todo::before{background:#1A1614}" +
-    ".aw-todo{display:inline-block;margin-left:8px;vertical-align:2px;font:700 10.5px/1 'JetBrains Mono',ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;padding:3px 6px 2px;border-radius:3px;border:1.5px solid #E0A526;background:#FFF6DD;color:#6B4A00;white-space:nowrap}" +
+    ".aw-todo{display:inline-block;margin-left:8px;vertical-align:2px;font:700 12px/1 'JetBrains Mono',ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;padding:3px 6px 2px;border-radius:3px;border:1.5px solid #E0A526;background:#FFF6DD;color:#6B4A00;white-space:nowrap}" +
     ".aw-todol{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#FFF6DD;border-top:2px solid #E0A526;border-bottom:2px solid #E0A526;padding:7px 12px;font-size:15px;color:#4A3300}" +
     ".aw-todol a{font-weight:800;color:#2E7D32;text-decoration:underline;white-space:nowrap;min-height:28px;display:inline-flex;align-items:center}" +
     ".aw-dark .hm2-apk{background:none;padding:0 0 6px;color:#CFC6B8}" +

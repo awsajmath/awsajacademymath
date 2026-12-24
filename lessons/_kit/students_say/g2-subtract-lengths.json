@@ -25,6 +25,8 @@
   "5b6205ec19": "4 − 7: not enough. / I *exchange* 1 ten / for 10 ones. | 14 − 7 = [7]. / 8 − 5 = [3]. / 94 − 57 = [37] cm.",
   "21f6ca3ee9": "*Convert* first. / 30 mm is [3 cm]. | 8 cm − [3] cm / = [5] cm.",
   "82f95ca7d9": "*Convert* first. / 1 m is 100 cm. | 100 − 25 = [75]. / I circle [a], [75] cm.",
-  "801aa29247": "I measure / *from 0*. / Difference is length − width. | For example, / 28 − 21 = [7]. / The difference is [7] cm."
+  "801aa29247": "I measure / *from 0*. / Difference is length − width. | For example, / 28 − 21 = [7]. / The difference is [7] cm.",
+  "ee4bb3f1d3": "4 − 8: not enough. / I *exchange* 1 ten / for 10 ones. | 14 − 8 = [6]. / 8 − 3 = [5]. / 94 − 38 = [56] cm.",
+  "15088b5c1f": "*Convert* first. / 40 mm is 4 cm. / 1 m is 100 cm. | 7 − 4 = 3 cm, / not 3 mm: [false]. / 100 − 60 = 40: [true]."
  }
 }

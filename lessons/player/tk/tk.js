@@ -349,8 +349,11 @@
     const zr = Math.max(1, ctx.z || 1), rw = ctx.root.clientWidth / zr; ctx.root.classList.toggle('narrow', rw > 0 && rw < (zr > 1 ? 620 : 600)); ctx.root.classList.toggle('dmstack', rw > 0 && rw < 860); ctx.root.classList.toggle('compact', rw > 0 && rw < 1700);
     ctx.root.classList.toggle('slim', rw > 0 && rw < 760); ctx.root.classList.toggle('wy-thin', rw > 0 && rw < 480);
     // a tall picture (long division, times a 2-digit number): in a side panel its step card stands beside it, so it keeps the room's height
-    ctx.root.classList.toggle('wy-dmside', !!(def.dmBeside && (ctx.mode === 'show' || ctx.tr) && ctx.dplan && rw >= 600 && rw < 860 && def.dmBeside(ctx)));
-    eqFit(ctx);
+    // a short window (a tablet, a small laptop: the panel is under 500 px high): smaller words and buttons, or the step card beside the
+    // picture when the panel is wide, so the picture keeps its room and never lies over the words (23 Dec)
+    const rh = ctx.root.clientHeight / zr, low = (ctx.mode === 'show' || !!ctx.tr) && !!ctx.dplan && !ctx.allOn && rw > 0 && rw < 860 && rh > 0 && rh < 500; ctx.root.classList.toggle('wy-low', low);
+    ctx.root.classList.toggle('wy-dmside', !!(def.dmBeside && (ctx.mode === 'show' || ctx.tr) && ctx.dplan && rw >= 600 && rw < 860 && def.dmBeside(ctx)) || low && !ctx.tr && rw >= 540 && rh < 440);
+    eqFit(ctx); wordsFit(ctx);
     if (!v.say.hidden || ctx.root.classList.contains('wy-sayon')) sayPlace(ctx);
     if (aw <= 0) return;
     if (ctx.v.bar.clientWidth !== ctx._bw) { ctx._bw = ctx.v.bar.clientWidth; barRow(ctx); }
@@ -366,7 +369,7 @@
     const wMin = ctx.minFs > 0 ? Math.min(aw, ctx.W * txtPx(ctx) / ctx.minFs) : 0;
     // a little under (up to 15%) still fits the room: text a touch smaller beats a scrolling picture. With A+ on, the
     // picture always keeps to its room (no scroll at A+ x2, tool audit item 18): its room grew instead
-    if (w < wMin * 0.85 && (ctx.z || 1) <= 1) w = wMin;
+    if (w < wMin * (def.fitAt || 0.85) && (ctx.z || 1) <= 1 && !low) w = wMin;
     const want = Math.ceil((wMin ? Math.min(aw, wMin * 1.2) : Math.min(aw, w)) * ctx.H / ctx.W + headH);
     v.pic.style.width = Math.floor(w) + 'px'; v.pic.style.height = Math.floor(w * ctx.H / ctx.W + headH) + 'px';
     ctx.root.classList.toggle('wy-tall', w * ctx.H / ctx.W > ah + 2);
@@ -580,11 +583,12 @@
     const bar = ctx.v.bar; if (!bar.isConnected || !bar.clientWidth) return;
     const one = () => { const bs = [...bar.querySelectorAll('.wy-b, .wy-eye')].filter(b => b.offsetParent); if (!bs.length) return true;
       const t = Math.min(...bs.map(b => b.offsetTop)); return bs.every(b => b.offsetTop - t < 8); };
-    bar.classList.remove('wy-short', 'wy-short2', 'wy-short3', 'wy-short3b', 'wy-short4'); if (one()) return;
+    bar.classList.remove('wy-short', 'wy-short2', 'wy-short3', 'wy-short3b', 'wy-short3c', 'wy-short4'); if (one()) return;
     bar.classList.add('wy-short'); if (one()) return;
     bar.classList.add('wy-short2'); if (one()) return;
     bar.classList.add('wy-short3b'); if (one()) return;      // the left buttons' icons give their room back first (the word Feedback stays)
     bar.classList.add('wy-short3'); if (one()) return;
+    bar.classList.add('wy-short3c'); if (one()) return; bar.classList.remove('wy-short3c');      // a few px short: smaller gaps before a second row
     bar.classList.add('wy-short4');
   }
   const BB = (t, ic, w, o = {}) => `<button type="button" class="wy-b${o.cls ? ' ' + o.cls : ''}" data-t="${t}" title="${esc(o.title || w)}" aria-label="${esc(o.title || w)}"` +
@@ -600,7 +604,7 @@
       `<button type="button" class="wy-b wyzo" data-t="zo" title="Smaller writing" aria-label="Smaller writing"><span class="wl">A−</span><span class="wy-gs">Smaller</span></button>` +
       `<button type="button" class="wy-b wyzi" data-t="zi" title="Bigger writing" aria-label="Bigger writing"><span class="wl">A+</span><span class="wy-gs">Bigger</span></button>` +
       BB('help', 'help', 'Help', { cls: 'wyhelp', title: 'How to use this tool' }) +
-      (ctx.dplan && !ctx.dplan.own && !ownTry(ctx.def, ctx.dplan) ? BB('free', ctx.free ? 'list-ordered' : 'hand', ctx.free ? 'Try it step by step' : 'Use the tool freely', { pr: !!ctx.free, title: 'Move and change the picture with no steps' }) : '') +
+      (ctx.dplan && !ctx.dplan.sheetOwn && !ownTry(ctx.def, ctx.dplan) ? BB('free', ctx.free ? 'list-ordered' : 'hand', ctx.free ? 'Try it step by step' : 'Use the tool freely', { pr: !!ctx.free, title: 'Move and change the picture with no steps' }) : '') +
       `</div></div>` + (opts ? `<div class="wy-gg"><div class="wy-gt">This tool</div><div class="wy-gr">${opts}</div></div>` : '') + `</div>`;
   }
   function gear(ctx, on) {
@@ -666,7 +670,7 @@
   let AUTO = false;
   function openBest(i, auto) {
     const A = window.AwsajAplus, L = bestList(), t = L[i]; if (!A || !A.openTool || !t) return false;
-    const d = defFor(t.k), cfg = Object.assign({}, t); ['why', 'covers', 'planned', 'role', 'steps', 'partial', 'swapped'].forEach(x => delete cfg[x]);
+    const d = defFor(t.k), cfg = Object.assign({}, t); ['why', 'covers', 'planned', 'role', 'steps', 'partial', 'swapped'].forEach(x => { if (x !== 'steps' || !cfg.job) delete cfg[x]; });
     AUTO = !!auto;
     try { A.openTool(Object.keys(cfg).length > 1 ? cfg : d.key, { auto: !!auto }); } finally { AUTO = false; }
     setTimeout(() => { const c = [...LIVE].find(x => x.def === d && x.root.isConnected); if (c && !c.loaded) { c._canLoad = null; if (canLoad(c)) loadThis(c); } }, 350);
@@ -677,6 +681,8 @@
   function probEl() {
     if (PART) return PART.el;      // one part of a problem with several parts (partsOf)
     if (window.AwsajSheetProblem) return window.AwsajSheetProblem;   // an MW4K sheet (lessons/sheet/steps.js): the picked problem's words and answer
+    // an assessment question with help on (lessons/paper/paper.js): the problem as its lesson shows it, words, picture and answer, as the Steps read it
+    if (window.AwsajAsk && ((window.LESSON || {}).paper || {}).asks) { const on = document.querySelector('#stage section.on[data-q]'), a = on && window.AwsajAsk(on.dataset.q); if (a && a.el) return a.el; }
     const pick = document.querySelector('#ydpop:not([hidden]) .ypi') || document.querySelector('#sheet .sfocus') || document.querySelector('#stage section.on .picked');
     // the sheet's focus frame is an empty overlay: the problem is the sheet page's own box with that data-q (in the page's
     // frame). Without this every tool opened in the PDF view had no problem words (Tim, 22 Dec: Grid paper 11 by 6 for a
@@ -708,7 +714,8 @@
     // a picture's own labels ("6 7 8 9 10 +1 +1") run into the words ("+1" + "7 + 3 =" reads as 17 + 3)
     if (noPic) c.querySelectorAll('svg, canvas').forEach(x => x.remove());
     // a problem's own styles, its number badge and the player's buttons are not its words ("1" + "5 + 4 =" is not 15 + 4)
-    c.querySelectorAll('style, script, .badge, .wtag, .ps-btn, .psb, .pm, .kd, .np-strip').forEach(x => x.remove());
+    // (nor are the steps and the work block of a Mastery Practice problem: mastery.js)
+    c.querySelectorAll('style, script, .badge, .pp-n, .wtag, .ps-btn, .psb, .pm, .kd, .np-strip, .ms-n, .ms-ck, .ms-key, .wk').forEach(x => x.remove());
     // the slide's color bar (I Do, the lesson's title) is not the problem's words
     [...c.children].forEach(x => { if (x.classList.contains('bar')) x.remove(); });
     if (!keepAns) c.querySelectorAll('.answer, .a.stephide, .ylist .a, li > .q ~ .a, .wansv').forEach(x => x.remove());
@@ -767,8 +774,8 @@
     // a tool that reads the problem on screen by itself (Rounding): it says what it would load, or null
     if (!cfg && def.fromScreen) { try { const c = def.fromScreen(); if (c) { cfg = norm(Object.assign({ k: def.key }, c)); src = 'screen'; } } catch (e) { } }
     if (!cfg) return null;
-    const steps = t && Array.isArray(t.steps) ? t.steps : null;
-    ['why', 'covers', 'planned', 'role', 'steps', 'partial', 'swapped'].forEach(x => { delete cfg[x]; });
+    const own = !!cfg.job, steps = !own && t && Array.isArray(t.steps) ? t.steps : null;      // a set-up with a job keeps its own steps: they are the picture
+    ['why', 'covers', 'planned', 'role', 'steps', 'partial', 'swapped'].forEach(x => { if (x !== 'steps' || !own) delete cfg[x]; });
     cfg.k = cfg.k || key;
     return { cfg: prepare(key, cfg, rec), steps, src, rec };
   }
@@ -837,8 +844,8 @@
      step's words, written only, no sound). A step's hi: a selector, a list of selectors, or a function (ctx) -> those or
      elements, in the tool's picture. */
   function stepHi(ctx) {
-    const st = ctx.stp; if (!st || !(st.i > 0)) return;
-    const step = st.list[st.i - 1]; if (!step || !step.hi) return;
+    const st = ctx.stp; if (!st || !(st.i > 0) || st.why) return;
+    const step = st.list[st.ask && Array.isArray((st.list[st.i] || {}).hi) ? st.i : st.i - 1]; if (!step || !step.hi) return;
     let h; try { h = typeof step.hi === 'function' ? step.hi(ctx) : step.hi; } catch (e) { return; }
     [].concat(h || []).forEach(x => { (typeof x === 'string' ? [...ctx.v.box.querySelectorAll(x)] : x && x.classList ? [x] : []).forEach(e => e.classList.add('wy-shi')); });
   }
@@ -970,14 +977,25 @@
     } catch (e) { return null; } finally { Object.assign(ctx, keep); }
   }
   // the parts this tool can work through, each with its own set-up, or null
+  const planSays = (p, a) => new RegExp('(?<![\\d/.,]|\\d )' + a.replace(/\./g, '\\.') + '(?![\\d/]|[.,]\\d)').test(planText(p).replace(/\s+/g, ' '));
+  function storyEnd(ctx, p) {
+    if (ctx.opts.problem != null || ctx.opts.store || ctx.opts.as || !ctx.loaded || !probEl()) return '';
+    const ms = window.AwsajMastery && window.AwsajMastery.sum && window.AwsajMastery.sum(probKey());
+    return ms && ms.fin && !planSays(p, ms.fin.replace(/^The answer is |\.$/g, '')) ? ms.fin : '';
+  }
   function partsOf(ctx, own) {
     if (ctx.opts.problem != null || ctx.opts.store || ctx.opts.as) return null;
     const el = probEl(); if (!el) return null;
     const words = textOf(el, false, true), work = probWork(el), L = partList(words, work);
     if (L) { const r = fitParts(ctx, own, L); if (r) return r; }
+    // a Mastery Practice story this tool cannot read ("Hamad walks 2/5 km each day for 3 days"): it works through the problem's
+    // own sum (2/5 × 3 =) and ends with the story's answer and unit (mastery.js sum)
+    // (also when its own plan never says the answer: "39/10 = 9 3/10 is false", but not what 39/10 is)
+    const ms = window.AwsajMastery && window.AwsajMastery.sum && window.AwsajMastery.sum(probKey());
+    if (ms && !(own && planSays(own, ms.a))) { const r = fitParts(ctx, null, [{ x: ms.t.replace(/ =$/, ''), t: ms.t, n: numsIn(ms.t), v: numsIn(ms.a), a: ms.a, lead: 'Work out.', fin: ms.fin }]); if (r) return r; }
     if (!window.AwsajProbParts) return null;
     // no plan at all, or a plan for one part of several: the problem read again as small sums (probparts.js)
-    const tidy = t => String(t || '').replace(/★+/g, ' ').trim().replace(/(^|[?!:”]\s*|(?<!\d)\.\s*|\.\s+)\d\. +(?=[A-Z])/g, '$1').replace(/(\d)\s*[-–]\s*(?=\d)/g, '$1 − ').replace(/[□_]+/g, ' ').replace(/\s+/g, ' ').trim();
+    const tidy = t => String(t || '').replace(/★+/g, ' ').trim().replace(/(^|[?!:”]\s*|(?<!\d)\.\s*|\.\s+)[1-9]\. +(?=[A-Z])/g, '$1').replace(/(\d)\s*[-–]\s*(?=\d)/g, '$1 − ').replace(/[□_]+/g, ' ').replace(/\s+/g, ' ').trim();
     const Q = { g: String(grade() || '').toLowerCase(), k: ctx.def.key, c: ctx.loaded, W: tidy(words), X: tidy(picWords(el)), K: tidy(work) };
     // first the words; then the words with the picture's own writing, when that has a fraction or a decimal
     for (const q of [Q].concat(Q.X !== Q.W && /\d\/|\/\d|\d\.\d/.test(Q.X) ? [Object.assign({}, Q, { W: Q.X })] : [])) for (const R of window.AwsajProbParts.rules(q)) { if (own && R.length < 2 && !(R[0].claim && (q.W.match(/\b(?:True|Yes)\b/g) || []).length === 1 && !planHas(own, R[0]))) continue; const r = fitParts(ctx, own, R, q.W); if (r) return r; }
@@ -1001,7 +1019,7 @@
   }
   const markFr = t => esc(t).replace(/(\d+|\?)\/(\d+)/g, '<span class="sfrac"><span class="fn">$1</span><span class="fd">$2</span></span>');
   function fitParts(ctx, own, L, W) {
-    if (own && L.every(o => planHas(own, o))) return null;      // the tool's own plan has every part already
+    if (own && !L[0].ways && L.every(o => planHas(own, o))) return null;      // the tool's own plan has every part already
     // the tool's own plan works out the whole sum the problem asks for ("2 1/4 − 1 5/8"), and the parts only end with the same answer
     const last = L[L.length - 1].v; if (own && last.length === 1 && !/\bsteps?\b|\bways?\b|method|partition|then by|halve|split/i.test(W || '') && (String(W || '').match(new RegExp(PX, 'g')) || []).some(x => near(partVal(x), last[0]) && !L.some(o => o.x === x) && planHas(own, { n: numsIn(x), v: last }))) return null;
     // the last sum of the lesson's own working ("12 + 5 = QR 17") has its answer in one of the parts: no problem ends half way
@@ -1014,7 +1032,7 @@
     const f = L.map(o => o.n.filter(v => nums.some(k => near(k, v))).length), j = f.indexOf(Math.max(...f)), A = L[j].n.concat(L[j].v);
     // (the number line's stops are made for one part: 65, 70, 100. Another part starts without them)
     for (const o of L) {
-      const e = document.createElement('div'); e.innerHTML = `<div class="prompt">${esc(o.lead)}</div><div class="frame">${markFr(o.t)}</div><div class="answer">Answer: ${markFr(o.a)}</div>`; o.el = e;
+      const e = document.createElement('div'); e.innerHTML = `<div class="prompt">${esc(o.lead)}</div><div class="frame">${markFr(o.t)}</div><div class="answer">Answer: ${markFr(o.a)}</div>`; if (o.pw) e.dataset.pw = '1'; o.el = e;
       const B = o.n.concat(o.v), swap = v => { const i = A.findIndex(a => near(a, v)); return i >= 0 && B[i] != null ? B[i] : v; };
       const as = o.n.length === L[j].n.length ? JSON.parse(JSON.stringify(raw, (k, v) => typeof v === 'number' ? swap(v) : v)) : raw;
       const r = [...(o.set || []).map(c => Object.assign({ k: ctx.key }, c))].concat(o.only ? [] : ctx.def.key === 'numberline' && o !== L[j] ? [{ k: ctx.key }, as, raw] : [as, raw, { k: ctx.key }]).map(c => () => planIn(ctx, o, c)).reduce((a, g) => { if (a) return a; const x = g(); return x && planHas(x.p, o) && planTrue(x.p) && planForm(x.p, o) && planShows(x.p, o) ? x : null; }, null);
@@ -1034,12 +1052,13 @@
   const nextPart = ctx => ctx.parts && ctx.partI < ctx.parts.length - 1 ? ctx.partI + 1 : -1;
   // a step of the sheet's own steps with a picture: drawn in the tool's place (false: the tool draws itself)
   function ownPic(ctx) {
-    const h = ctx.mode === 'show' && ctx.dplan && ctx.dplan.own && ctx.stp && ctx.s.own; if (!h) return false;
+    const h = ctx.mode === 'show' && ctx.dplan && ctx.dplan.sheetOwn && ctx.stp && ctx.s.own; if (!h) return false;
     const b = ctx.v.box; b.innerHTML = h; const g = b.querySelector('svg'), w = g && g.viewBox.baseVal; if (!w || !w.width) return false;
     // a wide, low picture gets room above and below, so the words stay a good size
     const H = Math.max(w.height, w.width * 0.42), y = w.y - (H - w.height) / 2; g.setAttribute('viewBox', `${w.x} ${y} ${w.width} ${H}`);
     g.classList.add('dm-ownp'); ctx.W = w.width; ctx.H = H; fit(ctx); return true;
   }
+  const one1 = t => typeof t === 'string' && /1(?:<\/[a-z]+>)? (?:equal )?(?:groups|rows|columns|plates|parts)\b/.test(t) ? t.replace(/\bare ((?:<[^>]+>)?1(?:<\/[a-z]+>)?) (equal )?(group|row|column|plate|part)s\b/g, 'is $1 $3').replace(/(?<![\d.,/×+−÷=-] ?)(?<![\d.,/]|of the )(1(?:<\/[a-z]+>)?) (equal )?(group|row|column|plate|part)s\b/g, '$1 $3') : t;
   function replan(ctx, keep) {
     stopAnim(ctx); if (ctx.tr) { ctx.tr = null; ctx.stp = null; }
     let p = null;
@@ -1050,9 +1069,19 @@
     // an MW4K sheet's problem that this tool has no Show me for: the sheet's own steps (lessons/sheet/steps.js)
     if (!(p && Array.isArray(p.steps) && p.steps.length)) p = own();
     ctx.dplan = p && Array.isArray(p.steps) && p.steps.length ? p : null;
-    // the part's closing line ("Yes. It makes 13.") goes after the answer, before Why
-    if (ctx.dplan && ctx.part && ctx.part.fin) {
-      const k = p.steps.length - 1, z = p.steps[k], f = ` <span class="dm-fin">${ctx.part.fin.replace(/(\d+)\/(\d+)/g, (m, n, d) => fracHTML(n, d))}</span>`, put = t => { const i = t.indexOf('<span class="dm-whyl">'); return i < 0 ? t + f : t.slice(0, i) + f + t.slice(i); };
+    // set-up field ex: the problem has no numbers, so the steps use an example and say so. ex: { say: the first step's words, eq: [question, answer] } or 1
+    const ex = ctx.dplan && ctx.loaded && ctx.loaded.ex;
+    if (ex) {
+      const z = p.steps[0], w = ex.say || z.say, D0 = p.steps.D0; p.steps = [Object.create(z, { say: { value: /^For example/.test(w) ? w : `<b>For example:</b> ${w}`, enumerable: true } })].concat(p.steps.slice(1)); if (D0) p.steps.D0 = D0;
+      if (ex.eq) p.eq = d => `${window.AwsajTK.EQ.op(ex.eq[0])}${window.AwsajTK.EQ.a(ex.eq[1], d)}`;
+    }
+    // "1 equal groups", "1 groups of 4": one is one (the words may be made when they are read, so they are changed there)
+    if (ctx.dplan) p.steps = Object.assign(p.steps.map(z => Object.create(z, { say: { get: () => one1(z.say), enumerable: true } })), p.steps.D0 ? { D0: p.steps.D0 } : null);
+    // the part's closing line ("Yes. It makes 13.") goes after the answer, before Why; so does a Mastery story's ("The answer is
+    // Hamad.", "0.6 = 6/10.") when the tool's own plan does not say the answer, or not who or what
+    const fin = ctx.dplan && (ctx.part ? ctx.part.fin : storyEnd(ctx, ctx.dplan));
+    if (fin) {
+      const k = p.steps.length - 1, z = p.steps[k], f = ` <span class="dm-fin">${fin.replace(/(\d+)\/(\d+)/g, (m, n, d) => fracHTML(n, d))}</span>`, put = t => { const i = t.indexOf('<span class="dm-whyl">'); return i < 0 ? t + f : t.slice(0, i) + f + t.slice(i); };
       p.steps[k] = Object.create(z, { say: { get: () => put(z.say), enumerable: true } });      // the fraction tools' words are made when they are read
     }
     if (ctx.def.demo && ctx.loaded && ctx._pl !== ctx.loaded) {
@@ -1070,20 +1099,55 @@
     if (!ctx.stp || !ctx.stp.demo) ctx.stp = { base: ctx.start || snap(ctx.s), list: p.steps, i: 0, play: false, looped: false, t: 0, demo: true };
     if (!quiet) goDemo(ctx, i); else { ctx.stp.i = 0; goStepQuiet(ctx, i); }
   }
+  /* Ask, answer, why (Tim, 23 Dec: "dont give answers all at once"; findings: Show me and Steps audit). A step that works a
+     number out asks it first (its own words with ? for the number, over the picture of the step before); the next press plays
+     the motion and only then writes the number; after the answer one more press gives Why and Class echo, in full size.
+     st.i still counts whole steps: st.ask = step i + 1 is asked, st.wait = its motion is playing, st.why = the end is on show.
+     window.AWSAJ_ASK_OFF: one press a step (checks), as in the Steps. */
+  const askOff = () => !!window.AWSAJ_ASK_OFF;
+  function askStep(ctx, k) {
+    const p = ctx.dplan, st = p && p.steps[k]; if (!st || !k || askOff() || st.noAsk) return '';
+    const M = ctx._ask && ctx._ask.p === p ? ctx._ask.m : (ctx._ask = { p, m: {} }).m; if (k in M) return M[k];
+    if (p.sheetOwn) return (M[k] = st.ask || '');
+    const last = k === p.steps.length - 1; let t = null; try { t = taskOf(ctx, k, true); } catch (e) { t = null; }
+    if (!t || !t.slots.length || (!last && !t.eq)) {
+      // "How many 6s in 12? 2.": the step's own question first
+      const q = endOf(String(st.say))[0].match(/^([^?]{3,120}\?)(?:<\/[a-z]+>)*(?:\s|<br>)+\S/); if (!q) return (M[k] = '');
+      const d = document.createElement('div'); d.innerHTML = q[1]; return (M[k] = d.innerHTML);
+    }
+    // the words up to the end of the line that asks: what comes after it would say more than the question
+    let h = t.html; const i = h.indexOf('data-slot'), e = h.indexOf('<br>', i); if (e > 0) h = h.slice(0, e);
+    return (M[k] = h.replace(/<span data-slot="\d+"><\/span>/g, '<b class="dm-q">?</b>'));
+  }
+  const endOf = say => { const i = String(say).search(/<span class="dm-(?:whyl|echo)">/); return i < 0 || askOff() ? [say, ''] : [say.slice(0, i), say.slice(i)]; };
+  function clearPh(st) { st.ask = st.wait = st.why = false; clearTimeout(st.wt); }
+  // one press of Next step: the question, or the step (its motion first), or the end
+  function advance(ctx) {
+    const st = ctx.stp, n = st.list.length; if (!st) return;
+    if (st.wait) { stopAnim(ctx); st.wait = false; clearTimeout(st.wt); ctx.draw(); return; }
+    if (st.i >= n) { if (!st.why && endOf(st.list[n - 1].say)[1]) { st.why = true; ctx.draw(); } return; }
+    if (!st.ask && askStep(ctx, st.i)) { st.ask = true; stopAnim(ctx); ctx.draw(); return; }
+    goDemo(ctx, st.i + 1, st.ask);
+  }
   // goStep without drawing (mount and load draw once after)
   function goStepQuiet(ctx, i) {
     const st = ctx.stp, n = st.list.length; i = clamp(i, 0, n);
     restore(ctx, JSON.parse(st.base)); ctx.s.ink = ctx.s.ink || [];
     for (let k = 0; k < i; k++) { const f = st.list[k].run; if (f) { try { f(ctx.s); } catch (e) { /* */ } } }
     if (i === n) { ctx.s.revBefore = Object.assign({}, ctx.s.rev); ctx.s.all = true; if (ctx.def.answer) ctx.def.answer(ctx, true); } else ctx.s.all = false;
-    st.i = i; ctx.stepI = i;
+    st.i = i; ctx.stepI = i; clearPh(st);
   }
-  function goDemo(ctx, i) {
+  function goDemo(ctx, i, asked) {
     const st = ctx.stp; if (!st) return;
     stopAnim(ctx);
     const fwd = i === st.i + 1, step = st.list[i - 1];
     if (fwd && step && step.anim && !RM()) ctx._anim = ctx._animF = () => { ctx._animT = performance.now(); ctx.hop = step.anim(ctx) || null; };
+    clearPh(st); st.wait = !!(ctx._anim && (asked || i === st.list.length) && !askOff() && !ctx.tr);
     goStep(ctx, i);
+    if (st.wait) {
+      const ms = ctx.hop && ctx.hop.ms > 250 ? Math.min(ctx.hop.ms, 12000) : 0, done = () => { if (ctx.stp !== st || !st.wait) return; st.wait = false; if (ctx.root.isConnected) paintDemo(ctx); fit(ctx); };
+      if (ms) st.wt = setTimeout(done, ms + 150); else done();
+    }
   }
   // Play steps in Show me (Tim, 12 Dec): the steps go on by themselves, a step with a hop gets time to finish; it stops at
   // the answer, and any other tap stops it
@@ -1093,8 +1157,8 @@
     if (st.i >= st.list.length) { restore(ctx, JSON.parse(st.base)); st.i = 0; }
     const tick = () => {
       if (!LIVE.has(ctx) || !ctx.root.isConnected || ctx.stp !== st || !st.play || ctx.mode !== 'show') return;
-      goDemo(ctx, st.i + 1);
-      if (st.i >= st.list.length) { st.play = false; return paintDemo(ctx); }
+      advance(ctx); const end = st.i >= st.list.length;
+      if (end && (st.why || !endOf(st.list[st.i - 1].say)[1])) { st.play = false; return paintDemo(ctx); }
       const nx = st.list[st.i], ms = nx && nx.anim && !RM() ? TKX.demoHopMs : TKX.demoMs;
       st.t = setTimeout(tick, Math.max(ms, ctx.hop && ctx.hop.ms ? ctx.hop.ms + 1500 : 0));   // a long motion ends, then time to read
     };
@@ -1128,7 +1192,9 @@
     v.mrow.classList.toggle('wy-mrow-sw', !p && !!sw);
     v.bar.hidden = show; ctx.v.vals.parentNode.hidden = show;
     if (!p) { v.mrow.innerHTML = sw; v.dm.innerHTML = ''; return; }
-    const eq = p.eq ? p.eq(show ? i >= n : !!ctx.s.all) : '';
+    const askH = show && !ctx.tr && (st.ask || st.wait) ? askStep(ctx, st.ask ? i : i - 1) : '';
+    let eq = p.eq ? p.eq(show ? i >= n && !(st.wait && !ctx.tr) : !!ctx.s.all) : '';
+    if (askH && (st.ask ? i + 1 : i) >= n) eq = String(eq).replace(/(<span class="eq-box"[^>]*>)(<\/span>)/, '$1<b class="dm-q">?</b>$2');
     v.mrow.innerHTML = partsHTML(ctx) + `<div class="wy-eqn">${eq || ''}</div>` +
       `<div class="wy-mode" role="group" aria-label="Show me or try it"><button type="button" data-mode="show" aria-pressed="${show && !ctx.tr}">${icon('play')}<span>Show me</span></button>` +
       `<button type="button" data-mode="try" aria-pressed="${!show || !!ctx.tr}"><span>Try it</span></button></div>` + sw +
@@ -1150,15 +1216,31 @@
         `<div class="dm-nav"><button type="button" class="dm-back" data-dm="allx" aria-label="Back to the step">${icon('back')}</button><span></span><button type="button" class="dm-next" data-dm="replay" aria-label="Show me again">${icon('reset')}</button></div>`;
       return;
     }
-    const step = st.list[i - 1] || { say: '' }, last = i >= n;
-    v.dm.innerHTML = `<div class="dm-card${last ? ' ans' : ''}" aria-live="polite"><span class="dm-n">${i}</span><span class="dm-t">${step.say}</span></div>` +
+    const step = st.list[i - 1] || { say: '' }, [say, end] = endOf(step.say), asks = !!askH, last = i >= n && !st.wait && (st.why || !end), num = st.ask ? i + 1 : i;
+    v.dm.innerHTML = `<div class="dm-card${asks ? ' ask' : i >= n && !st.wait ? ' ans' : ''}${st.why ? ' why' : ''}" aria-live="polite"><span class="dm-n">${st.why ? icon('check') : num}</span><span class="dm-t">${asks ? askH : st.why ? end : i >= n ? say : step.say}</span></div>` +
       (p.opt ? `<button type="button" class="dm-opt" data-dm="opt" aria-pressed="${!!p.opt.on}">${esc(p.opt.label)}</button>` : '') +
-      `<div class="dm-nav"><button type="button" class="dm-back" data-dm="back" aria-label="Back a step"${i <= 1 ? ' disabled' : ''}>${icon('back')}</button>` +
+      `<div class="dm-nav"><button type="button" class="dm-back" data-dm="back" aria-label="Back a step"${i <= 1 && !st.ask ? ' disabled' : ''}>${icon('back')}</button>` +
       // the last step: All steps sits where Play steps was (17 Dec: three buttons in one row squeezed the card and the
       // picture to a sliver in the side panel)
-      (last ? '' : `<span class="dm-dots" aria-label="Step ${i} of ${n}">${st.list.map((_, k) => `<i class="${k < i ? 'on' : ''}"></i>`).join('')}</span>`) +
+      (last ? '' : `<span class="dm-dots" aria-label="Step ${num} of ${n}">${st.list.map((_, k) => `<i class="${k < i ? 'on' : ''}"></i>`).join('')}</span>`) +
       (last && nextPart(ctx) >= 0 ? nextPartBtn(ctx) : `<button type="button" class="dm-next" data-dm="${last ? 'replay' : 'next'}" aria-label="${last ? 'Show me again' : 'Next step'}">${icon(last ? 'reset' : 'fwd')}<span>${last ? 'Again' : 'Next step'}</span></button>`) + '</div>' +
       (last ? `<button type="button" class="dm-play dm-allb" data-dm="all">${icon('list-ordered')}<span>All steps</span></button>` : `<button type="button" class="dm-play" data-dm="dplay" aria-pressed="${!!st.play}">${icon(st.play ? 'pause' : 'play')}<span>${st.play ? 'Pause' : 'Play steps'}</span></button>`);
+    wordsFit(ctx);
+  }
+  /* the step's words, as big as their card allows (Tim, 24 Dec: "a bit small in the tool at the bottom"): the card is as tall as
+     the buttons beside it, so a short step had tiny words over empty room. The size grows from the one in tk.css up to WORDS px
+     (more with A+), only while the card, the buttons and the picture all keep the room they had; a long step stays as it was. */
+  const WORDS = 30;
+  function wordsFit(ctx) {
+    const { dm, host } = ctx.v, c = dm.querySelector(':scope > .dm-card'), t = c && c.querySelector(':scope > .dm-t'); if (!t) return;
+    t.style.fontSize = ''; if (dm.hidden || !c.offsetHeight) return;
+    const over = e => Math.max(0, e.scrollHeight - e.clientHeight), wide = e => Math.max(0, e.scrollWidth - e.clientWidth);
+    const at = () => [dm.offsetHeight, host.clientHeight], was = at(), base = Math.round(parseFloat(getComputedStyle(t).fontSize)), top = Math.round(WORDS * Math.max(1, ctx.z || 1));
+    if (over(dm) > 1 || over(c) > 1 || wide(c) > 1) return;
+    const fits = px => { t.style.fontSize = px + 'px'; const now = at(); return Math.abs(now[0] - was[0]) < 1 && Math.abs(now[1] - was[1]) < 1 && over(dm) <= 1 && over(c) <= 1 && wide(c) <= 1 && wide(t) <= 1; };
+    let lo = base, hi = top;
+    while (lo < hi) { const m = Math.ceil((lo + hi) / 2); if (fits(m)) lo = m; else hi = m - 1; }
+    t.style.fontSize = lo > base ? lo + 'px' : '';
   }
   // side panel, Show me: a long equation is written smaller so it stays on one line beside the switch
   function eqFit(ctx) {
@@ -1197,8 +1279,8 @@
     if (!st) return;
     if (t === 'dplay') { if (st.play) { stopLoop(ctx); return paintDemo(ctx); } return demoPlay(ctx); }
     stopLoop(ctx);
-    if (t === 'next') return goDemo(ctx, st.i + 1);
-    if (t === 'back') return goDemo(ctx, st.i - 1);
+    if (t === 'next') return askOff() ? goDemo(ctx, st.i + 1) : advance(ctx);
+    if (t === 'back') { if (st.why || st.ask) { clearPh(st); stopAnim(ctx); return ctx.draw(); } return goDemo(ctx, st.i - 1); }
     if (t === 'replay') { ctx.allOn = false; restore(ctx, JSON.parse(st.base)); st.i = 0; return goDemo(ctx, 1); }
     if (t === 'all') { ctx.allOn = true; return paintDemo(ctx); }
     if (t === 'allx') { ctx.allOn = false; return paintDemo(ctx); }
@@ -1219,21 +1301,21 @@
   const NUMT = /−?(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d+)?(?::\d\d)?/g;
   const nval = t => { t = String(t).replace(/[−–]/g, '-').replace(/,/g, '').trim(); return /^-?(\d+\.?\d*|\.\d+)$/.test(t) ? parseFloat(t) : t; };
   // tools whose own Try it is already hands-on (drag, sort, fold, trace) and says right or not yet
-  const OWN_TRY = ['sequencecards', 'sorter', 'sortcircles', 'symmetry', 'tangram', 'topview', 'thermometer', 'placescene', 'rodtrain', 'timeline', 'numeralwrite', 'picturegraph'];
+  const OWN_TRY = ['sequencecards', 'symmetry', 'tangram', 'topview', 'thermometer', 'rodtrain', 'numeralwrite', 'picturegraph'];
   const ownTry = (def, pl) => !(pl && pl.guide) && (!!def.ownTry || OWN_TRY.includes(def.key));      // plan.guide: this plan's steps make the Try it, also in a tool with its own
-  const guided = ctx => !!(ctx.dplan && !ctx.dplan.own && !ownTry(ctx.def, ctx.dplan) && !ctx.free && !LS.get(K_PREF + 'free', 0));
+  const guided = ctx => !!(ctx.dplan && !ctx.dplan.sheetOwn && !ownTry(ctx.def, ctx.dplan) && !ctx.free && !LS.get(K_PREF + 'free', 0));
   const CHOICE = [[/^(true|false)$/i, ['True', 'False']], [/^(yes|no)$/i, ['Yes', 'No']], [/^[<>=]$/, ['<', '=', '>']], [/^(agree|disagree)$/i, ['Agree', 'Disagree']], [/^(odd|even)$/i, ['odd', 'even']],
     [/^(more|less)$/i, ['more', 'less']], [/^(greater|smaller)$/i, ['greater', 'smaller']], [/^(longer|shorter)$/i, ['longer', 'shorter']], [/^(heavier|lighter)$/i, ['heavier', 'lighter']]];
   // a step's task: its words with the numbers it works out as boxes. { html, slots: [{ a, opts, say, v }], move, ... }; no slots and no move: read it
-  function taskOf(ctx, k) {
+  function taskOf(ctx, k, plain0) {      // plain0: Show me's question, from the step's own words
     const p = ctx.dplan, st = p.steps[k], last = k === p.steps.length - 1, slots = [];
-    let t = st.try; if (typeof t === 'function') { try { t = t(ctx); } catch (e) { t = null; } }
+    let t = plain0 ? null : st.try; if (typeof t === 'function') { try { t = t(ctx); } catch (e) { t = null; } }
     const box = (a, o) => { const same = !(o && o.own) && slots.findIndex(s => s.a === a && !s.own); const i = same !== false && same >= 0 ? same : slots.push(Object.assign({ a, v: '' }, o)) - 1; return `<span data-slot="${i}"></span>`; };
     if (t && (t.ask || t.move)) {
       const html = String(t.ask || '').replace(/\[\[([^\]]+)\]\]/g, (m, x) => { const c = x.match(/^(.*\|.*):(.*)$/); return c ? box(c[2], { opts: c[1].split('|') }) : box(x); });
       return { k, html, slots, move: !!t.move, start: t.start, check: t.check, hint: t.hint };
     }
-    const el = document.createElement('div'); el.innerHTML = st.say; el.querySelectorAll('.dm-whyl, .dm-echo, .dm-rhyme').forEach(x => x.remove());
+    const el = document.createElement('div'); el.innerHTML = st.say; el.querySelectorAll('.dm-whyl, .dm-echo, .dm-rhyme' + (plain0 ? ', .dm-fin' : '')).forEach(x => x.remove()); let eqR = false;
     if (t === false) return { k, html: st.say, slots };
     // what the class knows already: the problem's numbers and the steps before
     const plain = h => { const d = document.createElement('div'); d.innerHTML = h; d.querySelectorAll('.dm-whyl, .dm-echo').forEach(x => x.remove()); return d.textContent; };
@@ -1253,11 +1335,11 @@
     } else {
       // a middle step: a sum's result ("40 ÷ 10 = 4"), else a new number in one of the parts' colors
       const C = [...el.querySelectorAll('.dm-o, .dm-g, .dm-p, .dm-fb')], tx = el.textContent, r = tx.match(new RegExp('=\\s*(' + NUMT.source + ')(?!.*=)')), want = [];
-      if (r && !(tx.match(new RegExp('=\\s*' + NUMT.source + '\\s*[+−×÷]')))) want.push(r[1]);
+      if (r && !(tx.match(new RegExp('=\\s*' + NUMT.source + '\\s*[+−×÷]')))) { want.push(r[1]); eqR = true; }
       else C.forEach(c => (c.textContent.match(NUMT) || []).forEach(m => { if (!seen.has(m) && !want.includes(m) && want.length < 2) want.push(m); }));
       if (want.length) { const C2 = r && want[0] === r[1] ? null : C; if (C2) C2.forEach(c => fill(c, m => want.includes(m) ? box(m) : m)); else { const all = []; walk(el, x => all.push(x)); let eq = false; all.forEach(x => { const i = x.textContent.lastIndexOf('='); const s = document.createElement('span'); const cut = i >= 0 ? i + 1 : eq ? 0 : -1; if (i >= 0) eq = true; if (cut < 0) return; let n = 0; s.innerHTML = esc(x.textContent.slice(0, cut)) + esc(x.textContent.slice(cut)).replace(NUMT, m => m === want[0] && !n++ ? box(m) : m); x.replaceWith(...s.childNodes); }); } }
     }
-    return { k, html: slots.length ? el.innerHTML : st.say, slots };
+    return { k, html: slots.length ? el.innerHTML : st.say, slots, eq: eqR };
   }
   // step k + 1 as a task (k steps are done). A step with nothing to work out just shows, with Next
   function startTry(ctx, k, quiet) {
@@ -1326,7 +1408,22 @@
     // Tim (11 Dec, later): plain Class echo wording, no rhymes; a rhyme argument is ignored
     echo: x => `<span class="dm-echo"><span class="dm-tag dm-echo-t">Class echo</span> ${x}</span>`,
     b: x => `<b>${x}</b>`,
-    end: (why, echo, rhyme) => (why ? EQ.why(why) : '') + (echo ? EQ.echo(echo, rhyme) : ''),
+    // a check ("15 − 6 = 9") is not a reason: it is said as what the numbers mean (parts and whole, equal groups)
+    reason: x => { const t = String(x); let m;
+      if ((m = t.match(/^Check: (.+?) − (.+?) = (.+?)\.$/))) return `${m[2]} and ${m[3]} are the 2 parts. ${m[1]} is the whole.`;
+      if ((m = t.match(/^Check: ([^+]+?) \+ ([^+]+?) = (.+?)\.$/))) return `${m[3]} is the whole. ${m[1]} and ${m[2]} are its 2 parts. Take one part away and the other is left.`;
+      if ((m = t.match(/^Check: ([^×+]+?) × ([^×+]+?)(?: \+ ([^×+]+?))? = ([^=]+?)(?:, and (.+?)(?: \+ (.+?) = .+?| more (?:make|is) .+?))?\.$/))) { const r = m[3] || m[6] || m[5], n = m[3] ? '' : ` make ${m[4]}`;
+        return r ? `${m[1]} equal groups of ${m[2]}${n || ' fit'}. The ${r} left ${r === '1' ? 'is' : 'are'} too few to share.` : `${m[1]} equal groups of ${m[2]} make ${m[4]}, with none left over.`; }
+      return t; },
+    // why a sum worked out place by place is right: an exchange keeps the number the same; no exchange, like goes with like
+    placeWhy: (op, L) => { const T = L.map(v => String(v).replace(/,/g, '')); if (T.some(v => !/^\d+(\.\d+)?$/.test(v))) return '';
+      const N = { '-3': 'thousandth', '-2': 'hundredth', '-1': 'tenth', 0: 'one', 1: 'ten', 2: 'hundred', 3: 'thousand', 4: 'ten thousand', 5: 'hundred thousand', 6: 'million', 7: 'ten million' }, F = Math.max(...T.map(v => (v.split('.')[1] || '').length)), I = Math.max(...T.map(v => v.split('.')[0].length));
+      const dg = (v, p) => { const [i, d = ''] = v.split('.'); return p < 0 ? +(d[-p - 1] || 0) : +(i[i.length - 1 - p] || 0); }; if (F > 3 || I > 7) return ''; let c = 0;
+      for (let p = -F; p < I; p++) { const s = op === '+' ? T.reduce((x, v) => x + dg(v, p), 0) : dg(T[0], p) - dg(T[1], p);
+        if (op === '+' ? s > 9 : s < 0) return op === '+' ? `10 ${N[p]}s and 1 ${N[p + 1]} are the same amount. So the exchange does not change the total.` : `1 ${N[p + 1]} and 10 ${N[p]}s are the same amount. So the exchange does not change ${L[0]}.`; c += s; }
+      const P = []; for (let p = -F; p < I; p++) if (T.every(v => dg(v, p))) P.push(N[p] + 's'); if (!P.length) return '';
+      const both = P.slice(0, 2).map(w => op === '+' ? `${w} to ${w}` : `${w} from ${w}`).join(', and '); return `Same places go together: ${op === '+' ? 'add' : 'take'} ${both}.`; },
+    end: (why, echo, rhyme) => (why ? EQ.why(EQ.reason(why)) : '') + (echo ? EQ.echo(echo, rhyme) : ''),
   };
 
   /* ---------------- fraction parts (Tim 14 Dec: "show each part and how they join", 3/8 + 4/8): the problem's own
@@ -2134,6 +2231,7 @@
     c = norm(c); delete c._noRedirect; const offer = real(c) ? c : null, r = resolve(k, offer);
     return mount(k, host, r ? r.cfg : c, { offer, steps: r ? r.steps : null });
   }
+  if (document.fonts && document.fonts.addEventListener) document.fonts.addEventListener('loadingdone', () => LIVE.forEach(wordsFit));      // the real font is not as wide as the stand-in
   window.addEventListener('resize', () => LIVE.forEach(ctx => { if (ctx.win) keepOn(ctx.win); fit(ctx); }));
 
   /* ================================================================ registry, switch, settings */

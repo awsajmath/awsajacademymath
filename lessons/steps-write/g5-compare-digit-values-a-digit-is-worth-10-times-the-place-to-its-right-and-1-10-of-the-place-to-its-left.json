@@ -683,5 +683,28 @@
   ],
   "answer": "b) 3.08",
   "keep": [-1, {"k": "pv", "cols": "H T O . t h", "rows": ["157.82"], "ring": [[0, "t"]]}, [{"k": "eq", "rows": ["1/10 of 0.8 = 0.08"]}, {"k": "pv", "cols": "H T O . t h", "rows": ["0.08"], "hl": ["h"]}], {"k": "pv", "cols": "H T O . t h", "rows": [["a)", "82.4"], ["b)", "3.08"], ["c)", "618.5"], ["d)", "0.8"]], "hl": ["h"]}, {"k": "pv", "cols": "H T O . t h", "rows": [["a)", "82.4"], ["b)", "3.08"], ["c)", "618.5"], ["d)", "0.8"]], "hl": ["h"], "ring": [[1, "h"]]}]
+ },
+ "youdo-10": {
+  "goal": "We find: the value of each 6, and how they compare.",
+  "steps": [
+   "In A, the 6 is in the hundreds place: 6 hundreds.",
+   "In B, the 6 is in the tens place: 6 tens.",
+   "The hundreds place is 1 place to the left of the tens place.",
+   "So A: 600. B: 60. 600 is 10 times 60."
+  ],
+  "why": "The place tells how much a digit is worth. Each place is 10 times the place on its right.",
+  "say": [
+   "6 hundreds are 600.",
+   "6 tens are 60.",
+   "600 is 10 times 60."
+  ],
+  "answer": "A: 600. B: 60. 600 is 10 times 60.",
+  "pic": {"fp": "1kdylr", "make": [["Build A, 8,651, with counters. Point to the 6 hundreds.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 8, "H": 6, "T": 5, "O": 1}], "hl": ["H"]}], ["Build B, 3,862, with counters. Point to the 6 tens.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 3, "H": 8, "T": 6, "O": 2}], "hl": ["T"]}], ["Take 1 hundred from A. Put tens under it until they are the same. How many?", {"k": "bar", "rows": [{"parts": [[10, "1 hundred", "o"]]}, {"parts": [[1, "10", "g"], [1, "10", "g"], [1, "10", "g"], [7, "? more", "w", "d"]]}]}]], "see": [["Look at A. Find the 6. It is in the hundreds place.", {"k": "own", "marks": [["ring", 162, 44, 52, 46]], "crop": [-2, -2, 436, 154]}], ["Look at B. Find the 6. It is in the tens place.", {"k": "own", "marks": [["ring", 258, 98, 52, 46]], "crop": [-2, -2, 436, 154]}], ["Write the value of each 6. Put 0s in the places after it.", [{"k": "own", "marks": [["ring", 162, 44, 52, 46], ["ring", 258, 98, 52, 46]], "h": 150, "crop": [-2, -2, 436, 154]}, {"k": "pv", "cols": "Th H T O", "rows": [["A", "6??"], ["B", "6?"]]}]], ["Compare the 6s. How many bars of 6 tens fill 6 hundreds?", [{"k": "own", "marks": [["ring", 162, 44, 52, 46], ["ring", 258, 98, 52, 46]], "h": 150, "crop": [-2, -2, 436, 154]}, {"k": "bar", "rows": [{"parts": [[10, "A: 6 hundreds", "o"]]}, {"parts": [[1, "B", "g"], [1, "B", "g"], [1, "B", "g"], [7, "? times B", "w", "d"]]}]}]], ["So write the value of each 6. Then write how many times B the value of A is.", [{"k": "own", "marks": [["ring", 162, 44, 52, 46], ["ring", 258, 98, 52, 46]], "h": 150, "crop": [-2, -2, 436, 154]}, {"k": "eq", "rows": ["A: ?     B: ?", "A is ? times B"]}]]]},
+  "fill": [
+   "600",
+   "60",
+   "10"
+  ],
+  "ask": "Find the value of the 6 in each number. Compare. // A: [600], B: [60], A is [10] times B."
  }
 }

@@ -61,7 +61,7 @@
    "type": "real",
    "print_instead": "group mats (squares on a sheet)",
    "used_in": "lesson",
-   "example": "Put a hoop or string round each square, triangle.",
+   "example": "Put a hoop or string around each square, triangle.",
    "sources": [
     "I Do (slide 8)",
     "I Do (slide 9)",
@@ -101,7 +101,7 @@
    "type": "real",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "Put a hoop or string round each square, triangle.",
+   "example": "Put a hoop or string around each square, triangle.",
    "sources": [
     "I Do (slide 8)",
     "I Do (slide 9)",

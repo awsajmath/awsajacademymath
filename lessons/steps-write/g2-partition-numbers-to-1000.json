@@ -312,13 +312,13 @@
  "warm-1": {
   "goal": "We decide: which time the clock shows.",
   "steps": [
-   "The long hand points to 6. It has gone half way round: half past.",
+   "The long hand points to 6. It has gone half way around: half past.",
    "The short hand is halfway between 3 and 4. It has gone past 3.",
    "3 o’clock: no. The long hand is not on 12.",
    "Half past 3: yes.",
    "So circle half past 3."
   ],
-  "why": "Half way round is 30 minutes, so it is 30 minutes past 3.",
+  "why": "Half way around is 30 minutes, so it is 30 minutes past 3.",
   "say": [
    "The long hand is on 6.",
    "That means half past.",
@@ -356,7 +356,8 @@
    "The ones stay the same.",
    "46 − 20 = 26."
   ],
-  "answer": "46 − 20 = 26."
+  "answer": "46 − 20 = 26.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 4, 6, {"x": [0, 2, 0]}], ["eq", "4 tens − 2 tens = {b:2} tens", 30]]}, {"k": "gk", "p": [["b10", 0, 4, 6, {"x": [0, 2, 0]}], ["eq", "2 tens and {r:6} ones", 30]]}, {"k": "gk", "p": [["nl", 20, 50, 10, {"j": [[46, 36, "−10"], [36, 26, "−10"]], "m": {"46": "r", "26": "b"}, "l": [20, 40]}], ["eq", "46 − 20 = {b:26}", 38]]}]
  },
  "pre-1": {
   "goal": "We find: what the 3 is worth in 38.",

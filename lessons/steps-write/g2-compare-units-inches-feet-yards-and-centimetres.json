@@ -124,31 +124,34 @@
  "warm-3": {
   "goal": "We find: 46 + 27 = ?",
   "steps": [
-   "Add the tens: 40 + 20 = 60.",
    "Add the ones: 6 + 7 = 13.",
-   "Put them together: 60 + 13 = 73.",
+   "13 is 1 new ten and 3 ones. Write 3.",
+   "Add the tens: 4 + 2 and the 1 new ten.",
    "So 46 + 27 = 73."
   ],
-  "why": "Add tens to tens and ones to ones.",
+  "why": "10 ones make 1 new ten. We add it to the tens.",
   "say": [
-   "Add the tens.",
+   "Add the ones first.",
+   "10 ones make 1 new ten.",
    "46 + 27 = 73."
   ],
-  "answer": "46 + 27 = 73."
+  "answer": "46 + 27 = 73.",
+  "keep": [{"k": "gk", "p": [["tf", 6, 7], ["eq", "6 + 7 = 13", 38]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["1", ""], ["4", "6"], ["2", "7"], ["", "3"]], {"names": ["new ten", "46", "+ 27", "="], "hl": 1}]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["1", ""], ["4", "6"], ["2", "7"], ["?", "3"]], {"names": ["new ten", "46", "+ 27", "="], "hl": 0}]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["1", ""], ["4", "6"], ["2", "7"], ["7", "3"]], {"names": ["new ten", "46", "+ 27", "="]}], ["eq", "46 + 27 = {b:73}", 38]]}]
  },
  "pre-2": {
   "goal": "We decide: is 12 inches 1 foot or 1 yard?",
   "steps": [
-   "1 ruler has 12 inches. That is 1 foot.",
-   "1 yard is 3 feet. That is 36 inches.",
-   "So 12 inches is the same as 1 foot."
+   "1 foot is 1 ruler long. Count the inches on it.",
+   "1 yard is 3 feet: 3 rulers long.",
+   "So circle 1 foot. 12 inches is the same as 1 foot."
   ],
   "why": "A yard is 3 times as long as a foot.",
   "say": [
    "12 inches make 1 foot.",
    "3 feet make 1 yard."
   ],
-  "answer": "12 inches is the same as 1 foot."
+  "answer": "12 inches is the same as 1 foot.",
+  "keep": [{"k": "gk", "p": [["ruler", 12, {"u": "in", "o": [0, 12, "1 foot"]}]]}, 1, {"k": "gk", "p": [["ruler", 12, {"u": "in", "o": [0, 12, "1 foot"]}], ["eq", "12 inches = {b:1 foot}", 32], ["opt", ["1 foot", "1 yard"], {}]]}]
  },
  "exit-1": {
   "goal": "We find: the unit that gives the bigger number.",
@@ -183,7 +186,8 @@
    "Then foot, then yard.",
    "Shortest to longest."
   ],
-  "answer": "The order is centimeter, inch, foot, yard."
+  "answer": "The order is centimeter, inch, foot, yard.",
+  "keep": [{"k": "gk", "p": [["bar", [["centimeter", [[1, "1 cm", "b"]]], ["inch", [[2.5, "1 inch", "r"]]]], {}], ["t", "shown bigger here", "k", 24]]}, {"k": "gk", "p": [["bar", [["centimeter", [[1, "1 cm", "b"]]], ["inch", [[1, "1 cm", "r"], [1, "1 cm", "r"], [0.5, "half", "r"]]]], {}], ["t", "shown bigger here", "k", 24]]}, {"k": "gk", "p": [["ruler", 12, {"u": "in", "o": [0, 12, "1 foot"]}]]}, {"k": "gk", "p": [["bar", [["foot", [[1, "1 foot", "g"]]], ["yard", [[1, "1 foot", "p"], [1, "1 foot", "p"], [1, "1 foot", "p"]]]], {}]]}, {"k": "gk", "p": [["trk", ["centimeter", "inch", "foot", "yard"], {"z": 22, "per": 4}], ["bar", [["centimeter", [[1, "", "b"]]], ["inch", [[2.5, "", "r"]]], ["foot", [[30, "", "g"]]], ["yard", [[90, "", "p"]]]], {}]]}]
  },
  "wedo-3": {
   "goal": "We decide: is Sara's number bigger or smaller?",
@@ -512,6 +516,15 @@
    "5 inches is about 13 cm."
   ],
   "answer": "5 inches and about 13 cm.",
-  "keep": [{"k": "own", "marks": [["ring", 8.0, 65.0, 28, 30], ["ring", 10.0, 124.0, 24, 24]]}, {"k": "own", "marks": [["ring", 287.0, 64.0, 30, 32]]}, {"k": "own", "marks": [["ring", 295.6, 124.0, 26, 24]]}, [{"k": "own", "marks": [["ring", 287.0, 64.0, 30, 32], ["ring", 295.6, 124.0, 26, 24]]}, {"k": "eq", "rows": ["5 inches is about 13 cm"]}]]
+  "keep": [{"k": "own", "marks": [["ring", 8.0, 65.0, 28, 30], ["ring", 10.0, 124.0, 24, 24]]}, {"k": "own", "marks": [["ring", 287.0, 64.0, 30, 32]]}, {"k": "own", "marks": [["ring", 295.6, 124.0, 26, 24]]}, [{"k": "own", "marks": [["ring", 287.0, 64.0, 30, 32], ["ring", 295.6, 124.0, 26, 24]]}, {"k": "eq", "rows": ["5 inches is about 13 cm"]}]],
+  "pic": {"fp": "13mrahz", "make": [
+    ["Cut a paper strip as long as the brush.", [{"k": "own", "crop": [19, 4, 286, 30]}, {"k": "bar", "rows": [{"parts": [[280, "strip", "y"]]}]}]],
+    ["Put the strip at 0 on the inch ruler. Read its end.", {"k": "rule", "hi": 6, "unit": "in", "obj": [0, 5, "strip"]}],
+    ["Put the strip at 0 on the cm ruler. Which mark is nearest?", {"k": "rule", "hi": 15, "unit": "cm", "obj": [0, 12.7, "strip"]}]], "see": [
+    ["How long is the brush? There are 2 rulers.", {"k": "own"}],
+    ["Look at the start. It is at 0 on both rulers.", {"k": "own", "marks": [["line", 22, 19, 22, 126, "b"], ["ring", 10, 66, 24, 28], ["ring", 10, 126, 24, 24]]}],
+    ["Look at the end on the inch ruler. What number is it?", [{"k": "own", "marks": [["line", 302, 19, 302, 64, "r"], ["ring", 288, 65, 28, 30]]}, {"k": "eq", "rows": ["? inches"]}]],
+    ["Look at the end on the cm ruler. Which number is nearest?", [{"k": "own", "marks": [["line", 302, 19, 302, 64, "r"], ["line", 302, 96, 302, 127, "r"], ["ring", 274, 125, 48, 25]]}, {"k": "eq", "rows": ["? cm"]}]],
+    ["So write the inches and the nearest centimeter.", [{"k": "own", "marks": [["line", 302, 19, 302, 64, "r"], ["line", 302, 96, 302, 127, "r"]]}, {"k": "eq", "rows": ["? inches", "? cm"]}]]]}
  }
 }

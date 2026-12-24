@@ -19,16 +19,17 @@
  "pre-1": {
   "goal": "We find: 583 rounded to the nearest 100.",
   "steps": [
-   "583 is between 500 and 600.",
-   "Mark halfway: 550.",
-   "583 is after halfway.",
-   "583 is nearer 600 than 500.",
+   "Circle the hundreds digit: 5.",
+   "Underline its neighbor: 8. The neighbor decides.",
+   "Look at 8. Is it 4 or less, or 5 or more? || 8 is 5 or more. Up the score.",
+   "5 hundreds and 1 more is how many? || 6 hundreds.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 583 rounds to 600."
   ],
   "why": "583 is after halfway, 550, so it is nearer 600.",
   "say": [
-   "583 is between 500 and 600.",
-   "It is after halfway.",
+   "8 is 5 or more.",
+   "Up the score.",
    "583 rounds to 600."
   ],
   "answer": "583 rounds to 600."
@@ -36,16 +37,17 @@
  "ido-0": {
   "goal": "We find: 2,400 rounded to the nearest 1,000.",
   "steps": [
-   "2,400 is between 2,000 and 3,000.",
-   "Mark halfway: 2,500.",
-   "2,400 is before halfway.",
-   "2,400 is closer to 2,000 than 3,000.",
+   "Circle the thousands digit: 2.",
+   "Underline its neighbor: 4. The neighbor decides.",
+   "Look at 4. Is it 4 or less, or 5 or more? || 4 is 4 or less. Let it rest.",
+   "The thousands digit stays the same: 2.",
+   "Every digit to the right of the thousands becomes 0.",
    "So 2,400 is closer to 2,000. It rounds to 2,000."
   ],
   "why": "2,400 is before halfway, 2,500, so it is closer to 2,000.",
   "say": [
-   "2,400 is between 2,000 and 3,000.",
-   "It is before halfway.",
+   "4 is 4 or less.",
+   "Let it rest.",
    "2,400 rounds to 2,000."
   ],
   "answer": "2,400 is closer to 2,000. It rounds to 2,000."
@@ -53,16 +55,17 @@
  "ido-1": {
   "goal": "We find: 5,750 rounded to the nearest 1,000.",
   "steps": [
-   "5,750 is between 5,000 and 6,000.",
-   "Mark halfway: 5,500.",
-   "5,750 is after halfway.",
-   "5,750 is closer to 6,000 than 5,000.",
+   "Circle the thousands digit: 5.",
+   "Underline its neighbor: 7. The neighbor decides.",
+   "Look at 7. Is it 4 or less, or 5 or more? || 7 is 5 or more. Up the score.",
+   "5 thousands and 1 more is how many? || 6 thousands.",
+   "Every digit to the right of the thousands becomes 0.",
    "So 5,750 is closer to 6,000. It rounds to 6,000."
   ],
   "why": "5,750 is after halfway, 5,500, so it is closer to 6,000.",
   "say": [
-   "5,750 is between 5,000 and 6,000.",
-   "It is after halfway.",
+   "7 is 5 or more.",
+   "Up the score.",
    "5,750 rounds to 6,000."
   ],
   "answer": "5,750 is closer to 6,000. It rounds to 6,000."
@@ -70,16 +73,17 @@
  "ido-2": {
   "goal": "We find: 4,351 rounded to the nearest 1,000.",
   "steps": [
-   "4,351 is between 4,000 and 5,000.",
-   "Mark halfway: 4,500.",
-   "4,351 is before halfway.",
-   "4,351 is nearer 4,000 than 5,000.",
+   "Circle the thousands digit: 4.",
+   "Underline its neighbor: 3. The neighbor decides.",
+   "Look at 3. Is it 4 or less, or 5 or more? || 3 is 4 or less. Let it rest.",
+   "The thousands digit stays the same: 4.",
+   "Every digit to the right of the thousands becomes 0.",
    "So 4,351 rounds to 4,000."
   ],
   "why": "4,351 is before halfway, 4,500, so it is nearer 4,000.",
   "say": [
-   "4,351 is between 4,000 and 5,000.",
-   "It is before halfway.",
+   "3 is 4 or less.",
+   "Let it rest.",
    "4,351 rounds to 4,000."
   ],
   "answer": "4,351 rounds to 4,000."
@@ -87,16 +91,17 @@
  "wedo-0": {
   "goal": "We find: 7,800 rounded to the nearest 1,000.",
   "steps": [
-   "7,800 is between 7,000 and 8,000.",
-   "Mark halfway: 7,500.",
-   "7,800 is after halfway.",
-   "7,800 is closer to 8,000 than 7,000.",
+   "Circle the thousands digit: 7.",
+   "Underline its neighbor: 8. The neighbor decides.",
+   "Look at 8. Is it 4 or less, or 5 or more? || 8 is 5 or more. Up the score.",
+   "7 thousands and 1 more is how many? || 8 thousands.",
+   "Every digit to the right of the thousands becomes 0.",
    "So 7,800 is closer to 8,000. It rounds to 8,000."
   ],
   "why": "7,800 is after halfway, 7,500, so it is closer to 8,000.",
   "say": [
-   "7,800 is between 7,000 and 8,000.",
-   "It is after halfway.",
+   "8 is 5 or more.",
+   "Up the score.",
    "7,800 rounds to 8,000."
   ],
   "answer": "7,800 is closer to 8,000. It rounds to 8,000."
@@ -104,16 +109,17 @@
  "wedo-1": {
   "goal": "We find: 1,602 rounded to the nearest 1,000.",
   "steps": [
-   "1,602 is between 1,000 and 2,000.",
-   "Mark halfway: 1,500.",
-   "1,602 is after halfway.",
-   "1,602 is nearer 2,000 than 1,000.",
+   "Circle the thousands digit: 1.",
+   "Underline its neighbor: 6. The neighbor decides.",
+   "Look at 6. Is it 4 or less, or 5 or more? || 6 is 5 or more. Up the score.",
+   "1 thousand and 1 more is how many? || 2 thousands.",
+   "Every digit to the right of the thousands becomes 0.",
    "So 1,602 rounds to 2,000."
   ],
   "why": "1,602 is after halfway, 1,500, so it is nearer 2,000.",
   "say": [
-   "1,602 is between 1,000 and 2,000.",
-   "It is after halfway.",
+   "6 is 5 or more.",
+   "Up the score.",
    "1,602 rounds to 2,000."
   ],
   "answer": "1,602 rounds to 2,000."
@@ -122,10 +128,11 @@
   "goal": "We find: the numbers that round to 4,000.",
   "steps": [
    "Round each number to the nearest 1,000.",
-   "3,300 rounds to 3,000. No.",
-   "3,850 rounds to 4,000. Yes.",
-   "4,230 rounds to 4,000. Yes.",
-   "4,800 rounds to 5,000. No.",
+   "3,300: look at the digit next to the thousands. Up the score, or let it rest? || 3 is 4 or less. Let it rest: 3,000. No.",
+   "3,850: look at the digit next to the thousands. Up the score, or let it rest? || 8 is 5 or more. Up the score: 4,000. Yes.",
+   "4,230: look at the digit next to the thousands. Up the score, or let it rest? || 2 is 4 or less. Let it rest: 4,000. Yes.",
+   "4,800: look at the digit next to the thousands. Up the score, or let it rest? || 8 is 5 or more. Up the score: 5,000. No.",
+   "Check on the number line. Each number goes to its nearer end.",
    "So circle 3,850 and 4,230."
   ],
   "why": "Only the numbers whose nearer thousand is 4,000 round to it.",
@@ -134,38 +141,43 @@
    "Is it 4,000?",
    "Circle the ones that are."
   ],
-  "answer": "The numbers that round to 4,000: 3,850, 4,230."
+  "answer": "The numbers that round to 4,000: 3,850, 4,230.",
+  "keep": [{"k": "rnd", "rd": {"kind": "list", "it": [["3,300", 3], ["3,850", 3], ["4,230", 3], ["4,800", 3]], "target": "4,000"}, "at": "start"}, {"k": "rnd", "rd": {"kind": "list", "it": [["3,300", 3], ["3,850", 3], ["4,230", 3], ["4,800", 3]], "target": "4,000"}, "at": 0}, {"k": "rnd", "rd": {"kind": "list", "it": [["3,300", 3], ["3,850", 3], ["4,230", 3], ["4,800", 3]], "target": "4,000"}, "at": 1}, {"k": "rnd", "rd": {"kind": "list", "it": [["3,300", 3], ["3,850", 3], ["4,230", 3], ["4,800", 3]], "target": "4,000"}, "at": 2}, {"k": "rnd", "rd": {"kind": "list", "it": [["3,300", 3], ["3,850", 3], ["4,230", 3], ["4,800", 3]], "target": "4,000"}, "at": 3}, {"k": "rnd", "rd": {"kind": "list", "it": [["3,300", 3], ["3,850", 3], ["4,230", 3], ["4,800", 3]], "target": "4,000"}, "at": 4}, {"k": "rnd", "rd": {"kind": "list", "it": [["3,300", 3], ["3,850", 3], ["4,230", 3], ["4,800", 3]], "target": "4,000"}, "at": "end"}]
  },
  "wedo-3": {
   "goal": "We decide: is Rania right that 6,432 rounds to 5,000?",
   "steps": [
-   "6,432 is between 6,000 and 7,000.",
-   "Mark halfway: 6,500. 6,432 is before halfway.",
+   "Circle the thousands digit: 6.",
+   "Underline its neighbor: 4. The neighbor decides.",
+   "Look at 4. Is it 4 or less, or 5 or more? || 4 is 4 or less. Let it rest.",
+   "The thousands digit stays the same: 6.",
+   "Every digit to the right of the thousands becomes 0.",
    "5,000 is not next to 6,432 on the line.",
    "So circle No. 6,432 rounds to 6,000."
   ],
   "why": "5,000 is not one of the two thousands next to 6,432; it is nearer 6,000.",
   "say": [
-   "6,432 is between 6,000 and 7,000.",
-   "It is before halfway.",
+   "4 is 4 or less.",
+   "Let it rest.",
    "It rounds to 6,000."
   ],
   "answer": "No. 6,432 rounds to 6,000.",
-  "keep": [-1, 0, 1, 2, {"k": "gk", "p": [["opt", [["Yes", "dim"], ["No", "now"]]], ["nl", 6000, 7000, 100, {"l": [7000], "m": {"6000": "b", "6432": "r"}, "j": [[6432, 6000, "", 1]]}]]}]
+  "keep": [{"k": "rnd", "rd": {"kind": "one", "it": [["6,432", 3]]}, "at": 0}, {"k": "rnd", "rd": {"kind": "one", "it": [["6,432", 3]]}, "at": 1}, {"k": "rnd", "rd": {"kind": "one", "it": [["6,432", 3]]}, "at": 2}, {"k": "rnd", "rd": {"kind": "one", "it": [["6,432", 3]]}, "at": 3}, {"k": "rnd", "rd": {"kind": "one", "it": [["6,432", 3]]}, "at": 4}, {"k": "rnd", "rd": {"kind": "one", "it": [["6,432", 3]]}, "at": 4}, {"k": "rnd", "rd": {"kind": "one", "it": [["6,432", 3]]}, "at": "end"}]
  },
  "youdo-0": {
   "goal": "We find: 2,700 rounded to the nearest 1,000.",
   "steps": [
-   "2,700 is between 2,000 and 3,000.",
-   "Mark halfway: 2,500.",
-   "2,700 is after halfway.",
-   "2,700 is closer to 3,000 than 2,000.",
+   "Circle the thousands digit: 2.",
+   "Underline its neighbor: 7. The neighbor decides.",
+   "Look at 7. Is it 4 or less, or 5 or more? || 7 is 5 or more. Up the score.",
+   "2 thousands and 1 more is how many? || 3 thousands.",
+   "Every digit to the right of the thousands becomes 0.",
    "So 2,700 is closer to 3,000. It rounds to 3,000."
   ],
   "why": "2,700 is after halfway, 2,500, so it is closer to 3,000.",
   "say": [
-   "2,700 is between 2,000 and 3,000.",
-   "It is after halfway.",
+   "7 is 5 or more.",
+   "Up the score.",
    "2,700 rounds to 3,000."
   ],
   "answer": "2,700 is closer to 3,000. It rounds to 3,000."
@@ -173,17 +185,20 @@
  "youdo-3": {
   "goal": "We find: each number rounded to the nearest 1,000.",
   "steps": [
-   "3,500 is halfway between 3,000 and 4,000. Halfway rounds up.",
-   "1,795 is between 1,000 and 2,000, after 1,500. It is nearer 2,000.",
-   "4,591 is between 4,000 and 5,000, after 4,500. It is nearer 5,000.",
+   "3,500: circle the thousands digit, 3. Its neighbor is 5.",
+   "5 is 5 or more. Up the score. 3,500 rounds to 4,000.",
+   "1,795: circle the thousands digit, 1. Its neighbor is 7.",
+   "7 is 5 or more. Up the score. 1,795 rounds to 2,000.",
+   "4,591: circle the thousands digit, 4. Its neighbor is 5.",
+   "5 is 5 or more. Up the score. 4,591 rounds to 5,000.",
+   "Check on the number line. Each number goes to its nearer end. Halfway goes up.",
    "So 3,500 → 4,000, 1,795 → 2,000, 4,591 → 5,000."
   ],
   "why": "Each number goes to the nearer thousand. 3,500 is exactly halfway, so it rounds up.",
   "say": [
-   "Find the two thousands.",
-   "Mark halfway.",
-   "Go to the nearer one.",
-   "Halfway rounds up."
+   "Circle the place.",
+   "Underline its neighbor.",
+   "The neighbor decides."
   ],
   "answer": "3,500 rounds to 4,000, 1,795 rounds to 2,000, 4,591 rounds to 5,000."
  },
@@ -243,16 +258,17 @@
  "youdo-1": {
   "goal": "We find: 9,200 rounded to the nearest 1,000.",
   "steps": [
-   "9,200 is between 9,000 and 10,000.",
-   "Mark halfway: 9,500.",
-   "9,200 is before halfway.",
-   "9,200 is closer to 9,000 than 10,000.",
+   "Circle the thousands digit: 9.",
+   "Underline its neighbor: 2. The neighbor decides.",
+   "Look at 2. Is it 4 or less, or 5 or more? || 2 is 4 or less. Let it rest.",
+   "The thousands digit stays the same: 9.",
+   "Every digit to the right of the thousands becomes 0.",
    "So 9,200 is closer to 9,000. It rounds to 9,000."
   ],
   "why": "9,200 is before halfway, 9,500, so it is closer to 9,000.",
   "say": [
-   "9,200 is between 9,000 and 10,000.",
-   "It is before halfway.",
+   "2 is 4 or less.",
+   "Let it rest.",
    "9,200 rounds to 9,000."
   ],
   "answer": "9,200 is closer to 9,000. It rounds to 9,000."
@@ -260,16 +276,17 @@
  "youdo-2": {
   "goal": "We find: 3,260 rounded to the nearest 1,000.",
   "steps": [
-   "3,260 is between 3,000 and 4,000.",
-   "Mark halfway: 3,500.",
-   "3,260 is before halfway.",
-   "3,260 is nearer 3,000 than 4,000.",
+   "Circle the thousands digit: 3.",
+   "Underline its neighbor: 2. The neighbor decides.",
+   "Look at 2. Is it 4 or less, or 5 or more? || 2 is 4 or less. Let it rest.",
+   "The thousands digit stays the same: 3.",
+   "Every digit to the right of the thousands becomes 0.",
    "So 3,260 rounds to 3,000."
   ],
   "why": "3,260 is before halfway, 3,500, so it is nearer 3,000.",
   "say": [
-   "3,260 is between 3,000 and 4,000.",
-   "It is before halfway.",
+   "2 is 4 or less.",
+   "Let it rest.",
    "3,260 rounds to 3,000."
   ],
   "answer": "3,260 rounds to 3,000."
@@ -278,8 +295,13 @@
   "goal": "We find: the numbers that round to 9,000.",
   "steps": [
    "Round each number to the nearest 1,000.",
-   "8,600 → 9,000, 8,590 → 9,000, 8,340 → 8,000.",
-   "9,105 → 9,000, 938 → 1,000, 9,566 → 10,000.",
+   "8,600: look at the digit next to the thousands. Up the score, or let it rest? || 6 is 5 or more. Up the score: 9,000. Yes.",
+   "8,590: look at the digit next to the thousands. Up the score, or let it rest? || 5 is 5 or more. Up the score: 9,000. Yes.",
+   "8,340: look at the digit next to the thousands. Up the score, or let it rest? || 3 is 4 or less. Let it rest: 8,000. No.",
+   "9,105: look at the digit next to the thousands. Up the score, or let it rest? || 1 is 4 or less. Let it rest: 9,000. Yes.",
+   "938: look at the digit next to the thousands. Up the score, or let it rest? || 9 is 5 or more. Up the score: 1,000. No.",
+   "9,566: look at the digit next to the thousands. Up the score, or let it rest? || 5 is 5 or more. Up the score: 10,000. No.",
+   "Check on the number line. Each number goes to its nearer end.",
    "So circle 8,600, 8,590 and 9,105."
   ],
   "why": "Only the numbers whose nearer thousand is 9,000 round to it.",
@@ -289,21 +311,25 @@
    "Circle the ones that are."
   ],
   "answer": "The numbers that round to 9,000: 8,600, 8,590, 9,105.",
-  "note": "The card text runs the numbers together (\"9,1059389,566\"); read as 9,105, 938 and 9,566, which agrees with the key."
+  "note": "The card text runs the numbers together (\"9,1059389,566\"); read as 9,105, 938 and 9,566, which agrees with the key.",
+  "keep": [{"k": "rnd", "rd": {"kind": "list", "it": [["8,600", 3], ["8,590", 3], ["8,340", 3], ["9,105", 3], ["938", 3], ["9,566", 3]], "target": "9,000"}, "at": "start"}, {"k": "rnd", "rd": {"kind": "list", "it": [["8,600", 3], ["8,590", 3], ["8,340", 3], ["9,105", 3], ["938", 3], ["9,566", 3]], "target": "9,000"}, "at": 0}, {"k": "rnd", "rd": {"kind": "list", "it": [["8,600", 3], ["8,590", 3], ["8,340", 3], ["9,105", 3], ["938", 3], ["9,566", 3]], "target": "9,000"}, "at": 1}, {"k": "rnd", "rd": {"kind": "list", "it": [["8,600", 3], ["8,590", 3], ["8,340", 3], ["9,105", 3], ["938", 3], ["9,566", 3]], "target": "9,000"}, "at": 2}, {"k": "rnd", "rd": {"kind": "list", "it": [["8,600", 3], ["8,590", 3], ["8,340", 3], ["9,105", 3], ["938", 3], ["9,566", 3]], "target": "9,000"}, "at": 3}, {"k": "rnd", "rd": {"kind": "list", "it": [["8,600", 3], ["8,590", 3], ["8,340", 3], ["9,105", 3], ["938", 3], ["9,566", 3]], "target": "9,000"}, "at": 4}, {"k": "rnd", "rd": {"kind": "list", "it": [["8,600", 3], ["8,590", 3], ["8,340", 3], ["9,105", 3], ["938", 3], ["9,566", 3]], "target": "9,000"}, "at": 5}, {"k": "rnd", "rd": {"kind": "list", "it": [["8,600", 3], ["8,590", 3], ["8,340", 3], ["9,105", 3], ["938", 3], ["9,566", 3]], "target": "9,000"}, "at": 6}, {"k": "rnd", "rd": {"kind": "list", "it": [["8,600", 3], ["8,590", 3], ["8,340", 3], ["9,105", 3], ["938", 3], ["9,566", 3]], "target": "9,000"}, "at": "end"}]
  },
  "youdo-5": {
   "goal": "We find: 2,463 rounded to the nearest 10, 100 and 1,000.",
   "steps": [
-   "Nearest 10: 2,463 is between 2,460 and 2,470, before 2,465. It is nearer 2,460.",
-   "Nearest 100: 2,463 is between 2,400 and 2,500, after 2,450. It is nearer 2,500.",
-   "Nearest 1,000: 2,463 is between 2,000 and 3,000, before 2,500. It is nearer 2,000.",
+   "Nearest 10: circle the tens digit, 6. Its neighbor is 3.",
+   "3 is 4 or less. Let it rest. The digit to the right becomes 0: 2,460.",
+   "Nearest 100: circle the hundreds digit, 4. Its neighbor is 6.",
+   "6 is 5 or more. Up the score. The digits to the right become 0: 2,500.",
+   "Nearest 1,000: circle the thousands digit, 2. Its neighbor is 4.",
+   "4 is 4 or less. Let it rest. The digits to the right become 0: 2,000.",
+   "Check on the number line. 2,463 goes to the nearer end each time.",
    "So 2,463 rounds to 2,460 (nearest 10), 2,500 (nearest 100) and 2,000 (nearest 1,000)."
   ],
   "why": "2,463 is before halfway for the nearest 10 and 1,000; after halfway for the nearest 100.",
   "say": [
-   "Find the numbers before and after.",
-   "Mark halfway.",
-   "Go to the nearer one."
+   "Circle the place.",
+   "The neighbor decides."
   ],
   "answer": "2,463 rounds to 2,460 (nearest 10), 2,500 (nearest 100) and 2,000 (nearest 1,000)."
  },
@@ -311,8 +337,12 @@
   "goal": "We find: the numbers that round to 3,000.",
   "steps": [
    "Round each number to the nearest 1,000.",
-   "2,400 → 2,000, 2,500 → 3,000, 2,950 → 3,000.",
-   "3,499 → 3,000, 3,500 → 4,000.",
+   "2,400: look at the digit next to the thousands. Up the score, or let it rest? || 4 is 4 or less. Let it rest: 2,000. No.",
+   "2,500: look at the digit next to the thousands. Up the score, or let it rest? || 5 is 5 or more. Up the score: 3,000. Yes.",
+   "2,950: look at the digit next to the thousands. Up the score, or let it rest? || 9 is 5 or more. Up the score: 3,000. Yes.",
+   "3,499: look at the digit next to the thousands. Up the score, or let it rest? || 4 is 4 or less. Let it rest: 3,000. Yes.",
+   "3,500: look at the digit next to the thousands. Up the score, or let it rest? || 5 is 5 or more. Up the score: 4,000. No.",
+   "Check on the number line. Each number goes to its nearer end. Halfway goes up.",
    "So circle 2,500, 2,950 and 3,499."
   ],
   "why": "Only the numbers whose nearer thousand is 3,000 round to it.",
@@ -321,7 +351,8 @@
    "Is it 3,000?",
    "Circle the ones that are."
   ],
-  "answer": "The numbers that round to 3,000: 2,500, 2,950, 3,499."
+  "answer": "The numbers that round to 3,000: 2,500, 2,950, 3,499.",
+  "keep": [{"k": "rnd", "rd": {"kind": "list", "it": [["2,400", 3], ["2,500", 3], ["2,950", 3], ["3,499", 3], ["3,500", 3]], "target": "3,000"}, "at": "start"}, {"k": "rnd", "rd": {"kind": "list", "it": [["2,400", 3], ["2,500", 3], ["2,950", 3], ["3,499", 3], ["3,500", 3]], "target": "3,000"}, "at": 0}, {"k": "rnd", "rd": {"kind": "list", "it": [["2,400", 3], ["2,500", 3], ["2,950", 3], ["3,499", 3], ["3,500", 3]], "target": "3,000"}, "at": 1}, {"k": "rnd", "rd": {"kind": "list", "it": [["2,400", 3], ["2,500", 3], ["2,950", 3], ["3,499", 3], ["3,500", 3]], "target": "3,000"}, "at": 2}, {"k": "rnd", "rd": {"kind": "list", "it": [["2,400", 3], ["2,500", 3], ["2,950", 3], ["3,499", 3], ["3,500", 3]], "target": "3,000"}, "at": 3}, {"k": "rnd", "rd": {"kind": "list", "it": [["2,400", 3], ["2,500", 3], ["2,950", 3], ["3,499", 3], ["3,500", 3]], "target": "3,000"}, "at": 4}, {"k": "rnd", "rd": {"kind": "list", "it": [["2,400", 3], ["2,500", 3], ["2,950", 3], ["3,499", 3], ["3,500", 3]], "target": "3,000"}, "at": 5}, {"k": "rnd", "rd": {"kind": "list", "it": [["2,400", 3], ["2,500", 3], ["2,950", 3], ["3,499", 3], ["3,500", 3]], "target": "3,000"}, "at": "end"}]
  },
  "warm-0": {
   "goal": "We find: 8 × 5 = ?",
@@ -394,6 +425,7 @@
    "QR 1 is 100 dirhams.",
    "100 + 100 = 200."
   ],
-  "answer": "QR 2 = 200 dirhams."
+  "answer": "QR 2 = 200 dirhams.",
+  "keep": [0, 1, {"k": "gk", "p": [["mon", ["n1", "n1"]], ["trk", ["100 dh", "100 dh"], {}], ["eq", "QR 2 = {b:200} dirhams", 38]]}]
  }
 }

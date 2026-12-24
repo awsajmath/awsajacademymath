@@ -113,21 +113,28 @@
   "answer": "726,189 > 725,189."
  },
  "youdo-1": {
-  "goal": "We find: <, > or = for 96,121 and 96,211.",
+  "goal": "We find: the letters in order from smallest to greatest.",
   "steps": [
-   "Line up the digits. Start at the left.",
-   "The ten thousands and thousands are the same.",
-   "Compare the hundreds: 1 and 2.",
-   "1 is less than 2.",
-   "So write <: 96,121 < 96,211."
+   "Count the digits: B and D have 6. A and C have 7.",
+   "B 651,300 and D 690,210: ten thousands 5 and 9.",
+   "A 6,503,102 and C 6,550,021: ten thousands 0 and 5.",
+   "So smallest first: B, D, A, C."
   ],
-  "why": "The first different column decides: 2 hundreds is more than 1 hundred.",
+  "why": "The 6-digit numbers come first. Then the ten thousands decide each pair.",
   "say": [
-   "Start at the left.",
-   "First different column: the hundreds.",
-   "96,211 is greater than 96,121."
+   "Count the digits first.",
+   "Then compare from the left.",
+   "B, D, A, C."
   ],
-  "answer": "96,121 < 96,211."
+  "answer": "B, D, A, C (651,300, 690,210, 6,503,102, 6,550,021).",
+  "note": "The numbers are only in the card's picture; taken from the key and guide.",
+  "pic": {"fp": "z4t7b1", "make": [["Write each number on a card. Write its letter too.", {"k": "cards", "items": [["6,503,102", "A"], ["651,300", "B"], ["6,550,021", "C"], ["690,210", "D"]], "w": 2}], ["Put the cards in a place value chart. Keep ones under ones.", {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": [["A", "6,503,102"], ["B", "651,300"], ["C", "6,550,021"], ["D", "690,210"]]}], ["Look at the millions. Put the rows with no millions in one pile.", {"k": "pv", "cols": "M HTh TTh Th H T O", "hl": ["M"], "rows": [["A", "6,503,102"], ["B", "651,300"], ["C", "6,550,021"], ["D", "690,210"]]}], ["Compare the 2 rows in each pile. Move right until the digits are different.", [{"k": "pv", "cols": "M HTh TTh Th H T O", "rows": [["B", "651,300"], ["D", "690,210"]]}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": [["A", "6,503,102"], ["C", "6,550,021"]]}]]], "see": [["Look at the 4 numbers and the 4 boxes. The first box is for the smallest number.", {"k": "own", "marks": []}], ["Line up the ones. B and D have no millions. A and C have 6 millions.", [{"k": "own", "marks": [["ring", 297, 4, 275, 80], ["ring", 884, 4, 275, 80]], "crop": [0, 0, 1163, 88]}, {"k": "pv", "cols": "M HTh TTh Th H T O", "hl": ["M"], "rows": [["A", "6,503,102"], ["B", "651,300"], ["C", "6,550,021"], ["D", "690,210"]]}]], ["B and D: both have 6 hundred thousands. Compare the ten thousands: 5 and 9.", [{"k": "own", "marks": [["ring", 297, 4, 275, 80], ["ring", 884, 4, 275, 80]], "crop": [0, 0, 1163, 88]}, {"k": "pv", "cols": "M HTh TTh Th H T O", "hl": ["TTh"], "ring": [[1, "TTh"], [3, "TTh"]], "rows": [["A", "6,503,102"], ["B", "651,300"], ["C", "6,550,021"], ["D", "690,210"]]}]], ["A and C: the first 2 digits are the same. Compare the ten thousands: 0 and 5.", [{"k": "own", "marks": [["ring", 4, 4, 275, 80], ["ring", 590, 4, 275, 80]], "crop": [0, 0, 1163, 88]}, {"k": "pv", "cols": "M HTh TTh Th H T O", "hl": ["TTh"], "ring": [[0, "TTh"], [2, "TTh"]], "rows": [["A", "6,503,102"], ["B", "651,300"], ["C", "6,550,021"], ["D", "690,210"]]}]], ["So write the letters, smallest first.", [{"k": "own", "marks": []}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": [["A", "6,503,102"], ["B", "651,300"], ["C", "6,550,021"], ["D", "690,210"]]}]]]},
+  "box": [
+   "B",
+   "D",
+   "A",
+   "C"
+  ]
  },
  "youdo-2": {
   "goal": "We find: <, > or = for 4,597,093 and 4,597,093.",
@@ -398,38 +405,21 @@
   "keep": [{"k": "own"}, {"k": "own", "marks": [["ring", 297, 2, 276, 84], ["ring", 883, 2, 276, 84], ["t", 435, 205, "", "b", 10]]}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": [["B", "342,110"], ["D", "432,110"]], "same": true, "hl": ["HTh"]}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": [["A", "3,402,110"], ["C", "3,420,011"]], "same": true, "hl": ["TTh"]}, [{"k": "own", "marks": [["t", 368.4, 152, "B", "b", 44], ["t", 510.4, 152, "D", "b", 44], ["t", 652.4, 152, "A", "b", 44], ["t", 794.4, 152, "C", "b", 44]]}, {"k": "gk", "p": [["eq", "342,110 < 432,110", 32], ["eq", "3,402,110 < 3,420,011", 32]]}]]
  },
  "youdo-3": {
-  "goal": "We find: the letters in order from smallest to greatest.",
+  "goal": "We find: <, > or = for 96,121 and 96,211.",
   "steps": [
-   "Count the digits: B and D have 6. A and C have 7.",
-   "B 651,300 and D 690,210: ten thousands 5 and 9.",
-   "A 6,503,102 and C 6,550,021: ten thousands 0 and 5.",
-   "So smallest first: B, D, A, C."
+   "Line up the digits. Start at the left.",
+   "The ten thousands and thousands are the same.",
+   "Compare the hundreds: 1 and 2.",
+   "1 is less than 2.",
+   "So write <: 96,121 < 96,211."
   ],
-  "why": "The 6-digit numbers come first. Then the ten thousands decide each pair.",
+  "why": "The first different column decides: 2 hundreds is more than 1 hundred.",
   "say": [
-   "Count the digits first.",
-   "Then compare from the left.",
-   "B, D, A, C."
+   "Start at the left.",
+   "First different column: the hundreds.",
+   "96,211 is greater than 96,121."
   ],
-  "answer": "B, D, A, C (651,300, 690,210, 6,503,102, 6,550,021).",
-  "note": "The numbers are only in the card's picture; taken from the key and guide.",
-  "pic": {
-   "fp": "z4t7b1",
-   "make": [
-    ["Write each number on a card. Write its letter too.", {"k": "cards", "items": [["6,503,102", "A"], ["651,300", "B"], ["6,550,021", "C"], ["690,210", "D"]], "w": 2}],
-    ["Put the cards in a place value chart. Keep ones under ones.", {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": [["A", "6,503,102"], ["B", "651,300"], ["C", "6,550,021"], ["D", "690,210"]]}],
-    ["Look at the millions. Put the rows with no millions in one pile.", {"k": "pv", "cols": "M HTh TTh Th H T O", "hl": ["M"], "rows": [["A", "6,503,102"], ["B", "651,300"], ["C", "6,550,021"], ["D", "690,210"]]}],
-    ["Compare the 2 rows in each pile. Move right until the digits are different.", [{"k": "pv", "cols": "M HTh TTh Th H T O", "rows": [["B", "651,300"], ["D", "690,210"]]}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": [["A", "6,503,102"], ["C", "6,550,021"]]}]]
-   ],
-   "see": [
-    ["Look at the 4 numbers and the 4 boxes. The first box is for the smallest number.", {"k": "own", "marks": []}],
-    ["Line up the ones. B and D have no millions. A and C have 6 millions.", [{"k": "own", "marks": [["ring", 297, 4, 275, 80], ["ring", 884, 4, 275, 80]], "crop": [0, 0, 1163, 88]}, {"k": "pv", "cols": "M HTh TTh Th H T O", "hl": ["M"], "rows": [["A", "6,503,102"], ["B", "651,300"], ["C", "6,550,021"], ["D", "690,210"]]}]],
-    ["B and D: both have 6 hundred thousands. Compare the ten thousands: 5 and 9.", [{"k": "own", "marks": [["ring", 297, 4, 275, 80], ["ring", 884, 4, 275, 80]], "crop": [0, 0, 1163, 88]}, {"k": "pv", "cols": "M HTh TTh Th H T O", "hl": ["TTh"], "ring": [[1, "TTh"], [3, "TTh"]], "rows": [["A", "6,503,102"], ["B", "651,300"], ["C", "6,550,021"], ["D", "690,210"]]}]],
-    ["A and C: the first 2 digits are the same. Compare the ten thousands: 0 and 5.", [{"k": "own", "marks": [["ring", 4, 4, 275, 80], ["ring", 590, 4, 275, 80]], "crop": [0, 0, 1163, 88]}, {"k": "pv", "cols": "M HTh TTh Th H T O", "hl": ["TTh"], "ring": [[0, "TTh"], [2, "TTh"]], "rows": [["A", "6,503,102"], ["B", "651,300"], ["C", "6,550,021"], ["D", "690,210"]]}]],
-    ["So write the letters, smallest first.", [{"k": "own", "marks": []}, {"k": "pv", "cols": "M HTh TTh Th H T O", "rows": [["A", "6,503,102"], ["B", "651,300"], ["C", "6,550,021"], ["D", "690,210"]]}]]
-   ]
-  },
-  "box": ["B", "D", "A", "C"]
+  "answer": "96,121 < 96,211."
  },
  "youdo-6": {
   "goal": "We decide: is Mona right that 45,000, 405,000, 450,000, 4,500,000 is descending?",

@@ -2,7 +2,7 @@
  "slug": "g1-find-change-us-dollars-cents",
  "scripts": {
   "ecb6a721ec": "Take 2 / to *make 10*. / 5 is 2 and 3. | 12 − 2 = 10. / 10 − 3 = [7].",
-  "ae5e966c7a": "Long hand on 6 / means *half past*. | It is half past [4].",
+  "b85c0636fe": "Long hand on 6 / means *half past*. | It is half past [4].",
   "2d44ffad3f": "I count / in *10s*. | 30, 40, 50, / [60], [70].",
   "c395a8cd04": "*Half* means / 2 equal parts. | [7] and [7] make 14. / Half of 14 is [7].",
   "392f227c89": "QR 1 is / the *same value* / as [100] dh. | QR 1 = [100] dh.",
@@ -45,6 +45,8 @@
   "e2173f5e7d": "6 and [4] / *make 10*. | 10 − 6 = [4]. / The change is QR [4].",
   "f17274054d": "8 and [2] / *make 10*. | 10 − 8 = [2]. / The change is QR [2].",
   "e72ab21ccf": "I *count on* / from 56 to 100. | 56 to 60 is [4]. / 60 to 100 is [40]. / The change is [44] dh.",
-  "6f3cc91db4": "I *count on* / from 65 to 100. | 65 to 70 is [5]. / 70 to 100 is [30]. / The change is [35] dh."
+  "6f3cc91db4": "I *count on* / from 65 to 100. | 65 to 70 is [5]. / 70 to 100 is [30]. / The change is [35] dh.",
+  "a8d607e637": "15 and [85] / *make 100*. | The change is [85] dh. / It is [false].",
+  "8d67ce15ed": "QR 1 is 100 dh. / 80 and [20] *make 100*. | 100 − 80 = [20] / The change is [20] dh."
  }
 }

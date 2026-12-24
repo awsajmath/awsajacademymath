@@ -1,0 +1,480 @@
+{
+ "id": "G3_Properties_of_multiplication",
+ "module": "g3_properties_of_multiplication",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Circle the property: 8 × 7 = 7 × 8\", work=choices(PROPS), a=\"commutative\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 7, &quot;cols&quot;: 8}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 7, &quot;hit&quot;: [8, 7]}]\"></div><h4>Introduce</h4><p>We name the property.</p><h4>Teaching point</h4><p>The same factors in a new order give the same product: commutative.</p><h4>How to do it</h4><ol><li>Look at both sides.</li><li>Same factors, switched.</li><li>Circle commutative.</li></ol><h4>ELL access</h4><p>Students say: “The factors change places. / The *product stays* the same. | 8 × 7 = 7 × 8 / is [commutative].” Point to the word and its picture on the Learn slide.</p><h4>Tier 2-3 access</h4><p>Choice of 2: commutative or identity. Ask, did the factors change places?</p><h4>Watch for</h4><p>Circling distributive. Response: “Was anything split?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 7, &quot;cols&quot;: 8}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 7, &quot;hit&quot;: [8, 7]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Lay 8 cube sticks of 7 cubes on a mat.</li><li>Turn the mat a quarter turn: 7 rows of 8.</li><li>Match it to a property card.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 7, &quot;cols&quot;: 8}]\"></div><h5>Visual</h5><ol><li>Draw 8 rows of 7 dots.</li><li>Turn the paper a quarter turn.</li><li>Read the new rows.</li><li>Match what you see to a property card.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 8, &quot;cols&quot;: 7}]\"></div><h5>Teacher words</h5><p>“Same factors, switched: commutative.”</p><h5>More ideas</h5><p>Keep the 3 property cards with their pictures on the desk.</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 7, &quot;cols&quot;: 8}, {&quot;k&quot;: &quot;equalgroups&quot;, &quot;groups&quot;: 7, &quot;each&quot;: 8, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 56}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 7, &quot;hit&quot;: [8, 7]}]\"></div>",
+   "steps": {
+    "goal": "We decide: which property is 8 × 7 = 7 × 8?",
+    "steps": [
+     "Look at both sides: 8 × 7 and 7 × 8.",
+     "The factors are the same, in a new order. No × 1. No split.",
+     "The total stays the same when the order changes.",
+     "So 8 × 7 = 7 × 8 shows commutative."
+    ],
+    "why": "The same factors in a new order give the same product.",
+    "say": [
+     "8 × 7 and 7 × 8.",
+     "Same factors, new order.",
+     "That is commutative."
+    ],
+    "answer": "8 × 7 = 7 × 8 shows commutative.",
+    "ask": "Circle the property: 8 × 7 = 7 × 8 {*commutative|identity|distributive}",
+    "pic": {
+     "fp": "1bkolm0",
+     "first": true,
+     "make": [
+      [
+       "Make 8 rows of 7 counters.",
+       {
+        "k": "arr",
+        "r": 8,
+        "c": 7,
+        "as": "dot"
+       }
+      ],
+      [
+       "Turn it. Now it is 7 rows of 8. Did you add or take away any counters?",
+       {
+        "k": "arr",
+        "r": 7,
+        "c": 8,
+        "as": "dot"
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Draw both sides: 8 rows of 7 and 7 rows of 8.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "col",
+           [
+            "arr",
+            8,
+            7,
+            {
+             "s": 0
+            }
+           ],
+           [
+            "t",
+            "8 rows of 7",
+            "k",
+            26
+           ]
+          ],
+          [
+           "col",
+           [
+            "arr",
+            7,
+            8,
+            {
+             "s": 7
+            }
+           ],
+           [
+            "t",
+            "7 rows of 8",
+            "k",
+            26
+           ]
+          ],
+          {
+           "gap": 60
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at the numbers. They are the same 2 numbers. What changed?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "col",
+           [
+            "arr",
+            8,
+            7,
+            {
+             "s": 0
+            }
+           ],
+           [
+            "t",
+            "8 rows of 7",
+            "k",
+            26
+           ]
+          ],
+          [
+           "col",
+           [
+            "arr",
+            7,
+            8,
+            {
+             "s": 7
+            }
+           ],
+           [
+            "t",
+            "7 rows of 8",
+            "k",
+            26
+           ]
+          ],
+          {
+           "gap": 60
+          }
+         ],
+         [
+          "eq",
+          "8 × 7 = 7 × 8",
+          38
+         ]
+        ]
+       }
+      ],
+      [
+       "Identity has × 1. Distributive splits a number. Do you see × 1 or a split?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "col",
+           [
+            "arr",
+            8,
+            7,
+            {
+             "s": 0
+            }
+           ],
+           [
+            "t",
+            "8 rows of 7",
+            "k",
+            26
+           ]
+          ],
+          [
+           "col",
+           [
+            "arr",
+            7,
+            8,
+            {
+             "s": 7
+            }
+           ],
+           [
+            "t",
+            "7 rows of 8",
+            "k",
+            26
+           ]
+          ],
+          {
+           "gap": 60
+          }
+         ],
+         [
+          "eq",
+          "8 × 7 = 7 × 8",
+          38
+         ]
+        ]
+       }
+      ],
+      [
+       "So which property is about a new order? Circle it.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "col",
+           [
+            "arr",
+            8,
+            7,
+            {
+             "s": 0
+            }
+           ],
+           [
+            "t",
+            "8 rows of 7",
+            "k",
+            26
+           ]
+          ],
+          [
+           "col",
+           [
+            "arr",
+            7,
+            8,
+            {
+             "s": 7
+            }
+           ],
+           [
+            "t",
+            "7 rows of 8",
+            "k",
+            26
+           ]
+          ],
+          {
+           "gap": 60
+          }
+         ],
+         [
+          "eq",
+          "8 × 7 = 7 × 8",
+          38
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "col",
+          [
+           "arr",
+           8,
+           7,
+           {
+            "s": 0
+           }
+          ],
+          [
+           "t",
+           "8 rows of 7",
+           "k",
+           26
+          ]
+         ],
+         [
+          "col",
+          [
+           "arr",
+           7,
+           8,
+           {
+            "s": 7
+           }
+          ],
+          [
+           "t",
+           "7 rows of 8",
+           "k",
+           26
+          ]
+         ],
+         {
+          "gap": 60
+         }
+        ],
+        [
+         "eq",
+         "8 × 7 = 7 × 8",
+         38
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "col",
+          [
+           "arr",
+           8,
+           7,
+           {
+            "s": 0
+           }
+          ],
+          [
+           "t",
+           "8 rows of 7",
+           "k",
+           26
+          ]
+         ],
+         [
+          "col",
+          [
+           "arr",
+           7,
+           8,
+           {
+            "s": 7
+           }
+          ],
+          [
+           "t",
+           "7 rows of 8",
+           "k",
+           26
+          ]
+         ],
+         {
+          "gap": 60
+         }
+        ],
+        [
+         "eq",
+         "8 × 7 = 7 × 8",
+         38
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "col",
+          [
+           "arr",
+           8,
+           7,
+           {
+            "s": 0
+           }
+          ],
+          [
+           "t",
+           "8 rows of 7",
+           "k",
+           26
+          ]
+         ],
+         [
+          "col",
+          [
+           "arr",
+           7,
+           8,
+           {
+            "s": 7
+           }
+          ],
+          [
+           "t",
+           "7 rows of 8",
+           "k",
+           26
+          ]
+         ],
+         {
+          "gap": 60
+         }
+        ],
+        [
+         "eq",
+         "8 × 7 = 7 × 8",
+         38
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "row",
+         [
+          "col",
+          [
+           "arr",
+           8,
+           7,
+           {
+            "s": 0
+           }
+          ],
+          [
+           "t",
+           "8 rows of 7",
+           "k",
+           26
+          ]
+         ],
+         [
+          "col",
+          [
+           "arr",
+           7,
+           8,
+           {
+            "s": 7
+           }
+          ],
+          [
+           "t",
+           "7 rows of 8",
+           "k",
+           26
+          ]
+         ],
+         {
+          "gap": 60
+         }
+        ],
+        [
+         "opt",
+         [
+          [
+           "commutative",
+           "now"
+          ],
+          "identity",
+          "distributive"
+         ],
+         {
+          "per": 3
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Let's look at 8 × 7 = 7 × 8.",
+    "ask": "Which property switches the factors?",
+    "right": "commutative",
+    "mistake": "Circles distributive: mixes up the names."
+   },
+   "materials": "56 linking cubes"
+  }
+ ]
+}

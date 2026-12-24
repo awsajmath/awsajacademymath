@@ -49,16 +49,17 @@
  "warm-2": {
   "goal": "We find: 463 rounded to the nearest 10.",
   "steps": [
-   "463 is between 460 and 470.",
-   "Mark halfway: 465.",
-   "463 is before halfway.",
-   "463 is nearer 460 than 470.",
+   "Circle the tens digit: 6.",
+   "Underline its neighbor: 3. The neighbor decides.",
+   "Look at 3. Is it 4 or less, or 5 or more? || 3 is 4 or less. Let it rest.",
+   "The tens digit stays the same: 6.",
+   "The digit to the right of the tens becomes 0.",
    "So 463 rounds to 460."
   ],
   "why": "463 is before halfway, 465, so it is nearer 460.",
   "say": [
-   "463 is between 460 and 470.",
-   "It is before halfway.",
+   "3 is 4 or less.",
+   "Let it rest.",
    "463 rounds to 460."
   ],
   "answer": "463 rounds to 460."
@@ -130,7 +131,8 @@
    "12 × 2 = 24 cm³."
   ],
   "answer": "The volume is 24 cm³.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "box", "l": 4, "w": 3, "h": 1, "cubes": true, "t": "1 layer: 3 rows of 4"}], [{"k": "box", "l": 4, "w": 3, "h": 1, "cubes": true}, {"k": "eq", "rows": ["4 × 3 = 12"], "size": 36}], [{"k": "box", "l": 4, "w": 3, "h": 2, "cubes": true, "t": "2 layers of 12 cubes"}], [{"k": "box", "l": 4, "w": 3, "h": 2, "cubes": true}, {"k": "eq", "rows": ["12 × 2 = ?"], "size": 36}], [{"k": "box", "l": 4, "w": 3, "h": 2, "cubes": true}, {"k": "eq", "rows": ["12 × 2 = 24"], "size": 34}]]
  },
  "ido-1": {
   "goal": "We find: about how big the volume of the prism is.",
@@ -199,7 +201,8 @@
    "10 × 3 = 30 cm³."
   ],
   "answer": "The volume is 30 cm³.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "box", "l": 5, "w": 2, "h": 1, "cubes": true, "t": "1 layer: 2 rows of 5"}], [{"k": "box", "l": 5, "w": 2, "h": 1, "cubes": true}, {"k": "eq", "rows": ["5 × 2 = 10"], "size": 36}], [{"k": "box", "l": 5, "w": 2, "h": 3, "cubes": true, "t": "3 layers of 10 cubes"}], [{"k": "box", "l": 5, "w": 2, "h": 3, "cubes": true}, {"k": "eq", "rows": ["10 × 3 = ?"], "size": 36}], [{"k": "box", "l": 5, "w": 2, "h": 3, "cubes": true}, {"k": "eq", "rows": ["10 × 3 = 30"], "size": 34}]]
  },
  "youdo-1": {
   "goal": "We find: about how big the volume of the can is.",

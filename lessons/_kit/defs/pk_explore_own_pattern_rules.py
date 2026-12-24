@@ -234,11 +234,11 @@ _sup26(L, {
     "prereq": [
         _S(["Lay picture cards: fish, duck, fish, duck, fish.", "Say each one and clap.", "Say what comes after fish: duck."], ["Point to each picture and say it.", "Loop fish, duck: the part that repeats."],
            "“Fish, duck repeats. After fish comes duck.”", [_PM("AB", 2, 2, "colors")]),
-        _S(["Lay real flowers and leaves: flower, flower, leaf, flower, flower, leaf.", "Put a ring round the first 3."], ["Loop the first flower, flower, leaf.", "Find the card that matches the loop."],
+        _S(["Lay real flowers and leaves: flower, flower, leaf, flower, flower, leaf.", "Put a ring around the first 3."], ["Loop the first flower, flower, leaf.", "Find the card that matches the loop."],
            "“Flower, flower, leaf goes again and again: that is the repeat.”", [_PM("AAB", 2, 1, "colors")]),
     ],
     "ido": [
-        _S(["Lay real stones and shells in a sand tray: stone, shell, stone, shell.", "Put a ring round stone, shell."], ["Loop the first stone and shell.", "Point along: the loop goes again and again."],
+        _S(["Lay real stones and shells in a sand tray: stone, shell, stone, shell.", "Put a ring around stone, shell."], ["Loop the first stone and shell.", "Point along: the loop goes again and again."],
            "“Stone, shell is the rule. It repeats.”", [_PM("AB", 3, 0, "colors")]),
         _S(["Copy with real stones and shells, one at a time.", "Say: first stone, next shell, next stone.", "Next we need a shell."], ["Point to each picture in the top line, then the copy below.", "Say the next one: shell."],
            "“The rule stone, shell tells us what comes next.”", [_PM("AB", 2, 3, "colors")]),
@@ -250,7 +250,7 @@ _sup26(L, {
            "“New things, same rule: same, same, different.”", [_PM("AAB", 1, 3, "colors")]),
         _S(["Put red, yellow, red, yellow counters in a paper plate.", "Copy round the outside: red, yellow, again and again.", "Stop when the circle is full: 8."], ["Point to each counter on the outside and say its color.", "Say the next color in each gap."],
            "“A bigger space needs more repeats.”", [_PM("AB", 2, 6, "colors"), {"k": "counters", "n": 8, "color": "red", "rows": 2}]),
-        _S(["Lay both lines with real shells and stones.", "Try to put a ring round a part that goes again and again."], ["Loop shell, stone in the top line: it goes again.", "Try in the bottom line: it does not repeat."],
+        _S(["Lay both lines with real shells and stones.", "Try to put a ring around a part that goes again and again."], ["Loop shell, stone in the top line: it goes again.", "Try in the bottom line: it does not repeat."],
            "“A pattern has a rule that goes again and again.”", [_PM("AB", 3, 0, "colors")]),
     ],
     "youdo": [
@@ -264,7 +264,7 @@ _sup26(L, {
            "“Shell, shell, stone is same, same, different, like red, red, blue.”", [_PM("AAB", 1, 3, "colors")]),
     ],
     "exit": [
-        _S(["Copy the line with real stones and shells.", "Put a ring round stone, shell, shell."], ["Loop the first stone, shell, shell.", "Draw the same in each box."],
+        _S(["Copy the line with real stones and shells.", "Put a ring around stone, shell, shell."], ["Loop the first stone, shell, shell.", "Draw the same in each box."],
            "“The rule is stone, shell, shell.”", [_PM("ABB", 2, 3, "colors")]),
     ],
 })
@@ -283,7 +283,7 @@ L["warm4_guides"] = [
     _gd26(intro="In this box we count the groups of 2.", steps=["Point to each box: 2 apples.", "Count the boxes: 1, 2, 3.", "There are 3 groups of 2."],
           point="We count the groups, not the apples: 3 groups.", ell="Frame: “There are 3 groups of 2.”", tier2="Put a counter on each box as you count.",
           watch="Saying 6 (the apples). Response: “Count the groups. How many boxes?”", tools=[{"k": "equalgroups", "groups": 3, "each": 2, "total": 6, "item": "apples"}],
-          support=_S(["Put 2 cubes on each of 3 plates.", "Touch each plate and count: 1, 2, 3 groups."], ["Draw a loop round each 2 apples.", "Count the loops: 3."],
+          support=_S(["Put 2 cubes on each of 3 plates.", "Touch each plate and count: 1, 2, 3 groups."], ["Draw a loop around each 2 apples.", "Count the loops: 3."],
                      "“Each group has 2. We count the groups: 3.”", [{"k": "equalgroups", "groups": 3, "each": 2, "total": 6, "item": "apples"}, {"k": "counters", "n": 6, "color": "red", "rows": 2}])),
     _gd26(intro="In this box we find the night picture.", steps=["Look at each picture.", "Find the moon and stars.", "Circle the night."],
           point="At night the sky is dark: we see the moon and stars. In the day we see the sun.", ell="Frame: “It is night. I see the moon.”", tier2="Show a sun card and a moon card.",

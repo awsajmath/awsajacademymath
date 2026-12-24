@@ -23,6 +23,9 @@
   "d35a196497": "Give the first step: 8 + 2 = 10 is written. Student does 10 + 5.",
   "273cfbbf5f": "Prerequisite first: 9 needs 1 to make 10. Then 9 + 5.",
   "859f430d3e": "Fewer: check a) and c) only. Give the bond to 10 for each first number.",
-  "12ee54b355": "Pair it: 9 + 1 and 10 + 0, then 9 + 6 and 10 + 5. Ask, what is the same?"
+  "12ee54b355": "Pair it: 9 + 1 and 10 + 0, then 9 + 6 and 10 + 5. Ask, what is the same?",
+  "560e4c8161": "Fewer: do 8 + 4 = 10 + 2 only. Then 7 + 8.",
+  "1de7e6c35b": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "de81e4378b": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

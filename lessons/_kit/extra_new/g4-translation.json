@@ -1,0 +1,410 @@
+{
+ "id": "G4_Translation",
+ "module": "g4_translation",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Describe the translation from A to B.\", svg=g((moved(TRI, 1, 2), C3, \"A\"), (moved(TRI, -3, 0), C2, \"B\"), write=False),\n             work=frs(f\"{{B}} squares {LR}\", f\"{{B}} squares {UD}\"), a=\"4 left; 2 up\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;cols&quot;: 11, &quot;rows&quot;: 7, &quot;mode&quot;: &quot;arrows&quot;, &quot;start&quot;: [7, 4], &quot;route&quot;: &quot;4 left, 2 up&quot;, &quot;showRoute&quot;: false}]\"></div><h4>Introduce</h4><p>In this problem we describe a translation.</p><h4>Teaching point</h4><p>Same vertex: 4 squares left and 2 squares up.</p><h4>How to do it</h4><ol><li>Pick one vertex of A.</li><li>Count across, circle left.</li><li>Count up, circle up.</li></ol><h4>ELL access</h4><p>Students say: “I count from / the *same vertex*. | A to B is [4] squares [left] / and [2] squares [up].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: left or right? Then up or down? Count from 1 marked vertex.</p><h4>Watch for</h4><p>Circling right. Response: “Is B to the left or the right of A?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;cols&quot;: 11, &quot;rows&quot;: 7, &quot;mode&quot;: &quot;arrows&quot;, &quot;start&quot;: [7, 4], &quot;route&quot;: &quot;4 left, 2 up&quot;, &quot;showRoute&quot;: false}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put a counter on one vertex of A.</li><li>Slide it to the same vertex of B: 4 left, then 2 up.</li></ol><h5>Visual</h5><ol><li>Draw the arrows: 4 left, 2 up.</li></ol><h5>Teacher words</h5><p>“B is to the left and up from A.”</p></details>",
+   "steps": {
+    "goal": "We find: how A moves to B.",
+    "steps": [
+     "Pick the top left vertex of shape A. Find the same vertex of shape B.",
+     "Count the squares right or left: 4 squares left.",
+     "Then count the squares up or down: 2 squares up.",
+     "So A to B is 4 squares left and 2 squares up."
+    ],
+    "why": "Every vertex moves the same, so one vertex shows the whole move.",
+    "say": [
+     "I count from the same vertex.",
+     "4 squares left,",
+     "2 squares up."
+    ],
+    "answer": "4 squares left; 2 squares up",
+    "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+   },
+   "g3": {
+    "say": "Check if B is to the left or right of A.",
+    "ask": "How far, and which way?",
+    "right": "4 left; 2 up",
+    "mistake": "Circles right: reads the way wrong."
+   },
+   "materials": "1 counter"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(prompt=\"Noor says: “I translated A 5 squares right.” Is Noor correct? Circle Yes or No. Explain.\",\n             svg=g(([(1, 1), (3, 1), (3, 4), (1, 4)], C1, \"A\"), ([(6, 1), (9, 1), (9, 4), (6, 4)], C2, \"B\"), write=False),\n             work=fr(pick(\"Yes\", \"No\")) + fr(\"Every vertex must move {B} squares.\"), a=\"No. B is bigger: the vertices moved different amounts. 5\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;cols&quot;: 11, &quot;rows&quot;: 7, &quot;mode&quot;: &quot;arrows&quot;, &quot;start&quot;: [1, 6], &quot;route&quot;: &quot;5 right&quot;, &quot;showRoute&quot;: false}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;job&quot;: &quot;grid&quot;, &quot;x1&quot;: 11, &quot;y1&quot;: 7, &quot;nums&quot;: false, &quot;steps&quot;: [[&quot;In a translation every vertex moves {the same}.&quot;, [&quot;sh&quot;, &quot;A&quot;, [[1, 3], [3, 3], [3, 6], [1, 6]], &quot;y&quot;, {&quot;lb&quot;: &quot;A&quot;}], [&quot;sh&quot;, &quot;B&quot;, [[6, 3], [9, 3], [9, 6], [6, 6]], &quot;o&quot;, {&quot;lb&quot;: &quot;B&quot;}]], [&quot;Count the left vertex: |5 squares| right.&quot;, [&quot;go&quot;, &quot;l&quot;, 1, 6, 6, 6, &quot;o&quot;, &quot;count&quot;]], [&quot;Count the right vertex: ~6 squares~ right.&quot;, [&quot;-&quot;, &quot;l&quot;], [&quot;go&quot;, &quot;r&quot;, 3, 3, 9, 3, &quot;g&quot;, &quot;count&quot;]], [&quot;5 and 6 are different. B is |wider| than A.&quot;, [&quot;go&quot;, &quot;l&quot;, 1, 6, 6, 6, &quot;o&quot;, &quot;count&quot;]], [&quot;[No]. Every vertex has to move [5 squares]. // A translation keeps the same size. // Every vertex: *the same move*.&quot;]], &quot;eq&quot;: [&quot;Is Noor right?&quot;, &quot;No&quot;]}, {&quot;k&quot;: &quot;datatable&quot;, &quot;corner&quot;: &quot;Vertex&quot;, &quot;cols&quot;: [&quot;It moves&quot;], &quot;rows&quot;: [&quot;left side&quot;, &quot;right side&quot;, &quot;width&quot;], &quot;data&quot;: [[&quot;?&quot;], [&quot;?&quot;], [&quot;?&quot;]], &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Vertex&quot;, &quot;It moves&quot;], &quot;rows&quot;: [[&quot;left side&quot;, &quot;5 right@1&quot;], [&quot;right side&quot;, &quot;6 right@2&quot;], [&quot;width&quot;, &quot;A is 2, B is 3@3&quot;]], &quot;say&quot;: [&quot;In a translation every vertex moves {the same}.&quot;, &quot;The left side moves |5 squares| right.&quot;, &quot;The right side moves ~6 squares~ right.&quot;, &quot;The moves are different. B is wider than A.&quot;, &quot;[No]. Every vertex has to move [5 squares]. // A translation keeps the same size. // Every vertex: *the same move*.&quot;], &quot;eq&quot;: [&quot;Is Noor right?&quot;, &quot;No&quot;], &quot;hl&quot;: [-1, 0, 1, 2, 2]}}]\"></div><h4>Introduce</h4><p>In this problem we check Noor's work.</p><h4>Teaching point</h4><p>B is bigger than A, so it is not a translation. Every vertex must move 5.</p><h4>How to do it</h4><ol><li>Compare the sizes.</li><li>Count each vertex move.</li><li>Circle No.</li></ol><h4>ELL access</h4><p>Students say: “A *translation* keeps / the same size. / B is bigger. | It is not a translation. / I circle [No].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: is B the same size as A? Then count 1 vertex move.</p><h4>Watch for</h4><p>Circling Yes. Response: “Is B the same size?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;cols&quot;: 11, &quot;rows&quot;: 7, &quot;mode&quot;: &quot;arrows&quot;, &quot;start&quot;: [1, 6], &quot;route&quot;: &quot;5 right&quot;, &quot;showRoute&quot;: false}, {&quot;k&quot;: &quot;grid&quot;, &quot;cols&quot;: 11, &quot;rows&quot;: 7}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Cut out A. Slide it 5 squares right.</li><li>Does it cover B? No: B is longer.</li></ol><h5>Visual</h5><ol><li>Draw arrows from each vertex of A to B. Count them: they are not all 5.</li></ol><h5>Teacher words</h5><p>“A translation keeps the same size.”</p></details>",
+   "steps": {
+    "goal": "We decide: did Noor translate A 5 squares right?",
+    "steps": [
+     "The left vertices moved 5 squares right.",
+     "The right vertices moved 6 squares right.",
+     "B is bigger than A. The shape changed.",
+     "So circle No. Every vertex must move 5 squares."
+    ],
+    "why": "In a translation every vertex moves the same way, and the size stays the same.",
+    "say": [
+     "Count each vertex move.",
+     "B is bigger than A.",
+     "Every vertex must move 5 squares."
+    ],
+    "answer": "No. B is bigger than A: the vertices moved different amounts. Every vertex must move 5 squares.",
+    "pic": {
+     "make": [
+      [
+       "Trace shape A on paper. Cut it out.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M54,54 h80 v120 h-80 Z",
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "Slide the paper 5 squares right. Do not turn it.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M254,54 h80 v120 h-80 Z",
+          "r"
+         ],
+         [
+          "arrow",
+          54,
+          34,
+          252,
+          34,
+          "r"
+         ],
+         [
+          "t",
+          154,
+          14,
+          "5 squares",
+          "r",
+          22
+         ]
+        ],
+        "crop": [
+         0,
+         -12,
+         468,
+         320
+        ]
+       }
+      ],
+      [
+       "Does your paper cover all of B? Look at the right side.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M254,54 h80 v120 h-80 Z",
+          "r"
+         ],
+         [
+          "t",
+          354,
+          114,
+          "?",
+          "r",
+          30
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at A and B. Noor says A moved 5 squares right.",
+       {
+        "k": "own",
+        "marks": []
+       }
+      ],
+      [
+       "Start at the top left vertex of A. Count the squares to the same vertex of B.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "dot",
+          54,
+          54,
+          "r"
+         ],
+         [
+          "dot",
+          254,
+          54,
+          "r"
+         ],
+         [
+          "arrow",
+          54,
+          34,
+          252,
+          34,
+          "r"
+         ],
+         [
+          "t",
+          154,
+          18,
+          "?",
+          "r",
+          26
+         ]
+        ],
+        "crop": [
+         0,
+         -12,
+         468,
+         320
+        ]
+       }
+      ],
+      [
+       "It moved 5 squares. Now count for the top right vertex.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "dot",
+          134,
+          54,
+          "r"
+         ],
+         [
+          "dot",
+          374,
+          54,
+          "r"
+         ],
+         [
+          "arrow",
+          134,
+          34,
+          372,
+          34,
+          "r"
+         ],
+         [
+          "t",
+          254,
+          18,
+          "?",
+          "r",
+          26
+         ],
+         [
+          "dot",
+          54,
+          54,
+          "r"
+         ],
+         [
+          "dot",
+          254,
+          54,
+          "r"
+         ],
+         [
+          "arrow",
+          54,
+          194,
+          252,
+          194,
+          "r"
+         ],
+         [
+          "t",
+          154,
+          220,
+          "5",
+          "r",
+          26
+         ]
+        ],
+        "crop": [
+         0,
+         -12,
+         468,
+         320
+        ]
+       }
+      ],
+      [
+       "It moved 6 squares. Did the 2 vertices move the same number of squares?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "dot",
+          134,
+          54,
+          "r"
+         ],
+         [
+          "dot",
+          374,
+          54,
+          "r"
+         ],
+         [
+          "arrow",
+          134,
+          34,
+          372,
+          34,
+          "r"
+         ],
+         [
+          "t",
+          254,
+          14,
+          "6",
+          "r",
+          26
+         ],
+         [
+          "dot",
+          54,
+          54,
+          "r"
+         ],
+         [
+          "dot",
+          254,
+          54,
+          "r"
+         ],
+         [
+          "arrow",
+          54,
+          194,
+          252,
+          194,
+          "r"
+         ],
+         [
+          "t",
+          154,
+          220,
+          "5",
+          "r",
+          26
+         ]
+        ],
+        "crop": [
+         0,
+         -12,
+         468,
+         320
+        ]
+       }
+      ],
+      [
+       "So circle Yes or No. Write how many squares every vertex must move for Noor to be right.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "dot",
+           134,
+           54,
+           "r"
+          ],
+          [
+           "dot",
+           374,
+           54,
+           "r"
+          ],
+          [
+           "arrow",
+           134,
+           34,
+           372,
+           34,
+           "r"
+          ],
+          [
+           "t",
+           254,
+           14,
+           "6",
+           "r",
+           26
+          ],
+          [
+           "dot",
+           54,
+           54,
+           "r"
+          ],
+          [
+           "dot",
+           254,
+           54,
+           "r"
+          ],
+          [
+           "arrow",
+           54,
+           194,
+           252,
+           194,
+           "r"
+          ],
+          [
+           "t",
+           154,
+           220,
+           "5",
+           "r",
+           26
+          ]
+         ],
+         "crop": [
+          0,
+          -12,
+          468,
+          320
+         ],
+         "h": 280
+        },
+        {
+         "k": "cards",
+         "items": [
+          "Yes",
+          "No"
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "oweymt"
+    }
+   },
+   "g3": {
+    "say": "Compare A and B, and check how far each vertex moves.",
+    "ask": "Is Noor right?",
+    "right": "No. B is bigger. Every vertex must move 5 squares.",
+    "mistake": "Circles Yes: does not check the size."
+   },
+   "materials": "1 paper shape"
+  }
+ ]
+}

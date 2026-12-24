@@ -137,7 +137,8 @@
    "5 and 1 make 6.",
    "It is true."
   ],
-  "answer": "It is True. 6 = 5 + 1."
+  "answer": "It is True. 6 = 5 + 1.",
+  "keep": [0, {"k": "gk", "p": [["nl", 0, 8, 1, {"j": [[5, 6, "+1"]], "m": {"5": "r", "6": "b"}, "l": 1}]]}, {"k": "gk", "p": [["col", ["cu", [[6, "g"]], {"per": 11}], ["cu", [[5, "r"], [1, "b"]], {"per": 11}]], ["eq", "6 = 6", 38]]}, {"k": "gk", "p": [["col", ["cu", [[6, "g"]], {"per": 11}], ["cu", [[5, "r"], [1, "b"]], {"per": 11}]], ["eq", "6 = 5 + 1", 38], ["eq", "{b:True}", 38]]}]
  },
  "ido-0": {
   "goal": "We find: 1 + 4 = ? We know 4 + 1 = 5.",
@@ -458,7 +459,15 @@
    "7 = 1 + 6."
   ],
   "answer": "7 = 6 + 1 and 7 = 1 + 6.",
-  "keep": [{"k": "gk", "p": [["pw", "7", ["6", "1"]], ["eq", "7 = [?] + [?]", 38]]}, {"k": "gk", "p": [["pw", "7", ["6", "1"]], ["eq", "7 = {r:6} + {b:1}", 38]]}, {"k": "gk", "p": [["pw", "7", ["1", "6"]], ["eq", "7 = {b:1} + {r:6}", 38]]}, {"k": "gk", "p": [["pw", "7", ["6", "1"]], ["eq", "7 = {r:6} + {b:1}", 38], ["eq", "7 = {b:1} + {r:6}", 38]]}]
+  "keep": [{"k": "gk", "p": [["pw", "7", ["6", "1"]], ["eq", "7 = [?] + [?]", 38]]}, {"k": "gk", "p": [["pw", "7", ["6", "1"]], ["eq", "7 = {r:6} + {b:1}", 38]]}, {"k": "gk", "p": [["pw", "7", ["1", "6"]], ["eq", "7 = {b:1} + {r:6}", 38]]}, {"k": "gk", "p": [["pw", "7", ["6", "1"]], ["eq", "7 = {r:6} + {b:1}", 38], ["eq", "7 = {b:1} + {r:6}", 38]]}],
+  "pic": {"fp": "15kgsdj", "make": [
+    ["Put 6 red counters and 1 yellow counter in a line.", {"k": "gk", "p": [["cu", [[6, "r"], [1, "y"]], {"per": 11}]]}],
+    ["Count them all. The whole is 7.", {"k": "gk", "p": [["cu", [[6, "r"], [1, "y"]], {"per": 11, "lab": "7"}]]}],
+    ["Turn the line around. Is the whole still 7?", {"k": "gk", "p": [["cu", [[6, "r"], [1, "y"]], {"per": 11, "lab": "7"}], ["cu", [[1, "y"], [6, "r"]], {"per": 11, "lab": "?"}]]}]], "see": [
+    ["Look at the whole: 7. Look at the parts: 6 and 1.", {"k": "gk", "p": [["pw", "7", ["6", "1"]]]}],
+    ["Put the whole first. Then the parts.", {"k": "gk", "p": [["pw", "7", ["6", "1"]], ["eq", "whole = part + part", 34]]}],
+    ["Turn the parts around. What is the whole now?", {"k": "gk", "p": [["row", ["pw", "7", ["6", "1"]], ["pw", "?", ["1", "6"]], {"gap": 40}]]}],
+    ["So write 2 facts. Put the whole, 7, first each time.", {"k": "gk", "p": [["row", ["pw", "7", ["6", "1"]], ["pw", "7", ["1", "6"]], {"gap": 40}], ["eq", "[] = [] + []", 38], ["eq", "[] = [] + []", 38]]}]]}
  },
  "exit-1": {
   "goal": "We decide: is 3 = 5 + 2 right?",
@@ -475,5 +484,23 @@
    "5 = 3 + 2."
   ],
   "answer": "No. The right fact is 5 = 3 + 2."
+ },
+ "youdo-4": {
+  "goal": "We find: both parts are 4. 4 + 4 = ? and ? = 4 + 4",
+  "steps": [
+   "Both parts are 4.",
+   "Count on 4 from 4 to find the whole.",
+   "Switch the parts: still 4 + 4. No new fact.",
+   "So 4 + 4 = 8 and 8 = 4 + 4. Only 2 facts."
+  ],
+  "why": "The parts are the same, so switching them gives the same fact.",
+  "say": [
+   "The parts are the same.",
+   "4 + 4 = 8.",
+   "8 = 4 + 4.",
+   "Only 2 facts."
+  ],
+  "answer": "4 + 4 = 8 and 8 = 4 + 4.",
+  "pic": {"fp": "1fko4yd", "make": [["Put 4 red and 4 yellow counters in 2 rows.", {"k": "gk", "p": [["cu", [[4, "r"]], {"per": 11}], ["cu", [[4, "y"]], {"per": 11}]]}], ["Count on from 4. How many is the whole?", {"k": "gk", "p": [["cu", [[4, "r"]], {"per": 11}], ["cu", [[4, "y"]], {"lab": "?", "per": 11}]]}], ["Turn it around. Is it still 4 and 4?", {"k": "gk", "p": [["cu", [[4, "y"]], {"per": 11}], ["cu", [[4, "r"]], {"per": 11}]]}]], "see": [["Point to 4 red. Point to 4 yellow.", {"k": "own", "marks": [["ring", 2, 2, 220, 52], ["ring", 2, 70, 220, 52]]}], ["The parts are 4 and 4. Find the whole.", [{"k": "own", "marks": [["ring", 2, 2, 220, 52], ["ring", 2, 70, 220, 52]], "h": 150}, {"k": "gk", "p": [["pw", "?", ["4", "4"]]]}]], ["Switch the parts: 4 and 4 again.", [{"k": "own", "marks": [["ring", 2, 2, 220, 52], ["ring", 2, 70, 220, 52]], "h": 130}, {"k": "gk", "p": [["row", ["pw", "?", ["4", "4"]], ["pw", "?", ["4", "4"]], {"gap": 40}]]}]], ["So write the whole in both facts.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["eq", "4 + 4 = [?]"], ["eq", "[?] = 4 + 4"]]}]]]}
  }
 }

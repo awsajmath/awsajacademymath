@@ -114,7 +114,7 @@ for p, g in zip(L["prereq"], [
     _gd(point="Count in 10s to 50.", say="“10, 20, 30, what comes next?”", ell="Stretch the ending: “for-TY.”", tier2="Put a full ten frame on each box as you count.",
         watch="Saying 31 (counting on 1). Response: “1 more ten: 40.”", stuck="Gate: if 10 to 50 is not fluent, run the instructional assistant pre-teach first."),
 ]): p["guide"] = g
-L["learn_guide"] = _gd(point="Each full frame or group is 10; count the groups in 10s.", ell="Pre-teach 3 words: ten frame, groups of 10, in all. Sweep both hands round all the frames for “in all”.",
+L["learn_guide"] = _gd(point="Each full frame or group is 10; count the groups in 10s.", ell="Pre-teach 3 words: ten frame, groups of 10, in all. Sweep both hands around all the frames for “in all”.",
                        student="“There are ___ groups of 10. There are ___ in all.” Rehearse: choral, partner, on your own.",
                        tier2="Model before procedure: fill real ten frames from bags of 10, touch each frame as you say the ten.")
 for p, g in zip(L["ido"], [
@@ -305,7 +305,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we find the circle.", steps=["Look at each shape.", "Find the round shape with no corners.", "Circle it."],
         point="A circle is round. It has no straight sides and no corners.", ell="Frame: “This is a circle. It is round.”", tier2="Roll a real circle shape.",
         watch="Circling the square. Response: “Does it have corners?”", tools=[{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "hideNames": True}],
-        support=_S(["Give a square, triangle and circle block.", "Run a finger round each edge.", "The one with no corners is the circle."],
+        support=_S(["Give a square, triangle and circle block.", "Run a finger around each edge.", "The one with no corners is the circle."],
                    ["Put a dot on each corner.", "The shape with no dots is the circle."], "“A circle is round. No corners.”",
                    [{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["vertices"]}])),
     _gd(intro="In this box we count on from 36.", steps=["Read 36, 37, 38.", "Say the next number: 39.", "Write 39."],

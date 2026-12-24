@@ -411,5 +411,25 @@
    "3 × 4 = 12."
   ],
   "answer": "3 and 4 is a factor pair of 12."
+ },
+ "youdo-8": {
+  "goal": "We decide: do we multiply 1,900 by 100?",
+  "steps": [
+   "We know 100 × the missing number = 1,900.",
+   "The inverse of × 100 is ÷ 100. We divide.",
+   "1 thousand becomes 1 ten. 9 hundreds become 9 ones.",
+   "So 1,900 ÷ 100 = 19. No, Hamad is not right."
+  ],
+  "why": "To find a missing number in a ×, use ÷. Check: 100 × 19 = 1,900.",
+  "say": [
+   "The inverse is ÷ 100.",
+   "1,900 ÷ 100 = 19."
+  ],
+  "answer": "No. 1,900 ÷ 100 = 19.",
+  "pic": {"fp": "64ajii", "make": [["Build 1,900 with counters: 1 thousand and 9 hundreds.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 1, "H": 9}]}], ["How many hundreds make 1,900? Exchange the thousand for 10 hundreds. Count all the hundreds.", {"k": "pv", "cols": "Th H T O", "cnt": [{"H": 19}], "add": {"H": 10}}]], "see": [["Read what Hamad says. We need the missing number in 100 × ? = 1,900.", {"k": "own"}], ["Draw it as a machine: a number × 100 makes 1,900. Go back with the inverse: ÷ 100.", {"k": "mach", "in": "?", "ops": ["× 100"], "out": "1,900", "back": ["÷ 100"]}], ["Hamad multiplies 1,900 by 100. That is 190,000. The missing number must be less than 1,900.", {"k": "pv", "cols": "HTh TTh Th H T O", "rows": ["1,900", ["Hamad", "190,000"]]}], ["Divide: every digit moves 2 places right. The 1 moves from the thousands to the tens.", {"k": "pv", "cols": "Th H T O", "rows": ["1,900", ["÷ 100", "1 "]], "hl": ["T"], "move": [0, 1]}], ["So move the 9 too. Write 1,900 ÷ 100. Circle Yes or No.", {"k": "pv", "cols": "Th H T O", "rows": ["1,900", ["÷ 100", "1?"]], "hl": ["O"]}]]},
+  "fill": [
+   "9"
+  ],
+  "ask": "Hamad says: “To find 100 × □ = 1,900, I multiply 1,900 by 100.” Is Hamad right? {Yes|*No} // 1,900 ÷ 100 = [19]"
  }
 }

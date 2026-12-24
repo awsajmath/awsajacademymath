@@ -174,32 +174,21 @@
  "warm-3": {
   "goal": "We find: 4,682 to the nearest 100.",
   "steps": [
-   "4,682 is between 4,600 and 4,700.",
-   "Halfway is 4,650.",
-   "4,682 is past halfway.",
+   "Circle the hundreds digit: 6.",
+   "Underline its neighbor: 8. The neighbor decides.",
+   "Look at 8. Is it 4 or less, or 5 or more? || 8 is 5 or more. Up the score.",
+   "6 hundreds and 1 more is how many? || 7 hundreds.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 4,682 to the nearest 100 is 4,700."
   ],
   "why": "We round to the hundred that is closer on the number line.",
   "say": [
-   "Find the 2 hundreds.",
-   "Find halfway.",
+   "8 is 5 or more.",
+   "Up the score.",
    "Pick the closer hundred."
   ],
   "answer": "4,682 to the nearest 100 is 4,700.",
-  "pic": {
-   "fp": "1cl5lfp",
-   "see": [
-    ["4,682 is between 4,600 and 4,700. Mark it on the number line.", {"k": "line", "lo": 4600, "hi": 4700, "step": 10, "lab": "ends", "pts": [[4682, "4,682"]]}],
-    ["Halfway is 4,650. Look: which side of halfway is 4,682?", {"+": 1, "lab": [4600, 4650, 4700], "half": 4650}],
-    ["So write the hundred that is closer to 4,682.", {"+": 1}]
-   ],
-   "w": [
-    0,
-    1,
-    1,
-    2
-   ]
-  }
+  "pic": {"fp": "1cl5lfp", "see": [["4,682 is between 4,600 and 4,700. Mark it on the number line.", {"k": "line", "lo": 4600, "hi": 4700, "step": 10, "lab": "ends", "pts": [[4682, "4,682"]]}], ["Halfway is 4,650. Look: which side of halfway is 4,682?", {"+": 1, "lab": [4600, 4650, 4700], "half": 4650}], ["So write the hundred that is closer to 4,682.", {"+": 1}]], "w": [0, 1, 1, 2], "write": [{"k": "rnd", "rd": {"kind": "one", "it": [["4,682", 2]]}, "at": 0}, {"k": "rnd", "rd": {"kind": "one", "it": [["4,682", 2]]}, "at": 1}, {"k": "rnd", "rd": {"kind": "one", "it": [["4,682", 2]]}, "at": 2}, {"k": "rnd", "rd": {"kind": "one", "it": [["4,682", 2]]}, "at": 3}, {"k": "rnd", "rd": {"kind": "one", "it": [["4,682", 2]]}, "at": 4}, {"k": "rnd", "rd": {"kind": "one", "it": [["4,682", 2]]}, "at": "end"}]}
  },
  "ido-0": {
   "goal": "We find: angle a.",
@@ -534,7 +523,7 @@
  "youdo-6": {
   "goal": "We find: the perimeter of the shape.",
   "steps": [
-   "Perimeter is the length round the outside.",
+   "Perimeter is the length around the outside.",
    "The dashed line is inside. Do not count it.",
    "The outside has 5 sides. Each side is 6 cm.",
    "So 5 × 6 = 30. The perimeter is 30 cm."
@@ -551,11 +540,11 @@
    "make": [
     ["Make a square with 4 sticks and a triangle with 3 sticks. Each stick is 6 cm.", {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 6], [0, 6]], "sides": ["6 cm", "6 cm", "6 cm", "6 cm"]}, {"p": [[0, 0], [6, 0], [3, 5.196152422706632]], "sides": ["6 cm", "6 cm", "6 cm"]}]}],
     ["Push them together to make the shape. One side is now inside.", {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 6], [3, 11.196152422706632], [0, 6]], "cut": [[2, 4]]}]}],
-    ["Walk a finger round the outside. Start at the bottom. Count the outside sticks only.", {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 6], [3, 11.196152422706632], [0, 6]], "cut": [[2, 4]], "trace": [0]}]}]
+    ["Walk a finger around the outside. Start at the bottom. Count the outside sticks only.", {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 6], [3, 11.196152422706632], [0, 6]], "cut": [[2, 4]], "trace": [0]}]}]
    ],
    "see": [
     ["Look at the shape. It is a square and a triangle. All the sides are 6 cm.", {"k": "own", "marks": []}],
-    ["Perimeter is the way round the outside. Trace the outside. The dashed line is inside.", {"k": "own", "marks": [["path", "M21,381.2 L221,381.2 L221,181.2 L121,8 L21,181.2 Z", "r"]]}],
+    ["Perimeter is the way around the outside. Trace the outside. The dashed line is inside.", {"k": "own", "marks": [["path", "M21,381.2 L221,381.2 L221,181.2 L121,8 L21,181.2 Z", "r"]]}],
     ["Write 6 cm on each outside side. Do not write on the dashed line.", {"k": "own", "marks": [["path", "M21,381.2 L221,381.2 L221,181.2 L121,8 L21,181.2 Z", "r"], ["t", 276, 281, "6 cm", "r", 26], ["t", -36, 281, "6 cm", "r", 26], ["t", 230, 84, "6 cm", "r", 26], ["t", 12, 84, "6 cm", "r", 26]], "crop": [-80, -4, 402, 440]}],
     ["So count the outside sides. Work out the total length. Write the perimeter in cm.", [{"k": "own", "marks": [["path", "M21,381.2 L221,381.2 L221,181.2 L121,8 L21,181.2 Z", "r"], ["t", 276, 281, "6 cm", "r", 26], ["t", -36, 281, "6 cm", "r", 26], ["t", 230, 84, "6 cm", "r", 26], ["t", 12, 84, "6 cm", "r", 26]], "crop": [-80, -4, 402, 440]}, {"k": "eq", "rows": ["? × 6 = ? cm"]}]]
    ]
@@ -570,7 +559,7 @@
    "The middle line is inside. Do not count it.",
    "So 10 + 5 + 10 + 5 = 30. The perimeter is 30 cm."
   ],
-  "why": "Perimeter is the length round the outside. Inside lines do not count.",
+  "why": "Perimeter is the length around the outside. Inside lines do not count.",
   "say": [
    "Trace the outside.",
    "The long side is 10.",
@@ -582,11 +571,11 @@
    "make": [
     ["Take 2 paper squares. Each side is 5 cm.", {"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [5, 5], [0, 5]], "sides": ["5 cm", "", "5 cm", "5 cm"]}, {"p": [[0, 0], [5, 0], [5, 5], [0, 5]], "sides": ["5 cm", "5 cm", "5 cm", ""]}]}],
     ["Push them together. They make a rectangle. Two sides now touch in the middle.", {"k": "shape", "shapes": [{"p": [[0, 0], [10, 0], [10, 5], [0, 5]], "cut": [[5, 0, 5, 5]]}]}],
-    ["Walk a finger round the outside. Do not go along the middle line.", {"k": "shape", "shapes": [{"p": [[0, 0], [10, 0], [10, 5], [0, 5]], "cut": [[5, 0, 5, 5]], "trace": [0, 1, 2, 3]}]}]
+    ["Walk a finger around the outside. Do not go along the middle line.", {"k": "shape", "shapes": [{"p": [[0, 0], [10, 0], [10, 5], [0, 5]], "cut": [[5, 0, 5, 5]], "trace": [0, 1, 2, 3]}]}]
    ],
    "see": [
     ["Look at the 2 squares. Each square has sides of 5 cm.", {"k": "own", "marks": []}],
-    ["Perimeter is the way round the outside. Trace it. The middle line is inside.", {"k": "own", "marks": [["path", "M42.4,62.2 H382.4 V232.2 H42.4 Z", "r"]]}],
+    ["Perimeter is the way around the outside. Trace it. The middle line is inside.", {"k": "own", "marks": [["path", "M42.4,62.2 H382.4 V232.2 H42.4 Z", "r"]]}],
     ["Find the long side. It is 2 squares long: 5 cm and 5 cm.", [{"k": "own", "marks": [["path", "M42.4,62.2 H382.4 V232.2 H42.4 Z", "r"], ["t", 127, 38, "5 cm", "r", 30], ["t", 297, 38, "5 cm", "r", 30]]}, {"k": "bar", "rows": [{"lab": "long side", "parts": [[5, "5 cm", "o"], [5, "5 cm", "g"]], "top": "? cm"}]}]],
     ["So add the 4 outside sides. Write the perimeter in cm.", [{"k": "own", "marks": [["path", "M42.4,62.2 H382.4 V232.2 H42.4 Z", "r"], ["t", 127, 38, "5 cm", "r", 30], ["t", 297, 38, "5 cm", "r", 30]]}, {"k": "eq", "rows": ["? + 5 + ? + 5 = ? cm"]}]]
    ]
@@ -609,6 +598,15 @@
    "6 − 2 = 4."
   ],
   "answer": "a = 5 cm, b = 4 cm.",
-  "keep": [{"k": "own", "h": 260, "marks": [["line", 141.8, 326.2, 537.8, 326.2, "r"], ["line", 141.8, 62.2, 317.8, 62.2, "o"], ["line", 317.8, 150.2, 537.8, 150.2, "g"]]}, [{"k": "own", "h": 150, "marks": [["line", 141.8, 326.2, 537.8, 326.2, "r"], ["line", 141.8, 62.2, 317.8, 62.2, "o"], ["line", 317.8, 150.2, 537.8, 150.2, "g"]]}, {"k": "bar", "rows": [{"parts": [[9, "9 cm", "r"]]}, {"parts": [[4, "4 cm", "o"], [5, "a = ?", "g"]]}]}], {"k": "own", "h": 260, "marks": [["line", 141.8, 62.2, 141.8, 326.2, "r"], ["line", 317.8, 62.2, 317.8, 150.2, "o"], ["line", 537.8, 150.2, 537.8, 326.2, "g"]]}, [{"k": "own", "h": 150, "marks": [["line", 141.8, 62.2, 141.8, 326.2, "r"], ["line", 317.8, 62.2, 317.8, 150.2, "o"], ["line", 537.8, 150.2, 537.8, 326.2, "g"]]}, {"k": "bar", "rows": [{"parts": [[6, "6 cm", "r"]]}, {"parts": [[2, "2 cm", "o"], [4, "b = ?", "g"]]}]}], [{"k": "own", "h": 170}, {"k": "eq", "rows": ["a = 9 − 4 = 5 cm", "b = 6 − 2 = 4 cm"], "size": 32}]]
+  "keep": [{"k": "own", "h": 260, "marks": [["line", 141.8, 326.2, 537.8, 326.2, "r"], ["line", 141.8, 62.2, 317.8, 62.2, "o"], ["line", 317.8, 150.2, 537.8, 150.2, "g"]]}, [{"k": "own", "h": 150, "marks": [["line", 141.8, 326.2, 537.8, 326.2, "r"], ["line", 141.8, 62.2, 317.8, 62.2, "o"], ["line", 317.8, 150.2, 537.8, 150.2, "g"]]}, {"k": "bar", "rows": [{"parts": [[9, "9 cm", "r"]]}, {"parts": [[4, "4 cm", "o"], [5, "a = ?", "g"]]}]}], {"k": "own", "h": 260, "marks": [["line", 141.8, 62.2, 141.8, 326.2, "r"], ["line", 317.8, 62.2, 317.8, 150.2, "o"], ["line", 537.8, 150.2, 537.8, 326.2, "g"]]}, [{"k": "own", "h": 150, "marks": [["line", 141.8, 62.2, 141.8, 326.2, "r"], ["line", 317.8, 62.2, 317.8, 150.2, "o"], ["line", 537.8, 150.2, 537.8, 326.2, "g"]]}, {"k": "bar", "rows": [{"parts": [[6, "6 cm", "r"]]}, {"parts": [[2, "2 cm", "o"], [4, "b = ?", "g"]]}]}], [{"k": "own", "h": 170}, {"k": "eq", "rows": ["a = 9 − 4 = 5 cm", "b = 6 − 2 = 4 cm"], "size": 32}]],
+  "pic": {"fp": "1bx2chp", "make": [
+    ["Build the L with 1 cm squares: 9 across the bottom, 6 up the left.", {"k": "grid", "x": [-1, 10], "y": [-1, 7], "noax": 1, "polys": [{"p": [[0, 0], [9, 0], [9, 4], [4, 4], [4, 6], [0, 6]], "c": "b"}], "arrows": [[0, -0.5, 9, -0.5, "9"], [-0.5, 0, -0.5, 6, "6"]]}],
+    ["Look across. The top is 4 squares. Count the squares under a.", [{"k": "grid", "x": [-1, 10], "y": [-1, 7], "noax": 1, "polys": [{"p": [[0, 0], [9, 0], [9, 4], [4, 4], [4, 6], [0, 6]], "c": "b"}], "arrows": [[0, -0.5, 9, -0.5, "9"], [0, 6.5, 4, 6.5, "4"], [4, 4.5, 9, 4.5, "a"]]}, {"k": "eq", "rows": ["4 + ? = 9"]}]],
+    ["Look up and down. The upper right is 2 squares. Count the squares for b.", [{"k": "grid", "x": [-1, 10], "y": [-1, 7], "noax": 1, "polys": [{"p": [[0, 0], [9, 0], [9, 4], [4, 4], [4, 6], [0, 6]], "c": "b"}], "arrows": [[-0.5, 0, -0.5, 6, "6"], [4.5, 4, 4.5, 6, "2"], [9.5, 0, 9.5, 4, "b"]]}, {"k": "eq", "rows": ["2 + ? = 6"]}]]], "see": [
+    ["Look at the L. a goes across. b goes up and down.", {"k": "own"}],
+    ["Look across. 4 cm and a together are as long as 9 cm.", {"k": "own", "marks": [["line", 141.8, 326.2, 537.8, 326.2, "r"], ["line", 141.8, 62.2, 317.8, 62.2, "o"], ["line", 317.8, 150.2, 537.8, 150.2, "g"]]}],
+    ["Draw it with bars. 9 cm is the whole. What is a?", [{"k": "own", "marks": [["line", 141.8, 326.2, 537.8, 326.2, "r"], ["line", 141.8, 62.2, 317.8, 62.2, "o"], ["line", 317.8, 150.2, 537.8, 150.2, "g"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[9, "9 cm", "r"]]}, {"parts": [[4, "4 cm", "o"], [5, "a = ?", "g"]]}]}]],
+    ["Look up and down. 6 cm is the whole. What is b?", [{"k": "own", "marks": [["line", 141.8, 62.2, 141.8, 326.2, "r"], ["line", 317.8, 62.2, 317.8, 150.2, "o"], ["line", 537.8, 150.2, 537.8, 326.2, "g"]], "h": 170}, {"k": "bar", "rows": [{"parts": [[6, "6 cm", "r"]]}, {"parts": [[2, "2 cm", "o"], [4, "b = ?", "g"]]}]}]],
+    ["So take the part from the whole. Write a and b.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["a = 9 − 4 = ? cm", "b = 6 − 2 = ? cm"], "size": 32}]]]}
  }
 }

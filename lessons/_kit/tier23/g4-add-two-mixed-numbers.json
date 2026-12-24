@@ -3,7 +3,7 @@
  "lines": {
   "913f47b5cb": "Give the fact: 4 × 4 = 16 is written. Student doubles it.",
   "b4f8af5ca9": "Give the first step: 1 × 20 = 20 is written. Student finds 2 × ? = 20, then 4 × ? = 20.",
-  "196e96d5ce": "Fewer: add the 2 long sides only, 7 + 7 = 14. Then the 2 short sides.",
+  "600177fd38": "Fewer: add the 2 long sides only, 7 + 7 = 14. Then the 2 short sides.",
   "50959c946f": "Give the first step: the ones, 7 + 6 = 13, are done with the 1 ten written. Student adds the tens and hundreds.",
   "b1cd3de17e": "Smaller: 4 + 2 first. Then put the 1 third back on.",
   "2312aed3e8": "Prerequisite first: 2 + 3 = 5. Then say it in sevenths.",
@@ -25,6 +25,8 @@
   "98e40ad775": "Fewer: add the wholes only first, 3 + 1 = 4. Then add the parts.",
   "c232f82fe4": "Give the first step: 1 half = 5 tenths is written. Student adds the wholes, then the tenths.",
   "4a90d092c3": "Give the first step: 3 fourths = 6 eighths is written. Student adds the wholes, then the eighths.",
-  "d3143e0f9d": "Fewer: find the wholes only first: 1 + ? = 4. Then the fifths: 2 + ? = 4."
+  "d3143e0f9d": "Fewer: find the wholes only first: 1 + ? = 4. Then the fifths: 2 + ? = 4.",
+  "ae16d238a9": "Fewer: add the parts only first: 5 eighths + 7 eighths = 12 eighths = 1 and 4 eighths. Then the wholes.",
+  "082912e549": "Prerequisite first: 8 eighths make 1 whole. Ask, is 11 eighths more than 1? Then fix Dana's answer."
  }
 }

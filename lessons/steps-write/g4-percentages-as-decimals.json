@@ -474,5 +474,43 @@
    "460 + 350 = 810."
   ],
   "answer": "460 + 350 = 810."
+ },
+ "youdo-8": {
+  "goal": "We decide: is Hamad right that 0.8 is 8%?",
+  "steps": [
+   "0.8 is 8 tenths.",
+   "8 tenths is 8 columns: 80 hundredths.",
+   "Percent means out of 100. 8% is only 8 squares.",
+   "So circle No. 0.8 = 80%."
+  ],
+  "why": "0.8 is 80 hundredths, which is 80%.",
+  "say": [
+   "0.8 is 8 tenths.",
+   "8 tenths is 80%."
+  ],
+  "answer": "No. 0.8 = 8 tenths = 80 hundredths = 80%.",
+  "ask": "Hamad says: “0.8 is 8%.” Is Hamad right? {Yes|*No} // 0.8 = [80]%"
+ },
+ "youdo-9": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "Make both percents. 0.72 = 72%. 72% > 58%.",
+   "0.36 = 36%. 36% < 63%.",
+   "0.7 = 70 hundredths = 70%. 70% = 70%.",
+   "So write >, < and =."
+  ],
+  "why": "With both in percents, compare the numbers.",
+  "say": [
+   "Same form first.",
+   "Then compare."
+  ],
+  "answer": "0.72 > 58%, 0.36 < 63% and 70% = 0.7.",
+  "pic": {"fp": "1k2jpp8", "make": [["Shade 0.72 and 58% on 2 hundred squares. Which one covers more?", {"k": "sq100", "n": [72, 58], "names": ["0.72", "58%"]}], ["Shade 0.36 and 63%. Which one covers more?", {"k": "sq100", "n": [36, 63], "names": ["0.36", "63%"]}], ["Shade 70% and 0.7. 0.7 is 7 full columns. Does one cover more?", {"k": "sq100", "n": [70, 70], "names": ["70%", "0.7"]}]], "see": [["Change each decimal to a percent. Hundredths tell how many out of 100.", {"k": "tab", "head": ["Decimal", "Hundredths", "Percent"], "rows": [["0.72", "72", "72%"], ["0.36", "36", "36%"], ["0.7 = 0.70", "70", "70%"]]}], ["First pair: put 0.72 and 58% on a percent line. Which one is farther right?", {"k": "line", "lo": 0, "hi": 100, "step": 10, "u": "%", "lab": 20, "pts": [[72, "0.72"], [58, "58%", "b"]]}], ["Second pair: put 0.36 and 63% on the line. Which one is farther right?", {"k": "line", "lo": 0, "hi": 100, "step": 10, "u": "%", "lab": 20, "pts": [[36, "0.36"], [63, "63%", "b"]]}], ["Last pair: put 0.7 and 70% on the line. Look: is it 1 place or 2?", {"k": "line", "lo": 0, "hi": 100, "step": 10, "u": "%", "lab": 20, "pts": [[70, "0.7 and 70%"]]}], ["So write <, > or = in each box.", {"k": "eq", "rows": ["0.72 ? 58%", "0.36 ? 63%", "70% ? 0.7"]}]]},
+  "ask": "Write <, > or = in each box. // 0.72 [>] 58% , 0.36 [<] 63% , 70% [=] 0.7",
+  "fill": [
+   ">",
+   "<",
+   "="
+  ]
  }
 }

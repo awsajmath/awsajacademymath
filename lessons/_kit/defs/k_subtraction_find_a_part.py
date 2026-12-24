@@ -342,7 +342,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we count backwards from 12.", steps=["Say 12, 11.", "1 less each time.", "Write 10."],
         point="Counting back, each number is 1 less: after 11 comes 10.", ell="Frame: “12, 11, 10.”", tier2="Point back along a number track.",
         watch="Writing 1 or 01. Response: “1 less than 11 is 10.”", tools=[NT(12, 8, hide=[10], marker=11)],
-        support=S(["Build a tower of 12 cubes.", "Take 1 off: 11. Take 1 off: 10."], ["Draw the track 12, 11, ___.", "Hop back 1 box: 10."], "“Back 1 box is 1 less.”", [NT(12, 8, hide=[10], marker=11)])),
+        support=S(["Build a tower of 12 cubes.", "Take 1 off: 11. Take 1 off: 10."], ["Draw the track 12, 11, ___.", "Jump back 1 box: 10."], "“Back 1 box is 1 less.”", [NT(12, 8, hide=[10], marker=11)])),
 ]
 
 # ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------

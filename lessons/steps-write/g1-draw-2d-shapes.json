@@ -276,7 +276,7 @@
    "make": [
     ["Put 6 cubes in a row. This is a long side.", {"k": "own", "marks": [["fill", 42, 72, 30, 30, "b"], ["fill", 72, 72, 30, 30, "b"], ["fill", 102, 72, 30, 30, "b"], ["fill", 132, 72, 30, 30, "b"], ["fill", 162, 72, 30, 30, "b"], ["fill", 192, 72, 30, 30, "b"], ["path", "M42 72H72V102H42Z", "b"], ["path", "M72 72H102V102H72Z", "b"], ["path", "M102 72H132V102H102Z", "b"], ["path", "M132 72H162V102H132Z", "b"], ["path", "M162 72H192V102H162Z", "b"], ["path", "M192 72H222V102H192Z", "b"]]}],
     ["Put 1 cube under the last cube. The short side is 2 cubes.", {"k": "own", "marks": [["fill", 42, 72, 30, 30, "b"], ["fill", 72, 72, 30, 30, "b"], ["fill", 102, 72, 30, 30, "b"], ["fill", 132, 72, 30, 30, "b"], ["fill", 162, 72, 30, 30, "b"], ["fill", 192, 72, 30, 30, "b"], ["path", "M42 72H72V102H42Z", "b"], ["path", "M72 72H102V102H72Z", "b"], ["path", "M102 72H132V102H102Z", "b"], ["path", "M132 72H162V102H132Z", "b"], ["path", "M162 72H192V102H162Z", "b"], ["path", "M192 72H222V102H192Z", "b"], ["fill", 192, 102, 30, 30, "g"], ["path", "M192 102H222V132H192Z", "g"]]}],
-    ["Fill the row below. Go round the outside with a finger. Count the sides.", {"k": "own", "marks": [["fill", 42, 72, 30, 30, "b"], ["fill", 72, 72, 30, 30, "b"], ["fill", 102, 72, 30, 30, "b"], ["fill", 132, 72, 30, 30, "b"], ["fill", 162, 72, 30, 30, "b"], ["fill", 192, 72, 30, 30, "b"], ["path", "M42 72H72V102H42Z", "b"], ["path", "M72 72H102V102H72Z", "b"], ["path", "M102 72H132V102H102Z", "b"], ["path", "M132 72H162V102H132Z", "b"], ["path", "M162 72H192V102H162Z", "b"], ["path", "M192 72H222V102H192Z", "b"], ["fill", 192, 102, 30, 30, "g"], ["fill", 162, 102, 30, 30, "g"], ["path", "M192 102H222V132H192Z", "g"], ["path", "M162 102H192V132H162Z", "g"]]}]
+    ["Fill the row below. Go around the outside with a finger. Count the sides.", {"k": "own", "marks": [["fill", 42, 72, 30, 30, "b"], ["fill", 72, 72, 30, 30, "b"], ["fill", 102, 72, 30, 30, "b"], ["fill", 132, 72, 30, 30, "b"], ["fill", 162, 72, 30, 30, "b"], ["fill", 192, 72, 30, 30, "b"], ["path", "M42 72H72V102H42Z", "b"], ["path", "M72 72H102V102H72Z", "b"], ["path", "M102 72H132V102H102Z", "b"], ["path", "M132 72H162V102H132Z", "b"], ["path", "M162 72H192V102H162Z", "b"], ["path", "M192 72H222V102H192Z", "b"], ["fill", 192, 102, 30, 30, "g"], ["fill", 162, 102, 30, 30, "g"], ["path", "M192 102H222V132H192Z", "g"], ["path", "M162 102H192V132H162Z", "g"]]}]
    ],
    "see": [
     ["Look at the squares. Pick a place to start.", {"k": "own", "marks": [["dot", 42, 72, "r"]]}],
@@ -444,7 +444,8 @@
    "After means later.",
    "Now it is 6 o’clock."
   ],
-  "answer": "1 hour after 5 o’clock is 6 o’clock."
+  "answer": "1 hour after 5 o’clock is 6 o’clock.",
+  "keep": [0, 1, {"k": "gk", "p": [["row", ["clk", 5, 0, {"lab": "5 o’clock"}], ["clk", null, 0, {"lab": "?"}], {"gap": 40}]]}, {"k": "gk", "p": [["row", ["clk", 5, 0, {"lab": "5 o’clock"}], ["clk", 6, 0, {"lab": "6 o’clock"}], {"gap": 40}], ["eq", "1 hour after: {b:6 o’clock}", 28]]}]
  },
  "warm-2": {
   "goal": "We find: who is the shortest.",
@@ -459,6 +460,25 @@
    "Ali, Omar, Sara.",
    "Sara is the shortest."
   ],
-  "answer": "Sara is the shortest."
+  "answer": "Sara is the shortest.",
+  "keep": [0, 1, 1, {"k": "gk", "p": [["row", ["sh", [[30, 0], [70, 0], [70, 100], [30, 100]], {"c": "r", "lab": "Ali", "z": 120}], ["sh", [[30, 25], [70, 25], [70, 100], [30, 100]], {"c": "b", "lab": "Omar", "z": 120}], ["sh", [[30, 50], [70, 50], [70, 100], [30, 100]], {"c": "g", "lab": "Sara", "z": 120}]], ["eq", "shortest: {b:Sara}", 32]]}]
+ },
+ "youdo-8": {
+  "goal": "We decide: can Noor's shape be a square?",
+  "steps": [
+   "A square has just 4 sides.",
+   "Go along each side you can see. Count them.",
+   "More sides may be under the paint.",
+   "So I can see 5 sides. That is more than 4. Circle No."
+  ],
+  "why": "We can already see 5 sides, and a square has only 4.",
+  "say": [
+   "A square has 4 sides.",
+   "I can see 5 sides.",
+   "I circle No."
+  ],
+  "answer": "No, it cannot be a square. I can see 5 sides.",
+  "pic": {"fp": "1dzit8m", "make": [["Make a square with 4 straws. Count the sides.", {"k": "own", "marks": [["path", "M1087 45L1237 45L1237 195L1087 195Z", "n"], ["t", 1070, 120, "1", "b", 26], ["t", 1162, 30, "2", "b", 26], ["t", 1254, 120, "3", "b", 26], ["t", 1162, 212, "4", "b", 26]], "crop": [1000, 14, 324, 216]}], ["Hide 1 corner with paper. Can you see more than 4 sides?", {"k": "own", "marks": [["path", "M1087 45L1237 45L1237 195L1087 195Z", "n"], ["fill", 1190, 14, 94, 66, "w"], ["path", "M1191 15L1283 15L1283 79L1191 79Z", "g"], ["t", 1237, 48, "paper", "g", 22]], "crop": [1000, 14, 324, 216]}], ["Now go along each side of Noor's shape with a finger. Count.", {"k": "own"}]], "see": [["Look at Noor's shape. The green paint hides a part.", {"k": "own", "marks": [["ring", 170, 20, 104, 104]]}], ["Count each side you can see.", {"k": "own", "marks": [["t", 60, 146, "1", "b", 26], ["t", 60, 58, "2", "b", 26], ["t", 147, 25, "?", "o", 24], ["t", 236, 146, "?", "o", 24], ["t", 147, 180, "?", "o", 24]]}], ["A square has 4 sides. Compare it with Noor's shape.", [{"k": "own", "h": 190}, {"k": "gk", "p": [["sh", "square", {"n": 1, "z": 150}]]}]], ["So can it be a square? Circle Yes or No. Write the sides you see.", [{"k": "own", "h": 220}, {"k": "gk", "p": [["opt", ["Yes", "No"], {}], ["eq", "I can see [?] sides.", 28]]}]]], "first": true, "write": [[{"k": "own", "h": 190}, {"k": "gk", "p": [["sh", "square", {"n": 1, "z": 150}]]}], {"k": "own", "marks": [["t", 60, 146, "1", "b", 26], ["t", 60, 58, "2", "b", 26], ["t", 147, 25, "?", "o", 24], ["t", 236, 146, "?", "o", 24], ["t", 147, 180, "?", "o", 24]]}, {"k": "own", "marks": [["ring", 170, 20, 104, 104]]}, [{"k": "own", "marks": [["t", 60, 146, "1", "b", 19], ["t", 60, 58, "2", "b", 19], ["t", 147, 25, "3", "b", 19], ["t", 236, 146, "4", "b", 19], ["t", 147, 180, "5", "b", 19]], "h": 220}, {"k": "gk", "p": [["opt", ["Yes", "No"], {}], ["eq", "I can see  {b:5}  sides.", 28]]}]]},
+  "ask": "Paint hides part of Noor's shape. Can it be a square? {Yes|*No} // I can see [5] sides."
  }
 }

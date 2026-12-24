@@ -430,7 +430,8 @@
    "400 + 300 = 700.",
    "900 − 300 = 600."
   ],
-  "answer": "The missing numbers are 400 and 300."
+  "answer": "The missing numbers are 400 and 300.",
+  "keep": [{"k": "gk", "p": [["tf", 4, 3], ["eq", "{b:4} + 3 = 7", 38]]}, {"k": "gk", "p": [["b10", 4, 0, 0, {"a": [3, 0, 0]}], ["eq", "{b:400} + 300 = 700", 34]]}, {"k": "gk", "p": [["tf", 9, 0, {"x": 3}], ["eq", "9 − {b:3} = 6", 38]]}, {"k": "gk", "p": [["b10", 9, 0, 0, {"x": [3, 0, 0]}], ["eq", "900 − {b:300} = 600", 34]]}, {"k": "gk", "p": [["eq", "{b:400} + 300 = 700", 34], ["eq", "900 − {b:300} = 600", 34]]}]
  },
  "youdo-6": {
   "goal": "We find: 3 different additions of tens that make 70.",
@@ -513,5 +514,23 @@
    "30 + 50 = 80."
   ],
   "answer": "No. 30 + 50 = 80."
+ },
+ "youdo-8": {
+  "goal": "We find: the missing part when the whole is 100 and one part is 40.",
+  "steps": [
+   "The whole is 100. One part is 40.",
+   "4 + 6 = 10.",
+   "4 tens and 6 tens make 10 tens. That is 100.",
+   "So the missing part is 60."
+  ],
+  "why": "4 + 6 = 10, and 10 tens is 100, so 40 + 60 = 100.",
+  "say": [
+   "4 and 6 make 10.",
+   "10 tens is 100.",
+   "40 and 60 make 100."
+  ],
+  "answer": "The missing part is 60.",
+  "pic": {"fp": "rmpc3", "first": true, "make": [["Take 10 rods. This is 100, the whole.", {"k": "gk", "p": [["b10", 0, 10, 0, {"lab": "10 tens = 100"}]]}], ["Move 4 rods to one side. This is 40. Hide the other rods under paper.", {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "40"}], ["grp", 1, 0, {"k": "box", "t": "?", "lab": "under paper"}]]]}], ["4 and what make 10? Say it. Then lift the paper and check.", {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "40"}], ["grp", 1, 0, {"k": "box", "t": "?", "lab": "under paper"}], ["pw", "10", ["4", "?"]]]]}]], "see": [["Point to the whole. It is 100. That is 10 tens.", {"k": "own", "marks": [["ring", 45, 0, 80, 80], ["t", 152, 16, "10 tens", "o", 20]], "crop": [-60, -6, 290, 186]}], ["Point to the part. It is 40. That is 4 tens.", {"k": "own", "marks": [["ring", 0, 94, 80, 80], ["t", -28, 134, "4 tens", "o", 20]], "crop": [-60, -6, 290, 186]}], ["Start at 0. Jump 4 tens to 40. How many more tens to 100?", [{"k": "own", "marks": [["ring", 90, 94, 80, 80]], "crop": [-60, -6, 290, 186], "h": 150}, {"k": "line", "lo": 0, "hi": 100, "step": 10, "jumps": [[0, 40, "4 tens"], [40, 100, "? tens"]]}]], ["So write the missing part in the empty circle.", {"k": "own", "marks": [["t", 130, 133, "?", "r", 30]], "crop": [-60, -6, 290, 186]}]], "write": [{"k": "own", "crop": [-60, -6, 290, 186], "marks": [["ring", 45, 0, 80, 80], ["t", 152, 16, "10 tens", "o", 20], ["ring", 0, 94, 80, 80], ["t", -28, 134, "4 tens", "o", 20]]}, {"k": "gk", "p": [["b10", 0, 4, 0, {"a": [0, 6, 0]}], ["eq", "{r:4} + {b:6} = 10", 36]]}, {"k": "gk", "p": [["b10", 0, 4, 0, {"a": [0, 6, 0]}], ["eq", "{r:4 tens} + {b:6 tens} = 10 tens", 32]]}, {"k": "own", "crop": [-60, -6, 290, 186], "marks": [["t", 130, 133, "60", "b", 38]]}]},
+  "ask": "Complete the part-whole model."
  }
 }

@@ -21,19 +21,19 @@
   {
    "id": "G1_Divide_by_5-exit-1",
    "n": 1,
-   "prompt": "20 birds. Put them in groups of 5. Find the groups.",
+   "prompt": "35 birds. Put them in groups of 5. Find the groups.",
    "kind": "number",
-   "answer_line": "20 ÷ 5 = ___",
-   "read_aloud": "Say: \"20 birds. Put them in groups of 5. Find the groups.\"",
+   "answer_line": "35 ÷ 5 = ___",
+   "read_aloud": "Say: \"35 birds. Put them in groups of 5. Find the groups.\"",
    "ccss": "3.OA.A.2, 3.OA.C.7",
    "source_lesson": {
     "title": "Divide by 5",
     "url": "lessons/g1-divide-by-5/",
     "problem": "Exit 1"
    },
-   "answer": "4",
-   "answer_full": "4",
-   "work": "<p class=\"big\">20 ÷ 5 = <span class=\"box sm\"></span></p>",
+   "answer": "7",
+   "answer_full": "7",
+   "work": "<p class=\"big\">35 ÷ 5 = <span class=\"box sm\"></span></p>",
    "boxes": 1,
    "teacher": {
     "introduce": "In this problem we make groups of 5.",

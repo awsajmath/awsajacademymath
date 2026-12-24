@@ -4,7 +4,7 @@
   "7411baace7": "8 × 7 is / 8 × 5 and 8 × 2. | 40 + 16 = [56]. / 8 × 7 = [56].",
   "d776c04056": "*Regular* means / all sides equal / and all angles equal. | The sides are / [not all equal]. / I circle [no].",
   "08250d352a": "Same denominator / means *same size parts*. | 5 eighths is [greater] / than 2 eighths.",
-  "ee30f5c7df": "*Perimeter* is / the distance all the way around. | 6 + 4 + 6 + 4 / = [20]. / The perimeter is [20] cm.",
+  "24d2d132f0": "*Perimeter* is / the distance all the way around. | 6 + 4 + 6 + 4 / = [20]. / The perimeter is [20] cm.",
   "88495d99c8": "*Area* is rows / times squares in a row. | 5 × 3 = [15]. / The area is [15] cm².",
   "bf291cd5b8": "6 × 7 is / 6 *groups* of 7. | 6 × 7 = [42].",
   "724a8ceee9": "*Area* is length / times width. | 9 × 4 = [36]. / The area is [36] m².",
@@ -25,6 +25,8 @@
   "ce3d00cf47": "Whole rectangle / *take away* the cut-out. | 10 × 7 = [70]. / 4 × 3 = [12]. / [70] − [12] = [58] m².",
   "a3056cc250": "*Opposite sides* / have the same total. / 9 − 5 = [4]. | The step is [4] cm. / 35 + 16 = [51]. / The area is [51] cm².",
   "9e3c9ef833": "Any split / gives the *same area*. | 24 + 12 = [36]. / 21 + 15 = [36]. / 56 − 20 = [36].",
-  "58c016b689": "2 rectangles / *add* to 20 squares. | 4 × 4 = [16]. / 2 × 2 = [4]. / [16] + [4] = [20]."
+  "58c016b689": "2 rectangles / *add* to 20 squares. | 4 × 4 = [16]. / 2 × 2 = [4]. / [16] + [4] = [20].",
+  "5a26750330": "Each part is / a *rectangle*. / 10 × 8 counts the empty corner. | 3 × 8 + 7 × 5. / I circle [b].",
+  "d57739751a": "I *split* the shape / into 2 rectangles. | 24 + 20 = [44]. / The area is [44] cm²."
  }
 }

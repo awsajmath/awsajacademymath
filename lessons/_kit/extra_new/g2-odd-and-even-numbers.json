@@ -1,0 +1,228 @@
+{
+ "id": "G2_Odd_and_even_numbers",
+ "module": "g2_odd_and_even_numbers",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Is 18 odd or even? How do you know? Then write 18 as 2 equal parts.\", svg=tower(18),\n             work=f'<p class=\"frame\">18 is {oe()}</p>' + dbl(18),\n             a=\"Even: flat end, every cube has a partner. 18 = 9 + 9\",\n             notes=\"Cold call: 'Look at the end. Is it flat?' Count the cubes in one row: 9. SAY: '9 and 9. 18 = 9 + 9. 18 is even.' Students say the stem to a partner.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;cubes&quot;, &quot;towers&quot;: [9, 9]}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 18, &quot;parts&quot;: [9, 9]}]\"></div><h4>Introduce</h4><p>In this problem we decide if 18 is odd or even.</p><h4>Teaching point</h4><p>Use the 2 rows: flat end means even. One row is half.</p><h4>How to do it</h4><ol><li>A flat end is even.</li><li>One row is half.</li><li>18 is even.</li><li>18 = 9 + 9.</li></ol><h4>Teacher words</h4><p>“Is the end flat? How many in one row?”</p><h4>Students say</h4><p>“A flat end is even. One row is half. 18 is even. 18 = 9 + 9.”</p><h4>ELL access</h4><p>Students say: “A flat end is *even*. / One row is half. | 18 is [even]. / 18 = [9] + [9].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: show 2 rows of 9 and 2 rows with 1 sticking out. Ask, which end is flat?</p><h4>Watch for</h4><p>Writing 18 = 10 + 8. Response: “Are 10 and 8 equal? Find two numbers that are the same.”</p><h4>If stuck</h4><p>Forced choice: “Is 18 = 9 + 9 or 10 + 8 a doubles fact?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;cubes&quot;, &quot;towers&quot;: [9, 9]}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 18, &quot;parts&quot;: [9, 9]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Count out 18 cubes.</li><li>Share them into 2 towers, 1 at a time.</li><li>Compare the 2 towers.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;cubes&quot;, &quot;n&quot;: 18}]\"></div><h5>Visual</h5><ol><li>Point to the 2 rows of cubes.</li><li>Count the cubes in one row.</li><li>Look for a cube with no partner.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;cubes&quot;, &quot;towers&quot;: [9, 9]}]\"></div><h5>Teacher words</h5><p>“18 is 9 + 9: a doubles fact.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;cubes&quot;, &quot;towers&quot;: [9, 9]}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 18, &quot;parts&quot;: [9, 9]}, {&quot;k&quot;: &quot;sharemat&quot;, &quot;total&quot;: 18, &quot;groups&quot;: 2, &quot;mode&quot;: &quot;share&quot;, &quot;answer&quot;: 9}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Tell me your answer and how you know.&quot;, &quot;frame&quot;: &quot;16 is even. 16 = 8 + ___.&quot;, &quot;correct_when&quot;: &quot;Says it (or points while the adult says it): Even: flat end, every cube has a partner. 18 = 9 + 9&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;cubes&quot;, &quot;towers&quot;: [9, 9]}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is 18 odd or even? Then we find a doubles fact.",
+    "steps": [
+     "Draw 18 dots in pairs: 2 in each column.",
+     "Draw a loop around each pair.",
+     "No dot is left over.",
+     "The top row has 9. The bottom row has 9.",
+     "So 18 is even. 18 = 9 + 9."
+    ],
+    "why": "In an even number every dot has a partner. In an odd number 1 dot is left over.",
+    "say": [
+     "No dot is left over.",
+     "18 is even.",
+     "18 = 9 + 9."
+    ],
+    "answer": "18 is even. 18 = 9 + 9.",
+    "ask": "Is 18 odd or even? How do you know? 18 is {odd|*even} // Then write 18 as 2 equal parts. 18 = [9] + [9]",
+    "pic": {
+     "fp": "1jd1b17",
+     "first": true,
+     "make": [
+      [
+       "Take 18 cubes. Put them in pairs: 2 in each column.",
+       {
+        "k": "arr",
+        "r": 2,
+        "c": 9,
+        "as": "cube"
+       }
+      ],
+      [
+       "Look for a cube with no partner. Is a cube left over?",
+       {
+        "k": "arr",
+        "r": 2,
+        "c": 9,
+        "as": "cube"
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the 18 cubes. The end is flat.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Draw 18 dots in pairs. Put 2 dots in each column.",
+       {
+        "k": "arr",
+        "r": 2,
+        "c": 9
+       }
+      ],
+      [
+       "Draw a loop around each pair. Is a dot left over?",
+       {
+        "k": "arr",
+        "r": 2,
+        "c": 9,
+        "hc": [
+         0,
+         1,
+         2,
+         3,
+         4,
+         5,
+         6,
+         7,
+         8
+        ]
+       }
+      ],
+      [
+       "Look at the top row and the bottom row. How many dots are in each row?",
+       {
+        "k": "arr",
+        "r": 2,
+        "c": 9,
+        "rcuts": [
+         1
+        ]
+       }
+      ],
+      [
+       "So circle odd or even. Write 18 as 2 equal parts.",
+       [
+        {
+         "k": "arr",
+         "r": 2,
+         "c": 9,
+         "rcuts": [
+          1
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "opt",
+           [
+            "odd",
+            "even"
+           ],
+           {
+            "per": 2
+           }
+          ],
+          [
+           "eq",
+           "18 = [?] + [?]",
+           38
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "arr",
+       "r": 2,
+       "c": 9
+      },
+      {
+       "k": "arr",
+       "r": 2,
+       "c": 9,
+       "hc": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      },
+      {
+       "k": "arr",
+       "r": 2,
+       "c": 9,
+       "hc": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+       ]
+      },
+      [
+       {
+        "k": "arr",
+        "r": 2,
+        "c": 9,
+        "rcuts": [
+         1
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "9 in each row"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "arr",
+        "r": 2,
+        "c": 9,
+        "rcuts": [
+         1
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           "odd",
+           [
+            "even",
+            "now"
+           ]
+          ],
+          {
+           "per": 2
+          }
+         ],
+         [
+          "eq",
+          "18 = {b:9} + {b:9}",
+          38
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Put the cubes in pairs and look at the end.",
+    "ask": "Is 18 odd or even?",
+    "right": "Even: flat end, every cube has a partner. 18 = 9 + 9",
+    "mistake": "Writes 18 = 10 + 8: splits into tens and ones, not 2 equal parts."
+   },
+   "materials": "18 linking cubes"
+  }
+ ]
+}

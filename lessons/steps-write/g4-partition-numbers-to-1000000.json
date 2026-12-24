@@ -535,5 +535,73 @@
    ]
   },
   "fill": ["5"]
+ },
+ "youdo-10": {
+  "goal": "We find: 256,718 in parts by place.",
+  "steps": [
+   "Write 256,718 in a place value chart.",
+   "2 hundred thousands is 200,000. 5 ten thousands is 50,000.",
+   "6 thousands is 6,000. 7 hundreds is 700.",
+   "1 ten is 10. 8 ones is 8.",
+   "So 256,718 = 200,000 + 50,000 + 6,000 + 700 + 10 + 8."
+  ],
+  "why": "Each digit is worth its place, so the parts add up to 256,718.",
+  "say": [
+   "Find each digit.",
+   "Say what it is worth.",
+   "Add the parts to check."
+  ],
+  "answer": "256,718 = 200,000 + 50,000 + 6,000 + 700 + 10 + 8."
+ },
+ "youdo-11": {
+  "goal": "We decide: is 83,592 = 80 + 30,000 + 500 + 9 + 2,000?",
+  "steps": [
+   "83,592: the 8 is 80,000 and the 3 is 3,000.",
+   "The 5 is 500, the 9 is 90, the 2 is 2.",
+   "Lulwa has 80, 30,000, 9 and 2,000.",
+   "So circle False: 83,592 = 80,000 + 3,000 + 500 + 90 + 2."
+  ],
+  "why": "Each part must match the place of its digit.",
+  "say": [
+   "Find each column.",
+   "Lulwa mixed them up.",
+   "Circle False."
+  ],
+  "answer": "False. 80,000 + 3,000 + 500 + 90 + 2",
+  "pic": {"fp": "7blc16", "make": [["Build 83,592 with counters.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 8, "Th": 3, "H": 5, "T": 9, "O": 2}]}], ["Now build Lulwa's parts under it. Start with 30,000 and 2,000.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 8, "Th": 3, "H": 5, "T": 9, "O": 2}, {"TTh": 3, "Th": 2}]}], ["Add Lulwa's 500, 80 and 9.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 8, "Th": 3, "H": 5, "T": 9, "O": 2}, {"TTh": 3, "Th": 2, "H": 5, "T": 8, "O": 9}]}], ["Look down each column. Are the 2 rows the same?", "="]], "see": [["Look at 83,592. Read the column over each digit.", {"k": "own", "marks": [], "crop": [0, 0, 488, 204]}], ["Look at the 8. What is it worth?", {"k": "own", "marks": [["ring", 8, 82, 88, 66], ["t", 52, 180, "?", "b", 30]], "crop": [0, 0, 488, 204]}], ["The 8 is worth 80,000. Look for it in Lulwa's parts.", [{"k": "own", "marks": [["ring", 8, 82, 88, 66], ["t", 52, 180, "80,000", "b", 26]], "crop": [0, 0, 488, 204]}, {"k": "eq", "rows": ["80 + 30,000 + 500 + 9 + 2,000"], "size": 30}]], ["Now look at the 9. What is it worth?", [{"k": "own", "marks": [["ring", 296, 82, 88, 66], ["t", 52, 180, "80,000", "b", 26], ["t", 340, 180, "?", "b", 30]], "crop": [0, 0, 488, 204]}, {"k": "eq", "rows": ["80 + 30,000 + 500 + 9 + 2,000"], "size": 30}]], ["The 9 is worth 90. Look for it in Lulwa's parts.", [{"k": "own", "marks": [["ring", 296, 82, 88, 66], ["t", 52, 180, "80,000", "b", 26], ["t", 340, 180, "90", "b", 26]], "crop": [0, 0, 488, 204]}, {"k": "eq", "rows": ["80 + 30,000 + 500 + 9 + 2,000"], "size": 30}]], ["So check the other digits the same way. Then circle True or False.", [{"k": "own", "marks": [["t", 52, 180, "80,000", "b", 26], ["t", 340, 180, "90", "b", 26]], "crop": [0, 0, 488, 204]}, {"k": "eq", "rows": ["80 + 30,000 + 500 + 9 + 2,000", "True or False"], "size": 28}]]], "write": [[{"k": "own", "marks": [["ring", 8, 82, 88, 66], ["ring", 104, 82, 88, 66], ["t", 52, 180, "80,000", "b", 26], ["t", 148, 180, "3,000", "b", 26]], "crop": [0, 0, 488, 204]}, {"k": "eq", "rows": ["80 + 30,000 + 500 + 9 + 2,000"], "size": 30}], [{"k": "own", "marks": [["ring", 200, 82, 88, 66], ["ring", 296, 82, 88, 66], ["ring", 392, 82, 88, 66], ["t", 52, 180, "80,000", "b", 26], ["t", 148, 180, "3,000", "b", 26], ["t", 244, 180, "500", "b", 26], ["t", 340, 180, "90", "b", 26], ["t", 436, 180, "2", "b", 26]], "crop": [0, 0, 488, 204]}, {"k": "eq", "rows": ["80 + 30,000 + 500 + 9 + 2,000"], "size": 30}], [{"k": "own", "marks": [["t", 52, 180, "80,000", "b", 26], ["t", 148, 180, "3,000", "b", 26], ["t", 244, 180, "500", "b", 26], ["t", 340, 180, "90", "b", 26], ["t", 436, 180, "2", "b", 26]], "crop": [0, 0, 488, 204]}, {"k": "eq", "rows": ["80 + 30,000 + 500 + 9 + 2,000"], "size": 30}], [{"k": "own", "marks": [["t", 52, 180, "80,000", "b", 26], ["t", 148, 180, "3,000", "b", 26], ["t", 244, 180, "500", "b", 26], ["t", 340, 180, "90", "b", 26], ["t", 436, 180, "2", "b", 26]], "crop": [0, 0, 488, 204]}, {"k": "eq", "rows": ["80,000 + 3,000 + 500 + 90 + 2"], "size": 30}, {"k": "cards", "items": ["True", "False"]}]]}
+ },
+ "youdo-12": {
+  "goal": "We find: the number for 90,000 + 4,000 + 700 + 30 + 6.",
+  "steps": [
+   "90,000 is 9 ten thousands. 4,000 is 4 thousands.",
+   "700 is 7 hundreds. 30 is 3 tens.",
+   "6 is 6 ones.",
+   "So 90,000 + 4,000 + 700 + 30 + 6 = 94,736."
+  ],
+  "why": "Each part fills one place.",
+  "say": [
+   "Each part fills one place.",
+   "Read the digits in order.",
+   "94,736."
+  ],
+  "answer": "90,000 + 4,000 + 700 + 30 + 6 = 94,736.",
+  "seePics": [-1, {"k": "pv", "cols": "TTh Th H T O", "rows": ["9473?"]}, [{"k": "pv", "cols": "TTh Th H T O", "rows": ["9473?"]}, {"k": "eq", "rows": ["the number: ?"]}]]
+ },
+ "youdo-13": {
+  "goal": "We find: 412,375 in words.",
+  "steps": [
+   "Split 412,375 at the comma: 412 and 375.",
+   "412 is four hundred twelve: say thousand.",
+   "375 is three hundred seventy-five.",
+   "So it is four hundred twelve thousand, three hundred seventy-five."
+  ],
+  "why": "Read each group of 3, then say its name.",
+  "say": [
+   "Split at the comma.",
+   "Read each group.",
+   "Say thousand."
+  ],
+  "answer": "four hundred twelve thousand, three hundred seventy-five",
+  "ask": "Write 412,375 in words. [four hundred twelve] thousand, [three hundred seventy-five]"
  }
 }

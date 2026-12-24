@@ -2,13 +2,13 @@
  "pre-0": {
   "goal": "We find: the minutes in 1 hour.",
   "steps": [
-   "The long hand goes round once in 1 hour.",
-   "Count in 5s round the clock: 5, 10, 15 ... 60.",
+   "The long hand goes around once in 1 hour.",
+   "Count in 5s around the clock: 5, 10, 15 ... 60.",
    "So 1 hour = 60 minutes."
   ],
-  "why": "12 jumps of 5 minutes take the long hand all the way round: 60.",
+  "why": "12 jumps of 5 minutes take the long hand all the way around: 60.",
   "say": [
-   "The long hand goes round once.",
+   "The long hand goes around once.",
    "Count in 5s.",
    "1 hour is 60 minutes."
   ],
@@ -74,13 +74,13 @@
  "pre-2": {
   "goal": "We find: where the minute hand points at quarter past 3.",
   "steps": [
-   "Quarter past: the minute hand goes a quarter of the way round from 12.",
+   "Quarter past: the minute hand goes a quarter of the way around from 12.",
    "Count in 5s from 12: 5, 10, 15. Stop there.",
    "So the minute hand points to 3."
   ],
-  "why": "A quarter of the way round is 15 minutes, and 15 minutes is at the 3.",
+  "why": "A quarter of the way around is 15 minutes, and 15 minutes is at the 3.",
   "say": [
-   "A quarter of the way round.",
+   "A quarter of the way around.",
    "Count in 5s to 15.",
    "The minute hand is on 3."
   ],
@@ -261,22 +261,22 @@
   "answer": "The long hand points to 8. The short hand is nearly at 4."
  },
  "exit-0": {
-  "goal": "We find: where the hands go for 10:40.",
+  "goal": "We find: where the hands go for 8:20.",
   "steps": [
-   "10:40 is 40 minutes past 10.",
-   "Count in 5s from 12: 5, 10, 15, 20, 25, 30, 35, 40. Draw the long hand there.",
-   "The short hand goes between 10 and 11. It is more than half way to 11.",
-   "So draw both hands: the long hand points to 8, and the short hand is between 10 and 11."
+   "8:20 is 20 minutes past 8.",
+   "Count in 5s from 12: 5, 10, 15, 20. Draw the long hand there.",
+   "The short hand goes between 8 and 9. It is a little past 8.",
+   "So draw both hands: the long hand points to 4, and the short hand is between 8 and 9."
   ],
-  "why": "40 minutes past 10: the long hand counts the minutes, and the short hand has gone past 10.",
+  "why": "20 minutes past 8: the long hand counts the minutes, and the short hand has gone past 8.",
   "say": [
    "The long hand shows the minutes.",
    "The short hand shows the hour.",
-   "Draw 10:40."
+   "Draw 8:20."
   ],
-  "answer": "The long hand points to 8. The short hand is between 10 and 11.",
-  "note": "Exit key is empty on the card; the time 10:40 is read from the card’s clock.",
-  "keep": [{"k": "own"}, {"k": "own", "crop": [0, -18, 420, 242], "marks": [["t", 355.0, 9.5, "5", "o", 24], ["t", 394.5, 49.0, "10", "o", 24], ["t", 409.0, 103.0, "15", "o", 24], ["t", 394.5, 157.0, "20", "o", 24], ["t", 355.0, 196.5, "25", "o", 24], ["t", 301.0, 211.0, "30", "o", 24], ["t", 247.0, 196.5, "35", "o", 24], ["t", 207.5, 157.0, "40", "o", 24], ["dot", 228.3, 145.0, "r"], ["arrow", 301, 103, 243.8, 136.0, "r"]]}, {"k": "own", "crop": [0, -18, 420, 242], "marks": [["arrow", 301, 103, 243.8, 136.0, "r"], ["t", 352, 30, "", "k", 20], ["path", "M301 103L247.3 72.0L270.0 49.3z", "y"]]}, {"k": "own", "crop": [0, -18, 420, 242], "marks": [["arrow", 301, 103, 243.8, 136.0, "r"], ["line", 301, 103, 275.3, 72.4, "b"]]}]
+  "answer": "The long hand points to 4. The short hand is between 8 and 9.",
+  "note": "Exit key is empty on the card; the time 8:20 is read from the card’s clock.",
+  "keep": [{"k": "own"}, {"k": "gk", "p": [["clk", 12, 20, {"a": [0, 20], "lab": "20 minutes past", "r": 100}]]}, {"k": "gk", "p": [["clk", 8, 20, {"lab": "a little past 8", "r": 100}]]}, {"k": "gk", "p": [["row", ["clk", 8, 20, {"r": 100}], ["dig", "8:20"]]]}]
  },
  "exit-1": {
   "goal": "We find: what time the clock shows.",

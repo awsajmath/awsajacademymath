@@ -17,16 +17,17 @@
  "warm-1": {
   "goal": "We find: 462 rounded to the nearest 100.",
   "steps": [
-   "462 is between 400 and 500.",
-   "Mark halfway: 450.",
-   "462 is after halfway.",
-   "462 is nearer 500 than 400.",
+   "Circle the hundreds digit: 4.",
+   "Underline its neighbor: 6. The neighbor decides.",
+   "Look at 6. Is it 4 or less, or 5 or more? || 6 is 5 or more. Up the score.",
+   "4 hundreds and 1 more is how many? || 5 hundreds.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 462 rounds to 500."
   ],
   "why": "462 is after halfway, 450, so it is nearer 500.",
   "say": [
-   "462 is between 400 and 500.",
-   "It is after halfway.",
+   "6 is 5 or more.",
+   "Up the score.",
    "462 rounds to 500."
   ],
   "answer": "462 rounds to 500."
@@ -114,7 +115,8 @@
    "2/4 is equal to 1/2.",
    "Circle 2/4."
   ],
-  "answer": "2/4 is equal to 1/2."
+  "answer": "2/4 is equal to 1/2.",
+  "keep": [{"k": "gk", "p": [["opt", ["2/4", "2/3", "1/3"], {}]]}, 0, {"k": "gk", "p": [["fr", [[1, 2, "1/2"], [0, 4, ""]]]]}, {"k": "gk", "p": [["fr", [[1, 2, "1/2"], [2, 4, "2/4", "g"]]]]}, {"k": "gk", "p": [["fr", [[1, 2, "1/2"], [2, 4, "2/4", "g"]]], ["eq", "1/2 = {b:2/4}", 36], ["opt", [["2/4", "now"], "2/3", "1/3"], {}]]}]
  },
  "wedo-0": {
   "goal": "We find: all the subtractions that check 271 + 516 = 787.",
@@ -131,7 +133,8 @@
    "787 − 271 = 516.",
    "787 − 516 = 271."
   ],
-  "answer": "787 − 271 and 787 − 516 check it."
+  "answer": "787 − 271 and 787 − 516 check it.",
+  "keep": [0, {"k": "gk", "p": [["bar", [["", [[271, "271", "r"], [516, "516", "b"]]]], {"top": "787"}], ["eq", "787 − 271 = {b:516}", 36]]}, {"k": "gk", "p": [["bar", [["", [[271, "271", "r"], [516, "516", "b"]]]], {"top": "787"}], ["eq", "787 − 516 = {b:271}", 36]]}, {"k": "gk", "p": [["bar", [["", [[271, "271", "r"], [516, "516", "b"]]]], {"top": "787"}], ["opt", ["787 − 271", ["516 − 271", "now"], ["271 − 787", "now"], "787 − 516"], {"per": 2}]]}, {"k": "gk", "p": [["bar", [["", [[271, "271", "r"], [516, "516", "b"]]]], {"top": "787"}], ["opt", ["787 − 271", "516 − 271", "271 − 787", "787 − 516"], {"per": 2}], ["eq", "787 − 271 = {b:516}", 28], ["eq", "787 − 516 = {b:271}", 28]]}]
  },
  "wedo-1": {
   "goal": "We find: all the additions that check 2,364 − 1,202 = 1,162.",
@@ -148,7 +151,8 @@
    "Part + part = whole.",
    "Add in any order."
   ],
-  "answer": "1,162 + 1,202 and 1,202 + 1,162 check it."
+  "answer": "1,162 + 1,202 and 1,202 + 1,162 check it.",
+  "keep": [0, {"k": "gk", "p": [["bar", [["", [[1202, "1,202", "r"], [1162, "1,162", "b"]]]], {"top": "2,364"}], ["eq", "1,162 + 1,202 = {b:2,364}", 36]]}, {"k": "gk", "p": [["bar", [["", [[1202, "1,202", "r"], [1162, "1,162", "b"]]]], {"top": "2,364"}], ["eq", "1,202 + 1,162 = {b:2,364}", 36]]}, {"k": "gk", "p": [["bar", [["", [[1202, "1,202", "r"], [1162, "1,162", "b"]]]], {"top": "2,364"}], ["opt", [["2,364 + 1,202", "now"], "1,162 + 1,202", ["2,364 + 1,162", "now"], "1,202 + 1,162"], {"per": 2}]]}, {"k": "gk", "p": [["bar", [["", [[1202, "1,202", "r"], [1162, "1,162", "b"]]]], {"top": "2,364"}], ["opt", ["2,364 + 1,202", "1,162 + 1,202", "2,364 + 1,162", "1,202 + 1,162"], {"per": 2}], ["eq", "1,162 + 1,202 = {b:2,364}", 28], ["eq", "1,202 + 1,162 = {b:2,364}", 28]]}]
  },
  "youdo-2": {
   "goal": "We find: which subtraction checks 1,574 + 3,432 = 5,006?",
@@ -164,7 +168,8 @@
    "Whole take away part.",
    "5,006 − 3,432 = 1,574."
   ],
-  "answer": "a) 5,006 − 3,432 checks it."
+  "answer": "a) 5,006 − 3,432 checks it.",
+  "keep": [0, {"k": "gk", "p": [["bar", [["", [[1574, "1,574", "r"], [3432, "3,432", "b"]]]], {"top": "5,006"}], ["eq", "5,006 − 3,432 = {b:1,574}", 36]]}, {"k": "gk", "p": [["bar", [["", [[1574, "1,574", "r"], [3432, "3,432", "b"]]]], {"top": "5,006"}], ["opt", ["a) 5,006 − 3,432", ["b) 3,432 − 1,574", "now"], ["c) 5,006 + 1,574", "now"]], {"per": 2}]]}, {"k": "gk", "p": [["bar", [["", [[1574, "1,574", "r"], [3432, "3,432", "b"]]]], {"top": "5,006"}], ["opt", ["a) 5,006 − 3,432", "b) 3,432 − 1,574", "c) 5,006 + 1,574"], {"per": 2}], ["eq", "5,006 − 3,432 = {b:1,574}", 28]]}]
  },
  "youdo-3": {
   "goal": "We find: is Sara right? 1,105 + 1,306 = ?",
@@ -216,7 +221,8 @@
    "4,014 + 1,189 = 5,203.",
    "My check matches."
   ],
-  "answer": "5,203 − 1,189 = 4,014 and 4,014 + 1,189 = 5,203."
+  "answer": "5,203 − 1,189 = 4,014 and 4,014 + 1,189 = 5,203.",
+  "keep": [-1, -1, -1, -1, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["", "1", "1", ""], ["4", "0", "1", "4"], ["1", "1", "8", "9"], ["5", "2", "0", "3"]], {"names": ["exchange", "4,014", "+ 1,189", "="]}], ["eq", "4,014 + 1,189 = 5,203", 30]]}, {"k": "gk", "p": [["eq", "5,203 − 1,189 = {b:4,014}", 32], ["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["", "1", "1", ""], ["4", "0", "1", "4"], ["1", "1", "8", "9"], ["5", "2", "0", "3"]], {"names": ["exchange", "4,014", "+ 1,189", "="]}], ["eq", "Check: 4,014 + 1,189 = {b:5,203}", 28]]}]
  },
  "youdo-7": {
   "goal": "We find: 6,004 − 729 = ? and check it.",
@@ -234,7 +240,8 @@
    "5,275 + 729 = 6,004.",
    "My check matches."
   ],
-  "answer": "6,004 − 729 = 5,275 and 5,275 + 729 = 6,004."
+  "answer": "6,004 − 729 = 5,275 and 5,275 + 729 = 6,004.",
+  "keep": [-1, -1, -1, -1, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["1", "1", "1", ""], ["5", "2", "7", "5"], ["", "7", "2", "9"], ["6", "0", "0", "4"]], {"names": ["exchange", "5,275", "+ 729", "="]}], ["eq", "5,275 + 729 = 6,004", 30]]}, {"k": "gk", "p": [["eq", "6,004 − 729 = {b:5,275}", 32], ["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["1", "1", "1", ""], ["5", "2", "7", "5"], ["", "7", "2", "9"], ["6", "0", "0", "4"]], {"names": ["exchange", "5,275", "+ 729", "="]}], ["eq", "Check: 5,275 + 729 = {b:6,004}", 28]]}]
  },
  "youdo-6": {
   "goal": "We find: why is 1,570 wrong in 627 + ? = 943?",
@@ -504,5 +511,22 @@
   ],
   "answer": "No. 2,317 + 1,195 = 3,512, not 3,412.",
   "keep": [{"k": "bar", "rows": [{"parts": [[2317, "2,317", "b"], [1195, "1,195", "g"]], "top": "3,412 ?"}]}, {"k": "col", "op": "+", "rows": ["2,317", "1,195"], "ans": "___2", "heads": true, "hi": [0], "carry": {"1": "1"}}, {"k": "col", "op": "+", "rows": ["2,317", "1,195"], "ans": "_512", "heads": true, "hi": [1, 2], "carry": {"1": "1", "2": "1"}}, {"k": "col", "op": "+", "rows": ["2,317", "1,195"], "ans": "3,512", "heads": true, "carry": {"1": "1", "2": "1"}}, [{"k": "eq", "rows": [["3,512", "the check"], ["3,412", "what Mo started with"]], "h": 210}, {"k": "gk", "p": [["opt", ["Yes", ["No", "now"]], {"per": 2}]]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: the 4 facts for the bar.",
+  "steps": [
+   "The whole is 5,794. The parts are 2,740 and 3,054.",
+   "Part + part = whole. Add the parts in 2 orders.",
+   "Whole − part = the other part. Take away each part.",
+   "So the bar gives 4 facts: 2 with + and 2 with −."
+  ],
+  "why": "One bar shows adding the parts and taking a part away.",
+  "say": [
+   "Part and part make the whole.",
+   "Whole take away part leaves part."
+  ],
+  "answer": "The bar gives 4 facts.",
+  "pic": {"fp": "1atlj6h", "first": true, "make": [["Take 1 long strip for 5,794. Take 2 short strips for 2,740 and 3,054.", {"k": "bar", "rows": [{"lab": "Whole", "parts": [[5794, "5,794", "g"]]}, {"lab": "Parts", "parts": [[2740, "2,740", "p"], [3054, "3,054", "o"]]}]}], ["Turn the short strips around. Is the whole still the same length?", {"k": "bar", "rows": [{"lab": "Whole", "parts": [[5794, "5,794", "g"]]}, {"lab": "Parts", "parts": [[3054, "3,054", "o"], [2740, "2,740", "p"]]}]}], ["Lift the 2,740 strip off the long strip. Which part is left? Do it with 3,054 too.", {"k": "bar", "rows": [{"lab": "Whole", "parts": [[5794, "5,794", "g"]]}, {"lab": "Lift off", "parts": [[2740, "2,740", "p"], [3054, "?", "y"]]}]}]], "see": [["Look at the bar. The top is the whole. The bottom has 2 parts.", {"k": "own", "marks": [["path", "M6 6H442V54H6Z", "r"]]}], ["Join the 2 parts to make 5,794. You can start with either part.", [{"k": "own"}, {"k": "eq", "rows": ["? + ? = 5,794", "? + ? = 5,794"]}]], ["Cross out one part: 2,740. The whole take away this part leaves the other part.", [{"k": "own", "marks": [["x", 8, 64, 200, 44]]}, {"k": "eq", "rows": ["5,794 − ? = ?"]}]], ["Now cross out 3,054. The whole take away this part leaves the other part.", [{"k": "own", "marks": [["x", 216, 64, 224, 44]]}, {"k": "eq", "rows": ["5,794 − ? = ?"]}]], ["So write 2 addition facts and 2 subtraction facts for this bar.", [{"k": "own", "h": 130}, {"k": "cards", "items": ["? + ?", "? + ?", "? − ?", "? − ?"], "w": 2}]]], "write": [{"k": "own", "marks": [["path", "M6 6H442V54H6Z", "r"]]}, [{"k": "own", "h": 170}, {"k": "eq", "rows": ["2,740 + 3,054 = 5,794", "3,054 + 2,740 = 5,794"], "size": 32}], [{"k": "own", "h": 170}, {"k": "eq", "rows": ["5,794 − 2,740 = 3,054", "5,794 − 3,054 = 2,740"], "size": 32}], [{"k": "own", "h": 120}, {"k": "eq", "rows": ["2,740 + 3,054 = 5,794", "3,054 + 2,740 = 5,794", "5,794 − 2,740 = 3,054", "5,794 − 3,054 = 2,740"], "size": 26}]]},
+  "ask": "Write the fact family for the bar. // [2,740] + [3,054] = [5,794] , [3,054] + [2,740] = [5,794] // [5,794] − [2,740] = [3,054] , [5,794] − [3,054] = [2,740]"
  }
 }

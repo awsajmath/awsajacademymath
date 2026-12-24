@@ -1,0 +1,14 @@
+{
+ "id": "G2_Partition_numbers_to_100",
+ "module": "g2_partition_numbers_to_100",
+ "swap": [
+  [
+   "youdo-2",
+   "youdo-11"
+  ]
+ ],
+ "answers3": {
+  "ask": "What goes with 40 to make 52?",
+  "mistake": "Writes 2 for 3: uses the ones of 52. 40 + 12 = 52."
+ }
+}

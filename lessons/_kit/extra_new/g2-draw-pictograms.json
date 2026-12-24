@@ -1,0 +1,563 @@
+{
+ "id": "G2_Draw_pictograms",
+ "module": "g2_draw_pictograms",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Use the picture graph. 1. Find how many children voted. 2. Find how many more chose green than yellow.\", svg=pictogram([\"blue\", \"yellow\", \"green\", \"red\"], [5, 3, 7, 4], key=\"1 vote\", head=(\"Color\", \"Votes\"), slots=7, slot=False), work=fr(\"1. {S} children\").replace(\"></span>\", ' data-an=\"19\"></span>') + fr(\"2. {S} more\").replace(\"></span>\", ' data-an=\"4\"></span>'), multistep=True,\n a=\"1. 5 + 3 + 7 + 4 = 19 children. 2. 7 − 3 = 4 more\", notes=\"2 steps: total first (add every row), then the difference (7 − 3).\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [5, 3, 7, 4], &quot;answer&quot;: 19}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;compare&quot;, &quot;bars&quot;: [{&quot;label&quot;: &quot;green&quot;, &quot;value&quot;: 7}, {&quot;label&quot;: &quot;yellow&quot;, &quot;value&quot;: 3}], &quot;diff&quot;: &quot;?&quot;, &quot;answer&quot;: 4}]\"></div><h4>Introduce</h4><p>In this problem we answer 2 questions.</p><h4>Teaching point</h4><p>Total first: 5 + 3 + 7 + 4 = 19. Then the difference: 7 − 3 = 4.</p><h4>How to do it</h4><ol><li>1. Add every row: 19.</li><li>2. Green 7, yellow 3.</li><li>7 − 3 = 4.</li></ol><h4>ELL access</h4><p>Students say: “*In all* means add. / *How many more* / means compare. | 5 + 3 + 7 + 4 / = [19] children. / 7 − 3 = [4] more.”</p><h4>Tier 2-3 access</h4><p>Fewer: do question 2 only, 7 − 3. Then add 5 + 3 first for question 1.</p><h4>Watch for</h4><p>Adding for how many more. Response: “More is the difference.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barchart&quot;, &quot;cats&quot;: [&quot;blue&quot;, &quot;yellow&quot;, &quot;green&quot;, &quot;red&quot;], &quot;vals&quot;: [5, 3, 7, 4], &quot;showValues&quot;: true}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;compare&quot;, &quot;bars&quot;: [{&quot;label&quot;: &quot;green&quot;, &quot;value&quot;: 7}, {&quot;label&quot;: &quot;yellow&quot;, &quot;value&quot;: 3}], &quot;diff&quot;: &quot;?&quot;, &quot;answer&quot;: 4, &quot;unit&quot;: &quot;children&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build a cube tower for each row: 5, 3, 7 and 4.</li><li>Count all the cubes.</li><li>Stand the green tower by the yellow tower.</li><li>Count the extra green cubes.</li></ol><h5>Visual</h5><ol><li>Count the circles in each row.</li><li>Write the number at the end of each row.</li><li>Add the 4 numbers.</li><li>Circle the extra circles in the green row.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;pictogram&quot;, &quot;cats&quot;: [&quot;blue&quot;, &quot;yellow&quot;, &quot;green&quot;, &quot;red&quot;], &quot;vals&quot;: [5, 3, 7, 4], &quot;key&quot;: 1, &quot;icon&quot;: &quot;circle&quot;, &quot;unit&quot;: &quot;vote&quot;}]\"></div><h5>Teacher words</h5><p>“Put together every row: add. Compare: find the gap.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pictogram&quot;, &quot;cats&quot;: [&quot;blue&quot;, &quot;yellow&quot;, &quot;green&quot;, &quot;red&quot;], &quot;vals&quot;: [5, 3, 7, 4], &quot;key&quot;: 1}, {&quot;k&quot;: &quot;tally&quot;, &quot;cats&quot;: [&quot;blue&quot;, &quot;yellow&quot;, &quot;green&quot;, &quot;red&quot;], &quot;counts&quot;: [5, 3, 7, 4]}, {&quot;k&quot;: &quot;barchart&quot;, &quot;cats&quot;: [&quot;blue&quot;, &quot;yellow&quot;, &quot;green&quot;, &quot;red&quot;], &quot;vals&quot;: [5, 3, 7, 4], &quot;showValues&quot;: true}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Blue 5, yellow 3, green 7 and red 4 votes: show each answer, one at a time.&quot;, &quot;steps&quot;: [{&quot;prompt&quot;: &quot;How many children voted?&quot;, &quot;choices&quot;: [19, 20, 21], &quot;answer&quot;: 20, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;How many more chose yellow than red?&quot;, &quot;choices&quot;: [4, 5, 6], &quot;answer&quot;: 5, &quot;card&quot;: &quot;fingers&quot;}], &quot;correct_when&quot;: &quot;Shows 19, then 4: 1. 5 + 3 + 7 + 4 = 19 children. 2. 7 \\u2212 3 = 4 more&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;pictogram&quot;, &quot;cats&quot;: [&quot;blue&quot;, &quot;yellow&quot;, &quot;green&quot;, &quot;red&quot;], &quot;vals&quot;: [5, 3, 7, 4], &quot;key&quot;: 1}, &quot;choices&quot;: [18, 19, 20], &quot;answer&quot;: 19, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how many children voted, and how many more chose green than yellow.",
+    "steps": [
+     "Count each row: blue 5, yellow 3, green 7, red 4.",
+     "For question 1, add: 5 + 3 = 8. 8 + 7 = 15. Then add 4.",
+     "For question 2, take the yellow votes away from the green votes.",
+     "So 15 + 4 = 19 children voted. 7 − 3 = 4 more chose green."
+    ],
+    "why": "All the children means add every row. How many more means find the difference.",
+    "say": [
+     "Add every row.",
+     "How many more means subtract.",
+     "19 children. 4 more for green."
+    ],
+    "answer": "19 children voted. 4 more children chose green than yellow.",
+    "pic": {
+     "make": [
+      [
+       "Make a tower of cubes for each row: 5, 3, 7 and 4.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "blue",
+          "n": [
+           5,
+           1,
+           "",
+           "b"
+          ]
+         },
+         {
+          "lab": "yellow",
+          "n": [
+           3,
+           1,
+           "",
+           "y"
+          ]
+         },
+         {
+          "lab": "green",
+          "n": [
+           7,
+           1,
+           "",
+           "g"
+          ]
+         },
+         {
+          "lab": "red",
+          "n": [
+           4,
+           1,
+           "",
+           "r"
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Join blue and yellow: 5 + 3 = ?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "?",
+          "parts": [
+           [
+            5,
+            "5",
+            "b"
+           ],
+           [
+            3,
+            "3",
+            "y"
+           ]
+          ]
+         },
+         {
+          "parts": [
+           [
+            7,
+            "7",
+            "g"
+           ]
+          ]
+         },
+         {
+          "parts": [
+           [
+            4,
+            "4",
+            "r"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Join blue and yellow: 5 + 3 = 8. Then join the other towers too. Count all the cubes.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "8",
+          "parts": [
+           [
+            5,
+            "5",
+            "b"
+           ],
+           [
+            3,
+            "3",
+            "y"
+           ]
+          ]
+         },
+         {
+          "parts": [
+           [
+            7,
+            "7",
+            "g"
+           ]
+          ]
+         },
+         {
+          "parts": [
+           [
+            4,
+            "4",
+            "r"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Put green next to yellow. Find the extra green cubes.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "green",
+          "n": [
+           7,
+           1,
+           "",
+           "g"
+          ]
+         },
+         {
+          "lab": "yellow",
+          "n": [
+           3,
+           1,
+           "",
+           "y"
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the key. 1 circle is 1 vote. Each child has 1 vote.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M256,2 h243 v56 h-243 Z",
+          "r"
+         ]
+        ],
+        "crop": [
+         -2,
+         -2,
+         505,
+         376
+        ]
+       }
+      ],
+      [
+       "Count each row. How many votes?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          527,
+          158,
+          "?",
+          "r",
+          26
+         ],
+         [
+          "t",
+          527,
+          218,
+          "?",
+          "r",
+          26
+         ],
+         [
+          "t",
+          527,
+          278,
+          "?",
+          "r",
+          26
+         ],
+         [
+          "t",
+          527,
+          338,
+          "?",
+          "r",
+          26
+         ]
+        ],
+        "crop": [
+         -2,
+         -2,
+         559,
+         376
+        ]
+       }
+      ],
+      [
+       "Blue has 5 votes, yellow 3, green 7 and red 4.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          527,
+          158,
+          "5",
+          "r",
+          26
+         ],
+         [
+          "t",
+          527,
+          218,
+          "3",
+          "r",
+          26
+         ],
+         [
+          "t",
+          527,
+          278,
+          "7",
+          "r",
+          26
+         ],
+         [
+          "t",
+          527,
+          338,
+          "4",
+          "r",
+          26
+         ]
+        ],
+        "crop": [
+         -2,
+         -2,
+         559,
+         376
+        ]
+       }
+      ],
+      [
+       "Question 1 asks for all the children. Jump 5, then 3. 5 + 3 = ?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           527,
+           158,
+           "5",
+           "r",
+           26
+          ],
+          [
+           "t",
+           527,
+           218,
+           "3",
+           "r",
+           26
+          ],
+          [
+           "t",
+           527,
+           278,
+           "7",
+           "r",
+           26
+          ],
+          [
+           "t",
+           527,
+           338,
+           "4",
+           "r",
+           26
+          ]
+         ],
+         "crop": [
+          -2,
+          -2,
+          559,
+          376
+         ],
+         "h": 170
+        },
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 20,
+         "step": 1,
+         "lab": [
+          0,
+          5
+         ],
+         "ask": [
+          8
+         ],
+         "jumps": [
+          [
+           0,
+           5,
+           "blue"
+          ],
+          [
+           5,
+           8,
+           "yellow"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "5 + 3 = 8. Jump 7 more, then 4 more. Where do you land?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           527,
+           158,
+           "5",
+           "r",
+           26
+          ],
+          [
+           "t",
+           527,
+           218,
+           "3",
+           "r",
+           26
+          ],
+          [
+           "t",
+           527,
+           278,
+           "7",
+           "r",
+           26
+          ],
+          [
+           "t",
+           527,
+           338,
+           "4",
+           "r",
+           26
+          ]
+         ],
+         "crop": [
+          -2,
+          -2,
+          559,
+          376
+         ],
+         "h": 170
+        },
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 20,
+         "step": 1,
+         "lab": [
+          0,
+          5,
+          8
+         ],
+         "ask": [
+          19
+         ],
+         "jumps": [
+          [
+           0,
+           5,
+           "blue"
+          ],
+          [
+           5,
+           8,
+           "yellow"
+          ],
+          [
+           8,
+           15,
+           "green"
+          ],
+          [
+           15,
+           19,
+           "red"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Question 2 is about green and yellow. Match the 2 rows. The circles after the red line are extra.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          527,
+          218,
+          "3",
+          "r",
+          26
+         ],
+         [
+          "t",
+          527,
+          278,
+          "7",
+          "r",
+          26
+         ],
+         [
+          "line",
+          288,
+          190,
+          288,
+          306,
+          "r"
+         ],
+         [
+          "path",
+          "M290,254 h195.2 v48 h-195.2 Z",
+          "g"
+         ]
+        ],
+        "crop": [
+         -2,
+         -2,
+         559,
+         376
+        ]
+       }
+      ],
+      [
+       "So write the 2 answers.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           527,
+           158,
+           "5",
+           "r",
+           26
+          ],
+          [
+           "t",
+           527,
+           218,
+           "3",
+           "r",
+           26
+          ],
+          [
+           "t",
+           527,
+           278,
+           "7",
+           "r",
+           26
+          ],
+          [
+           "t",
+           527,
+           338,
+           "4",
+           "r",
+           26
+          ]
+         ],
+         "crop": [
+          -2,
+          -2,
+          559,
+          376
+         ],
+         "h": 200
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "5 + 3 + 7 + 4 = ?",
+          "7 − 3 = ?"
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "1myqouy"
+    }
+   },
+   "g3": {
+    "say": "Put together to find all; compare to find how many more.",
+    "ask": "How many children voted?",
+    "right": "1. 5 + 3 + 7 + 4 = 19 children. 2. 7 − 3 = 4 more",
+    "mistake": "2: writes 10: adds 7 and 3 instead of finding the difference."
+   },
+   "materials": "19 linking cubes"
+  }
+ ]
+}

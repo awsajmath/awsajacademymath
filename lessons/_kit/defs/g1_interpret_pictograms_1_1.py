@@ -140,7 +140,7 @@ attach(L, {
           "Point to each row.", "Writing 1. Response: “How many squares?”", tools=[CT(0)]),
         N("In this problem we add 2 rows.", "Egg or chicken: 5 + 3 = 8.", ["Egg 5.", "Chicken 3.", "5 + 3 = 8."], "Frame: “8 children chose egg or chicken.”",
           "Count on from 5.", "Subtracting. Response: “Egg or chicken: put them together.”", tools=[PT([5, 3])]),
-        N("In this problem we find altogether.", "Add every row: 5 + 2 + 0 = 7.", ["Butterfly 5.", "Ladybird 2.", "Ant 0.", "5 + 2 + 0 = 7."],
+        N("In this problem we find altogether.", "Add every row: 5 + 2 + 0 = 7.", ["Butterfly 5.", "Ladybug 2.", "Ant 0.", "5 + 2 + 0 = 7."],
           "Frame: “Altogether they saw 7 insects.”", "Count on.", "Writing 5 (one row). Response: “Altogether: every row.”", tools=[PT([5, 2, 0])]),
     ],
     "youdo": [

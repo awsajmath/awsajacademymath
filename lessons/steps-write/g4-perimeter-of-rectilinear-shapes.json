@@ -18,7 +18,7 @@
   "goal": "We find: the perimeter of the shape.",
   "steps": [
    "Count the square sides on each side: 2, 4, 3, 2, 5, 6.",
-   "Count the sides as you go round. Write how many.",
+   "Count the sides as you go around. Write how many.",
    "Tick each side as you add it: 2 + 4 = 6. 6 + 3 = 9.",
    "Keep going: 9 + 2 = 11. 11 + 5 = 16.",
    "So 16 + 6 = 22. The shape has 6 sides. The perimeter is 22 cm."
@@ -279,16 +279,17 @@
  "warm-1": {
   "goal": "We find: 6,250 rounded to the nearest 1,000.",
   "steps": [
-   "6,250 is between 6,000 and 7,000.",
-   "Mark halfway: 6,500.",
-   "6,250 is before halfway.",
-   "6,250 is nearer 6,000 than 7,000.",
+   "Circle the thousands digit: 6.",
+   "Underline its neighbor: 2. The neighbor decides.",
+   "Look at 2. Is it 4 or less, or 5 or more? || 2 is 4 or less. Let it rest.",
+   "The thousands digit stays the same: 6.",
+   "Every digit to the right of the thousands becomes 0.",
    "So 6,250 rounds to 6,000."
   ],
   "why": "6,250 is before halfway, 6,500, so it is nearer 6,000.",
   "say": [
-   "6,250 is between 6,000 and 7,000.",
-   "It is before halfway.",
+   "2 is 4 or less.",
+   "Let it rest.",
    "6,250 rounds to 6,000."
   ],
   "answer": "6,250 rounds to 6,000."
@@ -396,8 +397,8 @@
  "youdo-7": {
   "goal": "We decide: do A and B have the same perimeter?",
   "steps": [
-   "Go round A: 4 + 1 + 2 + 3 + 6 + 4 = 20.",
-   "Go round B and compare it with A.",
+   "Go around A: 4 + 1 + 2 + 3 + 6 + 4 = 20.",
+   "Go around B and compare it with A.",
    "So B is 6 + 4 + 6 + 4 = 20. Both are 20 cm. Circle True."
   ],
   "why": "The 2 cut sides move out and make the rectangle. The distance around stays the same.",
@@ -412,7 +413,7 @@
    "make": [
     ["Cut rectangle B from grid paper: 6 cm by 4 cm.", {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 4], [0, 4]], "sides": ["6 cm", "4 cm", "6 cm", "4 cm"], "grid": true, "c": "y", "t": "B"}]}],
     ["Cut one more. Cut a small piece from its corner, 2 cm by 1 cm. This is A.", {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 3], [4, 3], [4, 4], [0, 4]], "sides": ["6 cm", "3 cm", "", "", "4 cm", "4 cm"], "grid": true, "c": "y", "t": "A"}]}],
-    ["Put a string round A. Put a string round B. Compare the 2 strings.", {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 3], [4, 3], [4, 4], [0, 4]], "sides": ["", "", "", "", "", ""], "grid": true, "c": "y", "t": "A", "trace": [0, 1, 2, 3, 4, 5]}, {"p": [[0, 0], [6, 0], [6, 4], [0, 4]], "sides": ["", "", "", ""], "grid": true, "c": "y", "t": "B", "trace": [0, 1, 2, 3]}]}]
+    ["Put a string around A. Put a string round B. Compare the 2 strings.", {"k": "shape", "shapes": [{"p": [[0, 0], [6, 0], [6, 3], [4, 3], [4, 4], [0, 4]], "sides": ["", "", "", "", "", ""], "grid": true, "c": "y", "t": "A", "trace": [0, 1, 2, 3, 4, 5]}, {"p": [[0, 0], [6, 0], [6, 4], [0, 4]], "sides": ["", "", "", ""], "grid": true, "c": "y", "t": "B", "trace": [0, 1, 2, 3]}]}]
    ],
    "see": [
     ["Look at A and B. A has a corner cut out.", {"k": "own", "marks": [], "crop": [0, 0, 874, 344]}],

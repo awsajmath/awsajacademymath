@@ -20,11 +20,12 @@
   "90358f10c2": "Fewer: do 32 ÷ 8 only. Count the parts of the bar.",
   "3207a3bdf6": "Fewer: check 80 ÷ 8 = 10 and 8 ÷ 8 = 0 only. Ask, how many 8s in 8?",
   "95347f7823": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "384a5ab30f": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "569d73abcc": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "4647f45a64": "Act it out: share 8 counters onto 8 plates. Count 1 plate.",
-  "f80f5a075f": "Give the fact: 6 × 8 = 48 is written. Student says 48 ÷ 8.",
+  "7b546d5e35": "Give the fact: 6 × 8 = 48 is written. Student says 48 ÷ 8.",
   "a47afa6e89": "Choice of 2: show only a) and b) 7. Give the fact: 7 × 8 = 56.",
   "bc428c4048": "Smaller: 40 pencils in boxes of 8 first (5). Then 72.",
-  "e1525ac165": "Give the first step: 50 − 2 = 48 is written. Student makes groups of 8."
+  "e1525ac165": "Give the first step: 50 − 2 = 48 is written. Student makes groups of 8.",
+  "deb4bf2842": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

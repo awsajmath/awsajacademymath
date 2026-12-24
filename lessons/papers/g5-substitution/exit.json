@@ -21,19 +21,19 @@
   {
    "id": "G5_Substitution-exit-1",
    "n": 1,
-   "prompt": "a = 4. Find the value of 3a + 1. Show the substitution.",
+   "prompt": "a = 6. Find the value of 5a + 2. Show the substitution.",
    "kind": "text",
-   "answer_line": "3 × 4 = ___\n3a + 1 = ___",
-   "read_aloud": "Say: \"a = 4. Find the value of 3a + 1. Show the substitution.\"",
+   "answer_line": "5 × 6 = ___\n5a + 2 = ___",
+   "read_aloud": "Say: \"a = 6. Find the value of 5a + 2. Show the substitution.\"",
    "ccss": "5.OA.A.2, 6.EE.A.2.C",
    "source_lesson": {
     "title": "Substitution",
     "url": "lessons/g5-substitution/",
     "problem": "Exit 1"
    },
-   "answer": "12; 13",
-   "answer_full": "12; 13",
-   "work": "<p class=\"frame\">3 × 4 = <span class=\"box\"></span></p><p class=\"frame\">3a + 1 = <span class=\"box\"></span></p>",
+   "answer": "30; 32",
+   "answer_full": "30; 32",
+   "work": "<p class=\"frame\">5 × 6 = <span class=\"box\"></span></p><p class=\"frame\">5a + 2 = <span class=\"box\"></span></p>",
    "teacher": {
     "introduce": "In this problem we substitute 1 letter.",
     "ell": "Read the question aloud.",

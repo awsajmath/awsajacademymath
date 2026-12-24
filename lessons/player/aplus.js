@@ -124,13 +124,71 @@
     body.appendChild(hdr);
     // Back (Tim, 29 Nov): to the exact place on the website the teacher opened this lesson from (index.html saves it in
     // localStorage awsajReturn: the page, its grade / tab / unit are remembered by the site itself, plus the scroll)
-    function goBack() {
-      let href = new URL('../../index.html', location.href).href;
-      try { const r = JSON.parse(localStorage.getItem('awsajReturn') || 'null'); if (r && r.href && new URL(r.href).origin === location.origin && Date.now() - (r.t || 0) < 864e5) href = r.href; } catch (x) { }
-      try { sessionStorage.setItem('awsajBack', '1'); } catch (x) { }
-      location.href = href;
+    // Re-audit 23 Dec (S08, option A): Back names its target ("Back to the Tigers week", "Back to Grade 3", "Back to Home").
+    // backTarget() says where Back goes and what it is called:
+    //  - opened from another page of the site that is not Home (a strand page, Number Fluency, ...): that page (document.referrer),
+    //    kept for this tab in sessionStorage awsajBackTo so the next lesson opened from the player still goes back there;
+    //  - opened from the website (index.html): awsajReturn as before; its name is awsajReturn.label when the site saves one,
+    //    else read from the site's view (localStorage awsaj_route: null = Home, {g} = a grade, {p} = a page);
+    //  - else Home.
+    const SITE_PAGES = { track: 'My Teaching', assess: 'Assessments', ccss: 'Common Core coverage', fluency: 'Fluency Up!', boost: 'Power Up!', howto: 'How we teach', progress: 'Progress', flashback: 'Flashback' };
+    const STRANDS = { 'counting-place-value': 'Counting and Place Value', 'addition-subtraction': 'Addition and Subtraction', 'multiplication-division-operations': 'Multiplication and Division',
+      'fractions-decimals-percentages': 'Fractions, Decimals and Percentages', measurement: 'Measurement', geometry: 'Geometry', 'statistics-data': 'Statistics and Data', 'operations-algebra': 'Operations and Algebra' };
+    const gradeWord = id => { id = String(id || '').toUpperCase(); return id === 'PK' ? 'PK4' : id === 'K' ? 'Kindergarten' : /^G\d$/.test(id) ? 'Grade ' + id.slice(1) : ''; };
+    const isSite = u => /^\/(?:.*\/)?(?:index\.html)?$/.test(u.pathname) && !/\/lessons\//.test(u.pathname);
+    const isLessonPage = u => /\/lessons\/[^/]+\/(?:index\.html|group\.html)?$/.test(u.pathname) && !/\/lessons\/intervention\/$/.test(u.pathname);
+    function pageName(u) {
+      const p = u.pathname, s = (p.match(/\/lessons\/intervention\/([a-z-]+)\//) || [])[1];
+      if (s) return STRANDS[s] || s.replace(/-/g, ' ');
+      if (/\/lessons\/intervention\/(?:index\.html)?$/.test(p)) return 'all strands';
+      if (/number-fluency\.html$/.test(p)) return 'Number Fluency';
+      if (/assess/i.test(p)) return 'Assessments';
+      return 'the last page';
     }
-    A.goBack = goBack;
+    function siteName(r) {
+      if (r && r.label) return String(r.label);
+      let v = null; try { v = JSON.parse(localStorage.getItem('awsaj_route') || 'null'); } catch (x) { }
+      if (!v) return 'Home';
+      if (v.g) return gradeWord(v.g) || 'Home';
+      if (v.p === 'track') {             // My Teaching: the week of the one group this lesson belongs to, when only one fits
+        const S = window.AwsajSeq, Q = S && S.seq ? S.seq() : null, x = Q && Q.items && Q.items[Q.cur] ? Q.items[Q.cur].it : null;
+        const grade = (x && x.g) || String(L.grade || '').toUpperCase(), strand = Q && Q.kind === 'intervention' ? Q.strand : '';
+        let gs = []; try { gs = (JSON.parse(localStorage.getItem('awsaj_my_teaching_v1') || 'null') || {}).groups || []; } catch (x) { }
+        gs = gs.filter(g => g && g.name);
+        // a grade-level group of this lesson's grade (or an Intervention group on this strand); else, when no grade-level group
+        // teaches this grade, the one Intervention group (its lessons come from lower grades: Falcons' "Count in 5s" is K)
+        let on = gs.filter(g => g.path === 'iv' ? !!strand && g.strand === strand : !!grade && g.grade === grade);
+        if (!on.length) on = gs.filter(g => g.path === 'iv');
+        return on.length === 1 ? 'the ' + on[0].name + ' week' : 'My Teaching';
+      }
+      return SITE_PAGES[v.p] || 'Home';
+    }
+    function backTarget() {
+      const home = new URL('../../index.html', location.href).href;
+      let r = null; try { r = JSON.parse(localStorage.getItem('awsajReturn') || 'null'); } catch (x) { }
+      let fresh = false; try { fresh = !!(r && r.href && new URL(r.href).origin === location.origin && Date.now() - (r.t || 0) < 864e5); } catch (x) { }
+      let ref = null; try { ref = document.referrer ? new URL(document.referrer) : null; if (ref && ref.origin !== location.origin) ref = null; } catch (x) { ref = null; }
+      if (ref && !isSite(ref) && !isLessonPage(ref)) {
+        const t = { href: ref.href, name: pageName(ref), site: false };
+        try { sessionStorage.setItem('awsajBackTo', JSON.stringify(t)); } catch (x) { }
+        return t;
+      }
+      if (ref && isSite(ref)) { try { sessionStorage.removeItem('awsajBackTo'); } catch (x) { } }
+      else { let s = null; try { s = JSON.parse(sessionStorage.getItem('awsajBackTo') || 'null'); } catch (x) { }
+        if (s && s.href && s.name) return s;
+        // a strand page opens lessons in a new tab with no referrer, but adds pw=<strand> to the address (#slides&pw=...)
+        const pw = decodeURIComponent((location.search.match(/[?&]pw=([^&#]+)/) || location.hash.match(/(?:^#|&)pw=([^&]+)/) || [])[1] || '');
+        if (STRANDS[pw]) { const t = { href: new URL('../intervention/' + pw + '/', location.href).href, name: STRANDS[pw], site: false };
+          try { sessionStorage.setItem('awsajBackTo', JSON.stringify(t)); } catch (x) { }
+          return t; } }
+      return { href: fresh ? r.href : home, name: siteName(fresh ? r : null), site: true };
+    }
+    function goBack() {
+      const t = backTarget();
+      if (t.site) try { sessionStorage.setItem('awsajBack', '1'); } catch (x) { }
+      location.href = t.href;
+    }
+    A.goBack = goBack; A.backTarget = backTarget;
     $('#apBack').onclick = goBack;
 
     const bar = h('footer', 'ap-ui'); bar.id = 'apbar';
@@ -337,8 +395,10 @@
       stage.classList.remove('ap-anim'); stage.style.transform = `translate(${U.x.toFixed(1)}px,${U.y.toFixed(1)}px) scale(${U.s.toFixed(4)})`; slideT = U;
       clearTimeout(SU.t); SU.t = setTimeout(() => N.fit(), settle == null ? 160 : settle);   // then the ink is drawn sharp at the new size
     }
+    // the smallest size: half the fit (beside the sheet the fit itself is under 0.5, and zooming out must get back to it)
+    const minS = () => Math.min(0.5, slideBase().s * 0.5);
     A.slideZoom = f => { const T = slideT; const F = T.F || slideBase().F, cx = F.x + F.w / 2, cy = F.y + F.h / 2 - HDR;
-      const s = Math.max(0.5, Math.min(6, T.s * f)); animNext = true; slideTo({ s, x: cx - (cx - T.x) / T.s * s, y: cy - (cy - T.y) / T.s * s }, 0); };
+      const s = Math.max(minS(), Math.min(6, T.s * f)); animNext = true; slideTo({ s, x: cx - (cx - T.x) / T.s * s, y: cy - (cy - T.y) / T.s * s }, 0); };
     A.fit = function () {
       if (!A.ready) return null;
       const cr = cellRect();
@@ -462,6 +522,7 @@
       // the click at the end of a drag must not focus a problem
       box.addEventListener('click', e => { if (C.noClick && Date.now() - C.noClick < 350) { e.stopImmediatePropagation(); e.stopPropagation(); e.preventDefault(); } }, true);
       box.addEventListener('wheel', e => {
+        if (document.documentElement.classList.contains('ly-both')) return;      // Both: the wheel scrolls the pages
         e.preventDefault();
         if (!C.free) C.release();
         const T = liveT(), p = loc(e);
@@ -470,7 +531,8 @@
         clearTimeout(C._wt); C._wt = setTimeout(camHTML, 120);
       }, { passive: false });
       // the box never scrolls (scrollIntoView, keepSheetPlace): the camera moves the pages
-      box.addEventListener('scroll', () => { if (box.scrollTop || box.scrollLeft) { box.scrollTop = 0; box.scrollLeft = 0; } });
+      box.addEventListener('scroll', () => { if (document.documentElement.classList.contains('ly-both')) return;      // Both (coach.js): the sheet beside the slide scrolls
+        if (box.scrollTop || box.scrollLeft) { box.scrollTop = 0; box.scrollLeft = 0; } });
       return C;
     }
     function pageRect(C, r) { const ps = C.pages(); const p = ps.find(x => x.offsetTop <= r.y + r.h / 2 && x.offsetTop + x.offsetHeight >= r.y + r.h / 2) || ps[0]; return p ? { x: 0, y: p.offsetTop, w: 794, h: p.offsetHeight } : r; }
@@ -718,7 +780,7 @@
       const part = (NAV.toc || []).find(p => p.slides.includes(N.cur()));
       return part ? part.title : (N.cur() === 0 ? 'Title' : 'Slide ' + (N.cur() + 1));
     }
-    const PCOL = { 'Warm-up': '#A4500E', 'Where we are': '#1F4E8C', Check: '#5B3F86', Learn: '#17706A', 'I Do': '#1F5FA8', 'We Do': '#2B6E2F', 'You Do': '#7A5A0B', Exit: '#A93226', XP: '#7E3480' };
+    const PCOL = { 'Warm-up': '#A4500E', 'Where we are': '#1F4E8C', Check: '#5B3F86', Learn: '#17706A', 'I Do': '#1F5FA8', 'We Do': '#2B6E2F', 'You Do': '#7A5A0B', Exit: '#A93226', XP: '#7E3480', MP: '#14325C', HW: '#1E6B2E' };
     function partColor() {
       if (view === 'slides') { const part = (NAV.toc || []).find(p => p.slides.includes(N.cur())); return (part && PCOL[part.sec]) || '#38506B'; }
       const q = N.sheetQ(), part = q && (NAV.toc || []).find(p => p.items.some(it => it.sheet === q) || (q.q && p.pfx === q.q.split('-')[0]));
@@ -1483,44 +1545,131 @@
     }
     // the pen rail (Tim, 6 Dec, layout C): one thin column at the left: Pointer, Pen, Magic pen, Zoom + −, Focus, Undo, Redo,
     // and Full screen at its foot.
-    // The Pen and the Magic pen each carry their colour dot; tapped again, each opens ITS flyout: the colours, then the
+    // The Pen and the Magic pen each carry their colour dot; tapped again, a pen turns off. The tab beside a pen that is on opens ITS flyout: the colours, then the
     // same two sliders (Size, Transparency: same order, labels, style and range), then Eraser and Clear (both act at once;
     // Undo brings them back)
     let flyOpen = null, own = 'pen';              // the open flyout ('pen' | 'magic'), and the pen the eraser belongs to
+    const RKOF = { pen: 'pen', hl: 'hl', magic: 'color' };     // each flyout's own button on the rail
     const TR = [0, 90];                           // Transparency: one range for both pens
+    /* Arrange (Tim, 23 Dec: "you should be able to reorder the pen bar", "it saves in that browser"): press and hold a button
+       on the rail, or More > Arrange the pen bar; then drag a button up or down (or the arrow keys on it). Full screen
+       stays at the foot. A button that comes later (a new pin) goes in after its usual neighbor. */
+    let arr = false, drag = null, hold = null, railIds = [];
+    const railSaved = () => { const v = LS.get('railOrder', []); return Array.isArray(v) ? v.filter(x => typeof x === 'string') : []; };
+    function railSort(ids) {
+      const out = railSaved().filter((x, i, a) => ids.includes(x) && a.indexOf(x) === i);
+      if (!out.length) return ids.slice();
+      ids.forEach((id, i) => { if (!out.includes(id)) { let k = i - 1; while (k >= 0 && !out.includes(ids[k])) k--; out.splice(k < 0 ? 0 : out.indexOf(ids[k]) + 1, 0, id); } });
+      return out;
+    }
+    function railSave(now) {
+      const old = railSaved(), q = now.slice();                  // a button that is not here now (its pin is off) keeps its place
+      LS.set('railOrder', old.map(x => now.includes(x) ? q.shift() : x).concat(q));
+    }
+    const railBtns = () => [...penPop.querySelectorAll(':scope > [data-ri]')];
+    function arrange(on) { arr = !!on; flyOpen = null; dropHold(); penPopRender(); }
+    A.arrange = arrange; A.resetRail = () => { LS.set('railOrder', []); penPopRender(); };
+    function dropHold() { if (hold) clearTimeout(hold.t); hold = null; }
+    penPop.addEventListener('pointerdown', e => {
+      const b = e.target.closest('[data-ri]'); if (!b || (e.button && e.button !== 0)) return;
+      if (!arr) { dropHold(); hold = { x: e.clientX, y: e.clientY, t: setTimeout(() => { hold = null; arrange(true); }, 650) }; return; }
+      e.preventDefault(); b.focus({ preventScroll: true });
+      drag = { b, id: e.pointerId, y: e.clientY, top: b.offsetTop }; b.classList.add('drag');
+    });
+    addEventListener('pointermove', e => {
+      if (hold && Math.hypot(e.clientX - hold.x, e.clientY - hold.y) > 12) dropHold();
+      if (!drag || e.pointerId !== drag.id) return;
+      const b = drag.b, want = drag.top + e.clientY - drag.y;     // where the finger wants the button's top to be
+      for (let n = 0; n < 40; n++) {
+        const l = railBtns(), i = l.indexOf(b), up = l[i - 1], dn = l[i + 1];
+        if (up && want < up.offsetTop + up.offsetHeight / 2 - 4) up.before(b);
+        else if (dn && want + b.offsetHeight > dn.offsetTop + dn.offsetHeight / 2 + 4) dn.after(b);
+        else break;
+      }
+      b.style.transform = `translateY(${want - b.offsetTop}px)`;
+    });
+    const dragEnd = e => {
+      dropHold(); if (!drag || e.pointerId !== drag.id) return;
+      drag.b.classList.remove('drag'); drag.b.style.transform = ''; drag = null;
+      const now = railBtns().map(b => b.dataset.ri); if (now.join() !== railSort(railIds).join()) railSave(now);
+      penPop._html = ''; penPopRender();
+    };
+    addEventListener('pointerup', dragEnd, true); addEventListener('pointercancel', dragEnd, true);
+    penPop.addEventListener('contextmenu', e => { if (e.target.closest('[data-ri]')) e.preventDefault(); });      // a long press on a touch board
+    // before every other handler of the rail: while arranging, a button only moves; the click that ends the long press does nothing
+    penPop.addEventListener('click', e => {
+      const a = e.target.closest('[data-arr]');
+      if (a) { e.stopPropagation(); if (a.dataset.arr === 'reset') A.resetRail(); else arrange(false); return; }
+      if (arr) { e.stopPropagation(); e.preventDefault(); }
+    }, true);
+    addEventListener('keydown', e => {
+      if (!arr) return;
+      if (e.key === 'Escape') { e.stopImmediatePropagation(); arrange(false); return; }
+      const b = document.activeElement && document.activeElement.closest && document.activeElement.closest('#apPen [data-ri]');
+      if (!b || (e.key !== 'ArrowUp' && e.key !== 'ArrowDown')) return;
+      e.preventDefault(); e.stopImmediatePropagation();
+      const l = railBtns().map(x => x.dataset.ri), i = l.indexOf(b.dataset.ri), k = i + (e.key === 'ArrowUp' ? -1 : 1); if (k < 0 || k >= l.length) return;
+      l.splice(k, 0, l.splice(i, 1)[0]); railSave(l); penPopRender();
+      const f = railBtns()[k]; if (f) f.focus({ preventScroll: true });
+    }, true);
+    penPop.addEventListener('scroll', () => placeTab(), { passive: true });
+    // the options tab stands beside its pen, outside the rail (the rail scrolls, so the tab is placed on the screen)
+    function placeTab() {
+      const t = penPop.querySelector('.ap-opt'), b = t && penPop.querySelector(`[data-rk=${RKOF[t.dataset.opt]}]`); if (!b) return;
+      const r = b.getBoundingClientRect(), p = penPop.getBoundingClientRect();
+      t.style.top = r.top + 'px'; t.style.height = r.height + 'px'; t.style.visibility = r.top < p.top - 4 || r.bottom > p.bottom + 4 ? 'hidden' : '';
+    }
+    addEventListener('resize', () => placeTab());
     function penPopRender() {
-      const m = curInk(), mg = m === 'color', R = P.penRange || { w: [2, 40], t: TR };
-      if (mg) own = 'magic'; else if (m === 'pen' || m === 'hl') own = 'pen';
+      if (drag) return;                             // a button is being dragged: it is drawn again when it is let go
+      const m = curInk(), mg = m === 'color', R = Object.assign({}, P.penRange || { w: [2, 40], t: TR });
+      if (mg) own = 'magic'; else if (m === 'pen' || m === 'hl') own = m;
       if (flyOpen === 'magic' && !MG) flyOpen = null;
       // each rail button carries its word (data-w) and the rail its group names: shown by the one-top-bar layout (coach.css, 44a)
-      const RW = { point: 'Pointer', pen: 'Pen', wand: 'Magic', board: 'Board', zin: 'In', zout: 'Out', undo: 'Undo', redo: 'Redo' };
+      const RW = { point: 'Pointer', pen: 'Pen', wand: 'Magic', hl: 'Highlight', board: 'Board', zin: 'In', zout: 'Out', undo: 'Undo', redo: 'Redo' };
       const rb = (i, t, on, at = '', inner = '') => `<button class="ap-ib ap-rb${on ? ' on' : ''}" type="button" ${at} data-w="${RW[i] || ''}" title="${t}" aria-label="${t}">${inner || ic(i)}</button>`;
       const rg = w => `<i class="ap-rg" aria-hidden="true">${w}</i>`;
       const sl = (k, lab, lo, hi, st) => `<label class="ap-sl"><span>${lab}</span><input type="range" data-sl="${k}" min="${lo}" max="${hi}" step="${st}" aria-label="${lab}"><output data-slo="${k}"></output></label>`;
-      const penOn = m === 'pen' || m === 'hl' || (m === 'eraser' && own === 'pen'), mgOn = mg || (m === 'eraser' && own === 'magic');
+      const HP = P.hl, penOn = m === 'pen' || (m === 'hl' && !HP) || (m === 'eraser' && own === 'pen'), hlOn = !!HP && (m === 'hl' || (m === 'eraser' && own === 'hl')), mgOn = mg || (m === 'eraser' && own === 'magic');
       const pc = P.color(), mc = MG ? MG.color() : '#1E88E5';
       const dot = c => `<i class="mini" style="background:${esc(c)}"></i>`;
       let fly = '';
       if (flyOpen) {
-        const isMg = flyOpen === 'magic';
+        const isMg = flyOpen === 'magic', isHl = flyOpen === 'hl';
+        if (isHl) R.w = HP.range.w;
         const sws = isMg ? [...document.querySelectorAll('#mgPal [data-mgc]')].map(b => `<button class="ap-sw sm${b.dataset.mgc === mc ? ' on' : ''}" type="button" data-mgc="${esc(b.dataset.mgc)}" style="background:${esc(b.dataset.mgc)}" title="${esc(b.title)}" aria-label="${esc(b.title)}"></button>`)
+          : isHl ? HP.colors.map(([c, n]) => `<button class="ap-sw sm${c === HP.color() ? ' on' : ''}" type="button" data-hlc="${c}" style="background:${c}" title="${n}" aria-label="${n}"></button>`)
           : [...document.querySelectorAll('#bar .sw')].map(b => `<button class="ap-sw sm${b.dataset.col === pc && m === 'pen' ? ' on' : ''}" type="button" data-col="${esc(b.dataset.col)}" style="background:${esc(b.dataset.col)}" title="${esc(b.title || 'Pen color')}" aria-label="${esc(b.title || 'Pen color')}"></button>`);
-        fly = `<div class="ap-fh">${isMg ? 'Magic pen' : 'Pen'}</div><div class="ap-fsw">${sws.join('')}</div>` +
-          `<span class="ap-sls">${sl('w', 'Size', R.w[0], R.w[1], 1)}${sl(isMg ? 'mt' : 't', 'Transparency', TR[0], TR[1], 5)}</span>` +
+        fly = `<div class="ap-fh">${isMg ? 'Magic pen' : isHl ? 'Highlighter' : 'Pen'}</div><div class="ap-fsw">${sws.join('')}</div>` +
+          `<span class="ap-sls">${sl(isHl ? 'hw' : 'w', 'Size', R.w[0], R.w[1], 1)}${sl(isMg ? 'mt' : isHl ? 'ht' : 't', 'Transparency', TR[0], TR[1], 5)}</span>` +
           `<div class="ap-frow"><button class="ap-ib ap-tb${m === 'eraser' ? ' on' : ''}" type="button" data-pa="eraser" title="Eraser: touch a line or a Magic mark to rub it out (E)" aria-label="Eraser">${ic('eraser')}<span>Eraser</span></button>` +
           `<button class="ap-ib ap-tb red" type="button" data-pa="clear" data-clear title="Clear all: the ink and the Magic marks here go at once (Undo brings them back)" aria-label="Clear">${ic('trash')}<span>Clear</span></button></div>` +
           (isMg ? `<span class="hint">Tap part of a picture, a number, a box or a word to color it in.</span><button class="ap-lk" type="button" data-fbm title="Feedback on the magic pen" aria-label="Feedback on the magic pen">${ic('chat')}<span>Feedback on the magic pen</span></button>` : '');
       }
-      const html = rg('Pens') + rb('point', 'Pointer: stop drawing (Esc)', m === 'point', 'data-rk="point"') +
-        rb('pen', 'Pen (P). Tap again for its colors, size, eraser and clear', penOn, `data-rk="pen" aria-expanded="${flyOpen === 'pen'}"`, ic('pen') + dot(pc)) +
-        (MG ? rb('wand', 'Magic pen: tap part of a picture, a number, a box or a word to color it in (M). Tap again for its colors, size, eraser and clear', mgOn, `data-rk="color" aria-expanded="${flyOpen === 'magic'}"`, ic('wand') + dot(mc)) : '') +
+      // the rail's buttons: [id, group, html]. A teacher can put them in an order of their own (Arrange, below)
+      const pinB = window.AwsajBar && window.AwsajBar.railPinList ? window.AwsajBar.railPinList() : [];
+      const items = [
+        ['point', 'Pens', rb('point', 'Pointer: stop drawing (Esc)', m === 'point', 'data-rk="point"')],
+        ['pen', 'Pens', rb('pen', 'Pen (P). Tap again to turn it off. Its colors and size are on the small tab beside it', penOn, 'data-rk="pen"', ic('pen') + dot(pc))],
+        HP && ['hl', 'Pens', rb('hl', 'Highlighter (H). Tap again to turn it off. Its colors and size are on the small tab beside it', hlOn, 'data-rk="hl"', ic('hl') + dot(HP.color()))],
+        MG && ['color', 'Pens', rb('wand', 'Magic pen: tap part of a picture, a number, a box or a word to color it in (M). Tap again to turn it off. Its colors are on the small tab beside it', mgOn, 'data-rk="color"', ic('wand') + dot(mc))],
         // the Board (M21, Tim 11 Dec): a blank whiteboard over the stage, same pens (board.js)
-        (window.AwsajBoard ? rb('board', 'Board: a blank whiteboard to draw on (paper, pages), same pens', window.AwsajBoard.isOpen(), 'data-pa="board"') : '') +
-        '<hr>' + rg('Zoom') + rb('zin', 'Zoom in (Ctrl + wheel, two fingers)', false, 'data-pa="zin"') + rb('zout', 'Zoom out', false, 'data-pa="zout"') +
-        `<button class="ap-ib ap-rb${focusedNow() ? ' on' : ''}" type="button" data-pa="focus" data-w="Focus" aria-pressed="${focusedNow()}" ${view === 'slides' && !slideCells() ? 'disabled' : ''} title="Focus: zoom to the problem; again: the whole slide or page" aria-label="Focus">${ic('focus')}</button>` +
-        '<hr>' + rg('Undo') + rb('undo', 'Undo (Ctrl+Z)', false, 'data-pa="undo"') + rb('redo', 'Redo (Ctrl+Y)', false, 'data-pa="redo"') +
+        window.AwsajBoard && ['board', 'Pens', rb('board', 'Board: a blank whiteboard to draw on (paper, pages), same pens', window.AwsajBoard.isOpen(), 'data-pa="board"')],
+        ['zin', 'Zoom', rb('zin', 'Zoom in (Ctrl + wheel, two fingers)', false, 'data-pa="zin"')], ['zout', 'Zoom', rb('zout', 'Zoom out', false, 'data-pa="zout"')],
+        ['focus', 'Zoom', `<button class="ap-ib ap-rb${focusedNow() ? ' on' : ''}" type="button" data-pa="focus" data-w="Focus" aria-pressed="${focusedNow()}" ${view === 'slides' && !slideCells() && !arr ? 'disabled' : ''} title="Focus: zoom to the problem; again: the whole slide or page" aria-label="Focus">${ic('focus')}</button>`],
+        ['undo', 'Undo', rb('undo', 'Undo (Ctrl+Z)', false, 'data-pa="undo"')], ['redo', 'Undo', rb('redo', 'Redo (Ctrl+Y)', false, 'data-pa="redo"')],
         // buttons pinned in More (simplebar.js) sit here on the rail, so they always show (Tim 22 Dec: pins seemed to do nothing)
-        (window.AwsajBar && window.AwsajBar.railPins ? window.AwsajBar.railPins() : '') +
+        ...pinB.map(x => ['pin:' + x.id, 'Pinned', x.html])
+      ].filter(Boolean);
+      const ids = items.map(x => x[0]), order = railSort(ids), mine = order.join() !== ids.join();
+      railIds = ids;
+      let grp = '';
+      // the group names go with the usual order only: in an order of the teacher's own the groups are mixed
+      const btns = order.map(id => { const x = items[ids.indexOf(id)], hd = mine || arr || x[1] === grp ? '' : (grp ? '<hr>' : '') + rg(x[1]); grp = x[1]; return hd + x[2].replace('<button ', `<button data-ri="${esc(id)}" `); }).join('');
+      // a pen that is on carries a small tab: its options (Tim, 23 Dec: a second tap turns the pen off, it does not open them)
+      const opt = arr ? '' : penOn ? 'pen' : hlOn ? 'hl' : mgOn ? 'magic' : '', on = { pen: 'Pen', hl: 'Highlighter', magic: 'Magic pen' }[opt];
+      const tab = opt ? `<button class="ap-opt ap-ui" type="button" data-opt="${opt}" aria-expanded="${flyOpen === opt}" title="${on} options: colors, size, eraser, clear" aria-label="${on} options"><i style="background:${esc(opt === 'pen' ? pc : opt === 'hl' ? HP.color() : mc)}"></i><svg viewBox="0 0 8 14" aria-hidden="true"><path d="M1.5 2l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>` : '';
+      const html = btns +
         // Slides | Sheet just above Full screen (Tim, 13 Dec: "move the pdf screen buttons to the left bar above the full screen");
         // the bottom bar's own #apViews stays, hidden, so simplebar.js and the keys still press it
         `<div class="ap-rviews" role="group" aria-label="View">` +
@@ -1528,13 +1677,15 @@
         `<button class="ap-ib${view === 'sheet' ? ' on' : ''}" type="button" data-rv="sheet" aria-pressed="${view === 'sheet'}" ${!hasHtmlSheet && !L.sheet ? 'disabled' : ''} title="PDF: the student sheet here in the player, with the same pens (S)" aria-label="PDF">${ic('sheet')}<span>PDF</span></button></div>` +
         // Full screen at the foot of the rail (Tim, 6 Dec: "at the bottom of the left railing"): the lesson in a new tab, full screen
         `<button class="ap-ib ap-rb ap-rfs" type="button" data-pa="fs" data-w="Full screen" title="Full screen: open the lesson full screen in a new tab" aria-label="Full screen">${ic('fs')}</button>` +
-        `<div class="ap-fly ap-ui${flyOpen === 'magic' ? ' mg' : ''}"${flyOpen ? '' : ' hidden'}>${fly}</div>`;
+        `<div class="ap-fly ap-ui${flyOpen === 'magic' ? ' mg' : ''}"${flyOpen ? '' : ' hidden'}>${fly}</div>` + tab +
+        (arr ? `<div class="ap-arr ap-ui" role="group" aria-label="Arrange the buttons"><b>Arrange the buttons</b><p>Drag a button up or down. Your order is saved in this browser.</p><div><button type="button" class="ap-btn" data-arr="reset"${mine ? '' : ' disabled'}>Usual order</button><button type="button" class="ap-btn primary" data-arr="done">Done</button></div></div>` : '');
+      penPop.classList.toggle('arr', arr);
       if (penPop._html !== html) { penPop.innerHTML = html; penPop._html = html; }
-      penPop.querySelectorAll('[data-rk=pen], [data-rk=color]').forEach(b => b.classList.toggle('open', flyOpen === (b.dataset.rk === 'pen' ? 'pen' : 'magic')));
+      penPop.querySelectorAll('[data-rk]').forEach(b => b.classList.toggle('open', !!flyOpen && b.dataset.rk === RKOF[flyOpen]));
       slSync();
-      const fl = penPop.querySelector('.ap-fly'), cb = penPop.querySelector(flyOpen === 'magic' ? '[data-rk=color]' : '[data-rk=pen]');
+      const fl = penPop.querySelector('.ap-fly'), cb = flyOpen && penPop.querySelector(`[data-rk=${RKOF[flyOpen]}]`);
       if (flyOpen && fl && cb) { const r = cb.getBoundingClientRect(); fl.style.top = Math.max(HDR + 4, Math.min(innerHeight - BAR - fl.offsetHeight - 4, r.top - 8)) + 'px'; }
-      penPop.classList.add('on');
+      penPop.classList.add('on'); placeTab();
     }
     A.railRender = () => penPopRender();
     // Sides: put the rail and the Guide where SD says, then lay the stage out again (the slide or page fits the space between)
@@ -1544,11 +1695,11 @@
     }
     A.sides = { get: () => Object.assign({}, SD), set: (k, v) => { if (k in SD) { SD[k] = v; setSides(); } } };          // board.js: its rail button shows once it has loaded, and its on state
     // a tap outside the open flyout closes it
-    addEventListener('pointerdown', e => { if (flyOpen && !e.target.closest('#apPen')) { flyOpen = null; penPopRender(); } }, true);
+    addEventListener('pointerdown', e => { if ((flyOpen || arr) && !e.target.closest('#apPen')) { flyOpen = null; arr = false; penPopRender(); } }, true);
     function slSync() {
-      const v = { w: P.penW ? P.penW() : 8, t: P.penT ? P.penT() : 0, mt: MG && MG.trans ? MG.trans() : 0 };
+      const v = { w: P.penW ? P.penW() : 8, t: P.penT ? P.penT() : 0, mt: MG && MG.trans ? MG.trans() : 0, hw: P.hl ? P.hl.w() : 0, ht: P.hl ? P.hl.t() : 0 };
       penPop.querySelectorAll('[data-sl]').forEach(r => { const k = r.dataset.sl; if (document.activeElement !== r || +r.value !== v[k]) r.value = v[k]; });
-      penPop.querySelectorAll('[data-slo]').forEach(o => { const k = o.dataset.slo; o.textContent = k === 'w' ? String(v.w) : v[k] + '%'; });
+      penPop.querySelectorAll('[data-slo]').forEach(o => { const k = o.dataset.slo; o.textContent = k === 'w' || k === 'hw' ? String(v[k]) : v[k] + '%'; });
     }
     penPop.addEventListener('input', e => {
       const r = e.target.closest && e.target.closest('[data-sl]'); if (!r) return;
@@ -1556,11 +1707,14 @@
       if (k === 'w' && P.setPenW) P.setPenW(r.value);
       if (k === 't' && P.setPenT) P.setPenT(r.value);
       if (k === 'mt' && MG && MG.setTrans) MG.setTrans(r.value);
+      if (k === 'hw' && P.hl) P.hl.setW(r.value);
+      if (k === 'ht' && P.hl) P.hl.setT(r.value);
       slSync();
     });
     penPop.addEventListener('click', e => {
-      const c = e.target.closest('[data-col]'), mg = e.target.closest('[data-mgc]');
-      if (c) { if (MG && MG.mode()) MG.off(); const b = document.querySelector(`#bar .sw[data-col="${c.dataset.col}"]`); if (b) b.click(); if (P.tool() !== 'pen' && P.tool() !== 'hl') P.setTool('pen'); }
+      const c = e.target.closest('[data-col]'), mg = e.target.closest('[data-mgc]'), hc = e.target.closest('[data-hlc]');
+      if (hc && P.hl) { P.hl.setColor(hc.dataset.hlc); if (MG && MG.mode()) MG.off(); if (P.tool() !== 'hl') P.setTool('hl'); }
+      if (c) { if (MG && MG.mode()) MG.off(); const b = document.querySelector(`#bar .sw[data-col="${c.dataset.col}"]`); if (b) b.click(); if (P.tool() !== 'pen') P.setTool('pen'); }
       if (mg && MG) { MG.setColor(mg.dataset.mgc); if (MG.mode() !== 'color') MG.set('color'); }
       const pa = e.target.closest('[data-pa]'), k = pa && pa.dataset.pa, rk = e.target.closest('[data-rk]'), rv = e.target.closest('[data-rv]');
       if (rv && !rv.disabled) { flyOpen = null; setView(rv.dataset.rv); }
@@ -1572,7 +1726,7 @@
         if (MG && MG.mode()) MG.off();
         if (P.tool() !== 'eraser') P.setTool('eraser');
         else if (own === 'magic' && MG) { P.setTool('point'); MG.set('color'); }
-        else P.setTool('pen');
+        else P.setTool(own === 'hl' ? 'hl' : 'pen');
         flyOpen = null;
       }
       else if (k === 'zin' || k === 'zout') zoomHere(k === 'zin' ? 1.25 : 0.8);
@@ -1581,16 +1735,19 @@
       else if (k === 'fs') { if (window.AwsajFullLink) window.AwsajFullLink.open(); else { const f = $('#fs'); if (f) f.click(); } }
       if (rk) {
         const r = rk.dataset.rk, m = curInk();
-        if (r === 'pen') { if (m === 'pen' || m === 'hl') flyOpen = flyOpen === 'pen' ? null : 'pen'; else { if (MG && MG.mode()) MG.off(); P.setTool('pen'); flyOpen = null; } own = 'pen'; }
-        else if (r === 'color') { if (m === 'color') flyOpen = flyOpen === 'magic' ? null : 'magic'; else { if (P.tool() === 'eraser') P.setTool('point'); if (MG) MG.set('color'); flyOpen = null; } own = 'magic'; }
+        flyOpen = null;
+        // a second tap on a pen that is on turns it off: back to the Pointer (Tim, 23 Dec)
+        if (r === 'pen' || r === 'hl') { if (m === r) P.setTool('point'); else { if (MG && MG.mode()) MG.off(); P.setTool(r); } own = r; }
+        else if (r === 'color') { if (m === 'color') { MG.off(); P.setTool('point'); } else { if (P.tool() === 'eraser') P.setTool('point'); if (MG) MG.set('color'); } own = 'magic'; }
         else { if (MG && MG.mode()) MG.off(); P.setTool(r); flyOpen = null; }
       }
-      if (c || mg) flyOpen = null;                     // a colour picked: the flyout closes
+      const op = e.target.closest('[data-opt]'); if (op) flyOpen = flyOpen === op.dataset.opt ? null : op.dataset.opt;
+      if (c || mg || hc) flyOpen = null;                     // a colour picked: the flyout closes
       if (e.target.closest('[data-fbm]')) { flyOpen = null; const b = $('#mgFb'); if (b) b.click(); }
       syncInk();
     });
     // A.fly(owner): open a pen's flyout (tests, keys); null closes it
-    A.fly = w => { flyOpen = w === 'magic' || w === 'pen' ? w : null; penPopRender(); };
+    A.fly = w => { flyOpen = RKOF[w] ? w : null; penPopRender(); };
     new MutationObserver(syncInk).observe(body, { attributes: true, attributeFilter: ['class'] });
     window.addEventListener('awsaj:pensize', syncInk);       // [ and ] or Settings: the Size slider follows
     $('#apFbB').onclick = () => $('#fbBtn').click();
@@ -1700,7 +1857,7 @@
         if (view !== 'slides' || e.target.closest('.ap-ui, #ydhead')) return;
         e.preventDefault();
         const T = slideT, o = wrap.getBoundingClientRect(), p = { x: e.clientX - o.left, y: e.clientY - o.top };
-        if (e.ctrlKey) { const s = Math.max(0.5, Math.min(6, T.s * Math.exp(-e.deltaY * 0.004))) ; const k = s / T.s; slideTo({ s, x: p.x - (p.x - T.x) * k, y: p.y - (p.y - T.y) * k }); }
+        if (e.ctrlKey) { const s = Math.max(minS(), Math.min(6, T.s * Math.exp(-e.deltaY * 0.004))) ; const k = s / T.s; slideTo({ s, x: p.x - (p.x - T.x) * k, y: p.y - (p.y - T.y) * k }); }
         else slideTo({ s: T.s, x: T.x - (e.shiftKey ? e.deltaY : e.deltaX), y: T.y - (e.shiftKey ? 0 : e.deltaY) });
       }, { passive: false });
       // two fingers move and pinch the slide (one finger or the stylus still writes); Space + drag moves it with a mouse or pen
@@ -1720,7 +1877,7 @@
       addEventListener('pointermove', e => {
         if (!tp.has(e.pointerId)) return;
         tp.set(e.pointerId, at(e)); if (!mv) return;
-        const c = mid2(), T0 = mv.T0, s = tp.size > 1 ? Math.max(0.5, Math.min(6, T0.s * spr() / mv.d0)) : T0.s;
+        const c = mid2(), T0 = mv.T0, s = tp.size > 1 ? Math.max(minS(), Math.min(6, T0.s * spr() / mv.d0)) : T0.s;
         slideNoClick = Date.now();
         slideTo({ s, x: c.x - (mv.c0.x - T0.x) / T0.s * s, y: c.y - (mv.c0.y - T0.y) / T0.s * s });
       }, true);

@@ -118,7 +118,7 @@
    "Hours come first, then minutes.",
    "10:22 a.m. is 10 hours and 22 minutes.",
    "It is a.m. The hour stays 10: 10:22.",
-   "22:10 has the hours and minutes the wrong way round.",
+   "22:10 has the hours and minutes the wrong way around.",
    "So circle False. 10:22 a.m. is 10:22."
   ],
   "why": "In the morning the hour stays the same, and the hour is written first.",
@@ -273,7 +273,8 @@
    "Midnight is 00:00.",
    "Mo is not right."
   ],
-  "answer": "False. Midnight is 00:00."
+  "answer": "False. Midnight is 00:00.",
+  "keep": [{"k": "gk", "p": [["nl", 0, 24, 1, {"m": {"0": "r"}, "j": [], "l": [0, 6, 12, 18, 24], "n": {}}], ["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]]]]}, 1, {"k": "gk", "p": [["dig", "00:00"], ["nl", 0, 24, 1, {"m": {"0": "r"}, "j": [], "l": [0, 6, 12, 18, 24], "n": {}}], ["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]]]]}, {"k": "gk", "p": [["row", ["dig", "23:59"], ["t", "then", "k", 24], ["dig", "00:00"], {"gap": 40}], ["eq", "Midnight = {b:00:00}, not 24:00", 28], ["opt", ["True", "False"], {}]]}]
  },
  "youdo-6": {
   "goal": "We find: the end time of school on the 24-hour clock.",
@@ -306,7 +307,8 @@
    "8:00 a.m. is 08:00.",
    "Add 12 only for p.m."
   ],
-  "answer": "8:00 a.m. = 08:00. We add 12 only for p.m. times."
+  "answer": "8:00 a.m. = 08:00. We add 12 only for p.m. times.",
+  "keep": [0, {"k": "gk", "p": [["row", ["dig", "8:00 a.m."], ["dig", "08:00"], {"gap": 40}]]}, 2, {"k": "gk", "p": [["row", ["dig", "8:00 a.m."], ["dig", "08:00"], {"gap": 40}], ["bar", [["", [[12, "a.m.: hour stays", "y"], [12, "p.m.: + 12", "b"]]]]], ["eq", "8:00 a.m. = {b:08:00}", 32]]}]
  },
  "exit-0": {
   "goal": "We find: 5:50 p.m. on the 24-hour clock.",
@@ -413,7 +415,7 @@
  "youdo-11": {
   "goal": "We decide: is 3:45 p.m. the same as 03:45?",
   "steps": [
-   "It is p.m. Count on 12 hours: 3 + 12 = 15.",
+   "For p.m., count on 12 hours: 3 + 12 = 15.",
    "3:45 p.m. is 15:45.",
    "03:45 is 3:45 a.m., in the night.",
    "So circle False. 3:45 p.m. is 15:45."
@@ -424,7 +426,8 @@
    "3 + 12 = 15.",
    "Noor is not right."
   ],
-  "answer": "False. 3:45 p.m. is 15:45."
+  "answer": "False. 3:45 p.m. is 15:45.",
+  "keep": [{"k": "gk", "p": [["nl", 0, 24, 1, {"m": {"3": "r", "15": "b"}, "j": [[3, 15, "+12", 1]], "l": [0, 6, 12, 18, 24], "n": {}}], ["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]]], ["eq", "3 + 12 = {b:15}", 36]]}, {"k": "gk", "p": [["row", ["t", "3:45 p.m.", "k", 32], ["dig", "15:45"], {"gap": 40}]]}, {"k": "gk", "p": [["dig", "03:45"], ["nl", 0, 24, 1, {"m": {"3": "r"}, "j": [], "l": [0, 6, 12, 18, 24], "n": {}}], ["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]]]]}, {"k": "gk", "p": [["row", ["col", ["dig", "03:45"], ["t", "3:45 a.m.", "k", 24]], ["col", ["dig", "15:45"], ["t", "3:45 p.m.", "k", 24]], {"gap": 70}], ["opt", ["True", "False"], {}]]}]
  },
  "youdo-12": {
   "goal": "We find: the end time of the trip on the 24-hour clock.",
@@ -520,6 +523,7 @@
    "After noon is p.m.",
    "School ends at 2:30 p.m."
   ],
-  "answer": "School ends at 2:30 p.m."
+  "answer": "School ends at 2:30 p.m.",
+  "keep": [1, {"k": "gk", "p": [["nl", 0, 24, 1, {"m": {"12": "r"}, "j": [], "l": [0, 6, 12, 18, 24], "n": {"12": "noon"}}], ["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]]]]}, {"k": "gk", "p": [["nl", 0, 48, 1, {"m": {"29": "b"}, "l": [0, 12, 24, 36, 48], "n": {"0": "0", "12": "6", "24": "12", "29": "2:30", "36": "18", "48": "24"}}], ["bar", [["", [[12, "a.m.", "y"], [12, "p.m.", "b"]]]]], ["eq", "2:30 {b:p.m.}", 36]]}]
  }
 }

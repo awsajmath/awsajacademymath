@@ -156,11 +156,11 @@
   },
   {
    "n": 18,
-   "say": "Split every fourth into 2.",
-   "ask": "What is 1/4 ÷ 2?",
+   "say": "Split every third into 4.",
+   "ask": "What is 1/3 ÷ 4?",
    "look_for": {
-    "right": "1/8",
-    "mistake": "Writes 1/2: divides the denominator 4 by 2 instead of splitting every part."
+    "right": "1/12",
+    "mistake": "Writes 1/6: splits only the shaded part into 4, so the parts are not equal."
    }
   },
   {

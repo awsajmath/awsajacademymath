@@ -19,7 +19,10 @@ section > .cpa-pill{position:absolute;right:40px;bottom:24px}
 .cpa-t-write b{color:#1565C0}.cpa-t-write i{background:#1565C0}
 .ps-layer .cpa-pic{display:flex;justify-content:center;align-items:center;width:100%;height:100%}
 .ps-layer .cpa-pic>.pvis,.ps-layer .cpa-pic>svg{max-width:100%;max-height:100%}
+.ps-layer .cpa-pic>.pvis{margin:0}   /* the slide's gap above a picture pushed its foot out of the Steps box */
 .ps-layer .cpa-pic svg{max-width:100%;height:auto;max-height:calc(var(--psf, 28px) * 11)}   /* the slide's own picture is never cut at the bottom */
+.ps-layer .cpa-pic>.pvis:has(>svg:only-child){height:100%;display:flex;justify-content:center;align-items:center}
+.ps-layer .cpa-pic>.pvis>svg:only-child{max-height:min(100%,calc(var(--psf, 28px) * 11))}
 .cpa-fold{display:block;width:calc(100% - 1em);margin:.3em .5em;padding:.35em .7em;text-align:left;border:2px dashed #2E7D32;border-radius:.4em;background:#F1F8F1;color:#1B5E20;font:600 calc(var(--psf, 28px) * .8)/1.2 Lexend,sans-serif;cursor:pointer}
 .cpa-fold small{font-weight:400;color:#33691E;font-size:.85em}
 .ps-layer.ps-new .ps-big:has(.cpa-fold){flex-direction:column;align-items:stretch;gap:.4em}
@@ -53,6 +56,15 @@ section > .cpa-pill{position:absolute;right:40px;bottom:24px}
 .cpa-echo{display:block;font-size:1.2em;font-weight:700}
 .ps-note .ps-n.cpa-n2{font-size:.72em}
 .cpa-ans{display:block;margin-top:.35em;font-size:1.1em}
+.cpa-why{display:block;margin-top:.4em;padding-top:.4em;border-top:2px dashed #C9A227;font-size:.92em;line-height:1.3;font-weight:600}
+/* a long Know it card on a small screen: its lines come closer, so the buttons under it stay whole */
+.ps-layer.ps-navtight .cpa-know .ps-w{gap:0}
+.ps-layer.ps-navtight .cpa-know .cpa-ans{margin-top:.1em}
+.ps-layer.ps-navtight .cpa-know .cpa-why{margin-top:.2em;padding-top:.2em;line-height:1.2}
+.ps-layer.ps-new.ps-navtight.cpa-know:not(.ps-all) .ps-stepnav .ps-arr{height:88px;min-height:88px}
+.ps-layer.ps-new.ps-navtight.cpa-know:not(.ps-all) .ps-stepnav .ps-back{width:88px;min-width:88px}
+.ps-layer.ps-navtight .cpa-know .cpa-echo-h{align-self:flex-end;margin-top:-1.6em}
+.cpa-why>b{display:inline-block;background:#4B5563;color:#fff;border-radius:99px;padding:.02em .6em;font-size:.72em;margin-right:.35em;vertical-align:.1em}
 /* Read and Circle steps (22 Dec): the problem line itself is marked */
 .ps-layer .ps-qt.cpa-readq{outline:.12em solid var(--now,#C98A00);outline-offset:.3em;border-radius:.2em;background:#FFFBF0}
 .ps-layer .cpa-ring{display:inline-block;border:.11em solid #d62828;border-radius:1em;padding:0 .3em;margin:-.11em .06em;line-height:1.25}

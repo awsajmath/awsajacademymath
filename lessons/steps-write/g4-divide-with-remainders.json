@@ -140,22 +140,22 @@
   "answer": "3,947 ÷ 3 = 1,315 r 2."
  },
  "youdo-3": {
-  "goal": "We find: 7,415 ÷ 8 = ? r ?",
+  "goal": "We find: which answer is definitely wrong.",
   "steps": [
-   "Write 7,415 under the division bar and 8 in front.",
-   "Thousands: 7 is less than 8. Leave its box empty. Start with 74.",
-   "Hundreds: 74 ÷ 8 = 9 r 2. Write 9 above. Exchange: 2 small before the next digit.",
-   "Tens: 21 ÷ 8 = 2 r 5. Write 2 above. Exchange: 5 small before the next digit.",
-   "Ones: 55 ÷ 8 = 6 r 7. Write 6 above. 7 is left: write r 7.",
-   "So 7,415 ÷ 8 = 926 r 7."
+   "The remainder must be less than the divisor.",
+   "A: ÷ 4, remainder 3. 3 is less than 4. It could be right.",
+   "B: ÷ 3, remainder 5. 5 is more than 3. It is too big.",
+   "C: ÷ 7, remainder 4. 4 is less than 7. It could be right.",
+   "So B is wrong because a remainder of 5 is too big for ÷ 3."
   ],
-  "why": "We divide each place from the left. What is left is exchanged into the next place. What is left at the ones is the remainder.",
+  "why": "With 5 left over, we can still make another group of 3.",
   "say": [
-   "Divide each place from the left.",
-   "Write what is left small.",
-   "7,415 ÷ 8 = 926 r 7."
+   "The remainder is less than the divisor.",
+   "5 is more than 3.",
+   "B is wrong."
   ],
-  "answer": "7,415 ÷ 8 = 926 r 7."
+  "answer": "B is wrong because a remainder of 5 is too big when we divide by 3.",
+  "pic": {"fp": "d7chfy", "make": [["A divides by 4 and has 3 left. Put 3 counters on 4 places. Is the group full?", {"k": "arr", "r": 1, "c": 4, "on": 3, "side": "A"}], ["B divides by 3 and has 5 left. Take 5 counters. Can you make a group of 3?", {"k": "arr", "r": 1, "c": 5, "cuts": [3], "side": "B"}], ["C divides by 7 and has 4 left. Put 4 counters on 7 places. Is the group full?", {"k": "arr", "r": 1, "c": 7, "on": 4, "side": "C"}]], "see": [["Do not divide. Look only at the divisor and the remainder.", {"k": "tab", "head": ["", "Divisor", "Remainder"], "rows": [["A", "4", "3"], ["B", "3", "5"], ["C", "7", "4"]], "first": true}], ["A: draw a bar for 1 group of 4 and a bar for the 3 left over.", {"k": "bar", "rows": [{"lab": "1 group", "parts": [[4, "4", "b"]]}, {"lab": "left over", "parts": [[3, "3", "o"]]}]}], ["B: draw 1 group of 3 and the 5 left over. Compare the bars.", {"k": "bar", "rows": [{"lab": "1 group", "parts": [[3, "3", "b"]]}, {"lab": "left over", "parts": [[5, "5", "o"]]}]}], ["C: draw 1 group of 7 and the 4 left over. Compare the bars.", {"k": "bar", "rows": [{"lab": "1 group", "parts": [[7, "7", "b"]]}, {"lab": "left over", "parts": [[4, "4", "o"]]}]}], ["So write the letter where another group still fits. Say why.", {"k": "tab", "head": ["", "Divisor", "Remainder"], "rows": [["A", "4", "3"], ["B", "3", "5"], ["C", "7", "4"]], "first": true}]]}
  },
  "youdo-6": {
   "goal": "We find: how many full packs and how many bottles are not packed.",
@@ -244,16 +244,17 @@
  "warm-2": {
   "goal": "We find: 785 rounded to the nearest 100.",
   "steps": [
-   "785 is between 700 and 800.",
-   "Mark halfway: 750.",
-   "785 is after halfway.",
-   "785 is nearer 800 than 700.",
+   "Circle the hundreds digit: 7.",
+   "Underline its neighbor: 8. The neighbor decides.",
+   "Look at 8. Is it 4 or less, or 5 or more? || 8 is 5 or more. Up the score.",
+   "7 hundreds and 1 more is how many? || 8 hundreds.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 785 rounds to 800."
   ],
   "why": "785 is after halfway, 750, so it is nearer 800.",
   "say": [
-   "785 is between 700 and 800.",
-   "It is after halfway.",
+   "8 is 5 or more.",
+   "Up the score.",
    "785 rounds to 800."
   ],
   "answer": "785 rounds to 800."
@@ -338,36 +339,22 @@
   "fill": ["6", "3", "8"]
  },
  "youdo-4": {
-  "goal": "We find: which answer is definitely wrong.",
+  "goal": "We find: 7,415 ÷ 8 = ? r ?",
   "steps": [
-   "The remainder must be less than the divisor.",
-   "A: ÷ 4, remainder 3. 3 is less than 4. It could be right.",
-   "B: ÷ 3, remainder 5. 5 is more than 3. It is too big.",
-   "C: ÷ 7, remainder 4. 4 is less than 7. It could be right.",
-   "So B is wrong because a remainder of 5 is too big for ÷ 3."
+   "Write 7,415 under the division bar and 8 in front.",
+   "Thousands: 7 is less than 8. Leave its box empty. Start with 74.",
+   "Hundreds: 74 ÷ 8 = 9 r 2. Write 9 above. Exchange: 2 small before the next digit.",
+   "Tens: 21 ÷ 8 = 2 r 5. Write 2 above. Exchange: 5 small before the next digit.",
+   "Ones: 55 ÷ 8 = 6 r 7. Write 6 above. 7 is left: write r 7.",
+   "So 7,415 ÷ 8 = 926 r 7."
   ],
-  "why": "With 5 left over, we can still make another group of 3.",
+  "why": "We divide each place from the left. What is left is exchanged into the next place. What is left at the ones is the remainder.",
   "say": [
-   "The remainder is less than the divisor.",
-   "5 is more than 3.",
-   "B is wrong."
+   "Divide each place from the left.",
+   "Write what is left small.",
+   "7,415 ÷ 8 = 926 r 7."
   ],
-  "answer": "B is wrong because a remainder of 5 is too big when we divide by 3.",
-  "pic": {
-   "fp": "d7chfy",
-   "make": [
-    ["A divides by 4 and has 3 left. Put 3 counters on 4 places. Is the group full?", {"k": "arr", "r": 1, "c": 4, "on": 3, "side": "A"}],
-    ["B divides by 3 and has 5 left. Take 5 counters. Can you make a group of 3?", {"k": "arr", "r": 1, "c": 5, "cuts": [3], "side": "B"}],
-    ["C divides by 7 and has 4 left. Put 4 counters on 7 places. Is the group full?", {"k": "arr", "r": 1, "c": 7, "on": 4, "side": "C"}]
-   ],
-   "see": [
-    ["Do not divide. Look only at the divisor and the remainder.", {"k": "tab", "head": ["", "Divisor", "Remainder"], "rows": [["A", "4", "3"], ["B", "3", "5"], ["C", "7", "4"]], "first": true}],
-    ["A: draw a bar for 1 group of 4 and a bar for the 3 left over.", {"k": "bar", "rows": [{"lab": "1 group", "parts": [[4, "4", "b"]]}, {"lab": "left over", "parts": [[3, "3", "o"]]}]}],
-    ["B: draw 1 group of 3 and the 5 left over. Compare the bars.", {"k": "bar", "rows": [{"lab": "1 group", "parts": [[3, "3", "b"]]}, {"lab": "left over", "parts": [[5, "5", "o"]]}]}],
-    ["C: draw 1 group of 7 and the 4 left over. Compare the bars.", {"k": "bar", "rows": [{"lab": "1 group", "parts": [[7, "7", "b"]]}, {"lab": "left over", "parts": [[4, "4", "o"]]}]}],
-    ["So write the letter where another group still fits. Say why.", {"k": "tab", "head": ["", "Divisor", "Remainder"], "rows": [["A", "4", "3"], ["B", "3", "5"], ["C", "7", "4"]], "first": true}]
-   ]
-  }
+  "answer": "7,415 ÷ 8 = 926 r 7."
  },
  "youdo-5": {
   "goal": "We find: the numbers with remainder 1 when we divide by 5.",

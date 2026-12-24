@@ -80,7 +80,7 @@
   "steps": [
    "Each rod is 1 ten. Count the rods.",
    "Each cube is 1 one. Count the cubes.",
-   "So there are 1 ten and 6 ones."
+   "So there is 1 ten and 6 ones."
   ],
   "why": "The rods are the tens. The cubes are the ones.",
   "say": [
@@ -88,7 +88,7 @@
    "Then count the ones.",
    "1 ten and 6 ones."
   ],
-  "answer": "There are 1 ten and 6 ones.",
+  "answer": "There is 1 ten and 6 ones.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "ido-0": {
@@ -490,5 +490,23 @@
   ],
   "answer": "There are 2 single cubes.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+ },
+ "youdo-10": {
+  "goal": "We find: the other part of 14.",
+  "steps": [
+   "The whole is 14.",
+   "One part is 10: 1 ten.",
+   "The other part is the ones. Count the ones.",
+   "So 14 is 10 and 4."
+  ],
+  "why": "14 is 1 ten and 4 ones.",
+  "say": [
+   "The whole is 14.",
+   "One part is 10.",
+   "The other part is 4."
+  ],
+  "answer": "14 is 10 and 4.",
+  "pic": {"fp": "1bwc3id", "make": [["Fill a ten frame with 10 red counters. This is one part.", {"k": "gk", "p": [["tf", 10, 0], ["eq", "10 + [?] = 14", 40]]}], ["Start at 10. Put on blue counters: 11, 12 ...", {"k": "gk", "p": [["tf", 10, 2], ["eq", "10 + [?] = 14", 40]]}], ["Stop when you say 14. How many blue counters?", {"k": "gk", "p": [["tf", 10, 2], ["t", "put on more ...", "k", 24], ["eq", "10 + [?] = 14", 40]]}]], "see": [["Look at the top circle. 14 is the whole.", {"k": "own", "crop": [-60, -4, 352, 226], "h": 300, "marks": [["t", 196, 40, "whole", "b", 22]]}], ["Look at 10. This is one part.", {"k": "own", "crop": [-60, -4, 352, 226], "h": 300, "marks": [["t", 196, 40, "whole", "b", 22], ["t", -28, 120, "part", "b", 22]]}], ["Point to the empty circle. This is the other part.", {"k": "own", "crop": [-60, -4, 352, 226], "h": 300, "marks": [["t", 196, 40, "whole", "b", 22], ["t", -28, 120, "part", "b", 22], ["t", 182, 170, "?", "b", 36]]}], ["Start at 10. Jump on to 14. Count the jumps.", [{"k": "own", "h": 250, "marks": [["t", 182, 170, "?", "b", 36]]}, {"k": "gk", "p": [["trk", ["10", "11", "12", "13", "14"], {"j": "+1"}]]}]], ["So write how many jumps. This is the other part.", [{"k": "own", "h": 250, "marks": [["t", 182, 170, "?", "b", 36]]}, {"k": "gk", "p": [["trk", ["10", "11", "12", "13", "14"], {"j": "+1"}]]}]]], "write": [{"k": "own", "h": 300, "crop": [-60, -4, 352, 226], "marks": [["t", 196, 40, "whole", "b", 22]]}, {"k": "own", "h": 300, "crop": [-60, -4, 352, 226], "marks": [["t", 196, 40, "whole", "b", 22], ["t", -28, 120, "part", "b", 22]]}, [{"k": "own", "h": 250, "marks": [["t", 182, 170, "?", "b", 36]]}, {"k": "gk", "p": [["trk", ["10", "11", "12", "13", "14"], {"j": "+1"}]]}], [{"k": "own", "h": 250, "marks": [["t", 182, 170, "4", "b", 36]]}, {"k": "gk", "p": [["trk", ["10", "11", "12", "13", "14"], {"j": "+1"}]]}]], "first": true},
+  "ask": "Complete the part-whole model. 14 is 10 and [4]."
  }
 }

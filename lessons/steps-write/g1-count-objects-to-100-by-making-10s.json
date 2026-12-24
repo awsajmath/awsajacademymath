@@ -257,7 +257,16 @@
    "is 54."
   ],
   "answer": "5 groups of 10 and 4 more. The number is 54.",
-  "keep": [{"k": "own", "crop": [0, -8, 902, 200], "marks": [["ring", -2, -3, 142, 138], ["ring", 158, -3, 142, 138], ["ring", 318, -3, 142, 138], ["ring", 478, -3, 142, 138], ["ring", 638, -3, 142, 138], ["t", 69, 160, "10", "k", 28], ["t", 229, 160, "20", "k", 28], ["t", 389, 160, "30", "k", 28], ["t", 549, 160, "40", "k", 28], ["t", 709, 160, "50", "k", 28]]}, {"k": "own", "crop": [0, -8, 902, 200], "marks": [["ring", 800, -3, 90, 138], ["t", 69, 160, "10", "k", 28], ["t", 229, 160, "20", "k", 28], ["t", 389, 160, "30", "k", 28], ["t", 549, 160, "40", "k", 28], ["t", 709, 160, "50", "k", 28], ["t", 845, 160, "+4", "k", 28]]}, [{"k": "own", "crop": [0, -8, 902, 200], "marks": [["t", 69, 160, "10", "k", 28], ["t", 229, 160, "20", "k", 28], ["t", 389, 160, "30", "k", 28], ["t", 549, 160, "40", "k", 28], ["t", 709, 160, "50", "k", 28], ["t", 845, 160, "4", "k", 28]]}, {"k": "gk", "p": [["eq", "5 tens and 4 ones = {b:54}", 36]]}]]
+  "keep": [{"k": "own", "crop": [0, -8, 902, 200], "marks": [["ring", -2, -3, 142, 138], ["ring", 158, -3, 142, 138], ["ring", 318, -3, 142, 138], ["ring", 478, -3, 142, 138], ["ring", 638, -3, 142, 138], ["t", 69, 160, "10", "k", 28], ["t", 229, 160, "20", "k", 28], ["t", 389, 160, "30", "k", 28], ["t", 549, 160, "40", "k", 28], ["t", 709, 160, "50", "k", 28]]}, {"k": "own", "crop": [0, -8, 902, 200], "marks": [["ring", 800, -3, 90, 138], ["t", 69, 160, "10", "k", 28], ["t", 229, 160, "20", "k", 28], ["t", 389, 160, "30", "k", 28], ["t", 549, 160, "40", "k", 28], ["t", 709, 160, "50", "k", 28], ["t", 845, 160, "+4", "k", 28]]}, [{"k": "own", "crop": [0, -8, 902, 200], "marks": [["t", 69, 160, "10", "k", 28], ["t", 229, 160, "20", "k", 28], ["t", 389, 160, "30", "k", 28], ["t", 549, 160, "40", "k", 28], ["t", 709, 160, "50", "k", 28], ["t", 845, 160, "4", "k", 28]]}, {"k": "gk", "p": [["eq", "5 tens and 4 ones = {b:54}", 36]]}]],
+  "pic": {"fp": "h3phbh", "make": [
+    ["Take 1 ten rod for each group of 10 straws.", [{"k": "own", "crop": [0, -4, 902, 140], "h": 110}, {"k": "gk", "p": [["b10", 0, 5, 0]]}]],
+    ["Take 1 cube for each straw left.", [{"k": "own", "crop": [0, -4, 902, 140], "h": 110}, {"k": "gk", "p": [["b10", 0, 5, 4]]}]],
+    ["Count the rods in tens. Then count on the cubes.", [{"k": "own", "crop": [0, -4, 902, 140], "h": 110}, {"k": "gk", "p": [["b10", 0, 5, 4, {"lab": "10, 20, 30, ... ?"}]]}]]], "see": [
+    ["How many straws are there? Look for the groups of 10.", {"k": "own", "crop": [-6, -8, 908, 200]}],
+    ["Ring each group of 10. Count in tens. What comes next?", {"k": "own", "marks": [["ring", -2, -3, 142, 138], ["ring", 158, -3, 142, 138], ["ring", 318, -3, 142, 138], ["ring", 478, -3, 142, 138], ["ring", 638, -3, 142, 138], ["t", 69, 162, "10", "k", 28], ["t", 229, 162, "20", "k", 28], ["t", 389, 162, "30", "k", 28], ["t", 549, 162, "40", "k", 28], ["t", 709, 162, "?", "k", 28]], "crop": [-6, -8, 908, 200]}],
+    ["That is 50. Now find the straws left.", {"k": "own", "marks": [["ring", 798, -3, 94, 138, "b"], ["t", 69, 162, "10", "k", 28], ["t", 229, 162, "20", "k", 28], ["t", 389, 162, "30", "k", 28], ["t", 549, 162, "40", "k", 28], ["t", 709, 162, "50", "k", 28]], "crop": [-6, -8, 908, 200]}],
+    ["Count on from 50, 1 for each straw. Where do you stop?", [{"k": "own", "marks": [["ring", 798, -3, 94, 138, "b"], ["t", 69, 162, "10", "k", 28], ["t", 229, 162, "20", "k", 28], ["t", 389, 162, "30", "k", 28], ["t", 549, 162, "40", "k", 28], ["t", 709, 162, "50", "k", 28]], "crop": [-6, -8, 908, 200]}, {"k": "gk", "p": [["trk", ["50", "51", "52", "53", "?"], {"now": 4}]]}]],
+    ["So write the groups of 10, the straws left and the number.", [{"k": "own", "marks": [["ring", -2, -3, 142, 138], ["ring", 158, -3, 142, 138], ["ring", 318, -3, 142, 138], ["ring", 478, -3, 142, 138], ["ring", 638, -3, 142, 138], ["ring", 798, -3, 94, 138, "b"]], "crop": [-6, -8, 908, 200]}, {"k": "eq", "rows": ["? groups of 10 and ? more", "The number is ?"]}]]]}
  },
  "youdo-3": {
   "goal": "We find: how many cubes.",
@@ -371,7 +380,8 @@
    "5 tens and 3 is 53: True.",
    "8 groups of 10 is 80: False."
   ],
-  "answer": "The first is True. The second is False: 8 groups of 10 is 80."
+  "answer": "The first is True. The second is False: 8 groups of 10 is 80.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 5, 0, {"a": [0, 0, 0], "lab": "10, 20, 30, 40, 50"}]]}, {"k": "gk", "p": [["b10", 0, 5, 3, {"a": [0, 0, 0], "lab": "50 and 3 more is 53"}]]}, {"k": "gk", "p": [["b10", 0, 8, 0, {"a": [0, 0, 0], "lab": "10, 20, 30, 40, 50, 60, 70, 80"}]]}, {"k": "gk", "p": [["row", ["b10", 0, 8, 0, {"a": [0, 0, 0], "lab": "80"}], ["b10", 0, 1, 8, {"a": [0, 0, 0], "lab": "18"}], {"gap": 60}]]}, {"k": "gk", "p": [["row", ["b10", 0, 5, 3, {"a": [0, 0, 0], "lab": "53"}], ["b10", 0, 8, 0, {"a": [0, 0, 0], "lab": "80, not 18"}], {"gap": 60}], ["eq", "5 groups of 10 and 3 more is 53: {b:True}", 26], ["eq", "8 groups of 10 is 18: {b:False}", 26]]}]
  },
  "youdo-7": {
   "goal": "We find: how many dates in all.",
@@ -545,5 +555,64 @@
    "10, 20, 30, 40, 50."
   ],
   "answer": "The missing number is 50."
+ },
+ "youdo-9": {
+  "goal": "We decide: Dana says there are 73 straws. Is Dana right?",
+  "steps": [
+   "Count the bundles first: 10, 20, 30.",
+   "73 has 7 tens. Here are only 3 tens.",
+   "Count on the 7 loose straws from 30.",
+   "So we say 31, 32, 33, 34, 35, 36, 37. The number is 37, not 73. Circle No."
+  ],
+  "why": "Dana put the tens and ones in the wrong places.",
+  "say": [
+   "Count the bundles first.",
+   "30 and 7 more",
+   "is 37, not 73.",
+   "I circle No."
+  ],
+  "answer": "No. 3 groups of 10 and 7 more is 37.",
+  "pic": {"fp": "1um4a4u", "make": [["Count 10 straws. Put a band on them.", {"k": "own", "crop": [-10, -4, 158, 140], "h": 230}], ["Make all the bundles of 10.", {"k": "own", "crop": [-4, -4, 468, 140]}], ["Put the loose straws next to the bundles.", {"k": "own"}], ["Build Dana's number, 73: 7 rods and 3 cubes. Is it the same?", [{"k": "own"}, {"k": "gk", "p": [["b10", 0, 7, 3, {"lab": "73"}]]}]]], "see": [["Look at the straws. Point to a bundle. Point to a loose straw.", {"k": "own", "marks": [["path", "M-2 0H140V132H-2Z", "b"], ["path", "M481 0H500V132H481Z", "b"]], "crop": [-6, -5, 661, 142]}], ["Each bundle is 10. Count in tens: 10, 20, 30.", {"k": "own", "marks": [["t", 69, 148, "10", "r", 26], ["t", 229, 148, "20", "r", 26], ["t", 389, 148, "30", "r", 26]], "crop": [0, 0, 689, 170]}], ["Count on the loose straws from 30.", {"k": "own", "marks": [["t", 69, 148, "10", "r", 26], ["t", 229, 148, "20", "r", 26], ["t", 389, 148, "30", "r", 26], ["t", 484, 148, "31", "b", 20], ["t", 518, 148, "32", "b", 20], ["t", 628, 148, "?", "o", 20]], "crop": [0, 0, 689, 170]}], ["Dana's 73 has 7 tens and 3 ones. Look at the straws. Same?", [{"k": "own", "h": 150}, {"k": "gk", "p": [["b10", 0, 7, 3, {"lab": "73"}]]}]], ["So is 73 right? Circle Yes or No. Write the number.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["opt", ["Yes", "No"], {"per": 2}], ["eq", "The number is [?]"]]}]]]},
+  "fill": [
+   "37"
+  ]
+ },
+ "youdo-10": {
+  "goal": "We find: how many cubes.",
+  "steps": [
+   "A full row is 10 cubes.",
+   "Count the 5 full rows in tens: 10, 20, 30, 40, 50.",
+   "The last row has 6. Count on 6 from 50.",
+   "So we say 51, 52, 53, 54, 55, 56. There are 56 cubes."
+  ],
+  "why": "5 full rows is 50. 50 and 6 more is 56.",
+  "say": [
+   "A full row is 1 ten.",
+   "5 full rows and 6 more",
+   "is 56."
+  ],
+  "answer": "There are 56 cubes.",
+  "pic": {"fp": "gcgi0s", "make": [["Snap 10 cubes together. This is 1 full row.", [{"k": "own", "marks": [["path", "M1 1H393V41H1Z", "r"]], "crop": [-3, -3, 404, 268], "h": 150}, {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"lab": "1 ten"}], ["t", "10 cubes", "n", 26], {"gap": 60}]]}]], ["Make a rod of 10 for each full row.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["b10", 0, 5, 0, {}]]}]], ["Put the cubes from the last row next to them.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["b10", 0, 5, 6, {}]]}]], ["Touch the rods. Count in tens. Then count the cubes.", "="]], "see": [["Look at the cubes. Point to 1 full row. It has 10.", {"k": "own", "marks": [["path", "M1 1H393V41H1Z", "r"]], "crop": [-3, -3, 404, 268]}], ["Count the full rows in tens: 10, 20, 30, 40, 50.", {"k": "own", "marks": [["t", 420, 21.0, "10", "r", 22], ["t", 420, 65.0, "20", "r", 22], ["t", 420, 109.0, "30", "r", 22], ["t", 420, 153.0, "40", "r", 22], ["t", 420, 197.0, "50", "r", 22]], "crop": [0, -2, 446, 264]}], ["The last row is not full. Count on from 50.", {"k": "own", "marks": [["t", 420, 21.0, "10", "r", 22], ["t", 420, 65.0, "20", "r", 22], ["t", 420, 109.0, "30", "r", 22], ["t", 420, 153.0, "40", "r", 22], ["t", 420, 197.0, "50", "r", 22], ["t", 21.0, 241.0, "51", "w", 18], ["t", 59.0, 241.0, "52", "w", 18], ["t", 97.0, 241.0, "53", "w", 18], ["t", 135.0, 241.0, "54", "w", 18], ["t", 173.0, 241.0, "55", "w", 18], ["fill", 207, 227, 28, 28, "w"], ["t", 221.0, 241.0, "?", "o", 18]], "crop": [0, -2, 446, 264]}], ["So write how many cubes.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["There are ? cubes"]}]]]},
+  "fill": [
+   "56"
+  ]
+ },
+ "youdo-11": {
+  "goal": "We find: how many stars there are.",
+  "steps": [
+   "Each loop is a group of 10.",
+   "Count the loops in tens: 10, 20, 30, 40, 50.",
+   "8 stars have no loop. Count on 8 from 50.",
+   "So count on: 51, 52, 53, 54, 55, 56, 57, 58. 5 groups of 10 and 8 more is 58."
+  ],
+  "why": "5 groups of 10 is 50. 50 + 8 = 58.",
+  "say": [
+   "Count the groups in tens.",
+   "5 groups of 10 and 8 more",
+   "is 58."
+  ],
+  "answer": "5 groups of 10 and 8 more. There are 58 stars in all.",
+  "pic": {"fp": "6wb2k", "make": [["Take 10 counters for 1 loop. Fill a ten frame.", [{"k": "own", "h": 150, "marks": [["path", "M-2 -2H242V104H-2Z", "r"]], "crop": [-6, -6, 508, 348]}, {"k": "gk", "p": [["tf", 10, 0]]}]], ["Fill a ten frame for each loop.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["row", ["tf", 10, 0], ["tf", 10, 0], {"gap": 60}], ["row", ["tf", 10, 0], ["tf", 10, 0], {"gap": 60}], ["row", ["tf", 10, 0], {"gap": 60}]]}]], ["Put 1 counter for each star with no loop.", [{"k": "own", "h": 150}, {"k": "gk", "p": [["row", ["tf", 10, 0], ["tf", 10, 0], {"gap": 60}], ["row", ["tf", 10, 0], ["tf", 10, 0], {"gap": 60}], ["row", ["tf", 10, 0], {"gap": 60}], ["cu", [[8, "b"]]]]}]], ["Count the full frames in tens. Then count the counters left.", "="]], "see": [["Look at the stars. Point to 1 loop. It has 10 stars.", {"k": "own", "marks": [["path", "M-2 -2H242V104H-2Z", "r"]], "crop": [-6, -6, 508, 348]}], ["Count the loops in tens: 10, 20, 30, 40, 50.", {"k": "own", "marks": [["t", -26, 51, "10", "r", 34], ["t", 520, 51, "20", "r", 34], ["t", -26, 167, "30", "r", 34], ["t", 520, 167, "40", "r", 34], ["t", -26, 283, "50", "r", 34]], "crop": [-52, 0, 600, 342]}], ["Point to the stars with no loop. Count on from 50.", [{"k": "own", "marks": [["t", -52, 51, "10", "r", 34], ["t", 546, 51, "20", "r", 34], ["t", -52, 167, "30", "r", 34], ["t", 546, 167, "40", "r", 34], ["t", -52, 283, "50", "r", 34], ["path", "M262 236H448V336H262Z", "b"]], "h": 150, "crop": [-110, 0, 716, 342]}, {"k": "own", "marks": [["t", 286, 262, "51", "k", 27], ["t", 332, 262, "52", "k", 27], ["t", 378, 262, "53", "k", 27], ["t", 424, 262, "54", "k", 27], ["t", 286, 308, "55", "k", 27], ["t", 332, 308, "56", "k", 27], ["t", 378, 308, "57", "k", 27], ["t", 424, 308, "?", "o", 20]], "h": 210, "crop": [258, 232, 194, 102]}]], ["So write the groups of 10 and how many in all.", [{"k": "own", "h": 170}, {"k": "eq", "rows": ["? groups of 10", "? in all"]}]]], "first": true, "write": [{"k": "own", "marks": [["path", "M-2 -2H242V104H-2Z", "r"]], "crop": [-6, -6, 508, 348]}, {"k": "own", "marks": [["t", -26, 51, "10", "r", 34], ["t", 520, 51, "20", "r", 34], ["t", -26, 167, "30", "r", 34], ["t", 520, 167, "40", "r", 34], ["t", -26, 283, "50", "r", 34]], "crop": [-52, 0, 600, 342]}, [{"k": "own", "marks": [["t", -52, 51, "10", "r", 34], ["t", 546, 51, "20", "r", 34], ["t", -52, 167, "30", "r", 34], ["t", 546, 167, "40", "r", 34], ["t", -52, 283, "50", "r", 34], ["path", "M262 236H448V336H262Z", "b"]], "h": 150, "crop": [-110, 0, 716, 342]}, {"k": "own", "marks": [["t", 286, 262, "51", "k", 27], ["t", 332, 262, "52", "k", 27], ["t", 378, 262, "53", "k", 27], ["t", 424, 262, "54", "k", 27], ["t", 286, 308, "55", "k", 27], ["t", 332, 308, "56", "k", 27], ["t", 378, 308, "57", "k", 27], ["t", 424, 308, "?", "o", 20]], "h": 210, "crop": [258, 232, 194, 102]}], [{"k": "own", "h": 170}, {"k": "gk", "p": [["eq", "{b:5} groups of 10", 36], ["eq", "{b:58} in all", 36]]}]]},
+  "ask": "Count the stars. // [5] groups of 10. [58] in all."
  }
 }

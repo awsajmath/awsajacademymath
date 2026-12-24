@@ -1,0 +1,967 @@
+{
+ "id": "G1_Write_numbers_to_100_in_expanded_form",
+ "module": "g1_write_numbers_to_100_in_expanded_form",
+ "items": [
+  {
+   "for": "wedo-1",
+   "k": 0,
+   "item": "dict(prompt=\"How many tens? How many ones? Write the number.\", svg=TO(7, 1),\n work=frs(\"{B} tens {B} ones\", \"{B} + {B} = {B}\"), a=\"7 tens 1 one; 70 + 1 = 71\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 7, &quot;ones&quot;: 1}]\"></div><h4>Introduce</h4><p>In this problem we count a base-ten picture.</p><h4>Teaching point</h4><p>7 rods and 1 cube: 7 tens and 1 one. 70 + 1 = 71.</p><h4>How to do it</h4><ol><li>Count the rods: 7.</li><li>Count the cubes: 1.</li><li>70 + 1 = 71.</li></ol><h4>Teacher words</h4><p>“Count the rods first. Then the cubes.”</p><h4>ELL access</h4><p>Students say: “A rod is *1 ten*. / 7 tens is 70. | [7] tens and [1] one. / 70 + 1 = [71].”</p><h4>Tier 2-3 access</h4><p>Smaller: 2 rods and 1 cube first, 20 + 1 = 21. Then 7 rods.</p><h4>Watch for</h4><p>Writing 17. Response: “The tens come first.”</p><h4>If stuck</h4><p>Reteach the prerequisite: the value of the tens. Count the rods in 10s: 4 rods is 10, 20, 30, 40. Write 40, not 4.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 7, &quot;ones&quot;: 1}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 71, &quot;parts&quot;: [70, 1]}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 71}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build the slide picture with rods and cubes.</li><li>Count the rods in 10s.</li><li>Count the cubes.</li><li>Say how many tens and how many ones.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: &quot;?&quot;, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Visual</h5><ol><li>Draw a part-whole model.</li><li>Write the value of the tens in one part.</li><li>Write the value of the ones in the other part.</li><li>Join the parts to find the whole.</li></ol><h5>Teacher words</h5><p>“The 7 is in the tens, so it is worth 70. 71 is equal to 70 plus 1.”</p><h5>More ideas</h5><p>Use arrow cards: put the 3 card on top of the 50 card to make 53, then pull them apart.</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;arrowcards&quot;, &quot;n&quot;: 71, &quot;split&quot;: true}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 7, &quot;ones&quot;: 1}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 71, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show each answer with your fingers or number cards, one at a time.&quot;, &quot;steps&quot;: [{&quot;prompt&quot;: &quot;___ tens ... ones.&quot;, &quot;choices&quot;: [7, 8, 9], &quot;answer&quot;: 8, &quot;card&quot;: &quot;fingers&quot;}, {&quot;prompt&quot;: &quot;8 tens ___ ones.&quot;, &quot;choices&quot;: [0, 1, 2], &quot;answer&quot;: 1, &quot;card&quot;: &quot;fingers&quot;}, {&quot;prompt&quot;: &quot;Show the 3rd missing number.&quot;, &quot;choices&quot;: [79, 80, 81], &quot;answer&quot;: 80, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;80 + ___ = ...&quot;, &quot;choices&quot;: [0, 1, 2], &quot;answer&quot;: 1, &quot;card&quot;: &quot;fingers&quot;}, {&quot;prompt&quot;: &quot;80 + 1 = ___.&quot;, &quot;choices&quot;: [80, 81, 82], &quot;answer&quot;: 81, &quot;card&quot;: &quot;number&quot;}], &quot;correct_when&quot;: &quot;Says 7, 1, 70, 1 and 71 (or holds up the cards): 7 tens 1 one; 70 + 1 = 71&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;arrowcards&quot;, &quot;n&quot;: 71, &quot;split&quot;: true}, &quot;choices&quot;: [6, 7, 8], &quot;answer&quot;: 7, &quot;key&quot;: &quot;wedo-1&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the tens, the ones and the number.",
+    "steps": [
+     "Count the rods: 7 tens.",
+     "Count the cubes: 1 one.",
+     "7 tens are worth 70.",
+     "So 7 tens and 1 one: 70 + 1 = 71."
+    ],
+    "why": "7 tens is worth 70. 1 more one makes 71.",
+    "say": [
+     "Count the tens.",
+     "Count the ones.",
+     "70 + 1 = 71."
+    ],
+    "answer": "7 tens and 1 one: 70 + 1 = 71.",
+    "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+    "pic": {
+     "fp": "1yo8awb",
+     "first": true,
+     "make": [
+      [
+       "Put down rods and cubes, the same as the picture.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          7,
+          1,
+          {}
+         ]
+        ]
+       }
+      ],
+      [
+       "Slide the rods left. How many tens?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           7,
+           0,
+           {
+            "lab": "? tens"
+           }
+          ],
+          [
+           "t",
+           "+",
+           "n",
+           36
+          ],
+          [
+           "b10",
+           0,
+           0,
+           1,
+           {
+            "lab": "ones"
+           }
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "There are 7 tens.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           7,
+           0,
+           {
+            "lab": "7 tens"
+           }
+          ],
+          [
+           "t",
+           "+",
+           "n",
+           36
+          ],
+          [
+           "b10",
+           0,
+           0,
+           1,
+           {
+            "lab": "ones"
+           }
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Count the rods in tens, then the cube. What number?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          7,
+          1,
+          {
+           "lab": "?"
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the picture. See the rods and the cube.",
+       {
+        "k": "own",
+        "crop": [
+         -6,
+         -6,
+         264,
+         220
+        ]
+       }
+      ],
+      [
+       "Count the rods. How many tens?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M0 0H208V208H0Z",
+           "o"
+          ]
+         ],
+         "crop": [
+          -6,
+          -6,
+          264,
+          220
+         ],
+         "h": 230
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "? tens and ? ones"
+         ]
+        }
+       ]
+      ],
+      [
+       "There are 7 tens.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M0 0H208V208H0Z",
+           "o"
+          ]
+         ],
+         "crop": [
+          -6,
+          -6,
+          264,
+          220
+         ],
+         "h": 230
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "7 tens and ? ones"
+         ]
+        }
+       ]
+      ],
+      [
+       "Count the rods in tens. What are they worth?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M0 0H208V208H0Z",
+           "o"
+          ]
+         ],
+         "crop": [
+          -6,
+          -6,
+          264,
+          220
+         ],
+         "h": 230
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "trk",
+           [
+            "10",
+            "20",
+            "30",
+            "40",
+            "50",
+            "60",
+            "?"
+           ],
+           {}
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So write the ones. Then add the tens and ones.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M215 173H257V210H215Z",
+           "o"
+          ]
+         ],
+         "crop": [
+          -6,
+          -6,
+          264,
+          220
+         ],
+         "h": 200
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "7 tens and ? ones",
+          "70 + ? = ?"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      [
+       {
+        "k": "own",
+        "crop": [
+         -6,
+         -6,
+         264,
+         220
+        ],
+        "h": 230,
+        "marks": [
+         [
+          "path",
+          "M0 0H208V208H0Z",
+          "o"
+         ]
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "7 tens and ? ones"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "crop": [
+         -6,
+         -6,
+         264,
+         220
+        ],
+        "h": 230,
+        "marks": [
+         [
+          "path",
+          "M215 173H257V210H215Z",
+          "o"
+         ]
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "7 tens and 1 one"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "crop": [
+         -6,
+         -6,
+         264,
+         220
+        ],
+        "h": 230,
+        "marks": [
+         [
+          "path",
+          "M0 0H208V208H0Z",
+          "o"
+         ]
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "7 tens = 70"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "crop": [
+         -6,
+         -6,
+         264,
+         220
+        ],
+        "h": 200
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "7 tens and 1 one",
+         "70 + 1 = 71"
+        ]
+       }
+      ]
+     ]
+    },
+    "ask": "How many tens? How many ones? Write the number. // [7] tens [1] ones   [70] + [1] = [71]"
+   },
+   "g3": {
+    "say": "Count the tens, then count the ones.",
+    "ask": "What number do you make?",
+    "right": "7 tens 1 one; 70 + 1 = 71",
+    "mistake": "Writes 17, swapping the tens and ones."
+   },
+   "materials": "7 base 10 rods, 1 base 10 unit cube"
+  },
+  {
+   "for": "wedo-3",
+   "k": 7,
+   "item": "dict(prompt=\"Khalid says the missing number is 59. Circle True or False. What is the number?\", work=TF + big(\"{B} = 5 + 90\"),\n a=\"False. 5 + 90 = 95.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 9, &quot;ones&quot;: 5}]\"></div><h4>Introduce</h4><p>In this problem we check Khalid.</p><h4>Teaching point</h4><p>5 + 90: 90 is 9 tens, 5 is 5 ones. That is 95, not 59.</p><h4>How to do it</h4><ol><li>Read each part.</li><li>Tens first: 90.</li><li>95. Circle False.</li></ol><h4>Teacher words</h4><p>“Which part is the tens? Tens first.”</p><h4>ELL access</h4><p>Students say: “90 is *9 tens*. / 5 is 5 ones. | 5 + 90 = [95], / not 59. / It is [false].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: 90 is 9 tens, 5 is 5 ones. Then ask, is it 59 or 95?</p><h4>Watch for</h4><p>Agreeing with Khalid. Response: “Which part is the tens?”</p><h4>If stuck</h4><p>Reteach the prerequisite: the tens part ends in 0. Build 90 and 5 with rods and cubes and count it.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 9, &quot;ones&quot;: 5}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 95, &quot;parts&quot;: [90, 5]}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 95}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 5 + 90 with rods and cubes.</li><li>Count the rods in 10s.</li><li>Count on the cubes.</li><li>Compare your number with 59.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 90, &quot;b&quot;: 5, &quot;op&quot;: &quot;+&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Visual</h5><ol><li>Draw a part-whole model with parts 90 and 5.</li><li>Join the parts to find the whole.</li><li>Compare it with 59.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [90, 5], &quot;answer&quot;: 95}]\"></div><h5>Teacher words</h5><p>“90 is the tens part even when it is written second. 5 + 90 = 95, not 59.”</p><h5>More ideas</h5><p>Use arrow cards: put the 3 card on top of the 50 card to make 53, then pull them apart.</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;arrowcards&quot;, &quot;n&quot;: 95, &quot;split&quot;: true}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 9, &quot;ones&quot;: 5}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 95, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Show true or false.&quot;, &quot;choices&quot;: [&quot;true&quot;, &quot;false&quot;], &quot;answer&quot;: &quot;false&quot;, &quot;correct_when&quot;: &quot;Shows false: False. 5 + 90 = 95.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;arrowcards&quot;, &quot;n&quot;: 95, &quot;split&quot;: true}, &quot;pics&quot;: {&quot;true&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M18 52 L42 76 L84 26\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;false&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M24 24 L76 76 M76 24 L24 76\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is the missing number 59?",
+    "steps": [
+     "Read each part. 90 is 9 tens. 5 is 5 ones.",
+     "Write the tens digit first, then the ones digit.",
+     "9 tens and 5 ones is not 59. 59 has 5 tens.",
+     "So circle False. 5 + 90 = 95."
+    ],
+    "why": "The order of the parts does not matter. The tens digit still comes first.",
+    "say": [
+     "90 is 9 tens.",
+     "5 is 5 ones.",
+     "5 + 90 = 95."
+    ],
+    "answer": "False. 5 + 90 = 95.",
+    "ask": "Khalid says the missing number is 59. {True|*False} // What is the number? [95] = 5 + 90",
+    "pic": {
+     "fp": "1cgamgk",
+     "first": true,
+     "make": [
+      [
+       "Take 9 rods. This is 90.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          9,
+          0,
+          {
+           "lab": "90"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Take 5 cubes. This is 5.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           9,
+           0,
+           {
+            "lab": "90"
+           }
+          ],
+          [
+           "b10",
+           0,
+           0,
+           5,
+           {
+            "lab": "5"
+           }
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Push them together. What number is it?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          9,
+          5,
+          {}
+         ],
+         [
+          "eq",
+          "5 + 90 = [?]",
+          36
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "The parts are 90 and 5. We want the whole.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "pw",
+          "?",
+          [
+           "90",
+           "5"
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at 90. It has 9 tens.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "pw",
+          "?",
+          [
+           "90",
+           "5"
+          ]
+         ],
+         [
+          "eq",
+          "90 = 9 tens",
+          36
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at 5. It has 5 ones.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "pw",
+          "?",
+          [
+           "90",
+           "5"
+          ]
+         ],
+         [
+          "eq",
+          "5 = 5 ones",
+          36
+         ]
+        ]
+       }
+      ],
+      [
+       "So put the tens first, then the ones. Is it 59?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "pw",
+          "?",
+          [
+           "90",
+           "5"
+          ]
+         ],
+         [
+          "eq",
+          "Khalid: 59",
+          36
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "pw",
+         "?",
+         [
+          "90",
+          "5"
+         ]
+        ],
+        [
+         "eq",
+         "9 tens and 5 ones",
+         32
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "pv",
+         [
+          "Tens",
+          "Ones"
+         ],
+         [
+          [
+           "9",
+           "5"
+          ]
+         ],
+         {}
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "pv",
+         [
+          "Tens",
+          "Ones"
+         ],
+         [
+          [
+           "9",
+           "5"
+          ],
+          [
+           "5",
+           "9"
+          ]
+         ],
+         {
+          "names": [
+           "5 + 90",
+           "Khalid"
+          ],
+          "hl": 0
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "pw",
+         "95",
+         [
+          "90",
+          "5"
+         ]
+        ],
+        [
+         "eq",
+         "[95] = 5 + 90",
+         36
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Look at 5 + 90 and find the tens.",
+    "ask": "Is Khalid right?",
+    "right": "False. 5 + 90 = 95.",
+    "mistake": "Says True, reading the digits in the order they are written."
+   },
+   "materials": "9 base 10 rods, 5 base 10 unit cubes"
+  },
+  {
+   "for": "wedo-2",
+   "k": 8,
+   "item": "dict(prompt=\"Write the tens part and the ones part of 66. Then complete the number sentence.\", svg=PW(66, [None, None], r=50), work=big(\"66 = {B} + {B}\"), a=\"60 + 6\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 66, &quot;parts&quot;: [60, 6]}]\"></div><h4>Introduce</h4><p>In this problem we use a part-whole model.</p><h4>Teaching point</h4><p>66 has parts 60 and 6. 66 = 60 + 6.</p><h4>How to do it</h4><ol><li>Read the parts.</li><li>Write the sentence.</li></ol><h4>Teacher words</h4><p>“Read the parts. Which part is the tens?”</p><h4>ELL access</h4><p>Students say: “The *parts* / are 60 and 6. | 66 = [60] + 6.”</p><h4>Tier 2-3 access</h4><p>Point: point to each part, 60 and 6. Then say 66 = 60 + 6.</p><h4>Watch for</h4><p>Writing 6 + 6. Response: “Which 6 is the tens?”</p><h4>If stuck</h4><p>Reteach the prerequisite: a part-whole model. Put the rods in one part and the cubes in the other, then push them together: the whole.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 6, &quot;ones&quot;: 6}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 66, &quot;parts&quot;: [60, 6]}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;], &quot;digits&quot;: 66}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 66 with rods and cubes.</li><li>Count the rods in 10s.</li><li>Count the cubes.</li><li>Say the tens part and the ones part.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 66, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Visual</h5><ol><li>Point to the part-whole model on the slide.</li><li>Write the value of the tens in one part.</li><li>Write the value of the ones in the other part.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: 66, &quot;parts&quot;: [&quot;?&quot;, &quot;?&quot;], &quot;answers&quot;: [60, 6]}]\"></div><h5>Teacher words</h5><p>“Both digits are 6, but the tens 6 is worth 60. 66 = 60 + 6.”</p><h5>More ideas</h5><p>Use arrow cards: put the 6 card on top of the 60 card to make 66, then pull them apart.</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;arrowcards&quot;, &quot;n&quot;: 66, &quot;split&quot;: true}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 6, &quot;ones&quot;: 6}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 66, &quot;op&quot;: &quot;show&quot;, &quot;cols&quot;: [&quot;T&quot;, &quot;O&quot;]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show each answer with your fingers or number cards, one at a time.&quot;, &quot;steps&quot;: [{&quot;prompt&quot;: &quot;44 = ___ + ...&quot;, &quot;choices&quot;: [39, 40, 41], &quot;answer&quot;: 40, &quot;card&quot;: &quot;number&quot;}, {&quot;prompt&quot;: &quot;44 = 40 + ___.&quot;, &quot;choices&quot;: [3, 4, 5], &quot;answer&quot;: 4, &quot;card&quot;: &quot;fingers&quot;}], &quot;correct_when&quot;: &quot;Says 60 and 6 (or holds up the cards): 60 + 6&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;arrowcards&quot;, &quot;n&quot;: 66, &quot;split&quot;: true}, &quot;choices&quot;: [59, 60, 61], &quot;answer&quot;: 60, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: 66 = ? + ?",
+    "steps": [
+     "66 is 6 tens and 6 ones.",
+     "Tens: write 6, then a 0.",
+     "Ones: write just the ones digit.",
+     "So 66 = 60 + 6."
+    ],
+    "why": "Expanded form shows the value of each digit: 60 and 6.",
+    "say": [
+     "66 is 6 tens, 6 ones.",
+     "6 tens is 60.",
+     "66 = 60 + 6."
+    ],
+    "answer": "66 = 60 + 6.",
+    "pic": {
+     "fp": "uokjky",
+     "make": [
+      [
+       "Build 66: 6 rods and 6 cubes.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          0,
+          6,
+          6,
+          {
+           "lab": "66"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Slide the rods left. Count in tens. What are they worth?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           6,
+           0,
+           {
+            "lab": "?"
+           }
+          ],
+          [
+           "t",
+           "+",
+           "n",
+           36
+          ],
+          [
+           "b10",
+           0,
+           0,
+           6,
+           {
+            "lab": "ones"
+           }
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "6 rods are worth 60. Put the card 60 under them.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           6,
+           0,
+           {
+            "lab": "60"
+           }
+          ],
+          [
+           "t",
+           "+",
+           "n",
+           36
+          ],
+          [
+           "b10",
+           0,
+           0,
+           6,
+           {
+            "lab": "ones"
+           }
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Count the cubes. Which card goes under them?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "b10",
+           0,
+           6,
+           0,
+           {
+            "lab": "60"
+           }
+          ],
+          [
+           "t",
+           "+",
+           "n",
+           36
+          ],
+          [
+           "b10",
+           0,
+           0,
+           6,
+           {
+            "lab": "?"
+           }
+          ]
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the model. 66 is the whole. We find 2 parts.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          65,
+          0,
+          112,
+          108
+         ]
+        ],
+        "crop": [
+         0,
+         -4,
+         242,
+         246
+        ]
+       }
+      ],
+      [
+       "See 66 in rods and cubes. What are the rods worth?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           54,
+           184,
+           "?",
+           "o",
+           40
+          ]
+         ],
+         "h": 200
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "b10",
+           0,
+           6,
+           6,
+           {}
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "6 rods are worth 60. Write 60 in one part.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           54,
+           184,
+           "60",
+           "b",
+           36
+          ]
+         ],
+         "h": 200
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "b10",
+           0,
+           6,
+           6,
+           {}
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Now the cubes. What are they worth?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           54,
+           184,
+           "60",
+           "b",
+           36
+          ],
+          [
+           "t",
+           188,
+           184,
+           "?",
+           "o",
+           40
+          ]
+         ],
+         "h": 200
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "b10",
+           0,
+           6,
+           6,
+           {}
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So write the ones part. Then write the number sentence.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "t",
+           54,
+           184,
+           "60",
+           "b",
+           36
+          ],
+          [
+           "t",
+           188,
+           184,
+           "?",
+           "o",
+           40
+          ]
+         ],
+         "h": 200
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "66 = ? + ?"
+         ]
+        }
+       ]
+      ]
+     ]
+    },
+    "fill": [
+     "6",
+     "60",
+     "6"
+    ]
+   },
+   "g3": {
+    "say": "Both digits are 6, but they are worth different amounts.",
+    "ask": "What is each 6 worth?",
+    "right": "60 + 6",
+    "mistake": "Writes 6 + 6, missing that the first 6 is 60."
+   },
+   "materials": "6 base 10 rods, 6 base 10 unit cubes"
+  }
+ ]
+}

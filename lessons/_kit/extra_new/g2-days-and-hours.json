@@ -1,0 +1,207 @@
+{
+ "id": "G2_Days_and_hours",
+ "module": "g2_days_and_hours",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Lulwa drinks water at 7 o’clock. Omar says: “It is morning.” Circle.\", svg=clock(7, 0, r=90),\n work=choices([\"Omar is right\", \"Omar is wrong\", \"We cannot tell\"]), a=\"We cannot tell (7 a.m. or 7 p.m.)\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;7:00&quot;}]\"></div><h4>Introduce</h4><p>In this problem we decide if we can tell.</p><h4>Teaching point</h4><p>7 o’clock happens 2 times a day: 7 a.m. and 7 p.m.</p><h4>How to do it</h4><ol><li>Find 7 a.m. on the day line.</li><li>Find 7 p.m.</li><li>Circle We cannot tell.</li></ol><h4>ELL access</h4><p>Students say: “7 o'clock happens / *2 times* a day. | It could be [7 a.m.] / or [7 p.m.] / We [cannot tell].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: show 7 a.m. and 7 p.m. on the day line. Ask, can we tell which?</p><h4>Watch for</h4><p>Circling right. Response: “Is it a.m. or p.m.?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;7:00&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Set a clock to 7:00.</li><li>Turn the hour hand forward 12 hours.</li><li>Look at the time it shows.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;7:00&quot;}]\"></div><h5>Visual</h5><ol><li>Draw the day line.</li><li>Find 7 o'clock in the morning.</li><li>Find 7 o'clock in the evening.</li></ol><h5>Teacher words</h5><p>“7 o’clock comes 2 times a day.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;7:00&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 12, &quot;step&quot;: 1, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [7]}, {&quot;k&quot;: &quot;timeline&quot;, &quot;start&quot;: &quot;0:00&quot;, &quot;end&quot;: &quot;12:00&quot;, &quot;ticks&quot;: 60, &quot;task&quot;: {&quot;t&quot;: &quot;line&quot;, &quot;a&quot;: 0, &quot;b&quot;: 24, &quot;tick&quot;: 1, &quot;pts&quot;: [[0, &quot;12 a.m.&quot;, &quot;night&quot;], [7, &quot;7 a.m.&quot;, &quot;morning&quot;, &quot;o&quot;], [19, &quot;7 p.m.&quot;, &quot;evening&quot;, &quot;g&quot;]], &quot;hops&quot;: [], &quot;steps&quot;: [{&quot;say&quot;: &quot;The line shows 1 day: [y:24 hours].&quot;, &quot;p&quot;: 1, &quot;j&quot;: 0}, {&quot;say&quot;: &quot;7 o\\u2019clock comes in the morning: [o:7 a.m.] It is morning.&quot;, &quot;p&quot;: 2, &quot;j&quot;: 0}, {&quot;say&quot;: &quot;7 o\\u2019clock comes again: [g:7 p.m.] It is evening.&quot;, &quot;p&quot;: 3, &quot;j&quot;: 0}, {&quot;say&quot;: &quot;The clock looks the same both times. [a:We cannot tell].&quot;, &quot;p&quot;: 3, &quot;j&quot;: 0, &quot;why&quot;: &quot;The clock does not say a.m. or p.m.&quot;, &quot;echo&quot;: &quot;7 o\\u2019clock comes *2 times* in 1 day.&quot;}], &quot;h&quot;: &quot;Is it morning?&quot;, &quot;show&quot;: &quot;We cannot tell&quot;, &quot;ans&quot;: [&quot;we cannot tell&quot;]}}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Lulwa drinks water at 7 o\\u2019clock and Omar says it is morning: point to the answer.&quot;, &quot;choices&quot;: [&quot;Omar is right&quot;, &quot;Omar is wrong&quot;, &quot;We cannot tell&quot;], &quot;answer&quot;: &quot;We cannot tell&quot;, &quot;correct_when&quot;: &quot;Points to We cannot tell (7 a.m. or 7 p.m.)&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;clock&quot;, &quot;time&quot;: &quot;7:00&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is Omar right that it is morning?",
+    "steps": [
+     "7 o’clock comes 2 times a day.",
+     "It can be 7 a.m., in the morning.",
+     "It can be 7 p.m., in the evening.",
+     "The words do not say a.m. or p.m.",
+     "So circle We cannot tell."
+    ],
+    "why": "7 o’clock is 7 a.m. or 7 p.m., and we do not know which.",
+    "say": [
+     "7 o’clock comes 2 times a day.",
+     "7 a.m. or 7 p.m.",
+     "We cannot tell."
+    ],
+    "answer": "We cannot tell.",
+    "pic": {
+     "make": [
+      [
+       "Set a clock to 7 o’clock. Say it is morning. This is 7 a.m.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "clk",
+          7,
+          0,
+          {
+           "lab": "7 a.m., morning"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Turn the hour hand all the way round. 12 hours go by.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "clk",
+           7,
+           0,
+           {
+            "lab": "7 a.m., morning",
+            "a": [
+             0,
+             59.9
+            ]
+           }
+          ],
+          [
+           "t",
+           "+ 12 hours",
+           "o",
+           26
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "The clock shows 7 o’clock again. Now it is evening. Do the 2 clocks look the same?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "clk",
+           7,
+           0,
+           {
+            "lab": "7 a.m., morning"
+           }
+          ],
+          [
+           "clk",
+           7,
+           0,
+           {
+            "lab": "7 p.m., evening"
+           }
+          ]
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the clock. Lulwa drinks water at 7 o’clock.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Find 7 in the morning on the day line. This is 7 a.m.",
+       [
+        {
+         "k": "own",
+         "h": 150
+        },
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 24,
+         "step": 1,
+         "lab": [],
+         "pts": [
+          [
+           0,
+           "midnight",
+           "n"
+          ],
+          [
+           7,
+           "7 a.m.",
+           "o"
+          ]
+         ],
+         "jumps": []
+        }
+       ]
+      ],
+      [
+       "Find 7 in the evening on the day line. This is 7 p.m. The clock looks the same.",
+       [
+        {
+         "k": "own",
+         "h": 150
+        },
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 24,
+         "step": 1,
+         "lab": [],
+         "pts": [
+          [
+           0,
+           "midnight",
+           "n"
+          ],
+          [
+           7,
+           "7 a.m.",
+           "o"
+          ],
+          [
+           19,
+           "7 p.m.",
+           "p"
+          ]
+         ],
+         "jumps": [
+          [
+           7,
+           19,
+           "12 hours"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So ask: does the story say a.m. or p.m.? Circle one.",
+       [
+        {
+         "k": "own",
+         "h": 200
+        },
+        {
+         "k": "cards",
+         "items": [
+          "Omar is right",
+          "Omar is wrong",
+          "We cannot tell"
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "3i5lvm"
+    }
+   },
+   "g3": {
+    "say": "Think about when 7 o'clock can happen.",
+    "ask": "Is Omar right?",
+    "right": "We cannot tell (7 a.m. or 7 p.m.)",
+    "mistake": "Circles Omar is right: thinks 7 o'clock is always in the morning."
+   },
+   "materials": "1 clock"
+  }
+ ]
+}

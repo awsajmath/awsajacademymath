@@ -317,7 +317,7 @@ L["warm4_guides"] = [
         tools=[{"k": "tenframe", "count": 9}, {"k": "numberline", "from": 0, "to": 10, "jumps": [[9, 6, "−3"]]}],
         support=S(["Put 9 counters on a ten frame.", "Take 3 away.", "Count what is left: 6."], ["Draw 9 dots.", "Cross out 3.", "Count the rest."], "“9 take away 3 leaves 6.”",
                   [{"k": "tenframe", "count": 9}, {"k": "partwhole", "whole": 9, "parts": [3, "?"]}])),
-    _gd(intro="In this box we find the shape with no corners.", steps=["Look at each shape.", "Run a finger round it.", "Circle the circle."],
+    _gd(intro="In this box we find the shape with no corners.", steps=["Look at each shape.", "Run a finger around it.", "Circle the circle."],
         point="A corner is where 2 straight sides meet. A circle has a curved edge and no corners.", ell="Frame: “The circle has no corners.”",
         tier2="Hold real shape tiles.", watch="Circling a shape with corners. Response: “Feel for a corner.”", tools=[{"k": "shapes2d", "shapes": ["circle", "square", "triangle"], "show": ["vertices"]}],
         support=S(["Hold a circle, a square and a triangle tile.", "Feel each edge for a corner.", "The circle has none."], ["Draw a dot on every corner of each shape.", "The circle has no dots."],

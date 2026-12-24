@@ -1,0 +1,209 @@
+{
+ "id": "K_Count_objects",
+ "module": "k_count_objects",
+ "items": [
+  {
+   "for": "wedo-4",
+   "k": 6,
+   "item": "dict(wide=True, prompt=\"Noor says: “There are 10 cars.” Circle True or False.\", svg=cars_frame(7), work=TF + fr(\"There are {B} cars.\"),\n a=\"False. There are 7 cars.\", notes=\"The frame has 10 spaces, but 3 are empty. Count the cars: 7.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 7}]\"></div><h4>Introduce</h4><p>In this problem Noor says there are 10 cars.</p><h4>Teaching point</h4><p>The frame has 10 spaces, but 3 are empty. We count the cars, not the spaces: 7.</p><h4>How to do it</h4><ol><li>Count the cars: 1 to 7.</li><li>3 spaces are empty.</li><li>Circle False.</li><li>Write 7.</li></ol><h4>Teacher words</h4><p>“Count the cars, not the spaces.”</p><h4>ELL access</h4><p>Students say: “I count the *cars*, / not the spaces. | There are [7] cars. / Noor is [not right].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: is it 7 or 10? Count the cars together, then say true or false.</p><h4>Watch for</h4><p>Saying 10 from the look. Response: “Count it. Is every space full?”</p><h4>If stuck</h4><p>Reteach the prerequisite: count a ten frame row by row. Top row 1 to 5, then go on 6 to 10.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 7}, {&quot;k&quot;: &quot;objects&quot;, &quot;kind&quot;: &quot;car&quot;, &quot;n&quot;: 7}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put counters on a ten frame like the slide. They are the cars.</li><li>Count the cars.</li><li>Point to the empty spaces.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;}]\"></div><h5>Visual</h5><ol><li>Point to each car on the slide's frame.</li><li>Count the cars.</li><li>Point to the spaces with no car.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;countmat&quot;, &quot;n&quot;: 7, &quot;kind&quot;: &quot;car&quot;, &quot;layout&quot;: &quot;array&quot;}]\"></div><h5>Teacher words</h5><p>“10 spaces, but only 7 cars. We count the cars: 7. Noor is wrong.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 7}, {&quot;k&quot;: &quot;dotcards&quot;, &quot;n&quot;: 7, &quot;layout&quot;: &quot;frame&quot;}, {&quot;k&quot;: &quot;rekenrek&quot;, &quot;beads&quot;: 20, &quot;show&quot;: 7}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is Noor right?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;no&quot;, &quot;correct_when&quot;: &quot;Shows no (card or thumb down): False. There are 7 cars.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 7}, &quot;key&quot;: &quot;wedo-4&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is Noor right that there are 10 cars?",
+    "steps": [
+     "3 spaces are empty.",
+     "Count the cars, not the spaces: 1, 2, 3, 4, 5, 6 ...",
+     "So the last number is 7. Circle False. There are 7 cars."
+    ],
+    "why": "A full frame is 10, but 3 spaces have no car.",
+    "say": [
+     "Count the cars, not spaces.",
+     "3 spaces are empty.",
+     "Circle False. There are 7."
+    ],
+    "answer": "False. There are 7 cars.",
+    "pic": {
+     "make": [
+      [
+       "Look at the cars. Take a ten frame. It has 10 spaces.",
+       [
+        {
+         "k": "own",
+         "h": 140
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "tf",
+           0,
+           0
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Put 1 counter for each car. Are any spaces empty?",
+       [
+        {
+         "k": "own",
+         "h": 140
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "tf",
+           7,
+           0
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Touch and count the counters, not the spaces.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "tf",
+          7,
+          0
+         ],
+         [
+          "eq",
+          "[?] counters",
+          38
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read it two times. Teacher reads, class says it back. Point to the cars.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Point to the last 3 spaces. Are there cars in them?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M160,82 h234 v78 h-234 Z",
+          "b"
+         ]
+        ]
+       }
+      ],
+      [
+       "Count the cars, not the spaces.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          43,
+          47,
+          "1",
+          "w",
+          26
+         ],
+         [
+          "t",
+          121,
+          47,
+          "2",
+          "w",
+          26
+         ],
+         [
+          "t",
+          199,
+          47,
+          "3",
+          "w",
+          26
+         ],
+         [
+          "t",
+          277,
+          47,
+          "4",
+          "w",
+          26
+         ],
+         [
+          "t",
+          355,
+          47,
+          "5",
+          "w",
+          26
+         ],
+         [
+          "t",
+          43,
+          125,
+          "6",
+          "w",
+          26
+         ],
+         [
+          "t",
+          121,
+          125,
+          "?",
+          "w",
+          26
+         ]
+        ]
+       }
+      ],
+      [
+       "So circle True or False. Write how many cars.",
+       [
+        {
+         "k": "own",
+         "h": 170
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "opt",
+           [
+            "True",
+            "False"
+           ]
+          ],
+          [
+           "eq",
+           "[?] cars",
+           38
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "z0u84z"
+    },
+    "fill": [
+     "7"
+    ]
+   },
+   "g3": {
+    "say": "Noor says there are 10 cars.",
+    "ask": "Is Noor right?",
+    "right": "False. There are 7 cars.",
+    "mistake": "Says true: guesses 10 and does not count."
+   },
+   "materials": "7 counters, 1 ten frame"
+  }
+ ]
+}

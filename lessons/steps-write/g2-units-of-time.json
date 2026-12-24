@@ -19,13 +19,13 @@
  "pre-0": {
   "goal": "We find: the seconds in 1 minute.",
   "steps": [
-   "The second hand goes round once in 1 minute.",
-   "Count in 5s round the clock: 5, 10, 15 ... 60.",
+   "The second hand goes around once in 1 minute.",
+   "Count in 5s around the clock: 5, 10, 15 ... 60.",
    "So 1 minute = 60 seconds."
   ],
-  "why": "12 jumps of 5 seconds take the second hand all the way round: 60.",
+  "why": "12 jumps of 5 seconds take the second hand all the way around: 60.",
   "say": [
-   "The second hand goes round once.",
+   "The second hand goes around once.",
    "Count in 5s.",
    "1 minute is 60 seconds."
   ],
@@ -310,6 +310,7 @@
   "keep": [{"k": "gk", "p": [["bar", [["Omar", [[92, "92", "r"]]], ["Joud", [[60, "60", "b"], [10, "10", "b"]]]], {}], ["eq", "60 + 10 = [70]", 34]]}, {"k": "gk", "p": [["bar", [["Omar", [[92, "92", "r"]]], ["Joud", [[70, "70", "b"]]]], {}]]}, {"k": "gk", "p": [["bar", [["Omar", [[92, "92", "r"]]], ["Joud", [[70, "70", "b"], [22, "?", "e"]]]], {}], ["eq", "92 − 70 = [?]", 34]]}, {"k": "gk", "p": [["bar", [["Omar", [[92, "92", "r"]]], ["Joud", [[70, "70", "b"], [22, "22", "y"]]]], {}], ["eq", "92 − 70 = [22]", 34]]}]
  },
  "exit-0": {
+  "fill": ["seconds"],
   "goal": "We decide: the unit for 5 star jumps.",
   "steps": [
    "5 star jumps are quick.",
@@ -324,7 +325,16 @@
   ],
   "answer": "It takes 10 seconds to do 5 star jumps.",
   "note": "Exit answer key is empty; seconds is from the guide.",
-  "keep": [-1, {"k": "gk", "p": [["trk", ["1", "2", "3", "4", "5"]], ["t", "5 star jumps", "k", 26]]}, -1, -1, -1]
+  "keep": [-1, {"k": "gk", "p": [["trk", ["1", "2", "3", "4", "5"]], ["t", "5 star jumps", "k", 26]]}, -1, -1, -1],
+  "pic": {"fp": "z96d4c", "make": [
+    ["Set a stopwatch to 0. One full turn is 1 minute.", {"k": "dial", "max": 60, "step": 5, "lab": 10, "val": 0, "t": "start"}],
+    ["Do 5 star jumps. Then stop. Where is the hand?", [{"k": "gk", "p": [["row", ["t", "star jumps", "k", 26], ["trk", ["1", "2", "3", "4", "5"]], {"gap": 16}]]}, {"k": "dial", "max": 60, "step": 5, "lab": 10, "val": 10, "t": "stop"}]],
+    ["The hand moved to 10. It did not make a full turn. Which unit?", [{"k": "dial", "max": 60, "step": 5, "lab": 10, "val": 10}, {"k": "eq", "rows": ["10 ?"]}, {"k": "cards", "items": ["seconds", "minutes", "hours"]}]]], "see": [
+    ["Read it: 5 star jumps take 10 of a unit. Which unit?", [{"k": "gk", "p": [["row", ["t", "star jumps", "k", 26], ["trk", ["1", "2", "3", "4", "5"]], {"gap": 16}]]}, {"k": "eq", "rows": ["10 ?"]}, {"k": "cards", "items": ["seconds", "minutes", "hours"]}]],
+    ["Try hours. 10 hours is a whole day at school and more. Does it fit?", [{"k": "gk", "p": [["row", ["t", "star jumps", "k", 26], ["trk", ["1", "2", "3", "4", "5"]], {"gap": 16}]]}, {"k": "gk", "p": [["row", ["clk", 8, 0, {"lab": "8:00 a.m.", "r": 70}], ["t", "10 hours", "k", 26], ["clk", 6, 0, {"lab": "6:00 p.m.", "r": 70}], {"gap": 24}]]}, {"k": "cards", "items": ["seconds", "minutes", "hours"], "now": [2]}]],
+    ["Try minutes. The long hand moves from 12 to 2. Does it fit?", [{"k": "gk", "p": [["row", ["t", "star jumps", "k", 26], ["trk", ["1", "2", "3", "4", "5"]], {"gap": 16}]]}, {"k": "gk", "p": [["clk", 9, 10, {"a": [0, 10], "lab": "10 minutes", "r": 70}]]}, {"k": "cards", "items": ["seconds", "minutes", "hours"], "now": [1]}]],
+    ["Try seconds. Count to 10 as you jump. Does it fit?", [{"k": "gk", "p": [["row", ["t", "star jumps", "k", 26], ["trk", ["1", "2", "3", "4", "5"]], {"gap": 16}]]}, {"k": "line", "lo": 0, "hi": 10, "step": 1, "jumps": [[0, 2, "jump 1"], [2, 4, "2"], [4, 6, "3"], [6, 8, "4"], [8, 10, "5"]], "u": ""}, {"k": "cards", "items": ["seconds", "minutes", "hours"], "now": [0]}]],
+    ["So circle the unit that fits 5 quick jumps.", [{"k": "gk", "p": [["row", ["t", "star jumps", "k", 26], ["trk", ["1", "2", "3", "4", "5"]], {"gap": 16}]]}, {"k": "eq", "rows": ["10 ?"]}, {"k": "cards", "items": ["seconds", "minutes", "hours"]}]]]}
  },
  "youdo-1": {
   "goal": "We decide: <, > or = for 1 day and 20 hours.",
@@ -555,5 +565,28 @@
    "1 hour is longer."
   ],
   "answer": "1 hour is longer than 1 minute."
+ },
+ "youdo-8": {
+  "goal": "We find: the order, shortest first.",
+  "steps": [
+   "Change to the same unit: seconds.",
+   "A is 80 seconds. B is 1 minute: 60 seconds. C is 2 minutes: 120 seconds.",
+   "60 is the least, then 80, then 120.",
+   "So the order is B, A, C."
+  ],
+  "why": "60 seconds < 80 seconds < 120 seconds.",
+  "say": [
+   "Change to the same unit.",
+   "60, 80, 120 seconds.",
+   "B, A, C."
+  ],
+  "answer": "B, A, C.",
+  "note": "Card text has no times; A 80 seconds, B 1 minute, C 2 minutes are from the guide.",
+  "pic": {"fp": "1f32qna", "make": [["Each paper strip is 10 seconds. 1 minute is 60 seconds. Make 2 minutes. How many seconds?", [{"k": "bar", "rows": [{"lab": "2 minutes", "parts": [[10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"]], "under": [[0, 5, "1 minute"], [6, 11, "1 minute"]]}]}, {"k": "eq", "rows": ["60 + 60 = ?"]}]], ["60 + 60 = 120. 2 minutes is 120 seconds.", [{"k": "bar", "rows": [{"lab": "2 minutes", "parts": [[10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"]], "under": [[0, 5, "1 minute"], [6, 11, "1 minute"]]}]}, {"k": "eq", "rows": ["60 + 60 = 120"]}]], ["Make each time with strips. Look at how long the 3 rows are.", {"k": "bar", "rows": [{"lab": "A", "parts": [[10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"], [10, "10", "g"]]}, {"lab": "B", "parts": [[10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"], [10, "10", "o"]]}, {"lab": "C", "parts": [[10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [10, "10", "y"], [10, "10", "y"]]}]}], ["Put the 3 cards in order. Start with the shortest time. Which card is first?", [{"k": "cards", "items": [["80 seconds", "A"], ["1 minute", "B"], ["2 minutes", "C"]]}, {"k": "cards", "items": ["?", "?", "?"]}]]], "see": [["Look at the 3 times. The units are not all the same.", {"k": "own"}], ["We need the same unit: seconds. How many seconds are in 1 minute?", [{"k": "own", "marks": [["t", 101, 138, "80 seconds", "r", 24], ["t", 313, 138, "? seconds", "r", 24], ["t", 525, 138, "? seconds", "r", 24], ["path", "M216,35 H410 V113 H216 Z", "r"]], "crop": [0, 0, 626, 158]}, {"k": "eq", "rows": ["1 minute = ? seconds"]}]], ["1 minute is 60 seconds.", [{"k": "own", "marks": [["t", 101, 138, "80 seconds", "r", 24], ["t", 313, 138, "60 seconds", "r", 24], ["t", 525, 138, "? seconds", "r", 24], ["path", "M216,35 H410 V113 H216 Z", "r"]], "crop": [0, 0, 626, 158]}, {"k": "eq", "rows": ["1 minute = 60 seconds"]}]], ["2 minutes is 60 seconds and 60 seconds more.", [{"k": "own", "marks": [["t", 101, 138, "80 seconds", "r", 24], ["t", 313, 138, "60 seconds", "r", 24], ["t", 525, 138, "? seconds", "r", 24], ["path", "M428,35 H622 V113 H428 Z", "r"]], "crop": [0, 0, 626, 158]}, {"k": "eq", "rows": ["60 + 60 = ?"]}]], ["60 + 60 = 120. 2 minutes is 120 seconds.", [{"k": "own", "marks": [["t", 101, 138, "80 seconds", "r", 24], ["t", 313, 138, "60 seconds", "r", 24], ["t", 525, 138, "120 seconds", "r", 24], ["path", "M428,35 H622 V113 H428 Z", "r"]], "crop": [0, 0, 626, 158]}, {"k": "eq", "rows": ["60 + 60 = 120"]}]], ["Mark the 3 numbers on a number line in seconds. The shortest time is the first one on the left.", [{"k": "own", "marks": [["t", 101, 138, "80 seconds", "r", 24], ["t", 313, 138, "60 seconds", "r", 24], ["t", 525, 138, "120 seconds", "r", 24]], "crop": [0, 0, 626, 158], "h": 165}, {"k": "line", "lo": 0, "hi": 130, "step": 10, "lab": 20, "pts": [[80, "80", "o"], [60, "60", "o"], [120, "120", "o"]]}]], ["So write the letters in order. Start with the shortest time.", [{"k": "own", "marks": [["t", 101, 138, "80 seconds", "r", 24], ["t", 313, 138, "60 seconds", "r", 24], ["t", 525, 138, "120 seconds", "r", 24]], "crop": [0, 0, 626, 158], "h": 165}, {"k": "cards", "items": ["?", "?", "?"]}]]]},
+  "fill": [
+   "B",
+   "A",
+   "C"
+  ]
  }
 }

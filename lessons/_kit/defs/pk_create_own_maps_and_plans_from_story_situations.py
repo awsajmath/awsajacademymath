@@ -384,13 +384,13 @@ set_nopencil(L, {
         dict(mode='hold_up', card='word', prompt='Show the egg card or the chick card.', choices=['egg', 'chick'], answer='egg', correct_when='Shows egg: the egg, at the top (first the egg, then the chick)', tool={'k': 'numbertrack', 'from': 1, 'to': 2}),
     ],
     "ido": [
-        dict(mode='point', prompt='Point to where Red Riding Hood is going.', correct_when="Points to to Grandma's house (the purple house at the end of the path)", tool={'k': 'gridmap', 'cols': 9, 'rows': 1, 'items': [[0, 0, 'house'], [2, 0, 'forest'], [4, 0, 'ducks'], [6, 0, 'wolf'], [8, 0, 'Grandma']], 'start': [0, 0], 'face': 'right', 'mode': 'arrows', 'route': '8 right', 'showRoute': True}),
+        dict(mode='point', prompt='Point to where Red Riding Hood is going.', correct_when="Points to Grandma's house (the purple house at the end of the path)", tool={'k': 'gridmap', 'cols': 9, 'rows': 1, 'items': [[0, 0, 'house'], [2, 0, 'forest'], [4, 0, 'ducks'], [6, 0, 'wolf'], [8, 0, 'Grandma']], 'start': [0, 0], 'face': 'right', 'mode': 'arrows', 'route': '8 right', 'showRoute': True}),
         dict(mode='build', prompt="Show the trees, ducks, wolf, then Grandma's house.", correct_when="Builds it: trees, ducks, wolf, Grandma's house, in that order", tool={'k': 'gridmap', 'cols': 9, 'rows': 1, 'items': [[0, 0, 'house'], [2, 0, 'forest'], [4, 0, 'ducks'], [6, 0, 'wolf'], [8, 0, 'Grandma']], 'start': [0, 0], 'face': 'right', 'mode': 'arrows', 'route': '8 right', 'showRoute': True}),
     ],
     "wedo": [
         dict(mode='point', prompt='Point to what comes after the ducks.', correct_when='Points to the wolf', tool={'k': 'gridmap', 'cols': 9, 'rows': 1, 'items': [[0, 0, 'house'], [2, 0, 'forest'], [4, 0, 'ducks'], [6, 0, 'wolf'], [8, 0, 'Grandma']], 'start': [0, 0], 'face': 'right', 'mode': 'arrows', 'route': '8 right', 'showRoute': True}),
         dict(mode='build', prompt='Use a counter on the map to show the park on the map.', correct_when='Builds it: at the end of the path, in the dashed box', tool={'k': 'gridmap', 'cols': 9, 'rows': 1, 'items': [[0, 0, 'house'], [2, 0, 'forest'], [4, 0, 'ducks'], [6, 0, 'wolf']], 'start': [0, 0], 'face': 'right', 'mode': 'arrows', 'route': '8 right', 'showRoute': True}),
-        dict(mode='point', prompt='Point to the end of the bear hunt map.', correct_when='Points to to the cave. “I followed the map. It led me to the cave.”', tool={'k': 'gridmap', 'cols': 9, 'rows': 1, 'items': [[0, 0, 'grass'], [2, 0, 'river'], [4, 0, 'mud'], [6, 0, 'forest'], [8, 0, 'cave']], 'start': [0, 0], 'face': 'right', 'mode': 'arrows', 'route': '8 right', 'showRoute': True}),
+        dict(mode='point', prompt='Point to the end of the bear hunt map.', correct_when='Points to the cave. “I followed the map. It led me to the cave.”', tool={'k': 'gridmap', 'cols': 9, 'rows': 1, 'items': [[0, 0, 'grass'], [2, 0, 'river'], [4, 0, 'mud'], [6, 0, 'forest'], [8, 0, 'cave']], 'start': [0, 0], 'face': 'right', 'mode': 'arrows', 'route': '8 right', 'showRoute': True}),
         dict(mode='build', prompt='Show a story map with toys and a path.', correct_when='Builds it: a path with toys placed along it; children tell the route', tool={'k': 'gridmap', 'cols': 9, 'rows': 1, 'items': [[0, 0, 'house'], [2, 0, 'cow'], [4, 0, 'ducks'], [6, 0, 'sheep'], [8, 0, 'school']], 'start': [0, 0], 'face': 'right', 'mode': 'arrows', 'route': '8 right', 'showRoute': True}),
     ],
     "youdo": [
@@ -400,6 +400,6 @@ set_nopencil(L, {
         dict(mode='build', prompt='Use a counter on the map to show where your route ends.', correct_when='Builds it: any place drawn at the end of the path; the child says “It led me to ___.”', tool={'k': 'gridmap', 'cols': 7, 'rows': 1, 'items': [[0, 0, 'house'], [2, 0, 'palms'], [4, 0, 'ducks']], 'start': [0, 0], 'face': 'right', 'mode': 'arrows', 'route': '6 right', 'showRoute': True}),
     ],
     "exit": [
-        dict(mode='point', prompt='Point to the end of the map path.', correct_when='Points to to the park. “I followed the map. It led me to the park.” “Next to the path is the shop.”', tool={'k': 'gridmap', 'cols': 9, 'rows': 1, 'items': [[0, 0, 'school'], [2, 0, 'palms'], [4, 0, 'ducks'], [6, 0, 'shop'], [8, 0, 'park']], 'start': [0, 0], 'face': 'right', 'mode': 'arrows', 'route': '8 right', 'showRoute': True}),
+        dict(mode='point', prompt='Point to the end of the map path.', correct_when='Points to the park. “I followed the map. It led me to the park.” “Next to the path is the shop.”', tool={'k': 'gridmap', 'cols': 9, 'rows': 1, 'items': [[0, 0, 'school'], [2, 0, 'palms'], [4, 0, 'ducks'], [6, 0, 'shop'], [8, 0, 'park']], 'start': [0, 0], 'face': 'right', 'mode': 'arrows', 'route': '8 right', 'showRoute': True}),
     ],
 })

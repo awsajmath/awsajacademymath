@@ -248,7 +248,7 @@
     return Object.assign(r, { pics, eq: done => eq(done).replace(/>\?</g, `>${x}<`) });
   }
   /* a set-up can say, in the problem's own words, what the bar works out: fits: "3 packs of 16 cards. How many cards?".
-     It is for a problem whose words the tool can not read (a picture's numbers, a first step). The bar works that sentence,
+     It is for a problem whose words the tool cannot read (a picture's numbers, a first step). The bar works that sentence,
      its answer is the set-up's answer (gets: 60 when the
      bar goes on past the "?", as in 20% of 300), pct: [50, -5] when a percent is made of two easy ones (45%), and then: "Take away 9." says what comes next, on the last step. */
   function demo(ctx, P) {

@@ -346,7 +346,7 @@
     if (pg && s.rect && /find (?:the )?(?:width|length|missing|side|a\b)|how (?:long|wide)/i.test(t) && near(+pg[1], Pm)) {
       const g = s.giv.findIndex(Boolean), a = g < 0 ? null : len[g], b = g < 0 ? null : len[(g + 1) % 4]; if (a == null || !ok(b)) return null; const el = (k, kb) => len.map((x, i) => i % 2 === g % 2 ? { t: fm(a) + un, k: k || 'y' } : { t: kb ? fm(b) + un : '?', k: kb || 'q' }), T = +pg[1];
       return mk('side', d => `<b>side =</b> ${E.a(fm(b), d)}<span class="eq-w">${unit}</span>`, [{ say: `The perimeter is ${spn('y', T)}: all 4 sides.<br>2 sides are ${spn('y', a)}.`, D: D(pic(s, { el: el(), paint: '#fff', walk: 0 })), mv: [['draw', 'out'], ['in', 'el']] }, { say: `Take away the 2 sides we know.<br>2 × ${a} = ${2 * a}. ${T} − ${2 * a} = ${bb(T - 2 * a)}.`, D: D(pic(s, { el: el('o'), paint: '#fff', walk: 0, cap: { t: `${T - 2 * a} for 2 sides`, k: 'g' } })), mv: [['in', 'cap']] },
-        { say: `The other 2 sides are the same.<br>${T - 2 * a} ÷ 2 = ${spn('a', fm(b))}.` + E.end(`Check: ${a} + ${fm(b)} + ${a} + ${fm(b)} = ${T}.`, 'Take away 2 sides. Then halve.'), D: D(pic(s, { el: el('o', 'a'), paint: '#fff', walk: 0 })), mv: [['in', 'el']] }]);
+        { say: `The other 2 sides are the same.<br>${T - 2 * a} ÷ 2 = ${spn('a', fm(b))}.` + E.end('Opposite sides are the same length. So the rest is shared by 2 equal sides.', 'Take away 2 sides. Then halve.'), D: D(pic(s, { el: el('o', 'a'), paint: '#fff', walk: 0 })), mv: [['in', 'el']] }]);
     }
     if (!askA && M1.length === 1 && /find a\b|find the missing (?:side|length)|missing side/i.test(t) && !/perimeter = |find the perimeter|the perimeter is/i.test(t)) {
       const i = M1[0], f = find(i); if (!f || !ok(len[i])) return null; const nm = s.miss[i], el = k => len.map((x, j) => j === i ? { t: k ? fm(x) : nm, k: k ? 'a' : 'q' } : s.giv[j] ? { t: fm(x), k: f.op.includes(j) ? 'o' : f.sm.includes(j) ? 'g' : 'n' } : null);
@@ -1554,5 +1554,6 @@
       HELPBTN],
     geo,
   };
+  if (window.AwsajTap) window.AwsajTap.wrap(def, null, c => c.key === 'areatiles');      // Try it: answers in words are choices (tk/shapes2d.js)
   TK.define(def);
 })();

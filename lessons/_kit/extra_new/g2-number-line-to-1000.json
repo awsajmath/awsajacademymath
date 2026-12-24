@@ -1,0 +1,792 @@
+{
+ "id": "G2_Number_line_to_1000",
+ "module": "g2_number_line_to_1000",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(wide=True, prompt=\"Draw an arrow to 700.\", svg=nl(0, 1000, 10, labels=[0, 1000], draw=True, room=40, W=760, fs=22), work=\"\",\n             a=\"An arrow at the 7th mark\", notes=\"Partners: count in 100s, touching each mark. Stop at 700. Draw the arrow above the mark.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1000, &quot;step&quot;: 100, &quot;labels&quot;: [0, 1000]}]\"></div><h4>Introduce</h4><p>In this problem we draw an arrow to 700.</p><h4>Teaching point</h4><p>Place an exact number.</p><h4>How to do it</h4><ol><li>Each interval is 100.</li><li>Count in 100s to 700.</li><li>Draw the arrow.</li></ol><h4>Teacher words</h4><p>“Touch each mark as you count.”</p><h4>Students say</h4><p>“Each interval is 100. 700 is 7 intervals from 0. It is the 7th mark.”</p><h4>ELL access</h4><p>Students say: “Each *interval* is 100. | 700 is [7] intervals from 0. / It is the [7th] mark.” Count aloud together.</p><h4>Tier 2-3 access</h4><p>Smaller: draw the arrow at 200 first (2 jumps). Then count on to 700.</p><h4>Watch for</h4><p>Arrow at the 8th mark (counted 0 as 100). Response: “Start at 0. The first jump is 100.”</p><h4>If stuck</h4><p>Reteach the prerequisite: count in 100s, 50s and 10s on a counting stick.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1000, &quot;step&quot;: 100, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [700]}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 700}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put a counter on 0 on your desk number line, 0 to 1,000.</li><li>Move it along the marks in 100s to 700.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1000, &quot;step&quot;: 100, &quot;labels&quot;: [0, 1000]}]\"></div><h5>Visual</h5><ol><li>Point to 0 and 1,000 on the slide line.</li><li>Count the marks in 100s to 700.</li><li>Draw the arrow at 700.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1000, &quot;step&quot;: 100, &quot;labels&quot;: [0, 1000]}]\"></div><h5>Teacher words</h5><p>“Count the jumps of 100 to 700.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1000, &quot;step&quot;: 100, &quot;labels&quot;: [0, 1000]}, {&quot;k&quot;: &quot;estimateline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1000, &quot;n&quot;: 700, &quot;half&quot;: true, &quot;ticks&quot;: &quot;none&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 700}]\" data-meta=\"{&quot;estimateline&quot;: {&quot;name&quot;: &quot;Estimate on a number line (place it, then check)&quot;, &quot;why&quot;: &quot;A line with only its ends (and halfway) labeled: drag the arrow to where a number goes, or read an arrow; then reveal the true position.&quot;, &quot;planned&quot;: true}}\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Use the number line to show an arrow to 700.&quot;, &quot;correct_when&quot;: &quot;Builds it: An arrow at the 7th mark&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 1000, &quot;step&quot;: 100, &quot;labels&quot;: [0, 1000]}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: where 700 goes on the number line.",
+    "steps": [
+     "There are 10 intervals from 0 to 1,000.",
+     "1,000 ÷ 10 = 100. Each interval is 100.",
+     "Count on in 100s from 0 to 700: 7 intervals.",
+     "So draw the arrow on the 7th mark after 0."
+    ],
+    "why": "Each interval is 100, so 700 is 7 intervals after 0.",
+    "say": [
+     "Each interval is 100.",
+     "Count on from 0.",
+     "Draw the arrow."
+    ],
+    "answer": "Draw the arrow on the 7th mark after 0."
+   },
+   "g3": {
+    "say": "Find what each interval is worth, then count from 0.",
+    "ask": "Where does the arrow go?",
+    "right": "An arrow at the 7th mark",
+    "mistake": "Counting 0 as 100 and using the 8th mark."
+   },
+   "materials": "1 counter, 1 desk number line"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(prompt=\"Write the number halfway.\", svg=nl(300, 700, 4, labels=\"ends\", boxes=[500], **H), work=\"\", a=\"500\",\n             notes=\"ASK: “What is halfway between 300 and 700?” Count the intervals: 4. Each is 100. Halfway is 2 intervals: 500.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 300, &quot;to&quot;: 700, &quot;step&quot;: 100, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [{&quot;at&quot;: 500, &quot;show&quot;: &quot;?&quot;}], &quot;answer&quot;: 500}]\"></div><h4>Introduce</h4><p>In this problem we find halfway between 300 and 700.</p><h4>Teaching point</h4><p>Halfway between two hundreds numbers.</p><h4>How to do it</h4><ol><li>4 intervals.</li><li>Each is 100.</li><li>Halfway is 2 intervals: 500.</li></ol><h4>Teacher words</h4><p>“How many intervals to the middle?”</p><h4>Students say</h4><p>“300 to 700 is 4 intervals. Halfway is 2 intervals. 300, 400, 500. 500 is halfway.”</p><h4>ELL access</h4><p>Students say: “300 to 700 is *4 intervals*. / Halfway is 2 intervals. | 300, 400, [500]. / [500] is halfway.”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: halfway between 3 and 7 is 5. Then 300 and 700.</p><h4>Watch for</h4><p>Writing 400. Response: “Count back from 700 too.”</p><h4>If stuck</h4><p>Reteach the prerequisite: halfway. Fold a paper strip from start to end in half.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 300, &quot;to&quot;: 700, &quot;step&quot;: 40, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [{&quot;at&quot;: 500, &quot;show&quot;: &quot;?&quot;}]}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 500}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Write 300 and 700 on the ends of a paper strip.</li><li>Fold it in half. Open it.</li><li>Share 4 hundred flats onto the 2 halves.</li><li>Count on from 300 to the fold.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;paperfold&quot;, &quot;parts&quot;: 2, &quot;shape&quot;: &quot;strip&quot;}]\"></div><h5>Visual</h5><ol><li>Point to 300 and 700 on the slide line.</li><li>Point to the middle mark.</li><li>Count on in 100s from 300 to the middle mark.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;from&quot;: 300, &quot;k&quot;: &quot;numberline&quot;, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [{&quot;at&quot;: 500, &quot;show&quot;: &quot;?&quot;}], &quot;step&quot;: 100, &quot;to&quot;: 700}]\"></div><h5>Teacher words</h5><p>“Half way between 300 and 700 is 500.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 300, &quot;to&quot;: 700, &quot;step&quot;: 100, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [{&quot;at&quot;: 500, &quot;show&quot;: &quot;?&quot;}], &quot;answer&quot;: 500}, {&quot;k&quot;: &quot;estimateline&quot;, &quot;from&quot;: 300, &quot;to&quot;: 700, &quot;n&quot;: 500, &quot;half&quot;: true, &quot;ticks&quot;: &quot;none&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 500}]\" data-meta=\"{&quot;estimateline&quot;: {&quot;name&quot;: &quot;Estimate on a number line (place it, then check)&quot;, &quot;why&quot;: &quot;A line with only its ends (and halfway) labeled: drag the arrow to where a number goes, or read an arrow; then reveal the true position.&quot;, &quot;planned&quot;: true}}\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show the answer with your number cards.&quot;, &quot;choices&quot;: [400, 500, 600], &quot;answer&quot;: 500, &quot;correct_when&quot;: &quot;Shows 500 (number cards, arrow cards or base ten): 500&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 300, &quot;to&quot;: 700, &quot;step&quot;: 100, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [{&quot;at&quot;: 500, &quot;show&quot;: &quot;?&quot;}], &quot;answer&quot;: 500}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the number halfway between 300 and 700.",
+    "steps": [
+     "From 300 to 700 is 400.",
+     "Half of 400 is 200.",
+     "So halfway is 300 + 200 = 500."
+    ],
+    "why": "500 is 200 more than 300 and 200 less than 700.",
+    "say": [
+     "The gap is 400.",
+     "Half of 400 is 200.",
+     "Halfway is 500."
+    ],
+    "answer": "Halfway is 300 + 200 = 500."
+   },
+   "g3": {
+    "say": "Find the number in the middle of the two ends.",
+    "ask": "What number is halfway?",
+    "right": "500",
+    "mistake": "Writes 400: counts one jump from 300, not to the middle."
+   },
+   "materials": "1 paper strip, 4 base 10 flats"
+  },
+  {
+   "for": "wedo-4",
+   "k": 8,
+   "item": "dict(prompt=\"Write the number.\", svg=nl(360, 370, 10, labels=\"ends\", arrows=[(367, None)], **H), work=\"\", a=\"367\",\n             notes=\"ASK: “360 to 370 in 10 intervals. Each interval is?” (1.) Count on in 1s: 361, 362, 363, 364, 365, 366, 367.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 360, &quot;to&quot;: 370, &quot;step&quot;: 1, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [{&quot;at&quot;: 367, &quot;show&quot;: &quot;?&quot;}], &quot;answer&quot;: 367}]\"></div><h4>Introduce</h4><p>In this problem the line is 360 to 370.</p><h4>Teaching point</h4><p>Lines in 1s.</p><h4>How to do it</h4><ol><li>360 to 370 has 10 intervals.</li><li>Each interval is 1.</li><li>Count on from 360: 361, 362, 363, 364, 365, 366, 367.</li><li>The missing number is 367.</li></ol><h4>Teacher words</h4><p>“360 to 370 is 10. 10 intervals. Each is?”</p><h4>Students say</h4><p>“360 to 370 is 10. Each interval is 1. 361, 362, 363, 364, 365, 366, 367.”</p><h4>ELL access</h4><p>Students say: “360 to 370 is 10. / Each *interval* is 1. | 361, 362, 363, 364, 365, 366, [367].” Count on together.</p><h4>Tier 2-3 access</h4><p>Smaller: count 361, 362 together first. Then count on to the arrow.</p><h4>Watch for</h4><p>Writing 430. Response: “Read the end: 370.”</p><h4>If stuck</h4><p>Reteach the prerequisite: count the intervals (the gaps, not the marks), then share the whole.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 360, &quot;to&quot;: 370, &quot;step&quot;: 1, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [{&quot;at&quot;: 367, &quot;show&quot;: &quot;?&quot;}]}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 367}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put a counter on 360 on your desk number line, 360 to 370.</li><li>Move it 1 mark at a time to the arrow.</li><li>Say the number you stop on.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 360, &quot;to&quot;: 370, &quot;step&quot;: 1, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [{&quot;at&quot;: 367, &quot;show&quot;: &quot;?&quot;}]}]\"></div><h5>Visual</h5><ol><li>Point to 360 and 370 on the slide line.</li><li>Draw a small jump over each mark to the arrow.</li><li>Count the jumps.</li><li>Count on that many from 360.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 360, &quot;to&quot;: 370, &quot;step&quot;: 1, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [{&quot;at&quot;: 367, &quot;show&quot;: &quot;?&quot;}], &quot;answer&quot;: 367}]\"></div><h5>Teacher words</h5><p>“Each jump is 1.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 360, &quot;to&quot;: 370, &quot;step&quot;: 1, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [{&quot;at&quot;: 367, &quot;show&quot;: &quot;?&quot;}], &quot;answer&quot;: 367}, {&quot;k&quot;: &quot;estimateline&quot;, &quot;from&quot;: 360, &quot;to&quot;: 370, &quot;n&quot;: 367, &quot;half&quot;: true, &quot;ticks&quot;: &quot;none&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 367}]\" data-meta=\"{&quot;estimateline&quot;: {&quot;name&quot;: &quot;Estimate on a number line (place it, then check)&quot;, &quot;why&quot;: &quot;A line with only its ends (and halfway) labeled: drag the arrow to where a number goes, or read an arrow; then reveal the true position.&quot;, &quot;planned&quot;: true}}\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show the answer with your number cards.&quot;, &quot;choices&quot;: [366, 367, 368], &quot;answer&quot;: 367, &quot;correct_when&quot;: &quot;Shows 367 (number cards, arrow cards or base ten): 367&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 360, &quot;to&quot;: 370, &quot;step&quot;: 1, &quot;labels&quot;: &quot;ends&quot;, &quot;marks&quot;: [{&quot;at&quot;: 367, &quot;show&quot;: &quot;?&quot;}], &quot;answer&quot;: 367}, &quot;key&quot;: &quot;wedo-4&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: the number at the arrow.",
+    "steps": [
+     "There are 10 intervals from 360 to 370.",
+     "370 − 360 = 10. Each interval is 1.",
+     "Count on from 360: 361, 362, 363, 364, 365, 366, 367.",
+     "So the number is 367."
+    ],
+    "why": "Each interval is 1, so 7 jumps from 360 is 367.",
+    "say": [
+     "360 to 370 is 10.",
+     "Each interval is 1.",
+     "Count on from 360."
+    ],
+    "answer": "The number is 367.",
+    "ask": "Write the number.",
+    "pic": {
+     "fp": "364pir",
+     "first": true,
+     "make": [
+      [
+       "Hold a counting stick with 10 equal parts. One end is 360. The other end is 370.",
+       {
+        "k": "line",
+        "lo": 360,
+        "hi": 370,
+        "step": 1,
+        "lab": "ends"
+       }
+      ],
+      [
+       "Put a counter on the mark at the arrow.",
+       {
+        "k": "line",
+        "lo": 360,
+        "hi": 370,
+        "step": 1,
+        "lab": "ends",
+        "pts": [
+         [
+          367,
+          "?"
+         ]
+        ]
+       }
+      ],
+      [
+       "Start at 360. Count each jump to the counter. Where do you land?",
+       {
+        "k": "line",
+        "lo": 360,
+        "hi": 370,
+        "step": 1,
+        "lab": "ends",
+        "pts": [
+         [
+          367,
+          "?"
+         ]
+        ],
+        "jumps": [
+         [
+          360,
+          361,
+          ""
+         ],
+         [
+          361,
+          362,
+          ""
+         ],
+         [
+          362,
+          363,
+          ""
+         ],
+         [
+          363,
+          364,
+          ""
+         ],
+         [
+          364,
+          365,
+          ""
+         ],
+         [
+          365,
+          366,
+          ""
+         ],
+         [
+          366,
+          367,
+          ""
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at the ends of the line: 360 and 370.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          13,
+          108,
+          44,
+          34
+         ],
+         [
+          "ring",
+          364,
+          108,
+          44,
+          34
+         ]
+        ]
+       }
+      ],
+      [
+       "Count the intervals. How much is each one? 10 ÷ 10 = ?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          51.6,
+          62,
+          "1",
+          "p",
+          24
+         ],
+         [
+          "t",
+          86.80000000000001,
+          62,
+          "2",
+          "p",
+          24
+         ],
+         [
+          "t",
+          122.0,
+          62,
+          "3",
+          "p",
+          24
+         ],
+         [
+          "t",
+          157.2,
+          62,
+          "4",
+          "p",
+          24
+         ],
+         [
+          "t",
+          192.4,
+          62,
+          "5",
+          "p",
+          24
+         ],
+         [
+          "t",
+          227.6,
+          62,
+          "6",
+          "p",
+          24
+         ],
+         [
+          "t",
+          262.8,
+          62,
+          "7",
+          "p",
+          24
+         ],
+         [
+          "t",
+          298.0,
+          62,
+          "8",
+          "p",
+          24
+         ],
+         [
+          "t",
+          333.20000000000005,
+          62,
+          "9",
+          "p",
+          24
+         ],
+         [
+          "t",
+          368.40000000000003,
+          62,
+          "10",
+          "p",
+          24
+         ]
+        ]
+       }
+      ],
+      [
+       "Each interval is 1. Count on from 360: 361, 362, 363 ...",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          4,
+          100,
+          60,
+          42,
+          "w"
+         ],
+         [
+          "fill",
+          356,
+          100,
+          60,
+          42,
+          "w"
+         ],
+         [
+          "t",
+          34,
+          118,
+          "360",
+          "k",
+          19
+         ],
+         [
+          "t",
+          386,
+          118,
+          "370",
+          "k",
+          19
+         ],
+         [
+          "t",
+          69.2,
+          118,
+          "361",
+          "b",
+          19
+         ],
+         [
+          "t",
+          104.4,
+          118,
+          "362",
+          "b",
+          19
+         ],
+         [
+          "t",
+          139.6,
+          118,
+          "363",
+          "b",
+          19
+         ]
+        ]
+       }
+      ],
+      [
+       "So count on to the arrow. Write the number in the box.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          4,
+          100,
+          60,
+          42,
+          "w"
+         ],
+         [
+          "fill",
+          356,
+          100,
+          60,
+          42,
+          "w"
+         ],
+         [
+          "t",
+          34,
+          118,
+          "360",
+          "k",
+          19
+         ],
+         [
+          "t",
+          386,
+          118,
+          "370",
+          "k",
+          19
+         ],
+         [
+          "t",
+          69.2,
+          118,
+          "361",
+          "b",
+          19
+         ],
+         [
+          "t",
+          104.4,
+          118,
+          "362",
+          "b",
+          19
+         ],
+         [
+          "t",
+          139.6,
+          118,
+          "363",
+          "b",
+          19
+         ],
+         [
+          "t",
+          280.4,
+          23,
+          "?",
+          "b",
+          26
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         51.6,
+         62,
+         "1",
+         "p",
+         24
+        ],
+        [
+         "t",
+         86.80000000000001,
+         62,
+         "2",
+         "p",
+         24
+        ],
+        [
+         "t",
+         122.0,
+         62,
+         "3",
+         "p",
+         24
+        ],
+        [
+         "t",
+         157.2,
+         62,
+         "4",
+         "p",
+         24
+        ],
+        [
+         "t",
+         192.4,
+         62,
+         "5",
+         "p",
+         24
+        ],
+        [
+         "t",
+         227.6,
+         62,
+         "6",
+         "p",
+         24
+        ],
+        [
+         "t",
+         262.8,
+         62,
+         "7",
+         "p",
+         24
+        ],
+        [
+         "t",
+         298.0,
+         62,
+         "8",
+         "p",
+         24
+        ],
+        [
+         "t",
+         333.20000000000005,
+         62,
+         "9",
+         "p",
+         24
+        ],
+        [
+         "t",
+         368.40000000000003,
+         62,
+         "10",
+         "p",
+         24
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "t",
+         51.6,
+         62,
+         "+1",
+         "p",
+         17
+        ],
+        [
+         "t",
+         86.80000000000001,
+         62,
+         "+1",
+         "p",
+         17
+        ],
+        [
+         "t",
+         122.0,
+         62,
+         "+1",
+         "p",
+         17
+        ],
+        [
+         "t",
+         157.2,
+         62,
+         "+1",
+         "p",
+         17
+        ],
+        [
+         "t",
+         192.4,
+         62,
+         "+1",
+         "p",
+         17
+        ],
+        [
+         "t",
+         227.6,
+         62,
+         "+1",
+         "p",
+         17
+        ],
+        [
+         "t",
+         262.8,
+         62,
+         "+1",
+         "p",
+         17
+        ],
+        [
+         "t",
+         298.0,
+         62,
+         "+1",
+         "p",
+         17
+        ],
+        [
+         "t",
+         333.20000000000005,
+         62,
+         "+1",
+         "p",
+         17
+        ],
+        [
+         "t",
+         368.40000000000003,
+         62,
+         "+1",
+         "p",
+         17
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         4,
+         100,
+         60,
+         42,
+         "w"
+        ],
+        [
+         "fill",
+         356,
+         100,
+         60,
+         42,
+         "w"
+        ],
+        [
+         "t",
+         34,
+         118,
+         "360",
+         "k",
+         19
+        ],
+        [
+         "t",
+         386,
+         118,
+         "370",
+         "k",
+         19
+        ],
+        [
+         "t",
+         69.2,
+         118,
+         "361",
+         "b",
+         19
+        ],
+        [
+         "t",
+         104.4,
+         118,
+         "362",
+         "b",
+         19
+        ],
+        [
+         "t",
+         139.6,
+         118,
+         "363",
+         "b",
+         19
+        ],
+        [
+         "t",
+         174.8,
+         118,
+         "364",
+         "b",
+         19
+        ],
+        [
+         "t",
+         210.0,
+         118,
+         "365",
+         "b",
+         19
+        ],
+        [
+         "t",
+         245.2,
+         118,
+         "366",
+         "b",
+         19
+        ],
+        [
+         "t",
+         280.4,
+         118,
+         "367",
+         "b",
+         19
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         4,
+         100,
+         60,
+         42,
+         "w"
+        ],
+        [
+         "fill",
+         356,
+         100,
+         60,
+         42,
+         "w"
+        ],
+        [
+         "t",
+         34,
+         118,
+         "360",
+         "k",
+         19
+        ],
+        [
+         "t",
+         386,
+         118,
+         "370",
+         "k",
+         19
+        ],
+        [
+         "t",
+         69.2,
+         118,
+         "361",
+         "b",
+         19
+        ],
+        [
+         "t",
+         104.4,
+         118,
+         "362",
+         "b",
+         19
+        ],
+        [
+         "t",
+         139.6,
+         118,
+         "363",
+         "b",
+         19
+        ],
+        [
+         "t",
+         174.8,
+         118,
+         "364",
+         "b",
+         19
+        ],
+        [
+         "t",
+         210.0,
+         118,
+         "365",
+         "b",
+         19
+        ],
+        [
+         "t",
+         245.2,
+         118,
+         "366",
+         "b",
+         19
+        ],
+        [
+         "t",
+         280.4,
+         118,
+         "367",
+         "b",
+         19
+        ],
+        [
+         "t",
+         280.4,
+         23,
+         "367",
+         "b",
+         32
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Find what each interval is worth, then count on.",
+    "ask": "What number is it?",
+    "right": "367",
+    "mistake": "Writes 430: counts each small mark as 10, not 1."
+   },
+   "materials": "1 counter, 1 desk number line"
+  }
+ ]
+}

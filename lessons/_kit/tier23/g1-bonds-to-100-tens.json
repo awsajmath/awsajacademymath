@@ -15,7 +15,7 @@
   "105689680b": "Prerequisite first: 5 + 5 = 10. Then 5 tens + 5 tens.",
   "c61074dd15": "Give the fact: 9 + 1 = 10 is written. Student finds 90 + ? = 100.",
   "dbf4dffb40": "Choice of 2: show 30 + 7 and 30 + 70. Ask, which makes 100?",
-  "ab8d6bc01d": "Choice of 2: show only 30 + 70 and 20 + 90. Say each bond to 10 first.",
+  "ab8d6bc01d": "Choice of 2: show only 80 + 20 and 50 + 60. Say each bond to 10 first.",
   "08b74ba4ff": "Give the fact: 6 + 4 = 10 is written. Student finds 60 + ? = 100.",
   "075175ef84": "Fewer: do ? + 10 = 100 only. Give the bond: 9 + 1 = 10.",
   "3afc3cb02b": "Choice of 2: show 6 + 40 and 60 + 40. Ask, which makes 100?",
@@ -25,6 +25,7 @@
   "18d4472fd8": "Fewer: do 40 + 60 and 20 + 70 only. Say 4 + 6, then 2 + 7.",
   "3b20635d38": "Pattern first: say 1 + 9, 2 + 8, 3 + 7 in ones. Then do 20 + ? only.",
   "b42fa50ef1": "Give the fact: 1 + 9 = 10 is written. Student makes it tens: 10 + 90. Then one more.",
-  "5cb6fc1085": "Give the fact: 8 + 2 = 10 is written. Student says it as tens: 8 tens + 2 tens."
+  "5cb6fc1085": "Give the fact: 8 + 2 = 10 is written. Student says it as tens: 8 tens + 2 tens.",
+  "ee7b63e947": "Choice of 2: show 20 + 8 and 20 + 80. Ask, which makes 100?"
  }
 }

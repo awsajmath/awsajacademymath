@@ -264,23 +264,22 @@
   "seePics": [{"k": "bar", "rows": [{"parts": [[200, "200 mL", "r"], [500, "500 mL", "b"]], "top": "?"}]}, {"k": "gk", "p": [["b10", 2, 0, 0, {"a": [5, 0, 0], "lab": "2 hundreds and 5 hundreds"}]]}, {"k": "eq", "rows": ["200 mL + 500 mL = ? mL"]}]
  },
  "youdo-1": {
-  "goal": "We find: 450 mL − 150 mL = ? mL",
+  "goal": "We find: 1 L − 800 mL = ? mL",
   "steps": [
-   "Draw a bar. The whole is 450 mL. One part is 150 mL.",
-   "Ones: 0 − 0 = 0.",
-   "Tens: 5 − 5 = 0.",
-   "Hundreds: 4 − 1 = 3.",
-   "So 450 mL − 150 mL = 300 mL."
+   "Change 1 L to mL: 1 L = 1,000 mL.",
+   "Draw a bar. The whole is 1,000 mL. One part is 800 mL.",
+   "Think in hundreds: 10 hundreds − 8 hundreds = 2 hundreds.",
+   "So 1 L − 800 mL = 200 mL."
   ],
-  "why": "The whole take away one part gives what is left.",
+  "why": "We make the units the same before we subtract.",
   "say": [
-   "Both are in mL.",
-   "Ones, tens, then hundreds.",
-   "It is 300 mL."
+   "1 L is 1,000 mL.",
+   "I take away 800.",
+   "It is 200 mL."
   ],
-  "answer": "450 mL − 150 mL = 300 mL.",
-  "keep": [{"k": "bar", "rows": [{"parts": [[150, "150 mL", "b"], [300, "", "y", "d"]], "top": "450 mL"}]}, {"k": "col", "op": "−", "rows": ["450", "150"], "ans": "??0", "heads": true, "hi": [0]}, {"k": "col", "op": "−", "rows": ["450", "150"], "ans": "?00", "heads": true, "hi": [1]}, {"k": "col", "op": "−", "rows": ["450", "150"], "ans": "?00", "heads": true, "hi": [2]}, {"k": "bar", "rows": [{"parts": [[150, "150 mL", "b"], [300, "300 mL", "y"]], "top": "450 mL"}]}],
-  "seePics": [{"k": "bar", "rows": [{"parts": [[150, "150 mL", "b"], [300, "?", "y", "d"]], "top": "450 mL"}]}, {"k": "col", "op": "−", "rows": ["450", "150"], "ans": "???", "heads": true}, {"k": "eq", "rows": ["450 mL − 150 mL = ? mL"]}]
+  "answer": "1,000 mL − 800 mL = 200 mL.",
+  "keep": [0, {"k": "bar", "rows": [{"parts": [[800, "800 mL", "b"], [200, "", "y", "d"]], "top": "1,000 mL"}]}, {"k": "gk", "p": [["b10", 10, 0, 0, {"x": [8, 0, 0], "lab": "10 hundreds − 8 hundreds = 2 hundreds"}]]}, {"k": "bar", "rows": [{"parts": [[800, "800 mL", "b"], [200, "200 mL", "y"]], "top": "1,000 mL"}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[1, "1 L", "b"]], "lab": "L"}, {"parts": [[1, "1,000 mL", "g"]], "lab": "mL"}], "fit": true}, {"k": "bar", "rows": [{"parts": [[800, "800 mL", "b"], [200, "?", "y", "d"]], "top": "1,000 mL"}]}, {"k": "col", "op": "−", "rows": ["1000", "800"], "ans": "_???", "heads": true, "ex": {"2": "10", "3": "0"}}, {"k": "eq", "rows": ["1,000 mL − 800 mL = ? mL"]}]
  },
  "youdo-2": {
   "goal": "We find: 1 L 200 mL + 3 L 500 mL = .",
@@ -361,7 +360,7 @@
   "goal": "We find: how many milliliters are in 1 liter.",
   "steps": [
    "Each part is 100 mL. There are 10 parts.",
-   "Count in 100s: 100, 200, 300, ... 1,000.",
+   "Count in 100s: 100, 200, 300, and so on. Do it 10 times.",
    "So 1 liter is 1,000 milliliters."
   ],
   "why": "10 hundreds make 1 thousand.",
@@ -369,7 +368,8 @@
    "10 parts of 100.",
    "1 liter is 1,000 milliliters."
   ],
-  "answer": "1 liter is 1,000 milliliters."
+  "answer": "1 liter is 1,000 milliliters.",
+  "keep": [0, {"k": "gk", "p": [["bar", [["", [[1, "100", "b"], [1, "100", "b"], [1, "100", "b"], [1, "100", "b"], [1, "100", "b"], [1, "100", "b"], [1, "100", "b"], [1, "100", "b"], [1, "100", "b"], [1, "100", "b"]]]], {"top": "1 liter"}], ["trk", ["100", "200", "300", "...", "900", "?"], {"j": "+100"}]]}, {"k": "gk", "p": [["bar", [["", [[1, "100", "b"], [1, "100", "b"], [1, "100", "b"], [1, "100", "b"], [1, "100", "b"], [1, "100", "b"], [1, "100", "b"], [1, "100", "b"], [1, "100", "b"], [1, "100", "b"]]]], {"top": "1 liter"}], ["eq", "1 L = {b:1,000} mL", 38]]}]
  },
  "wedo-2": {
   "goal": "We decide: is 300 mL + 2 L = 302 mL?",
@@ -421,5 +421,24 @@
   ],
   "answer": "a) and c) make 1 L.",
   "keep": [0, 1, 2, 3, {"k": "gk", "p": [["opt", [["a) 600 and 400", "now"], "b) 500 and 400", ["c) 750 and 250", "now"], "d) 300 and 800"], {"per": 2}]]}]
+ },
+ "youdo-8": {
+  "goal": "We find: 450 mL − 150 mL = ? mL",
+  "steps": [
+   "Draw a bar. The whole is 450 mL. One part is 150 mL.",
+   "Ones: 0 − 0 = 0.",
+   "Tens: 5 − 5 = 0.",
+   "Hundreds: 4 − 1 = 3.",
+   "So 450 mL − 150 mL = 300 mL."
+  ],
+  "why": "The whole take away one part gives what is left.",
+  "say": [
+   "Both are in mL.",
+   "Ones, tens, then hundreds.",
+   "It is 300 mL."
+  ],
+  "answer": "450 mL − 150 mL = 300 mL.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[150, "150 mL", "b"], [300, "", "y", "d"]], "top": "450 mL"}]}, {"k": "col", "op": "−", "rows": ["450", "150"], "ans": "??0", "heads": true, "hi": [0]}, {"k": "col", "op": "−", "rows": ["450", "150"], "ans": "?00", "heads": true, "hi": [1]}, {"k": "col", "op": "−", "rows": ["450", "150"], "ans": "?00", "heads": true, "hi": [2]}, {"k": "bar", "rows": [{"parts": [[150, "150 mL", "b"], [300, "300 mL", "y"]], "top": "450 mL"}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[150, "150 mL", "b"], [300, "?", "y", "d"]], "top": "450 mL"}]}, {"k": "col", "op": "−", "rows": ["450", "150"], "ans": "???", "heads": true}, {"k": "eq", "rows": ["450 mL − 150 mL = ? mL"]}]
  }
 }

@@ -236,6 +236,33 @@ html[data-look=lavender][data-nf=home] .op .oi{background:#F6F4FF}
 :host([data-look=dark]) .nf .goal.not{background:#3A2F14;color:#FFC870}
 :host([data-look=dark]) .nf .mlist div{border:2px solid #5A5048}
 :host([data-look=dark]) .nf .seat{color:#8FB8F0;background:#242A35}
+:host([data-look=dark]) .nf .shs{background:#18301E}
+:host([data-look=dark]) .nf .shh b{color:#86D9A0}
+:host([data-look=dark]) .nf .shl{color:#F6EEDC}
+:host([data-look=dark]) .nf .shh .seg{background:#36302B}
+:host([data-look=dark]) .nf .shp{border:2px solid #A39887;background:#36302B}
+:host([data-look=dark]) .nf .sh.pk .shp{box-shadow:4px 4px 0 -1px #fff,4px 4px 0 0 #000,8px 8px 0 -1px #fff,8px 8px 0 0 #000}
+:host([data-look=dark]) .nf .shp iframe{background:#36302B}
+:host([data-look=dark]) .nf .sh>small{color:#F6EEDC}
+:host([data-look=dark]) .nf .sh>.b{background:#36302B}
+:host([data-look=dark]) .nf .rdside{border-left:3px solid #A39887;background:#18301E}
+:host([data-look=dark]) .nf .gq{border:2px solid #8FB8F0;background:#36302B;color:#8FB8F0}
+:host([data-look=dark]) .nf .gpg{border:2px solid #A39887;background:#36302B}
+:host([data-look=dark]) .nf .gpic{background:#27221F;border:2px solid #5A5048}
+:host([data-look=dark]) .nf .gr{border-left:6px solid #8FB8F0}
+:host([data-look=dark]) .nf .gr b{color:#8FB8F0}
+:host([data-look=dark]) .nf .gr.g1{background:#18301E}
+:host([data-look=dark]) .nf .gr.g1 b{color:#86D9A0}
+:host([data-look=dark]) .nf .gr.g2{background:#3A2F14}
+:host([data-look=dark]) .nf .prh{color:#F6EEDC}
+:host([data-look=dark]) .nf .prt{border:2px solid #A39887;background:#3A2F14}
+:host([data-look=dark]) .nf .shover{background:#18301E}
+:host([data-look=dark]) .nf .tstrip button:is(.left,:host([data-look=dark]) .meta):hover{border-color:#8FB8F0}
+:host([data-look=dark]) .nf .adj{background:#36302B;color:#F6EEDC;border:3px solid #8FB8F0}
+:host([data-look=dark]) .nf .adj .al{color:#D2C7B4}
+:host([data-look=dark]) .nf .adj .ar .b.on{border-color:#8FB8F0}
+:host([data-look=dark]) .nf .adj .now{background:#242A35}
+:host([data-look=dark]) .nf .adj .now small{color:#D2C7B4}
 :host([data-look=dark]) .nf .rec{border:2px solid #5A5048;background:#242A35}
 :host([data-look=dark]) .nf .rec small{color:#D2C7B4}
 :host([data-look=dark]) .nf .rec.on{border-color:#8FB8F0;background:#242A35}
@@ -586,7 +613,7 @@ html[data-look=dark] .navpop :is(.pm-mh,.pp-more .npo){color:var(--lk-blue)}html
 html[data-look=dark] .navpop :is(.pm-build,.npo,.npi,.ntsec):hover:not([disabled]){background:var(--lk-soft);color:var(--lk-text)}
 html[data-look=dark] #navResBox .ra:not(.star){background:var(--lk-card);color:var(--lk-text);border-color:var(--lk-edge)}
 html[data-look=dark] #navResBox :is(.ra:not(.star) small,.rsub,.rnote){color:var(--lk-mute)}html[data-look=dark] #navResBox .rt{color:var(--lk-mute)!important}
-html[data-look=dark] #navResBox .rws a{background:#1E3A24;color:var(--lk-text)}html[data-look=dark] #navResBox .rws .wl{color:#8FD694}
+html[data-look=dark] #navResBox .rall{background:var(--lk-card);color:var(--lk-text);border-color:var(--lk-edge)}html[data-look=dark] #navResBox .px-n{background:var(--lk-card);color:var(--lk-text);border-color:var(--lk-edge)}html[data-look=dark] #navResBox .px-t{border-color:var(--lk-edge)}
 html[data-look=dark] #stPanel :is(.st-ib,.st-btn:not(.pri),.st-chips button:not([aria-pressed=true]),.st-sw,.st-pm,.st-sec){background:var(--lk-card);color:var(--lk-text);border-color:var(--lk-edge)}
 html[data-look=dark] #stPanel :is(.st-clock:not(.up,.done),.st-name){border-color:var(--lk-edge)}
 html[data-look=dark] #stPanel .st-chips button[aria-pressed=true]{background:#F6C96A;color:#1A1614;border-color:#F6C96A}

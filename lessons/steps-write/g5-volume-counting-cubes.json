@@ -115,7 +115,8 @@
    "6 × 3 = 18 cm³."
   ],
   "answer": "6 × 3 = 18 cm³",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "box", "l": 3, "w": 2, "h": 1, "cubes": true, "t": "1 layer: 2 rows of 3"}], [{"k": "box", "l": 3, "w": 2, "h": 1, "cubes": true}, {"k": "eq", "rows": ["3 × 2 = 6"], "size": 36}], [{"k": "box", "l": 3, "w": 2, "h": 3, "cubes": true, "t": "3 layers of 6 cubes"}], [{"k": "box", "l": 3, "w": 2, "h": 3, "cubes": true}, {"k": "eq", "rows": ["6 × 3 = ?"], "size": 36}], [{"k": "box", "l": 3, "w": 2, "h": 3, "cubes": true}, {"k": "eq", "rows": ["6 × 3 = 18"], "size": 34}]]
  },
  "ido-1": {
   "goal": "We find: the volume of the solid in cm³.",
@@ -134,7 +135,8 @@
    "The volume is 12 cm³."
   ],
   "answer": "Bottom 6 + middle 4 + top 2 = 12 cm³",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [0, 1, 0, 0, 2, 2]
  },
  "ido-2": {
   "goal": "We find: the volume of the solid in cubic inches.",
@@ -152,7 +154,8 @@
    "12 × 2 = 24 cubic inches."
   ],
   "answer": "12 × 2 = 24 cubic inches",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "box", "l": 4, "w": 3, "h": 1, "cubes": true, "t": "1 layer: 3 rows of 4"}], [{"k": "box", "l": 4, "w": 3, "h": 1, "cubes": true}, {"k": "eq", "rows": ["4 × 3 = 12"], "size": 36}], [{"k": "box", "l": 4, "w": 3, "h": 2, "cubes": true, "t": "2 layers of 12 cubes"}], [{"k": "box", "l": 4, "w": 3, "h": 2, "cubes": true}, {"k": "eq", "rows": ["12 × 2 = ?"], "size": 36}], [{"k": "box", "l": 4, "w": 3, "h": 2, "cubes": true}, {"k": "eq", "rows": ["12 × 2 = 24"], "size": 34}]]
  },
  "pre-0": {
   "goal": "We find: how many cubes there are.",
@@ -188,7 +191,8 @@
    "10 × 2 = 20 cm³."
   ],
   "answer": "10 × 2 = 20 cm³",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "box", "l": 5, "w": 2, "h": 1, "cubes": true, "t": "1 layer: 2 rows of 5"}], [{"k": "box", "l": 5, "w": 2, "h": 1, "cubes": true}, {"k": "eq", "rows": ["5 × 2 = 10"], "size": 36}], [{"k": "box", "l": 5, "w": 2, "h": 2, "cubes": true, "t": "2 layers of 10 cubes"}], [{"k": "box", "l": 5, "w": 2, "h": 2, "cubes": true}, {"k": "eq", "rows": ["10 × 2 = ?"], "size": 36}], [{"k": "box", "l": 5, "w": 2, "h": 2, "cubes": true}, {"k": "eq", "rows": ["10 × 2 = 20"], "size": 34}]]
  },
  "wedo-1": {
   "goal": "We find: the volume of the solid in cubic units.",
@@ -207,7 +211,8 @@
    "The volume is 14 cubic units."
   ],
   "answer": "2 layers of 6 = 12, and 2 on top: 14 cubic units.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [0, 1, 0, 0, 2, 2]
  },
  "youdo-0": {
   "goal": "We find: the volume of the solid in cm³.",
@@ -242,7 +247,8 @@
    "4 × 3 = 12 cm³."
   ],
   "answer": "4 × 3 = 12 cm³",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "box", "l": 2, "w": 2, "h": 1, "cubes": true, "t": "1 layer: 2 rows of 2"}], [{"k": "box", "l": 2, "w": 2, "h": 1, "cubes": true}, {"k": "eq", "rows": ["2 × 2 = 4"], "size": 36}], [{"k": "box", "l": 2, "w": 2, "h": 3, "cubes": true, "t": "3 layers of 4 cubes"}], [{"k": "box", "l": 2, "w": 2, "h": 3, "cubes": true}, {"k": "eq", "rows": ["4 × 3 = ?"], "size": 36}], [{"k": "box", "l": 2, "w": 2, "h": 3, "cubes": true}, {"k": "eq", "rows": ["4 × 3 = 12"], "size": 34}]]
  },
  "youdo-3": {
   "goal": "We find: the volume of the solid in cubic inches.",
@@ -260,7 +266,8 @@
    "10 × 3 = 30 cubic inches."
   ],
   "answer": "10 in each layer × 3 layers = 30 cubic inches.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [[{"k": "box", "l": 5, "w": 2, "h": 1, "cubes": true, "t": "1 layer: 2 rows of 5"}], [{"k": "box", "l": 5, "w": 2, "h": 1, "cubes": true}, {"k": "eq", "rows": ["5 × 2 = 10"], "size": 36}], [{"k": "box", "l": 5, "w": 2, "h": 3, "cubes": true, "t": "3 layers of 10 cubes"}], [{"k": "box", "l": 5, "w": 2, "h": 3, "cubes": true}, {"k": "eq", "rows": ["10 × 3 = ?"], "size": 36}], [{"k": "box", "l": 5, "w": 2, "h": 3, "cubes": true}, {"k": "eq", "rows": ["10 × 3 = 30"], "size": 34}]]
  },
  "youdo-4": {
   "goal": "We find: the volume of the solid in cubic units.",
@@ -279,7 +286,8 @@
    "The volume is 13 cubic units."
   ],
   "answer": "8 + 4 + 1 = 13 cubic units",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "keep": [0, 1, 0, 0, 2, 2]
  },
  "youdo-6": {
   "goal": "We find: how many cubes fill the box.",
@@ -479,5 +487,38 @@
     ["So find how many cubes are in each shape. Circle the shape with 12.", {"k": "own"}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: the volume in cm³.",
+  "steps": [
+   "Look at the top layer: 2 rows of 4 cubes. That is 8 cubes.",
+   "Count the layers: 3.",
+   "So 8 × 3 = 24. The volume is 24 cm³."
+  ],
+  "why": "Every layer has the same number of cubes. The volume is all the cubes.",
+  "say": [
+   "1 layer has 8 cubes.",
+   "There are 3 layers.",
+   "The volume is 24 cubic centimeters."
+  ],
+  "answer": "8 × 3 = 24 cm³.",
+  "pic": {"first": true, "make": [["Build 1 layer: 2 rows of 4 cubes.", {"k": "box", "l": 4, "w": 2, "h": 1, "cubes": true}], ["Build 2 more layers on top. Every layer is the same.", {"k": "box", "l": 4, "w": 2, "h": 3, "cubes": true}], ["Count the cubes layer by layer.", [{"k": "box", "l": 4, "w": 2, "h": 1, "cubes": true, "t": "layer 1"}, {"k": "box", "l": 4, "w": 2, "h": 1, "cubes": true, "t": "layer 2"}, {"k": "box", "l": 4, "w": 2, "h": 1, "cubes": true, "t": "layer 3"}]]], "see": [["Look at the top layer. Draw it from above: 2 rows of 4.", [{"k": "own", "marks": []}, {"k": "gk", "p": [["row", ["col", ["t", "1 layer", "n", 22], ["grid", 4, 2, {"f": [[0, 0, "y"], [0, 1, "y"], [1, 0, "y"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"], [3, 0, "y"], [3, 1, "y"]]}]]]]}]], ["Count the layers. Draw one drawing for each layer.", {"k": "gk", "p": [["row", ["col", ["t", "layer 1", "n", 22], ["grid", 4, 2, {"f": [[0, 0, "y"], [0, 1, "y"], [1, 0, "y"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"], [3, 0, "y"], [3, 1, "y"]]}]], ["col", ["t", "layer 2", "n", 22], ["grid", 4, 2, {"f": [[0, 0, "y"], [0, 1, "y"], [1, 0, "y"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"], [3, 0, "y"], [3, 1, "y"]]}]], ["col", ["t", "layer 3", "n", 22], ["grid", 4, 2, {"f": [[0, 0, "y"], [0, 1, "y"], [1, 0, "y"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"], [3, 0, "y"], [3, 1, "y"]]}]]]]}], ["So multiply the cubes in 1 layer by the number of layers. Write the volume.", [{"k": "gk", "p": [["row", ["col", ["t", "layer 1", "n", 22], ["grid", 4, 2, {"f": [[0, 0, "y"], [0, 1, "y"], [1, 0, "y"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"], [3, 0, "y"], [3, 1, "y"]]}]], ["col", ["t", "layer 2", "n", 22], ["grid", 4, 2, {"f": [[0, 0, "y"], [0, 1, "y"], [1, 0, "y"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"], [3, 0, "y"], [3, 1, "y"]]}]], ["col", ["t", "layer 3", "n", 22], ["grid", 4, 2, {"f": [[0, 0, "y"], [0, 1, "y"], [1, 0, "y"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"], [3, 0, "y"], [3, 1, "y"]]}]]]]}, {"k": "eq", "rows": ["8 × 3 = ?"]}]]], "write": [[{"k": "own", "marks": []}, {"k": "gk", "p": [["row", ["col", ["t", "1 layer", "n", 22], ["grid", 4, 2, {"f": [[0, 0, "y"], [0, 1, "y"], [1, 0, "y"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"], [3, 0, "y"], [3, 1, "y"]]}]]]]}], {"k": "gk", "p": [["row", ["col", ["t", "layer 1", "n", 22], ["grid", 4, 2, {"f": [[0, 0, "y"], [0, 1, "y"], [1, 0, "y"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"], [3, 0, "y"], [3, 1, "y"]]}]], ["col", ["t", "layer 2", "n", 22], ["grid", 4, 2, {"f": [[0, 0, "y"], [0, 1, "y"], [1, 0, "y"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"], [3, 0, "y"], [3, 1, "y"]]}]], ["col", ["t", "layer 3", "n", 22], ["grid", 4, 2, {"f": [[0, 0, "y"], [0, 1, "y"], [1, 0, "y"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"], [3, 0, "y"], [3, 1, "y"]]}]]]]}, [{"k": "gk", "p": [["row", ["col", ["t", "layer 1", "n", 22], ["grid", 4, 2, {"f": [[0, 0, "y"], [0, 1, "y"], [1, 0, "y"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"], [3, 0, "y"], [3, 1, "y"]]}]], ["col", ["t", "layer 2", "n", 22], ["grid", 4, 2, {"f": [[0, 0, "y"], [0, 1, "y"], [1, 0, "y"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"], [3, 0, "y"], [3, 1, "y"]]}]], ["col", ["t", "layer 3", "n", 22], ["grid", 4, 2, {"f": [[0, 0, "y"], [0, 1, "y"], [1, 0, "y"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"], [3, 0, "y"], [3, 1, "y"]]}]]]]}, {"k": "eq", "rows": ["8 × 3 = ?"]}]]}
+ },
+ "youdo-9": {
+  "goal": "We find: the volume of the shape in cubic units.",
+  "steps": [
+   "Bottom layer: 3 rows of 3 = 9 cubes. 6 of them are under the top layer.",
+   "Top layer: 2 rows of 3 = 6 cubes.",
+   "Add the layers: 9 + 6.",
+   "So 9 + 6 = 15. The volume is 15 cubic units."
+  ],
+  "why": "The hidden cubes hold up the top layer. They count too.",
+  "say": [
+   "The bottom layer has 9 cubes.",
+   "The top layer has 6 cubes.",
+   "The volume is 15 cubic units."
+  ],
+  "answer": "9 + 6 = 15 cubic units.",
+  "pic": {"first": true, "make": [["Build the bottom layer: 3 rows of 3 cubes.", {"k": "box", "l": 3, "w": 3, "h": 1, "cubes": true}], ["Put 2 rows of 3 on top, at the back. It looks like the picture.", {"k": "own", "marks": []}], ["Lift the top layer. Look under it. Count all the cubes.", [{"k": "box", "l": 3, "w": 2, "h": 1, "cubes": true, "t": "top layer"}, {"k": "box", "l": 3, "w": 3, "h": 1, "cubes": true, "t": "bottom layer"}]]], "see": [["Draw the bottom layer from above: 3 rows of 3. The orange cubes are under the top layer.", [{"k": "own", "marks": []}, {"k": "gk", "p": [["row", ["col", ["t", "bottom layer", "n", 22], ["grid", 3, 3, {"f": [[0, 0, "o"], [0, 1, "o"], [0, 2, "y"], [1, 0, "o"], [1, 1, "o"], [1, 2, "y"], [2, 0, "o"], [2, 1, "o"], [2, 2, "y"]]}]]]]}]], ["Draw the top layer: 2 rows of 3.", [{"k": "own", "marks": []}, {"k": "gk", "p": [["row", ["col", ["t", "bottom layer", "n", 22], ["grid", 3, 3, {"f": [[0, 0, "y"], [0, 1, "y"], [0, 2, "y"], [1, 0, "y"], [1, 1, "y"], [1, 2, "y"], [2, 0, "y"], [2, 1, "y"], [2, 2, "y"]]}]], ["col", ["t", "top layer", "n", 22], ["grid", 3, 2, {"f": [[0, 0, "y"], [0, 1, "y"], [1, 0, "y"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"]]}]]]]}]], ["So count the squares in both layers. Write the volume.", [{"k": "gk", "p": [["row", ["col", ["t", "bottom layer", "n", 22], ["grid", 3, 3, {"f": [[0, 0, "y"], [0, 1, "y"], [0, 2, "y"], [1, 0, "y"], [1, 1, "y"], [1, 2, "y"], [2, 0, "y"], [2, 1, "y"], [2, 2, "y"]]}]], ["col", ["t", "top layer", "n", 22], ["grid", 3, 2, {"f": [[0, 0, "y"], [0, 1, "y"], [1, 0, "y"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"]]}]]]]}, {"k": "eq", "rows": ["9 + 6 = ?"]}]]], "write": [[{"k": "own", "marks": []}, {"k": "gk", "p": [["row", ["col", ["t", "bottom layer", "n", 22], ["grid", 3, 3, {"f": [[0, 0, "y"], [0, 1, "y"], [0, 2, "y"], [1, 0, "y"], [1, 1, "y"], [1, 2, "y"], [2, 0, "y"], [2, 1, "y"], [2, 2, "y"]]}]]]]}], [{"k": "own", "marks": []}, {"k": "gk", "p": [["row", ["col", ["t", "bottom layer", "n", 22], ["grid", 3, 3, {"f": [[0, 0, "y"], [0, 1, "y"], [0, 2, "y"], [1, 0, "y"], [1, 1, "y"], [1, 2, "y"], [2, 0, "y"], [2, 1, "y"], [2, 2, "y"]]}]], ["col", ["t", "top layer", "n", 22], ["grid", 3, 2, {"f": [[0, 0, "y"], [0, 1, "y"], [1, 0, "y"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"]]}]]]]}], {"k": "gk", "p": [["row", ["col", ["t", "bottom layer", "n", 22], ["grid", 3, 3, {"f": [[0, 0, "y"], [0, 1, "y"], [0, 2, "y"], [1, 0, "y"], [1, 1, "y"], [1, 2, "y"], [2, 0, "y"], [2, 1, "y"], [2, 2, "y"]]}]], ["col", ["t", "top layer", "n", 22], ["grid", 3, 2, {"f": [[0, 0, "y"], [0, 1, "y"], [1, 0, "y"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"]]}]]]]}, [{"k": "gk", "p": [["row", ["col", ["t", "bottom layer", "n", 22], ["grid", 3, 3, {"f": [[0, 0, "y"], [0, 1, "y"], [0, 2, "y"], [1, 0, "y"], [1, 1, "y"], [1, 2, "y"], [2, 0, "y"], [2, 1, "y"], [2, 2, "y"]]}]], ["col", ["t", "top layer", "n", 22], ["grid", 3, 2, {"f": [[0, 0, "y"], [0, 1, "y"], [1, 0, "y"], [1, 1, "y"], [2, 0, "y"], [2, 1, "y"]]}]]]]}, {"k": "eq", "rows": ["9 + 6 = ?"]}]]}
  }
 }

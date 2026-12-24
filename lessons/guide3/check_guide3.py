@@ -152,8 +152,23 @@ def words(t):
     return {w.rstrip("s") if len(w) > 3 else w for w in ws if len(w) >= 3 and w not in STOP}
 
 
+PARTS = {"half": 2, "halves": 2, "third": 3, "fourth": 4, "fifth": 5, "sixth": 6, "seventh": 7, "eighth": 8,
+         "ninth": 9, "tenth": 10, "twelfth": 12, "hundredth": 100}
+
+
+def as_fraction(t):
+    """"36 hundredths" becomes 36/100, "2 and 1 fourth" becomes 2 1/4"""
+    t = re.sub(r"(\d+) (" + "|".join(PARTS) + r")s?\b", lambda m: f"{m[1]}/{PARTS[m[2]]}", norm(t))
+    return re.sub(r"\(1 over 10\)|(?<=\d) and (?=\d+/)", " ", t)
+
+
 def match_one(r, a):
-    """None when the LOOK FOR answer r agrees with the slide's answer a, else the reason."""
+    """None when the LOOK FOR answer r agrees with the slide's answer a, said in words or as a fraction, else the reason."""
+    why = match_exact(r, a)
+    return why and match_exact(as_fraction(r), as_fraction(a)) and why
+
+
+def match_exact(r, a):
     rn, an = norm(r).strip(), norm(a).strip()
     lead_a = re.match(r"(yes|no|true|false)\b", an)
     if lead_a:

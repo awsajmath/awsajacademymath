@@ -466,5 +466,24 @@
    ]
   },
   "fill": ["0"]
+ },
+ "youdo-10": {
+  "goal": "We find: 7 + 0.05 + 0.002 as one number.",
+  "steps": [
+   "7: write 7 in the ones column.",
+   "0.05: write 5 in the hundredths column.",
+   "0.002: write 2 in the thousandths column.",
+   "No tenths: write 0. The 0 holds the place.",
+   "Put the decimal point after the ones.",
+   "So 7 + 0.05 + 0.002 = 7.052."
+  ],
+  "why": "Each part is one digit in its column: 7 + 0.05 + 0.002 = 7.052.",
+  "say": [
+   "One digit in each column.",
+   "Point after the ones.",
+   "The number is 7.052."
+  ],
+  "answer": "7 + 0.05 + 0.002 = 7.052.",
+  "ask": "Write the number. // 7 + 0.05 + 0.002 = [7.052]"
  }
 }

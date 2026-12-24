@@ -80,8 +80,8 @@ L = dict(
                    "SAY: “I could also sort by color.” Size does not work: they are all the same size."),
     ],
     wedo=[
-        dict(prompt="Circle each group.", svg=clusters([[("car", BLU)] * 3, [("ball", YEL)] * 4], s=58, per=2), a="a ring round the 3 cars, a ring round the 4 balls",
-             notes="Partners: A says “cars”, B says “balls”. Draw 1 ring round each group. ASK: “Is every one in this ring the same?”"),
+        dict(prompt="Circle each group.", svg=clusters([[("car", BLU)] * 3, [("ball", YEL)] * 4], s=58, per=2), a="a ring around the 3 cars, a ring around the 4 balls",
+             notes="Partners: A says “cars”, B says “balls”. Draw 1 ring around each group. ASK: “Is every one in this ring the same?”"),
         dict(prompt="Circle the rule.", svg=side(hoops([[("square", YEL), ("square", BLU), ("square", RED)], [("tri", BLU), ("tri", RED), ("tri", YEL)],
                                                          [("rect", RED), ("rect", YEL), ("rect", BLU)]], w=150, h=170, s=44, gap=16, per=2),
                                                    rules(["color", "shape"], vertical=True), gap=36),
@@ -101,7 +101,7 @@ L = dict(
     ],
     youdo=[
         dict(stars=1, prompt="Circle each group.", svg=clusters([[("apple", RED)] * 3, [("pear", None)] * 4], s=60, per=2),
-             a="a ring round the 3 apples, a ring round the 4 pears"),
+             a="a ring around the 3 apples, a ring around the 4 pears"),
         dict(stars=1, prompt="Circle the one in the wrong group.", svg=hoops([[("ball", RED), ("ball", RED), ("ball", BLU), ("ball", RED)], [("ball", BLU)] * 3],
                                                                             labels=["red", "blue"], w=200, h=140, s=44, write=True),
              a="the blue ball in the red hoop"),
@@ -204,10 +204,10 @@ for p, g in zip(L["ido"], [
         watch="Circling size. Response: “Are some big and some small? No. Look at the colors.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
-    _gd(intro="In this problem we circle each group.", steps=["Say each name: car or ball.", "Draw a ring round the cars.", "Draw a ring round the balls."],
+    _gd(intro="In this problem we circle each group.", steps=["Say each name: car or ball.", "Draw a ring around the cars.", "Draw a ring around the balls."],
         tools=[OB(("car", 3, "blue"), ("ball", 4, "yellow"))],
         point="A group is things that are the same. One ring, one group.", say="“Is every one in this ring the same?”", student="“These are cars. These are balls.”",
-        ell="Name the 2 kinds first: car, ball.", tier2="Put a counter on each car first, then ring them.", watch="One big ring round all. Response: “Make 2 groups: cars and balls.”"),
+        ell="Name the 2 kinds first: car, ball.", tier2="Put a counter on each car first, then ring them.", watch="One big ring around all. Response: “Make 2 groups: cars and balls.”"),
     _gd(intro="In this problem we find the rule for the shapes.", steps=["Look at 1 hoop.", "Are the colors the same? No.", "Are the shapes the same? Yes.", "Circle shape."],
         tools=[SH("square", "triangle", "rectangle")],
         point="Find what is the same in every hoop.", say="“What is the same in this hoop: the color or the shape?”", student="“They are sorted by shape.”",
@@ -299,7 +299,7 @@ add_support(L, {
           "“The same fruit, sorted a new way: by color.”", [OB(("apple", 2, "red"), ("apple", 2, "green"), ("cube", 2, "green"))]),
     ],
     "wedo": [
-        S(["Put 3 toy cars and 4 balls, mixed.", "Make 2 groups: cars and balls."], ["Draw a ring round the cars.", "Draw a ring round the balls."], "“One ring for each group. Same kind inside.”",
+        S(["Put 3 toy cars and 4 balls, mixed.", "Make 2 groups: cars and balls."], ["Draw a ring around the cars.", "Draw a ring around the balls."], "“One ring for each group. Same kind inside.”",
           [OB(("car", 3, "blue"), ("ball", 4, "yellow"))]),
         S(["Copy the 3 hoops with shape tiles.", "Check the colors: mixed. Check the shapes: the same."], ["Draw the hoops.", "Write the shape name under each hoop."], "“Each hoop has 1 shape. The rule is shape.”",
           [SH("square", "square", "square", "triangle", "triangle", "triangle", "rectangle", "rectangle", "rectangle")]),
@@ -309,7 +309,7 @@ add_support(L, {
           [OB(("cube", 1, "red"), ("cube", 1, "blue"), ("cube", 1, "green"), ("cube", 1, "blue"), ("cube", 1, "green"), ("cube", 1, "red"))]),
     ],
     "youdo": [
-        S(["Put 3 apples and 4 pears (or cubes), mixed.", "Make 2 groups: apples and pears."], ["Draw a ring round the apples.", "Draw a ring round the pears."], "“Same kind in 1 ring.”",
+        S(["Put 3 apples and 4 pears (or cubes), mixed.", "Make 2 groups: apples and pears."], ["Draw a ring around the apples.", "Draw a ring around the pears."], "“Same kind in 1 ring.”",
           [OB(("apple", 3, "red"), ("cube", 4, "green"))]),
         S(["Copy the red hoop with balls or cubes.", "Say each color. Take out the blue one."], ["Draw the red hoop.", "Color each ball. Ring the one that is not red."], "“Every ball in the red hoop must be red.”",
           [OB(("ball", 3, "red"), ("ball", 4, "blue"))]),
@@ -344,7 +344,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we find the circle.", steps=["Look at the 3 shapes.", "Find the round one with no corners.", "Circle it."],
         point="A circle is round. It has no straight sides and no corners.", ell="Frame: “This is a circle. It is round.”", tier2="Trace each shape with a finger.",
         watch="Circling the square. Response: “Does it have corners?”", tools=[{"k": "shapes2d", "shapes": ["triangle", "square", "circle"], "show": ["vertices"], "hideNames": True}],
-        support=S(["Hold a triangle, a square and a circle tile.", "Run a finger round each. Feel for corners."], ["Draw the 3 shapes.", "Dot the corners. The circle has none."],
+        support=S(["Hold a triangle, a square and a circle tile.", "Run a finger around each. Feel for corners."], ["Draw the 3 shapes.", "Dot the corners. The circle has none."],
                   "“Round, no corners: a circle.”", [{"k": "shapes2d", "shapes": ["triangle", "square", "circle"], "show": ["vertices"]}])),
     _gd(intro="In this box we find the group with more.", steps=["Count each group: 2 and 5.", "5 is more than 2.", "Circle the 5 apples."],
         point="More means a bigger number of things: 5 is more than 2.", ell="Frame: “5 apples is more.”", tier2="Line up the apples one to one.",
@@ -354,7 +354,7 @@ L["warm4_guides"] = [
     _gd(intro="In this box we count forwards from 6.", steps=["Say 6, 7.", "Say the next number: 8.", "Write 8."],
         point="Counting forwards, each number is 1 more.", ell="Frame: “6, 7, 8.”", tier2="Point along a number track.",
         watch="Writing 5. Response: “Forwards is 1 more.”", tools=[NT(5, 10, hide=[8], marker=7)],
-        support=S(["Build towers of 6 and 7 cubes.", "Build the next: 1 more. Count: 8."], ["Draw the track 6, 7, ___.", "Hop on 1 box: 8."], "“1 more than 7 is 8.”", [NT(5, 10, hide=[8], marker=7)])),
+        support=S(["Build towers of 6 and 7 cubes.", "Build the next: 1 more. Count: 8."], ["Draw the track 6, 7, ___.", "Jump on 1 box: 8."], "“1 more than 7 is 8.”", [NT(5, 10, hide=[8], marker=7)])),
 ]
 
 # ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
@@ -457,13 +457,13 @@ set_nopencil(L, {
         dict(mode='point', prompt='Point to another way to sort.', correct_when='Points to color (red: 2 red apples; green: 2 green apples and 2 pears)', tool={'k': 'objects', 'items': [{'kind': 'apple', 'n': 2, 'color': 'red'}, {'kind': 'apple', 'n': 2, 'color': 'green'}, {'kind': 'cube', 'n': 2, 'color': 'green'}]}),
     ],
     "wedo": [
-        dict(mode='point', prompt='Point to each group.', correct_when='Points to a ring round the 3 cars, a ring round the 4 balls', tool={'k': 'objects', 'items': [{'kind': 'car', 'n': 3, 'color': 'blue'}, {'kind': 'ball', 'n': 4, 'color': 'yellow'}]}),
+        dict(mode='point', prompt='Point to each group.', correct_when='Points to a ring around the 3 cars, a ring around the 4 balls', tool={'k': 'objects', 'items': [{'kind': 'car', 'n': 3, 'color': 'blue'}, {'kind': 'ball', 'n': 4, 'color': 'yellow'}]}),
         dict(mode='point', prompt='Point to the rule.', correct_when='Points to shape (squares, triangles, rectangles)', tool={'k': 'shapes2d', 'shapes': ['square', 'square', 'square', 'triangle', 'triangle', 'triangle', 'rectangle', 'rectangle', 'rectangle']}),
         dict(mode='build', prompt='Use the sorting hoops to show each shape in its group.', correct_when='Builds it: 3 blue circles, 3 blue triangles, 2 red circles', tool={'k': 'sorter', 'items': ['blue circle', 'blue circle', 'blue circle', 'blue triangle', 'blue triangle', 'blue triangle', 'red circle', 'red circle'], 'groups': ['blue circles', 'blue triangles', 'red circles']}),
         dict(mode='point', prompt='Point to the rule.', correct_when='Points to holes (2 holes and 4 holes)', tool={'k': 'sorter', 'items': ['2 holes', '4 holes', '2 holes', '4 holes', '2 holes', '4 holes'], 'groups': ['2 holes', '4 holes']}),
     ],
     "youdo": [
-        dict(mode='point', prompt='Point to each group.', correct_when='Points to a ring round the 3 apples, a ring round the 4 pears', tool={'k': 'objects', 'items': [{'kind': 'apple', 'n': 3, 'color': 'red'}, {'kind': 'cube', 'n': 4, 'color': 'green'}]}),
+        dict(mode='point', prompt='Point to each group.', correct_when='Points to a ring around the 3 apples, a ring around the 4 pears', tool={'k': 'objects', 'items': [{'kind': 'apple', 'n': 3, 'color': 'red'}, {'kind': 'cube', 'n': 4, 'color': 'green'}]}),
         dict(mode='point', prompt='Point to the one in the wrong group.', correct_when='Points to the blue ball in the red hoop', tool={'k': 'objects', 'items': [{'kind': 'ball', 'n': 3, 'color': 'red'}, {'kind': 'ball', 'n': 4, 'color': 'blue'}]}),
         dict(mode='point', prompt='Point to the rule.', correct_when='Points to size (big balls and small balls)', tool={'k': 'objects', 'items': [{'kind': 'ball', 'n': 1, 'color': 'red'}, {'kind': 'ball', 'n': 1, 'color': 'blue'}, {'kind': 'ball', 'n': 1, 'color': 'yellow'}, {'kind': 'ball', 'n': 1, 'color': 'yellow', 'size': 'small'}, {'kind': 'ball', 'n': 1, 'color': 'red', 'size': 'small'}, {'kind': 'ball', 'n': 1, 'color': 'blue', 'size': 'small'}]}),
         dict(mode='build', prompt='Use the sorting hoops to show each shape in its group.', correct_when='Builds it: 2 triangles, 3 circles', tool={'k': 'sorter', 'items': ['triangle', 'circle', 'triangle', 'circle', 'circle'], 'groups': ['triangles', 'circles']}),

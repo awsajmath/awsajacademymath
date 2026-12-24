@@ -15,7 +15,7 @@
   "9166001f2c": "Like a cube, / I count *every edge*. | [12] straws / and [8] clay balls.",
   "0dafde15f3": "2 *layers* of 3. / I count the *hidden* ones. | 3 + 3 = [6]. / [6] cubes.",
   "cb7787ae46": "Straws are *edges*. / I count the edges. | The pyramid has [8] edges. / It is [false].",
-  "368fecfa73": "Cubes have *flat faces*. / A cone has / a *curved surface*. | You can not / make a cone. / It is [false].",
+  "03cc3af3b0": "Cubes have *flat faces*. / A cone has / a *curved surface*. | You cannot / make a cone. / It is [false].",
   "95b4581585": "Straws are *edges*. / Clay balls are *vertices*. | [6] straws / and [4] clay balls.",
   "8ae6892e54": "2 triangles, / then the *edges between*. | 3 + 3 + 3 = [9]. / [9] straws / and [6] clay balls.",
   "ce49da643b": "A pyramid needs / 8 straws and 5 balls. | 10 is [greater] than 8. / 6 is [greater] than 5. / So [yes].",

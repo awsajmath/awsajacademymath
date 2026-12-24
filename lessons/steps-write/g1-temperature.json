@@ -206,7 +206,8 @@
    "5, 6, 7, 8, 9.",
    "It is 9 °C."
   ],
-  "answer": "It is 9 °C."
+  "answer": "It is 9 °C.",
+  "keep": [1, 0, 2, {"k": "gk", "p": [["row", ["thm", 0, 20, 1, 9, {}], ["eq", "{b:9} °C", 48], {"gap": 70}]]}]
  },
  "youdo-1": {
   "goal": "We find: the temperature on the thermometer.",
@@ -221,7 +222,8 @@
    "10, 20, 30, 40.",
    "It is 40 °C."
   ],
-  "answer": "It is 40 °C."
+  "answer": "It is 40 °C.",
+  "keep": [0, 1, {"k": "gk", "p": [["row", ["thm", 0, 50, 10, 40, {}], ["eq", "{b:40} °C", 48], {"gap": 70}]]}]
  },
  "youdo-3": {
   "goal": "We find: how much 1 mark is, and the temperature.",
@@ -238,7 +240,8 @@
    "10, 12, 14, 16.",
    "It is 16 °C."
   ],
-  "answer": "1 mark is 2. It is 16 °C."
+  "answer": "1 mark is 2. It is 16 °C.",
+  "keep": [1, {"k": "gk", "p": [["nl", 0, 20, 2, {"l": [0, 10, 20], "j": [[0, 2, "+2"], [2, 4, "+2"], [4, 6, "+2"], [6, 8, "+2"], [8, 10, "+2"]], "m": {}}], ["eq", "2 + 2 + 2 + 2 + 2 = 10", 32]]}, 2, {"k": "gk", "p": [["nl", 0, 20, 2, {"l": [0, 10, 20], "j": [[10, 12, "+2"], [12, 14, "+2"], [14, 16, "+2"]], "m": {"16": "?"}}]]}, {"k": "gk", "p": [["row", ["thm", 0, 20, 2, 16, {"l": 5}], ["col", ["eq", "1 mark = {b:2}", 36], ["eq", "{b:16} °C", 48]], {"gap": 50}]]}]
  },
  "youdo-5": {
   "goal": "We find: the coldest temperature.",
@@ -512,5 +515,40 @@
     ["So look at Reem's number, 19. Circle True or False.", [{"k": "own", "marks": [["ring", 567, 42, 38, 38]], "h": 160}, {"k": "cards", "items": ["True", "False"]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We decide: which is warmer, A or B?",
+  "steps": [
+   "Each small mark is 2.",
+   "A: 24 + 2 = 26. A shows 26 °C.",
+   "B: 14 + 2 = 16. B shows 16 °C.",
+   "So 26 is more than 16. Circle A. A is warmer."
+  ],
+  "why": "A bigger number of degrees is warmer.",
+  "say": [
+   "A shows 26 °C.",
+   "B shows 16 °C.",
+   "A is warmer."
+  ],
+  "answer": "A is warmer. 26 °C is warmer than 16 °C.",
+  "pic": {"fp": "xxpotw", "first": true, "make": [["Cut a red paper strip as long as the line in A.", {"k": "bar", "rows": [{"lab": "A", "parts": [[26, "", "r"]]}, {"lab": "B", "parts": [[16, "", "w", "d"]]}]}], ["Cut a red strip as long as the line in B.", {"k": "bar", "rows": [{"lab": "A", "parts": [[26, "", "r"]]}, {"lab": "B", "parts": [[16, "", "r"]]}]}], ["Lay each strip on a number line. Start at 0.", [{"k": "line", "lo": 0, "hi": 30, "step": 2, "lab": 10, "shade": [[0, 26, "r"]], "pts": [[26, "A", "r"]]}, {"k": "line", "lo": 0, "hi": 30, "step": 2, "lab": 10, "shade": [[0, 16, "r"]], "pts": [[16, "B", "r"]]}]], ["More red means warmer. Which strip is longer?", "="]], "see": [["Look at the 2 thermometers, A and B.", {"k": "own"}], ["5 small jumps make 10. Each small jump is 2.", {"k": "own", "marks": [["t", 360.6, 14, "A", "n", 30], ["path", "M393.3 44Q405.97 16 418.63 44", "r"], ["t", 405.97, 21.85, "2", "b", 26], ["path", "M418.63 44Q431.29 16 443.96 44", "r"], ["t", 431.29, 21.85, "2", "b", 26], ["path", "M443.96 44Q456.62 16 469.29 44", "r"], ["t", 456.62, 21.85, "2", "b", 26], ["path", "M469.29 44Q481.96 16 494.62 44", "r"], ["t", 481.96, 21.85, "2", "b", 26], ["path", "M494.62 44Q507.29 16 519.95 44", "r"], ["t", 507.29, 21.85, "2", "b", 26]], "crop": [344.6, -6, 266, 152]}], ["Count in 2s from 20. What does A show?", {"k": "own", "marks": [["t", 360.6, 14, "A", "n", 30], ["path", "M393.3 44Q405.97 16 418.63 44", "r"], ["t", 418.63, 21.85, "22", "b", 26], ["path", "M418.63 44Q431.29 16 443.96 44", "r"], ["t", 443.96, 21.85, "24", "b", 26], ["path", "M443.96 44Q456.62 16 469.29 44", "r"], ["t", 469.29, 18.78, "?", "b", 26]], "crop": [344.6, -6, 266, 152]}], ["Now B. Count in 2s from 10. What does B show?", {"k": "own", "marks": [["t", 233.95, 193, "B", "n", 30], ["path", "M266.65 223Q279.31 195 291.98 223", "r"], ["t", 291.98, 200.85, "12", "b", 26], ["path", "M291.98 223Q304.64 195 317.31 223", "r"], ["t", 317.31, 200.85, "14", "b", 26], ["path", "M317.31 223Q329.98 195 342.64 223", "r"], ["t", 342.64, 197.78, "?", "b", 26]], "crop": [217.95, 173, 266, 152]}], ["So read B. Circle the warmer one, A or B.", {"k": "own", "marks": [["t", 469.29, 22, "26 °C", "b", 26], ["t", 342.64, 200, "?", "b", 26]]}]], "write": [{"k": "own", "marks": [["t", 360.6, 14, "A", "n", 30], ["path", "M393.3 44Q405.97 16 418.63 44", "r"], ["t", 405.97, 21.85, "2", "b", 26], ["path", "M418.63 44Q431.29 16 443.96 44", "r"], ["t", 431.29, 21.85, "2", "b", 26], ["path", "M443.96 44Q456.62 16 469.29 44", "r"], ["t", 456.62, 21.85, "2", "b", 26], ["path", "M469.29 44Q481.96 16 494.62 44", "r"], ["t", 481.96, 21.85, "2", "b", 26], ["path", "M494.62 44Q507.29 16 519.95 44", "r"], ["t", 507.29, 21.85, "2", "b", 26]], "crop": [344.6, -6, 266, 152]}, {"k": "own", "marks": [["t", 360.6, 14, "A", "n", 30], ["path", "M393.3 44Q405.97 16 418.63 44", "r"], ["t", 418.63, 21.85, "22", "b", 26], ["path", "M418.63 44Q431.29 16 443.96 44", "r"], ["t", 443.96, 21.85, "24", "b", 26], ["path", "M443.96 44Q456.62 16 469.29 44", "r"], ["t", 469.29, 21.85, "26", "b", 26]], "crop": [344.6, -6, 266, 152]}, {"k": "own", "marks": [["t", 233.95, 193, "B", "n", 30], ["path", "M266.65 223Q279.31 195 291.98 223", "r"], ["t", 291.98, 200.85, "12", "b", 26], ["path", "M291.98 223Q304.64 195 317.31 223", "r"], ["t", 317.31, 200.85, "14", "b", 26], ["path", "M317.31 223Q329.98 195 342.64 223", "r"], ["t", 342.64, 200.85, "16", "b", 26]], "crop": [217.95, 173, 266, 152]}, {"k": "own", "marks": [["t", 469.29, 22, "26 °C", "b", 26], ["t", 342.64, 200, "16 °C", "b", 26], ["oval", -2, 36, 44, 50, "b"]]}]},
+  "ask": "Which is warmer? Circle A or B."
+ },
+ "youdo-9": {
+  "goal": "We find: the temperature after 13 °C gets 6 °C warmer.",
+  "steps": [
+   "Warmer means the number goes up. Start at 13.",
+   "Count on 6: 14, 15, 16, 17, 18, 19.",
+   "So 13 + 6 = 19. It is 19 °C."
+  ],
+  "why": "Up the thermometer is warmer.",
+  "say": [
+   "Warmer goes up.",
+   "13 + 6 = 19.",
+   "It is 19 °C."
+  ],
+  "answer": "The new temperature is 19 °C.",
+  "ask": "It is 13 °C. It gets 6 °C warmer. Find the new temperature. [19] °C",
+  "pic": {"fp": "r6612o", "first": true, "make": [["Make a paper thermometer. Color it red up to 13.", {"k": "gk", "p": [["thm", 10, 20, 1, 13, {}]]}], ["It gets 6 °C warmer. Color up 6 more marks.", {"k": "gk", "p": [["thm", 10, 20, 1, 13, {"to": 19}]]}]], "see": [["Find 13 on the number line. Warmer means the number goes up.", {"k": "gk", "p": [["nl", 10, 20, 1, {"l": 1, "j": [], "m": {"13": "r"}}]]}], ["Jump on 6, one at a time. Count 1, 2, 3, 4, 5, 6.", {"k": "gk", "p": [["nl", 10, 20, 1, {"l": 1, "j": [[13, 14, "1", 1], [14, 15, "2", 1], [15, 16, "3", 1], [16, 17, "4", 1], [17, 18, "5", 1], [18, 19, "6", 1]], "m": {"13": "r", "19": "?"}}]]}], ["So write the number where you land.", {"k": "gk", "p": [["nl", 10, 20, 1, {"l": 1, "j": [[13, 19, "+6", 1]], "m": {"13": "r", "19": "?"}}], ["eq", "13 + 6 = [?]", 36]]}]], "write": [{"k": "gk", "p": [["nl", 10, 20, 1, {"l": 1, "j": [], "m": {"13": "r"}}]]}, {"k": "gk", "p": [["nl", 10, 20, 1, {"l": 1, "j": [[13, 14, "1", 1], [14, 15, "2", 1], [15, 16, "3", 1], [16, 17, "4", 1], [17, 18, "5", 1], [18, 19, "6", 1]], "m": {"13": "r"}}]]}, {"k": "gk", "p": [["nl", 10, 20, 1, {"l": 1, "j": [[13, 19, "+6", 0]], "m": {"13": "r", "19": "b"}}], ["eq", "13 + 6 = [19] °C", 36]]}]}
  }
 }

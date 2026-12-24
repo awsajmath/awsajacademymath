@@ -136,7 +136,7 @@ for p, g in zip(L["prereq"], [
         tier2="Give 6 real counters to slide as they count.", watch="Counting a counter twice. Response: “Touch each one once.”"),
     _gd(point="The yellow counters are one part of the group, so we count only them.", say="“How many are yellow?”", ell="Point to yellow, say “yellow”, students repeat.",
         tier2="Cover the red with a card.", watch="Counting all 7. Response: “Only the yellow. Touch the yellow.”"),
-    _gd(point="Two parts join to make the whole (Step 1).", say="“4 is a part. 3 is a part. What is the whole?”", ell="Frame: “The whole is ___.” Sweep both hands round all the counters.",
+    _gd(point="Two parts join to make the whole (Step 1).", say="“4 is a part. 3 is a part. What is the whole?”", ell="Frame: “The whole is ___.” Sweep both hands around all the counters.",
         tier2="Count the red, then keep counting the yellow: 5, 6, 7.", watch="Writing 4 or 3. Response: “The whole is all of them. Count them all.”",
         stuck="Gate: if part and whole are not secure, stay on Step 1 and run the instructional assistant pre-teach."),
 ]): p["guide"] = g
@@ -315,7 +315,7 @@ add_support(L, {
         S(*MAT(3, 1, 2), "“1 and 2 make 3.”", [PW(3, 1, 2)]),
         S(*MAT(8, 2, 6), "“The whole is on the side: 8.”", [PW(8, 2, 6)]),
         S(*MAT(9, 5, 4), "“5 and 4 make 9. The whole is at the bottom.”", [PW(9, 5, 4), {"k": "tenframe", "count": 9, "frames": 1}]),
-        S(["Put 7 counters in one part and 2 in the other.", "Slide them into the whole: 9, not 5.", "A part can not be bigger than the whole."], ["Draw 7 dots and 2 dots in the parts.", "Count all: 9.", "Circle No."],
+        S(["Put 7 counters in one part and 2 in the other.", "Slide them into the whole: 9, not 5.", "A part cannot be bigger than the whole."], ["Draw 7 dots and 2 dots in the parts.", "Count all: 9.", "Circle No."],
           "“Ebtisam is wrong. The whole is all of it: 9.”", [PW(9, 7, 2)]),
     ],
     "exit": [

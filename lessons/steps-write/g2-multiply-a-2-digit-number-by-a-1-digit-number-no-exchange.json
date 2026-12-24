@@ -270,7 +270,8 @@
    "30 × 2 = 60.",
    "60 + 8 = 68."
   ],
-  "answer": "False. 4 × 2 = 8, 30 × 2 = 60 and 34 × 2 = 68."
+  "answer": "False. 4 × 2 = 8, 30 × 2 = 60 and 34 × 2 = 68.",
+  "keep": [{"k": "gk", "p": [["col", ["b10", 0, 0, 4, {}], ["b10", 0, 0, 4, {}]], ["eq", "4 × 2 = {b:8}", 38]]}, {"k": "gk", "p": [["col", ["b10", 0, 3, 0, {}], ["b10", 0, 3, 0, {}]], ["eq", "30 × 2 = {b:60}", 38]]}, {"k": "gk", "p": [["col", ["b10", 0, 3, 4, {}], ["b10", 0, 3, 4, {}]], ["eq", "60 + 8 = {b:68}", 38]]}, {"k": "gk", "p": [["col", ["b10", 0, 3, 4, {}], ["b10", 0, 3, 4, {}]], ["eq", "68 is not {r:14}", 38]]}, {"k": "gk", "p": [["col", ["b10", 0, 3, 4, {}], ["b10", 0, 3, 4, {}]], ["eq", "34 × 2 = {b:68}", 38], ["opt", ["True", "False"], {}]]}]
  },
  "youdo-3": {
   "goal": "We find: 33 × 3 = ?",
@@ -294,15 +295,16 @@
   "steps": [
    "3 boxes of 13 pens.",
    "3 × 3 = 9 and 10 × 3 = 30: 13 × 3 = 39.",
-   "Mr. Ali gives away 9: 39 − 9 = 30.",
-   "So Mr. Ali has 30 pens now."
+   "Mr. Ali gives away 9. Take 9 from 39.",
+   "So 39 − 9 = 30. There are 30 pens now."
   ],
   "why": "First we find all the pens. Then we take away 9.",
   "say": [
    "13 × 3 = 39.",
    "39 − 9 = 30."
   ],
-  "answer": "Mr. Ali has 30 pens now."
+  "answer": "Mr. Ali has 30 pens now.",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[13, "13", "r"], [13, "13", "r"], [13, "13", "r"]]]], {"top": "? pens"}]]}, {"k": "gk", "p": [["bar", [["", [[13, "13", "r"], [13, "13", "r"], [13, "13", "r"]]]], {"top": "39 pens"}], ["eq", "13 × 3 = {b:39}", 38]]}, {"k": "gk", "p": [["bar", [["", [[30, "?", "e"], [9, "gives 9", "o"]]]], {"top": "39 pens"}], ["eq", "39 − 9 = [?]", 38]]}, {"k": "gk", "p": [["bar", [["", [[30, "30", "b"], [9, "gives 9", "o"]]]], {"top": "39 pens"}], ["eq", "39 − 9 = {b:30}", 38]]}]
  },
  "pre-1": {
   "goal": "We find: the tens part and the ones part of 24.",
@@ -330,12 +332,12 @@
   "fill": ["20", "4"]
  },
  "ido-0": {
-  "goal": "We find: how many pupils are in 3 classes of 30.",
+  "goal": "We find: how many students are in 3 classes of 30.",
   "steps": [
    "30 is 3 tens.",
    "3 × 3 = 9.",
    "3 groups of 3 tens is 9 tens.",
-   "So 3 × 30 = 90. There are 90 pupils."
+   "So 3 × 30 = 90. There are 90 students."
   ],
   "why": "3 × 3 helps us: 3 × 3 tens is 9 tens.",
   "say": [
@@ -343,20 +345,20 @@
    "3 times 3 tens is 9 tens.",
    "9 tens is 90."
   ],
-  "answer": "3 × 30 = 90. There are 90 pupils.",
+  "answer": "3 × 30 = 90. There are 90 students.",
   "pic": {
    "fp": "12hyyyx",
    "make": [
-    ["Build 1 class: 3 rods. 3 tens is 30 pupils.", {"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "1 class: 30"}]]}],
+    ["Build 1 class: 3 rods. 3 tens is 30 students.", {"k": "gk", "p": [["b10", 0, 3, 0, {"lab": "1 class: 30"}]]}],
     ["Build 3 classes. 3 groups of 3 rods. How many rods? 3 × 3 = ?", {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"lab": "30"}], ["b10", 0, 3, 0, {"lab": "30"}], ["b10", 0, 3, 0, {"lab": "30"}]], ["t", "3 × 3 = ? rods", "n", 26]]}],
     ["3 × 3 = 9. There are 9 rods.", {"k": "gk", "p": [["row", ["b10", 0, 3, 0, {"lab": "30"}], ["b10", 0, 3, 0, {"lab": "30"}], ["b10", 0, 3, 0, {"lab": "30"}]], ["t", "3 × 3 = 9 rods", "n", 26]]}],
     ["Each rod is 10. Count the 9 rods in tens: 10, 20, 30 ... Where do you stop?", {"k": "gk", "p": [["b10", 0, 9, 0, {"lab": "9 tens = ?"}]]}]
    ],
    "see": [
-    ["Read the story two times. Look at the chart. Each row is 1 class of 30 pupils.", {"k": "own", "marks": [["ring", 37, 37, 148, 40], ["t", 405, 57, "1 class: 30", "b", 26], ["t", 405, 101, "1 class: 30", "b", 26], ["t", 405, 145, "1 class: 30", "b", 26]], "crop": [-3, -3, 470, 176]}],
+    ["Read the story two times. Look at the chart. Each row is 1 class of 30 students.", {"k": "own", "marks": [["ring", 37, 37, 148, 40], ["t", 405, 57, "1 class: 30", "b", 26], ["t", 405, 101, "1 class: 30", "b", 26], ["t", 405, 145, "1 class: 30", "b", 26]], "crop": [-3, -3, 470, 176]}],
     ["There are 3 rows of 3 tens. How many tens? 3 × 3 = ?", [{"k": "own", "marks": [["ring", 37, 37, 148, 40], ["ring", 37, 81, 148, 40], ["ring", 37, 125, 148, 40]], "crop": [-3, -3, 470, 176], "h": 190}, {"k": "eq", "rows": ["3 × 3 tens = ? tens"]}]],
     ["3 × 3 = 9. There are 9 tens.", [{"k": "own", "marks": [["ring", 37, 37, 148, 40], ["ring", 37, 81, 148, 40], ["ring", 37, 125, 148, 40]], "crop": [-3, -3, 470, 176], "h": 190}, {"k": "eq", "rows": ["3 × 3 tens = 9 tens"]}]],
-    ["So write 9 tens as a number. This is how many pupils there are.", [{"k": "own", "h": 190}, {"k": "eq", "rows": ["9 tens = ?", "3 × 30 = ?"]}]]
+    ["So write 9 tens as a number. This is how many students there are.", [{"k": "own", "h": 190}, {"k": "eq", "rows": ["9 tens = ?", "3 × 30 = ?"]}]]
    ]
   },
   "fill": ["90", "90"]

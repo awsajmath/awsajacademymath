@@ -94,16 +94,17 @@
  "warm-2": {
   "goal": "We find: 3,650 rounded to the nearest thousand.",
   "steps": [
-   "3,650 is between 3,000 and 4,000.",
-   "Mark halfway: 3,500.",
-   "3,650 is after halfway.",
-   "3,650 is nearer 4,000 than 3,000.",
+   "Circle the thousands digit: 3.",
+   "Underline its neighbor: 6. The neighbor decides.",
+   "Look at 6. Is it 4 or less, or 5 or more? || 6 is 5 or more. Up the score.",
+   "3 thousands and 1 more is how many? || 4 thousands.",
+   "Every digit to the right of the thousands becomes 0.",
    "So 3,650 rounds to 4,000."
   ],
   "why": "3,650 is after halfway, 3,500, so it is nearer 4,000.",
   "say": [
-   "3,650 is between 3,000 and 4,000.",
-   "It is after halfway.",
+   "6 is 5 or more.",
+   "Up the score.",
    "3,650 rounds to 4,000."
   ],
   "answer": "3,650 rounds to 4,000."
@@ -686,18 +687,35 @@
  "exit-0": {
   "goal": "We find: the area of the triangle by counting squares.",
   "steps": [
-   "Count the full squares: 6.",
-   "Count the half squares: 4.",
-   "2 halves make 1 full square. 4 halves make 2 full squares.",
-   "So 6 full squares and 4 half squares make 6 + 2 = 8. The area is 8 square cm."
+   "Count the full squares: 20.",
+   "Count the half squares: 10.",
+   "2 halves make 1 full square. 10 halves make 5 full squares.",
+   "So 20 full squares and 10 half squares make 20 + 5 = 25. The area is 25 square cm."
   ],
   "why": "2 half squares make 1 full square.",
   "say": [
-   "6 full squares.",
-   "4 half squares make 2.",
-   "6 + 2 = 8 square cm."
+   "20 full squares.",
+   "10 half squares make 5.",
+   "20 + 5 = 25 square cm."
   ],
-  "answer": "6 full squares, 4 half squares. Area = 8 square cm",
-  "keep": [{"k": "own", "marks": [["t", 96, 162, "1", "b", 22], ["t", 132, 162, "2", "b", 22], ["t", 168, 162, "3", "b", 22], ["t", 132, 126, "4", "b", 22], ["t", 168, 126, "5", "b", 22], ["t", 168, 90, "6", "b", 22]]}, {"k": "own", "marks": [["t", 67, 169, "1", "r", 18], ["t", 103, 133, "2", "r", 18], ["t", 139, 97, "3", "r", 18], ["t", 175, 61, "4", "r", 18]]}, [{"k": "own", "h": 230, "marks": [["t", 67, 169, "1", "r", 18], ["t", 103, 133, "2", "r", 18], ["t", 139, 97, "3", "r", 18], ["t", 175, 61, "4", "r", 18]]}, {"k": "eq", "rows": ["4 halves = 2 full squares"]}], [{"k": "own", "h": 230}, {"k": "eq", "rows": ["6 + 2 = 8 square cm"]}]]
+  "answer": "20 full squares, 10 half squares. Area = 25 square cm",
+  "keep": [{"k": "own"}, {"k": "own"}, {"k": "eq", "rows": ["10 ÷ 2 = 5"]}, {"k": "eq", "rows": ["20 + 5 = 25"]}]
+ },
+ "youdo-8": {
+  "goal": "We decide: is Noor right?",
+  "steps": [
+   "Draw a rectangle around the triangle. It is 7 by 4.",
+   "7 × 4 = 28. The rectangle is 28 square cm.",
+   "The triangle is half of the rectangle.",
+   "So 28 ÷ 2 = 14. Yes, Noor is right."
+  ],
+  "why": "The 2 side pieces fill the triangle. The triangle and the side pieces have the same area.",
+  "say": [
+   "7 times 4 is 28.",
+   "Half of 28 is 14.",
+   "Yes, Noor is right."
+  ],
+  "answer": "Yes. The triangle is half of a 7 by 4 rectangle, and half of 28 is 14 square cm.",
+  "pic": {"fp": "1bl4miy", "make": [["Cut a paper rectangle, 7 cm by 4 cm. Draw the triangle in it.", {"k": "grid", "x": [0, 7], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 0], [7, 0], [7, 4], [0, 4]], "c": "w"}, {"p": [[0, 0], [7, 0], [4, 4]], "c": "b"}], "arrows": [[0, 0, 7, 0, "7 cm"], [0, 0, 0, 4, "4 cm"]]}], ["Cut on the 2 slanted lines. Now you have the triangle and 2 side pieces.", {"k": "grid", "x": [0, 16], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 0], [7, 0], [4, 4]], "c": "b"}, {"p": [[8, 0], [8, 4], [12, 4]], "c": "o"}, {"p": [[15.5, 0], [15.5, 4], [12.5, 4]], "c": "g"}]}], ["Turn the side pieces around. Put them on the triangle. Do they cover all of it?", {"k": "grid", "x": [0, 16], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 0], [7, 0], [4, 4]], "c": "b"}, {"p": [[9, 0], [13, 0], [13, 4]], "c": "o"}, {"p": [[13, 0], [16, 0], [13, 4]], "c": "g"}]}]], "see": [["Draw a rectangle around the triangle. It is 7 squares long and 4 squares high.", {"k": "own", "marks": [["path", "M42,180 L294,180 L294,36 L42,36 Z", "r"], ["t", 168, 198.0, "7", "r"], ["t", 24.0, 108.0, "4", "r"]]}], ["Find the area of the rectangle: 7 × 4 = ?", [{"k": "own", "marks": [["path", "M42,180 L294,180 L294,36 L42,36 Z", "r"], ["t", 168, 198.0, "7", "r"], ["t", 24.0, 108.0, "4", "r"]]}, {"k": "eq", "rows": ["7 × 4 = ?"]}]], ["7 × 4 = 28. The rectangle is 28 square cm.", [{"k": "own", "marks": [["path", "M42,180 L294,180 L294,36 L42,36 Z", "r"], ["t", 168, 198.0, "7", "r"], ["t", 24.0, 108.0, "4", "r"]]}, {"k": "eq", "rows": ["7 × 4 = 28"]}]], ["Draw a line down from the top vertex. Each slanted side cuts a small rectangle in half.", {"k": "own", "marks": [["path", "M42,180 L294,180 L294,36 L42,36 Z", "r"], ["line", 186, 180, 186, 36, "b"]]}], ["The triangle is half of the big rectangle. Think: what is half of 28?", [{"k": "own", "marks": [["path", "M42,180 L294,180 L294,36 L42,36 Z", "r"], ["line", 186, 180, 186, 36, "b"]], "h": 170}, {"k": "bar", "rows": [{"top": "rectangle: 28 square cm", "n": [2, 14, "?", "b"], "shade": 1, "under": [[0, 0, "triangle"]]}]}]], ["So compare half of 28 with 14, Noor's number. Circle Yes or No. Write why.", [{"k": "own", "marks": [["path", "M42,180 L294,180 L294,36 L42,36 Z", "r"]]}, {"k": "cards", "items": ["Yes", "No"]}]]]}
  }
 }

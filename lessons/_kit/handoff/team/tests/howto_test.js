@@ -50,7 +50,7 @@ async function panel(p, L, btn) {
   await panel(p, 'Home'); await tips('Home');
   ok(await p.evaluate(() => /Home/.test(location.hash + document.querySelector('#maClass').dataset.class) || !!document.querySelector('#maClass')), 'Home: Esc in the panel stays on Home');
   await p.click('#maTiles [data-tile=G3]'); await p.waitForSelector('#maUnits [data-unit]'); await p.waitForTimeout(1200);
-  ok(!!(await p.$('.gp-poster [data-howto=grade]')), 'grade page: How this works in the poster');
+  ok(!!(await p.$('.pc-poster [data-howto=grade]')), 'grade page: How this works in the poster');
   await panel(p, 'grade page'); await tips('grade page');
   ok(!!(await p.$('#maUnits')), 'grade page: Esc in the panel keeps the grade page');
   await p.click('#maTop [data-nav=assess]'); await p.waitForSelector('[data-al-grade]'); await p.waitForTimeout(500);

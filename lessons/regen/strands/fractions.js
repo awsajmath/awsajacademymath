@@ -1735,7 +1735,7 @@
     s += '<foreignObject data-slot="0" x="' + f2(mid - 66) + '" y="18" width="132" height="62"></foreignObject>';
     s += '<rect data-part="nextcell" x="' + f2(cx(last + 1) - nw / 2) + '" y="' + top + '" width="' + nw + '" height="' + ch + '" rx="8" fill="#fff" stroke="' + INK + '" stroke-width="2" stroke-dasharray="7 6"/>';
     s += '<foreignObject data-slot="1" x="' + f2(cx(last + 1) - nw / 2 + 2) + '" y="' + (top + 2) + '" width="' + (nw - 4) + '" height="' + (ch - 4) + '"></foreignObject>';
-    return svgWrap(W, H, s, 'sequence with the rule hop');
+    return svgWrap(W, H, s, 'sequence with the rule jump');
   }
   reg('fractions_dec_rule', {
     label: 'Find the rule and the next term (one picture)', grades: ['G3', 'G4', 'G5'], defaults: { G3: 0, G4: 1, G5: 3 },

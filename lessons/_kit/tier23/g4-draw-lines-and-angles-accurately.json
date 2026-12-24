@@ -3,7 +3,7 @@
  "lines": {
   "5b1f9146db": "Give the first step: 4 × 7 = 28 is written. Student doubles 28.",
   "0e739ddd59": "Choice of 2: show only B and one acute angle. Ask, which is wider than a paper corner?",
-  "f6436f2956": "Give the first step: all 4 sides 5, 5, 5, 5 are written. Student adds.",
+  "d59ef1fd1e": "Give the first step: all 4 sides 5, 5, 5, 5 are written. Student adds.",
   "1cb0efb608": "Prerequisite first: 6 + 7 = 13 is 1 ten and 3 ones. Then 456 + 287.",
   "fba1bbce4b": "Choice of 2: is 100 greater or less than 90? Then say bigger or smaller.",
   "236f02e326": "Point: touch the 0 on the line, then count 10, 20, 30, 40, 50 on that scale.",
@@ -25,6 +25,6 @@
   "47963b5969": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "bef1baef56": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "87b64dd5d9": "Prerequisite first: is 20° sharp or wide? Then look at the dot. Ask, is it low or high?",
-  "4356e4342e": "Fewer: draw 1 angle of 55° only. Then turn the paper and draw 1 more."
+  "a1a858f275": "Fewer: draw 1 angle of 55° only. Then turn the paper and draw 1 more."
  }
 }

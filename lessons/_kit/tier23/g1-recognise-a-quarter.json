@@ -25,6 +25,8 @@
   "c98e37f1c1": "Pattern first: shade 1, 2, 3, then 4 of 4 parts. Ask, what is all 4 fourths?",
   "7e965ab5be": "Give the first step: the line down the middle is drawn. Student draws the line across.",
   "0ff185ac7b": "Choice of 2: show this shape and one with 4 equal parts. Ask, which shows 1 fourth?",
-  "4201fe6936": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+  "4201fe6936": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "d266b6f162": "Prerequisite first: show 1 fourth of a circle, then turn the circle. Ask, is it still 1 of 4?",
+  "25f1c71ca2": "Choice of 2: show only one fourth and one half. Ask, how many equal parts?"
  }
 }

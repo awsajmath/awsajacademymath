@@ -1,261 +1,1292 @@
 [
-{"k": "shapes2d", "l": "g3-draw-2-d-shapes-on-a-grid", "q": "youdo-7"},
-{"k": "shapes2d", "l": "g3-triangles", "q": "wedo-1"},
-{"k": "shapes2d", "l": "k-find-a-half-of-an-object-or-a-shape", "q": "youdo-6"},
-{"k": "shapes2d", "l": "pk-identify-and-name-shapes-with-4-sides", "q": "ido-1"},
-{"k": "shapes2d", "l": "g3-quadrilaterals", "q": "pre-2"},
-{"k": "shapes3d", "l": "pk-recognise-and-name-3-d-shapes", "q": "ido-1"},
-{"k": "shapes3d", "l": "k-sort-3-d-shapes", "q": "pre-1"},
-{"k": "shapes3d", "l": "pk-find-2-d-shapes-within-3-d-shapes", "q": "ido-1"},
-{"k": "shapes3d", "l": "k-recognise-and-name-3d-shapes", "q": "youdo-5"},
-{"k": "shapes3d", "l": "pk-recognise-and-name-3-d-shapes", "q": "pre-1"},
-{"k": "patternblocks", "l": "g1-compose-and-recompose-shapes", "q": "youdo-8"},
-{"k": "patternblocks", "l": "pk-compose-shapes", "q": "wedo-0"},
-{"k": "patternblocks", "l": "g1-count-vertices-on-2d-shapes", "q": "youdo-2"},
-{"k": "patternblocks", "l": "k-add-ones-using-number-bonds", "q": "warm-3"},
-{"k": "patternblocks", "l": "k-find-a-part", "q": "warm-3"},
-{"k": "paperfold", "l": "g3-understand-the-numerators-of-non-unit-fractions", "q": "youdo-0"},
-{"k": "paperfold", "l": "pk-combine-shapes-with-4-sides", "q": "youdo-1"},
-{"k": "paperfold", "l": "g5-divide-any-fraction-by-an-integer", "q": "youdo-0"},
-{"k": "paperfold", "l": "k-recognise-a-quarter-of-an-object-or-a-shape", "q": "pre-0"},
-{"k": "paperfold", "l": "g1-recognise-a-half", "q": "youdo-3"},
-{"k": "volume", "l": "g4-cubic-centimetres", "q": "youdo-4"},
-{"k": "volume", "l": "g4-cubic-centimetres", "q": "ido-0"},
-{"k": "volume", "l": "g5-volume-of-composite-solids", "q": "pre-2"},
-{"k": "volume", "l": "g4-cubic-centimetres", "q": "pre-0"},
-{"k": "volume", "l": "g5-volume-of-a-cuboid", "q": "youdo-3"},
-{"k": "angle", "l": "g4-draw-lines-and-angles-accurately", "q": "wedo-1"},
-{"k": "angle", "l": "g5-calculate-angles", "q": "wedo-0"},
-{"k": "angle", "l": "g5-angles-in-a-triangle", "q": "wedo-2"},
-{"k": "angle", "l": "g3-understand-angles-as-turns", "q": "youdo-1"},
-{"k": "angle", "l": "g2-turns-and-angles", "q": "exit-0"},
-{"k": "protractor", "l": "g5-number-line-to-10000000", "q": "warm-3"},
-{"k": "protractor", "l": "g4-understand-and-use-degrees", "q": "youdo-3"},
-{"k": "protractor", "l": "g4-calculate-angles-on-a-straight-line", "q": "youdo-0"},
-{"k": "protractor", "l": "g4-measure-angles-up-to-180", "q": "wedo-2"},
-{"k": "protractor", "l": "g4-calculate-angles-on-a-straight-line", "q": "youdo-4"},
-{"k": "turns", "l": "k-partition-into-tens-and-ones", "q": "warm-2"},
-{"k": "turns", "l": "k-tell-the-time-to-the-half-hour", "q": "warm-1"},
-{"k": "turns", "l": "g1-shape-patterns-with-turns", "q": "ido-0"},
-{"k": "turns", "l": "g3-understand-angles-as-turns", "q": "wedo-2"},
-{"k": "gridmap", "l": "k-describe-position-above-and-below", "q": "pre-2"},
-{"k": "gridmap", "l": "g3-describe-position-using-coordinates", "q": "wedo-1"},
-{"k": "gridmap", "l": "g4-translation", "q": "pre-0"},
-{"k": "gridmap", "l": "k-describe-position-forwards-and-backwards", "q": "pre-2"},
-{"k": "coordgrid", "l": "g5-the-first-quadrant", "q": "youdo-1"},
-{"k": "coordgrid", "l": "g5-line-graphs", "q": "wedo-0"},
-{"k": "coordgrid", "l": "g5-the-first-quadrant", "q": "youdo-5"},
-{"k": "coordgrid", "l": "g4-points-lines-line-segments-and-rays", "q": "wedo-3"},
-{"k": "coordgrid", "l": "g4-points-lines-line-segments-and-rays", "q": "ido-0"},
-{"k": "position", "l": "pk-describe-positions", "q": "pre-0"},
-{"k": "position", "l": "pk-my-day-and-night", "q": "warm-2"},
-{"k": "position", "l": "pk-give-instructions-to-build", "q": "youdo-0"},
-{"k": "position", "l": "pk-describe-positions", "q": "youdo-3"},
-{"k": "position", "l": "k-describe-position-left-and-right", "q": "wedo-3"},
-{"k": "placescene", "l": "pk-give-instructions-to-build", "q": "wedo-2"},
-{"k": "placescene", "l": "k-describe-position-above-and-below", "q": "exit-0"},
-{"k": "placescene", "l": "pk-create-own-maps-from-familiar-places", "q": "youdo-1"},
-{"k": "placescene", "l": "pk-create-own-maps-from-familiar-places", "q": "pre-0"},
-{"k": "placescene", "l": "pk-create-own-maps-and-plans-from-story-situations", "q": "wedo-0"},
-{"k": "topview", "l": "pk-explore-mapping", "q": "youdo-6"},
-{"k": "topview", "l": "pk-visualise-from-different-positions", "q": "exit-0"},
-{"k": "topview", "l": "pk-explore-mapping", "q": "youdo-3"},
-{"k": "topview", "l": "pk-give-instructions-to-build", "q": "youdo-0"},
-{"k": "topview", "l": "pk-represent-maps-with-models", "q": "youdo-3"},
-{"k": "ruler", "l": "g2-measure-and-draw-accurately", "q": "ido-0"},
-{"k": "ruler", "l": "g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit", "q": "ido-2"},
-{"k": "ruler", "l": "g2-measure-in-metres-and-centimetres", "q": "youdo-1"},
-{"k": "ruler", "l": "g2-measure-and-draw-accurately", "q": "wedo-0"},
-{"k": "ruler", "l": "g3-describe-position-using-coordinates", "q": "pre-2"},
-{"k": "unitmeasure", "l": "g2-measure-and-estimate-in-inches-and-feet", "q": "pre-0"},
-{"k": "unitmeasure", "l": "k-compare-lengths-and-heights", "q": "pre-1"},
-{"k": "unitmeasure", "l": "pk-explore-height", "q": "youdo-0"},
-{"k": "unitmeasure", "l": "pk-compare-length", "q": "wedo-1"},
-{"k": "unitmeasure", "l": "g1-measure-in-centimetres", "q": "pre-0"},
-{"k": "convert", "l": "g2-measure-mass-in-grams", "q": "youdo-3"},
-{"k": "convert", "l": "g3-measure-in-kilometres-and-metres", "q": "pre-2"},
-{"k": "convert", "l": "g2-equivalent-lengths-metres-and-centimetres", "q": "exit-0"},
-{"k": "convert", "l": "g2-days-and-hours", "q": "warm-3"},
-{"k": "convert", "l": "g2-add-lengths", "q": "warm-3"},
-{"k": "scale", "l": "g1-compare-mass", "q": "exit-1"},
-{"k": "scale", "l": "g1-compare-mass", "q": "youdo-6"},
-{"k": "scale", "l": "pk-represent-9-and-10", "q": "warm-1"},
-{"k": "scale", "l": "pk-compare-mass", "q": "youdo-2"},
-{"k": "scale", "l": "g2-compare-mass", "q": "ido-2"},
-{"k": "balance", "l": "g1-compare-mass", "q": "youdo-0"},
-{"k": "balance", "l": "k-compare-mass", "q": "youdo-1"},
-{"k": "jug", "l": "g1-measure-in-litres", "q": "youdo-7"},
-{"k": "jug", "l": "g5-factors", "q": "warm-3"},
-{"k": "jug", "l": "g1-measure-in-litres", "q": "youdo-6"},
-{"k": "jug", "l": "k-measure-capacity", "q": "youdo-2"},
-{"k": "jug", "l": "g5-calculate-with-metric-measures", "q": "pre-2"},
-{"k": "pour", "l": "pk-subitise-1-2-and-3", "q": "warm-1"},
-{"k": "pour", "l": "g1-measure-in-millilitres", "q": "pre-0"},
-{"k": "pour", "l": "pk-compare-capacity-spring", "q": "ido-0"},
-{"k": "pour", "l": "pk-continue-patterns-beyond-10-10-13", "q": "warm-1"},
-{"k": "pour", "l": "pk-compare-capacity-spring", "q": "ido-1"},
-{"k": "pourfill", "l": "k-measure-capacity", "q": "exit-0"},
-{"k": "pourfill", "l": "k-measure-capacity", "q": "ido-0"},
-{"k": "pourfill", "l": "k-measure-capacity", "q": "youdo-7"},
-{"k": "pourfill", "l": "k-measure-capacity", "q": "ido-1"},
-{"k": "pourfill", "l": "k-measure-capacity", "q": "youdo-1"},
-{"k": "thermometer", "l": "g1-temperature", "q": "exit-1"},
-{"k": "thermometer", "l": "g1-temperature", "q": "ido-2"},
-{"k": "thermometer", "l": "g1-temperature", "q": "exit-0"},
-{"k": "thermometer", "l": "g1-temperature", "q": "ido-0"},
-{"k": "thermometer", "l": "g1-temperature", "q": "pre-2"},
-{"k": "timer", "l": "g5-volume-counting-cubes", "q": "warm-1"},
-{"k": "timer", "l": "k-hours-minutes-and-seconds", "q": "youdo-0"},
-{"k": "clock", "l": "g2-solve-problems-with-time", "q": "youdo-6"},
-{"k": "clock", "l": "g2-tell-the-time-to-5-minutes", "q": "youdo-7"},
-{"k": "clock", "l": "g4-calculate-with-timetables", "q": "wedo-0"},
-{"k": "clock", "l": "g1-describe-turns", "q": "pre-2"},
-{"k": "clock", "l": "k-tell-the-time-to-the-half-hour", "q": "wedo-3"},
-{"k": "timeline", "l": "g4-multiply-a-unit-fraction-by-an-integer", "q": "warm-1"},
-{"k": "timeline", "l": "g4-find-the-whole", "q": "warm-1"},
-{"k": "timeline", "l": "g4-multiply-a-non-unit-fraction-by-an-integer", "q": "warm-2"},
-{"k": "timeline", "l": "g1-minutes-in-an-hour", "q": "youdo-6"},
-{"k": "timeline", "l": "g4-read-and-interpret-timetables", "q": "exit-1"},
-{"k": "calendar", "l": "pk-talk-about-time", "q": "exit-0"},
-{"k": "calendar", "l": "k-months-of-the-year", "q": "exit-1"},
-{"k": "calendar", "l": "k-days-of-the-week", "q": "wedo-1"},
-{"k": "calendar", "l": "g2-years-months-and-days", "q": "wedo-3"},
-{"k": "calendar", "l": "k-months-of-the-year", "q": "pre-0"},
-{"k": "coins", "l": "g2-subtract-money-us-dollars-cents", "q": "ido-0"},
-{"k": "coins", "l": "g2-draw-bar-charts", "q": "warm-2"},
-{"k": "coins", "l": "g3-pounds-tens-ones-and-pence-us-dollars-cents", "q": "youdo-0"},
-{"k": "coins", "l": "g4-measurement-word-problems-distance-time-mass-money-and-capacity", "q": "wedo-2"},
-{"k": "coins", "l": "g3-calculate-with-money-us-dollars-cents", "q": "pre-1"},
-{"k": "barchart", "l": "g1-block-diagrams", "q": "pre-1"},
-{"k": "barchart", "l": "g5-the-mean", "q": "youdo-3"},
-{"k": "barchart", "l": "g4-two-way-tables", "q": "wedo-0"},
-{"k": "barchart", "l": "g2-interpret-bar-charts", "q": "youdo-4"},
-{"k": "barchart", "l": "g4-read-and-interpret-tables", "q": "exit-0"},
-{"k": "pictogram", "l": "g1-draw-pictograms-1-1", "q": "exit-1"},
-{"k": "pictogram", "l": "g2-draw-pictograms", "q": "wedo-1"},
-{"k": "pictogram", "l": "g2-interpret-pictograms", "q": "exit-0"},
-{"k": "pictogram", "l": "g1-tables", "q": "wedo-1"},
-{"k": "pictogram", "l": "g2-collect-and-represent-data", "q": "wedo-2"},
-{"k": "picturegraph", "l": "g3-draw-scaled-picture-and-bar-graphs", "q": "youdo-2"},
-{"k": "picturegraph", "l": "g3-draw-scaled-picture-and-bar-graphs", "q": "youdo-4"},
-{"k": "picturegraph", "l": "g3-draw-scaled-picture-and-bar-graphs", "q": "youdo-0"},
-{"k": "picturegraph", "l": "g3-comparison-sum-and-difference", "q": "wedo-1"},
-{"k": "picturegraph", "l": "g3-draw-scaled-picture-and-bar-graphs", "q": "exit-0"},
-{"k": "linegraph", "l": "g3-interpret-line-graphs", "q": "exit-1"},
-{"k": "linegraph", "l": "g3-interpret-line-graphs", "q": "youdo-6"},
-{"k": "linegraph", "l": "g3-interpret-line-graphs", "q": "wedo-2"},
-{"k": "linegraph", "l": "g5-the-first-quadrant", "q": "youdo-3"},
-{"k": "linegraph", "l": "g5-form-ordered-pairs-from-corresponding-terms", "q": "wedo-0"},
-{"k": "lineplot", "l": "g3-build-a-line-plot-from-inch-measurements", "q": "youdo-2"},
-{"k": "lineplot", "l": "g3-build-a-line-plot-from-inch-measurements", "q": "exit-0"},
-{"k": "lineplot", "l": "g4-line-plots-with-fractions", "q": "wedo-1"},
-{"k": "lineplot", "l": "g2-show-measurement-data-on-a-line-plot", "q": "wedo-1"},
-{"k": "lineplot", "l": "g4-line-plots-with-fractions", "q": "youdo-2"},
-{"k": "tally", "l": "g1-draw-pictograms-1-1", "q": "wedo-0"},
-{"k": "tally", "l": "g1-make-tally-charts", "q": "youdo-5"},
-{"k": "tally", "l": "g1-block-diagrams", "q": "exit-1"},
-{"k": "tally", "l": "g2-interpret-bar-charts", "q": "youdo-3"},
-{"k": "tally", "l": "g1-interpret-pictograms-1-1", "q": "youdo-7"},
-{"k": "datatable", "l": "g2-two-way-tables", "q": "youdo-6"},
-{"k": "datatable", "l": "g2-two-way-tables", "q": "youdo-3"},
-{"k": "datatable", "l": "g4-translation-with-coordinates", "q": "youdo-3"},
-{"k": "datatable", "l": "g5-scale-drawing", "q": "wedo-2"},
-{"k": "sorter", "l": "g1-odd-and-even-numbers", "q": "wedo-2"},
-{"k": "sorter", "l": "g2-recognise-and-describe-2d-shapes", "q": "exit-1"},
-{"k": "sorter", "l": "g1-sort-3d-shapes", "q": "ido-1"},
-{"k": "sorter", "l": "k-subtraction-finding-the-difference", "q": "warm-1"},
-{"k": "sorter", "l": "k-the-number-line", "q": "warm-1"},
-{"k": "venn", "l": "g5-rules-of-divisibility", "q": "youdo-5"},
-{"k": "venn", "l": "g3-quadrilaterals", "q": "exit-1"},
-{"k": "venn", "l": "g3-quadrilaterals", "q": "wedo-2"},
-{"k": "venn", "l": "pk-identify-and-name-shapes-with-4-sides", "q": "wedo-0"},
-{"k": "venn", "l": "g5-classify-two-dimensional-figures-in-a-hierarchy", "q": "wedo-2"},
-{"k": "matchline", "l": "k-recognise-a-half-of-a-quantity", "q": "wedo-1"},
-{"k": "matchline", "l": "k-compare-groups-by-matching", "q": "youdo-6"},
-{"k": "matchline", "l": "k-order-objects-and-numbers", "q": "youdo-0"},
-{"k": "matchline", "l": "k-fewer-more-same", "q": "youdo-5"},
-{"k": "matchline", "l": "k-fewer-more-same", "q": "youdo-2"},
-{"k": "patternmaker", "l": "pk-bonds-to-10-3-parts", "q": "warm-3"},
-{"k": "patternmaker", "l": "pk-create-simple-patterns", "q": "youdo-1"},
-{"k": "patternmaker", "l": "k-patterns-with-2d-and-3d-shapes", "q": "pre-2"},
-{"k": "patternmaker", "l": "k-patterns-with-2d-and-3d-shapes", "q": "exit-1"},
-{"k": "patternmaker", "l": "pk-identify-more-complex-patterns", "q": "wedo-3"},
-{"k": "functionmachine", "l": "g5-1-step-function-machines", "q": "ido-2"},
-{"k": "functionmachine", "l": "g5-1-step-function-machines", "q": "wedo-1"},
-{"k": "functionmachine", "l": "g5-formulae", "q": "youdo-10"},
-{"k": "functionmachine", "l": "g4-read-and-interpret-line-graphs", "q": "warm-3"},
-{"k": "functionmachine", "l": "g5-substitution", "q": "youdo-5"},
-{"k": "ruletable", "l": "g5-use-scale-factors", "q": "youdo-5"},
-{"k": "ruletable", "l": "g5-circles", "q": "youdo-3"},
-{"k": "ruletable", "l": "g4-find-emergent-features-e-g-units-digit-cycle", "q": "youdo-4"},
-{"k": "ruletable", "l": "g5-substitution", "q": "youdo-5"},
-{"k": "ruletable", "l": "g5-similar-shapes", "q": "ido-2"},
-{"k": "actionpattern", "l": "pk-find-a-balance", "q": "warm-3"},
-{"k": "actionpattern", "l": "g1-make-patterns-with-2d-and-3d-shapes", "q": "ido-0"},
-{"k": "actionpattern", "l": "pk-talk-about-time", "q": "warm-2"},
-{"k": "actionpattern", "l": "pk-identify-units-of-repeating-patterns", "q": "ido-0"},
-{"k": "actionpattern", "l": "pk-patterns-in-the-environment", "q": "wedo-1"},
-{"k": "sequencecards", "l": "pk-talk-about-time", "q": "pre-0"},
-{"k": "sequencecards", "l": "pk-order-and-sequence-time", "q": "ido-1"},
-{"k": "sequencecards", "l": "pk-order-and-sequence-time", "q": "wedo-2"},
-{"k": "sequencecards", "l": "g2-use-am-and-pm", "q": "pre-2"},
-{"k": "sequencecards", "l": "pk-talk-about-time", "q": "youdo-3"},
-{"k": "seqcards", "l": "k-ordinal-numbers", "q": "wedo-3"},
-{"k": "seqcards", "l": "k-ordinal-numbers", "q": "ido-0"},
-{"k": "seqcards", "l": "k-ordinal-numbers", "q": "youdo-6"},
-{"k": "seqcards", "l": "g2-years-months-and-days", "q": "pre-1"},
-{"k": "seqcards", "l": "g3-years-months-weeks-and-days", "q": "pre-1"},
-{"k": "cube", "l": "k-20-30-40-and-50", "q": "wedo-4"},
-{"k": "cube", "l": "k-compare-capacity", "q": "exit-0"},
-{"k": "cube", "l": "k-find-a-half-of-an-object-or-a-shape", "q": "warm-3"},
-{"k": "cube", "l": "k-represent-objects", "q": "pre-0"},
-{"k": "cube", "l": "k-count-on-from-any-number", "q": "youdo-8"},
-{"k": "areatiles", "l": "g4-extend-growing-shape-patterns", "q": "pre-0"},
-{"k": "areatiles", "l": "g4-perimeter-of-rectilinear-shapes", "q": "youdo-7"},
-{"k": "areatiles", "l": "k-compose-shapes-from-smaller-shapes", "q": "wedo-1"},
-{"k": "areatiles", "l": "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value", "q": "warm-3"},
-{"k": "areatiles", "l": "g3-what-is-area", "q": "youdo-2"},
-{"k": "perimeter", "l": "g4-perimeter-of-polygons", "q": "youdo-5"},
-{"k": "perimeter", "l": "g5-rules-of-divisibility", "q": "warm-3"},
-{"k": "perimeter", "l": "g3-perimeter-of-rectilinear-shapes", "q": "pre-0"},
-{"k": "perimeter", "l": "g3-perimeter-of-rectilinear-shapes", "q": "youdo-5"},
-{"k": "symmetry", "l": "g4-lines-of-symmetry", "q": "wedo-2"},
-{"k": "symmetry", "l": "g4-lines-of-symmetry", "q": "ido-0"},
-{"k": "symmetry", "l": "g1-use-lines-of-symmetry-to-complete-shapes", "q": "youdo-5"},
-{"k": "symmetry", "l": "g3-complete-a-symmetric-figure", "q": "youdo-0"},
-{"k": "symmetry", "l": "g3-complete-a-symmetric-figure", "q": "youdo-3"},
-{"k": "tangram", "l": "pk-decompose-shapes", "q": "exit-0"},
-{"k": "tangram", "l": "pk-manipulate-shapes", "q": "ido-1"},
-{"k": "tangram", "l": "pk-decompose-shapes", "q": "pre-1"},
-{"k": "tangram", "l": "pk-manipulate-shapes", "q": "ido-0"},
-{"k": "tangram", "l": "pk-rotate-shapes", "q": "wedo-1"},
-{"k": "shapehunt", "l": "pk-compare-mass-spring", "q": "warm-3"},
-{"k": "shapehunt", "l": "g4-3d-shapes", "q": "exit-1"},
-{"k": "shapehunt", "l": "g1-recognise-2d-and-3d-shapes", "q": "youdo-2"},
-{"k": "shapehunt", "l": "pk-identify-more-complex-patterns", "q": "warm-1"},
-{"k": "shapehunt", "l": "pk-compare-circles-and-triangles", "q": "wedo-0"},
-{"k": "shapepicture", "l": "pk-copy-2-d-shape-pictures", "q": "pre-1"},
-{"k": "shapepicture", "l": "pk-copy-2-d-shape-pictures", "q": "youdo-0"},
-{"k": "shapepicture", "l": "pk-manipulate-shapes", "q": "youdo-1"},
-{"k": "shapepicture", "l": "pk-explain-shape-arrangements", "q": "wedo-1"},
-{"k": "shapepicture", "l": "pk-explain-shape-arrangements", "q": "youdo-3"},
-{"k": "perimeter", "l": "g3-perimeter-of-rectilinear-shapes", "q": "wedo-2"},
-{"k": "perimeter", "l": "g3-perimeter-of-rectilinear-shapes", "q": "ido-2"},
-{"k": "perimeter", "l": "g3-perimeter-on-a-grid", "q": "youdo-5"},
-{"k": "perimeter", "l": "g2-measure-perimeter", "q": "youdo-0"},
-{"k": "perimeter", "l": "g5-area-and-perimeter", "q": "ido-0"},
-{"k": "perimeter", "l": "g5-area-and-perimeter", "q": "ido-2"},
-{"k": "perimeter", "l": "g5-area-and-perimeter", "q": "ido-1"},
-{"k": "areatiles", "l": "g5-area-and-perimeter", "q": "pre-0"},
-{"k": "areatiles", "l": "g5-formulae", "q": "youdo-1"},
-{"k": "areatiles", "l": "g5-shapes-same-area", "q": "youdo-1"},
-{"k": "areatiles", "l": "g5-shapes-same-area", "q": "youdo-0"},
-{"k": "areatiles", "l": "g5-shapes-same-area", "q": "exit-0"},
-{"k": "areatiles", "l": "g5-shapes-same-area", "q": "pre-0"},
-{"k": "areatiles", "l": "g5-volume-of-a-cuboid", "q": "pre-1"},
-{"k": "areatiles", "l": "g5-calculate-angles", "q": "warm-2"},
-{"k": "perimeter", "l": "g3-perimeter-on-a-grid", "q": "youdo-4"},
-{"k": "perimeter", "l": "g3-perimeter-on-a-grid", "q": "wedo-2"},
-{"k": "perimeter", "l": "g3-perimeter-on-a-grid", "q": "ido-2"},
-{"k": "perimeter", "l": "g3-perimeter-of-polygons", "q": "youdo-3"}
+{
+"k": "shapes2d",
+"l": "g3-draw-2-d-shapes-on-a-grid",
+"q": "youdo-7"
+},
+{
+"k": "shapes2d",
+"l": "g3-triangles",
+"q": "wedo-1"
+},
+{
+"k": "shapes2d",
+"l": "k-find-a-half-of-an-object-or-a-shape",
+"q": "youdo-6"
+},
+{
+"k": "shapes2d",
+"l": "pk-identify-and-name-shapes-with-4-sides",
+"q": "ido-1"
+},
+{
+"k": "shapes2d",
+"l": "g3-quadrilaterals",
+"q": "pre-2"
+},
+{
+"k": "shapes3d",
+"l": "pk-recognise-and-name-3-d-shapes",
+"q": "ido-1"
+},
+{
+"k": "shapes3d",
+"l": "k-sort-3-d-shapes",
+"q": "pre-1"
+},
+{
+"k": "shapes3d",
+"l": "pk-find-2-d-shapes-within-3-d-shapes",
+"q": "ido-1"
+},
+{
+"k": "shapes3d",
+"l": "k-recognise-and-name-3d-shapes",
+"q": "youdo-5"
+},
+{
+"k": "shapes3d",
+"l": "pk-recognise-and-name-3-d-shapes",
+"q": "pre-1"
+},
+{
+"k": "patternblocks",
+"l": "g1-compose-and-recompose-shapes",
+"q": "youdo-8"
+},
+{
+"k": "patternblocks",
+"l": "pk-compose-shapes",
+"q": "wedo-0"
+},
+{
+"k": "patternblocks",
+"l": "g1-count-vertices-on-2d-shapes",
+"q": "youdo-2"
+},
+{
+"k": "patternblocks",
+"l": "k-add-ones-using-number-bonds",
+"q": "warm-3"
+},
+{
+"k": "patternblocks",
+"l": "k-find-a-part",
+"q": "warm-3"
+},
+{
+"k": "paperfold",
+"l": "g3-understand-the-numerators-of-non-unit-fractions",
+"q": "youdo-0"
+},
+{
+"k": "paperfold",
+"l": "pk-combine-shapes-with-4-sides",
+"q": "youdo-1"
+},
+{
+"k": "paperfold",
+"l": "g5-divide-any-fraction-by-an-integer",
+"q": "youdo-0"
+},
+{
+"k": "paperfold",
+"l": "k-recognise-a-quarter-of-an-object-or-a-shape",
+"q": "pre-0"
+},
+{
+"k": "paperfold",
+"l": "g1-recognise-a-half",
+"q": "youdo-3"
+},
+{
+"k": "volume",
+"l": "g4-cubic-centimetres",
+"q": "youdo-4"
+},
+{
+"k": "volume",
+"l": "g4-cubic-centimetres",
+"q": "ido-0"
+},
+{
+"k": "volume",
+"l": "g5-volume-of-composite-solids",
+"q": "pre-2"
+},
+{
+"k": "volume",
+"l": "g4-cubic-centimetres",
+"q": "pre-0"
+},
+{
+"k": "volume",
+"l": "g5-volume-of-a-cuboid",
+"q": "youdo-3"
+},
+{
+"k": "angle",
+"l": "g4-draw-lines-and-angles-accurately",
+"q": "wedo-1"
+},
+{
+"k": "angle",
+"l": "g5-calculate-angles",
+"q": "wedo-0"
+},
+{
+"k": "angle",
+"l": "g5-angles-in-a-triangle",
+"q": "wedo-2"
+},
+{
+"k": "angle",
+"l": "g3-understand-angles-as-turns",
+"q": "youdo-1"
+},
+{
+"k": "angle",
+"l": "g2-turns-and-angles",
+"q": "exit-0"
+},
+{
+"k": "protractor",
+"l": "g5-number-line-to-10000000",
+"q": "warm-3"
+},
+{
+"k": "protractor",
+"l": "g4-understand-and-use-degrees",
+"q": "youdo-3"
+},
+{
+"k": "protractor",
+"l": "g4-calculate-angles-on-a-straight-line",
+"q": "youdo-0"
+},
+{
+"k": "protractor",
+"l": "g4-measure-angles-up-to-180",
+"q": "wedo-2"
+},
+{
+"k": "protractor",
+"l": "g4-calculate-angles-on-a-straight-line",
+"q": "youdo-4"
+},
+{
+"k": "turns",
+"l": "k-partition-into-tens-and-ones",
+"q": "warm-2"
+},
+{
+"k": "turns",
+"l": "k-tell-the-time-to-the-half-hour",
+"q": "warm-1"
+},
+{
+"k": "turns",
+"l": "g1-shape-patterns-with-turns",
+"q": "ido-0"
+},
+{
+"k": "turns",
+"l": "g3-understand-angles-as-turns",
+"q": "wedo-2"
+},
+{
+"k": "gridmap",
+"l": "k-describe-position-above-and-below",
+"q": "pre-2"
+},
+{
+"k": "gridmap",
+"l": "g3-describe-position-using-coordinates",
+"q": "wedo-1"
+},
+{
+"k": "gridmap",
+"l": "g4-translation",
+"q": "pre-0"
+},
+{
+"k": "gridmap",
+"l": "k-describe-position-forwards-and-backwards",
+"q": "pre-2"
+},
+{
+"k": "coordgrid",
+"l": "g5-the-first-quadrant",
+"q": "youdo-1"
+},
+{
+"k": "coordgrid",
+"l": "g5-line-graphs",
+"q": "wedo-0"
+},
+{
+"k": "coordgrid",
+"l": "g5-the-first-quadrant",
+"q": "youdo-5"
+},
+{
+"k": "coordgrid",
+"l": "g4-points-lines-line-segments-and-rays",
+"q": "wedo-3"
+},
+{
+"k": "coordgrid",
+"l": "g4-points-lines-line-segments-and-rays",
+"q": "ido-0"
+},
+{
+"k": "position",
+"l": "pk-describe-positions",
+"q": "pre-0"
+},
+{
+"k": "position",
+"l": "pk-my-day-and-night",
+"q": "warm-2"
+},
+{
+"k": "position",
+"l": "pk-give-instructions-to-build",
+"q": "youdo-0"
+},
+{
+"k": "position",
+"l": "pk-describe-positions",
+"q": "youdo-3"
+},
+{
+"k": "position",
+"l": "k-describe-position-left-and-right",
+"q": "wedo-3"
+},
+{
+"k": "placescene",
+"l": "pk-give-instructions-to-build",
+"q": "wedo-2"
+},
+{
+"k": "placescene",
+"l": "k-describe-position-above-and-below",
+"q": "exit-0"
+},
+{
+"k": "placescene",
+"l": "pk-create-own-maps-from-familiar-places",
+"q": "youdo-1"
+},
+{
+"k": "placescene",
+"l": "pk-create-own-maps-from-familiar-places",
+"q": "pre-0"
+},
+{
+"k": "placescene",
+"l": "pk-create-own-maps-and-plans-from-story-situations",
+"q": "wedo-0"
+},
+{
+"k": "topview",
+"l": "pk-explore-mapping",
+"q": "youdo-6"
+},
+{
+"k": "topview",
+"l": "pk-visualise-from-different-positions",
+"q": "exit-0"
+},
+{
+"k": "topview",
+"l": "pk-explore-mapping",
+"q": "youdo-3"
+},
+{
+"k": "topview",
+"l": "pk-give-instructions-to-build",
+"q": "youdo-0"
+},
+{
+"k": "topview",
+"l": "pk-represent-maps-with-models",
+"q": "youdo-3"
+},
+{
+"k": "ruler",
+"l": "g2-measure-and-draw-accurately",
+"q": "ido-0"
+},
+{
+"k": "ruler",
+"l": "g2-measure-lengths-of-a-set-of-objects-to-the-nearest-whole-unit",
+"q": "ido-2"
+},
+{
+"k": "ruler",
+"l": "g2-measure-in-metres-and-centimetres",
+"q": "youdo-1"
+},
+{
+"k": "ruler",
+"l": "g2-measure-and-draw-accurately",
+"q": "wedo-0"
+},
+{
+"k": "ruler",
+"l": "g3-describe-position-using-coordinates",
+"q": "pre-2"
+},
+{
+"k": "unitmeasure",
+"l": "g2-measure-and-estimate-in-inches-and-feet",
+"q": "pre-0"
+},
+{
+"k": "unitmeasure",
+"l": "k-compare-lengths-and-heights",
+"q": "pre-1"
+},
+{
+"k": "unitmeasure",
+"l": "pk-explore-height",
+"q": "youdo-0"
+},
+{
+"k": "unitmeasure",
+"l": "pk-compare-length",
+"q": "wedo-1"
+},
+{
+"k": "unitmeasure",
+"l": "g1-measure-in-centimetres",
+"q": "pre-0"
+},
+{
+"k": "convert",
+"l": "g2-measure-mass-in-grams",
+"q": "youdo-3"
+},
+{
+"k": "convert",
+"l": "g3-measure-in-kilometres-and-metres",
+"q": "pre-2"
+},
+{
+"k": "convert",
+"l": "g2-equivalent-lengths-metres-and-centimetres",
+"q": "exit-0"
+},
+{
+"k": "convert",
+"l": "g2-days-and-hours",
+"q": "warm-3"
+},
+{
+"k": "convert",
+"l": "g2-add-lengths",
+"q": "warm-3"
+},
+{
+"k": "scale",
+"l": "g1-compare-mass",
+"q": "exit-1"
+},
+{
+"k": "scale",
+"l": "g1-compare-mass",
+"q": "youdo-6"
+},
+{
+"k": "scale",
+"l": "pk-represent-9-and-10",
+"q": "warm-1"
+},
+{
+"k": "scale",
+"l": "pk-compare-mass",
+"q": "youdo-2"
+},
+{
+"k": "scale",
+"l": "g2-compare-mass",
+"q": "ido-2"
+},
+{
+"k": "balance",
+"l": "k-compare-mass",
+"q": "youdo-1"
+},
+{
+"k": "jug",
+"l": "g1-measure-in-litres",
+"q": "youdo-7"
+},
+{
+"k": "jug",
+"l": "g5-factors",
+"q": "warm-3"
+},
+{
+"k": "jug",
+"l": "g1-measure-in-litres",
+"q": "youdo-6"
+},
+{
+"k": "jug",
+"l": "k-measure-capacity",
+"q": "youdo-2"
+},
+{
+"k": "jug",
+"l": "g5-calculate-with-metric-measures",
+"q": "pre-2"
+},
+{
+"k": "pour",
+"l": "pk-subitise-1-2-and-3",
+"q": "warm-1"
+},
+{
+"k": "pour",
+"l": "g1-measure-in-millilitres",
+"q": "pre-0"
+},
+{
+"k": "pour",
+"l": "pk-compare-capacity-spring",
+"q": "ido-0"
+},
+{
+"k": "pour",
+"l": "pk-continue-patterns-beyond-10-10-13",
+"q": "warm-1"
+},
+{
+"k": "pour",
+"l": "pk-compare-capacity-spring",
+"q": "ido-1"
+},
+{
+"k": "pourfill",
+"l": "k-measure-capacity",
+"q": "exit-0"
+},
+{
+"k": "pourfill",
+"l": "k-measure-capacity",
+"q": "ido-0"
+},
+{
+"k": "pourfill",
+"l": "k-measure-capacity",
+"q": "youdo-7"
+},
+{
+"k": "pourfill",
+"l": "k-measure-capacity",
+"q": "ido-1"
+},
+{
+"k": "pourfill",
+"l": "k-measure-capacity",
+"q": "youdo-1"
+},
+{
+"k": "thermometer",
+"l": "g1-temperature",
+"q": "exit-1"
+},
+{
+"k": "thermometer",
+"l": "g1-temperature",
+"q": "ido-2"
+},
+{
+"k": "thermometer",
+"l": "g1-temperature",
+"q": "exit-0"
+},
+{
+"k": "thermometer",
+"l": "g1-temperature",
+"q": "ido-0"
+},
+{
+"k": "thermometer",
+"l": "g1-temperature",
+"q": "pre-2"
+},
+{
+"k": "timer",
+"l": "g5-volume-counting-cubes",
+"q": "warm-1"
+},
+{
+"k": "timer",
+"l": "k-hours-minutes-and-seconds",
+"q": "youdo-0"
+},
+{
+"k": "clock",
+"l": "g2-solve-problems-with-time",
+"q": "youdo-6"
+},
+{
+"k": "clock",
+"l": "g2-tell-the-time-to-5-minutes",
+"q": "youdo-7"
+},
+{
+"k": "clock",
+"l": "g4-calculate-with-timetables",
+"q": "wedo-0"
+},
+{
+"k": "clock",
+"l": "g1-describe-turns",
+"q": "pre-2"
+},
+{
+"k": "clock",
+"l": "k-tell-the-time-to-the-half-hour",
+"q": "wedo-3"
+},
+{
+"k": "timeline",
+"l": "g4-multiply-a-unit-fraction-by-an-integer",
+"q": "warm-1"
+},
+{
+"k": "timeline",
+"l": "g4-find-the-whole",
+"q": "warm-1"
+},
+{
+"k": "timeline",
+"l": "g4-multiply-a-non-unit-fraction-by-an-integer",
+"q": "warm-2"
+},
+{
+"k": "timeline",
+"l": "g1-minutes-in-an-hour",
+"q": "youdo-6"
+},
+{
+"k": "timeline",
+"l": "g4-read-and-interpret-timetables",
+"q": "exit-1"
+},
+{
+"k": "calendar",
+"l": "pk-talk-about-time",
+"q": "exit-0"
+},
+{
+"k": "calendar",
+"l": "k-months-of-the-year",
+"q": "exit-1"
+},
+{
+"k": "calendar",
+"l": "k-days-of-the-week",
+"q": "wedo-1"
+},
+{
+"k": "calendar",
+"l": "g2-years-months-and-days",
+"q": "wedo-3"
+},
+{
+"k": "calendar",
+"l": "k-months-of-the-year",
+"q": "pre-0"
+},
+{
+"k": "coins",
+"l": "g2-subtract-money-us-dollars-cents",
+"q": "ido-0"
+},
+{
+"k": "coins",
+"l": "g2-draw-bar-charts",
+"q": "warm-2"
+},
+{
+"k": "coins",
+"l": "g3-pounds-tens-ones-and-pence-us-dollars-cents",
+"q": "youdo-0"
+},
+{
+"k": "coins",
+"l": "g4-measurement-word-problems-distance-time-mass-money-and-capacity",
+"q": "wedo-2"
+},
+{
+"k": "coins",
+"l": "g3-calculate-with-money-us-dollars-cents",
+"q": "pre-1"
+},
+{
+"k": "barchart",
+"l": "g1-block-diagrams",
+"q": "pre-1"
+},
+{
+"k": "barchart",
+"l": "g5-the-mean",
+"q": "youdo-3"
+},
+{
+"k": "barchart",
+"l": "g4-two-way-tables",
+"q": "wedo-0"
+},
+{
+"k": "barchart",
+"l": "g2-interpret-bar-charts",
+"q": "youdo-4"
+},
+{
+"k": "barchart",
+"l": "g4-read-and-interpret-tables",
+"q": "exit-0"
+},
+{
+"k": "pictogram",
+"l": "g1-draw-pictograms-1-1",
+"q": "exit-1"
+},
+{
+"k": "pictogram",
+"l": "g2-draw-pictograms",
+"q": "wedo-1"
+},
+{
+"k": "pictogram",
+"l": "g2-interpret-pictograms",
+"q": "exit-0"
+},
+{
+"k": "pictogram",
+"l": "g1-tables",
+"q": "wedo-1"
+},
+{
+"k": "pictogram",
+"l": "g2-collect-and-represent-data",
+"q": "wedo-2"
+},
+{
+"k": "picturegraph",
+"l": "g3-draw-scaled-picture-and-bar-graphs",
+"q": "youdo-2"
+},
+{
+"k": "picturegraph",
+"l": "g3-draw-scaled-picture-and-bar-graphs",
+"q": "youdo-4"
+},
+{
+"k": "picturegraph",
+"l": "g3-draw-scaled-picture-and-bar-graphs",
+"q": "youdo-0"
+},
+{
+"k": "picturegraph",
+"l": "g3-comparison-sum-and-difference",
+"q": "wedo-1"
+},
+{
+"k": "picturegraph",
+"l": "g3-draw-scaled-picture-and-bar-graphs",
+"q": "exit-0"
+},
+{
+"k": "linegraph",
+"l": "g3-interpret-line-graphs",
+"q": "exit-1"
+},
+{
+"k": "linegraph",
+"l": "g3-interpret-line-graphs",
+"q": "youdo-6"
+},
+{
+"k": "linegraph",
+"l": "g3-interpret-line-graphs",
+"q": "wedo-2"
+},
+{
+"k": "linegraph",
+"l": "g5-the-first-quadrant",
+"q": "youdo-3"
+},
+{
+"k": "linegraph",
+"l": "g5-form-ordered-pairs-from-corresponding-terms",
+"q": "wedo-0"
+},
+{
+"k": "lineplot",
+"l": "g3-build-a-line-plot-from-inch-measurements",
+"q": "youdo-2"
+},
+{
+"k": "lineplot",
+"l": "g3-build-a-line-plot-from-inch-measurements",
+"q": "exit-0"
+},
+{
+"k": "lineplot",
+"l": "g4-line-plots-with-fractions",
+"q": "wedo-1"
+},
+{
+"k": "lineplot",
+"l": "g2-show-measurement-data-on-a-line-plot",
+"q": "wedo-1"
+},
+{
+"k": "lineplot",
+"l": "g4-line-plots-with-fractions",
+"q": "youdo-2"
+},
+{
+"k": "tally",
+"l": "g1-draw-pictograms-1-1",
+"q": "wedo-0"
+},
+{
+"k": "tally",
+"l": "g1-make-tally-charts",
+"q": "youdo-5"
+},
+{
+"k": "tally",
+"l": "g1-block-diagrams",
+"q": "exit-1"
+},
+{
+"k": "tally",
+"l": "g2-interpret-bar-charts",
+"q": "youdo-3"
+},
+{
+"k": "tally",
+"l": "g1-interpret-pictograms-1-1",
+"q": "youdo-7"
+},
+{
+"k": "datatable",
+"l": "g2-two-way-tables",
+"q": "youdo-6"
+},
+{
+"k": "datatable",
+"l": "g2-two-way-tables",
+"q": "youdo-3"
+},
+{
+"k": "datatable",
+"l": "g4-translation-with-coordinates",
+"q": "youdo-3"
+},
+{
+"k": "datatable",
+"l": "g5-scale-drawing",
+"q": "wedo-2"
+},
+{
+"k": "sorter",
+"l": "g1-odd-and-even-numbers",
+"q": "wedo-2"
+},
+{
+"k": "sorter",
+"l": "g2-recognise-and-describe-2d-shapes",
+"q": "exit-1"
+},
+{
+"k": "sorter",
+"l": "g1-sort-3d-shapes",
+"q": "ido-1"
+},
+{
+"k": "sorter",
+"l": "k-subtraction-finding-the-difference",
+"q": "warm-1"
+},
+{
+"k": "sorter",
+"l": "k-the-number-line",
+"q": "warm-1"
+},
+{
+"k": "venn",
+"l": "g5-rules-of-divisibility",
+"q": "youdo-5"
+},
+{
+"k": "venn",
+"l": "g3-quadrilaterals",
+"q": "exit-1"
+},
+{
+"k": "venn",
+"l": "g3-quadrilaterals",
+"q": "wedo-2"
+},
+{
+"k": "venn",
+"l": "pk-identify-and-name-shapes-with-4-sides",
+"q": "wedo-0"
+},
+{
+"k": "venn",
+"l": "g5-classify-two-dimensional-figures-in-a-hierarchy",
+"q": "wedo-2"
+},
+{
+"k": "matchline",
+"l": "k-recognise-a-half-of-a-quantity",
+"q": "wedo-1"
+},
+{
+"k": "matchline",
+"l": "k-compare-groups-by-matching",
+"q": "youdo-6"
+},
+{
+"k": "matchline",
+"l": "k-order-objects-and-numbers",
+"q": "youdo-0"
+},
+{
+"k": "matchline",
+"l": "k-fewer-more-same",
+"q": "youdo-5"
+},
+{
+"k": "matchline",
+"l": "k-fewer-more-same",
+"q": "youdo-2"
+},
+{
+"k": "patternmaker",
+"l": "pk-bonds-to-10-3-parts",
+"q": "warm-3"
+},
+{
+"k": "patternmaker",
+"l": "pk-create-simple-patterns",
+"q": "youdo-1"
+},
+{
+"k": "patternmaker",
+"l": "k-patterns-with-2d-and-3d-shapes",
+"q": "pre-2"
+},
+{
+"k": "patternmaker",
+"l": "k-patterns-with-2d-and-3d-shapes",
+"q": "exit-1"
+},
+{
+"k": "patternmaker",
+"l": "pk-identify-more-complex-patterns",
+"q": "wedo-3"
+},
+{
+"k": "functionmachine",
+"l": "g5-1-step-function-machines",
+"q": "ido-2"
+},
+{
+"k": "functionmachine",
+"l": "g5-1-step-function-machines",
+"q": "wedo-1"
+},
+{
+"k": "functionmachine",
+"l": "g5-formulae",
+"q": "youdo-10"
+},
+{
+"k": "functionmachine",
+"l": "g4-read-and-interpret-line-graphs",
+"q": "warm-3"
+},
+{
+"k": "functionmachine",
+"l": "g5-substitution",
+"q": "youdo-5"
+},
+{
+"k": "ruletable",
+"l": "g5-use-scale-factors",
+"q": "youdo-5"
+},
+{
+"k": "ruletable",
+"l": "g5-circles",
+"q": "youdo-3"
+},
+{
+"k": "ruletable",
+"l": "g4-find-emergent-features-e-g-units-digit-cycle",
+"q": "youdo-4"
+},
+{
+"k": "ruletable",
+"l": "g5-substitution",
+"q": "youdo-5"
+},
+{
+"k": "ruletable",
+"l": "g5-similar-shapes",
+"q": "ido-2"
+},
+{
+"k": "actionpattern",
+"l": "pk-find-a-balance",
+"q": "warm-3"
+},
+{
+"k": "actionpattern",
+"l": "g1-make-patterns-with-2d-and-3d-shapes",
+"q": "ido-0"
+},
+{
+"k": "actionpattern",
+"l": "pk-talk-about-time",
+"q": "warm-2"
+},
+{
+"k": "actionpattern",
+"l": "pk-identify-units-of-repeating-patterns",
+"q": "ido-0"
+},
+{
+"k": "actionpattern",
+"l": "pk-patterns-in-the-environment",
+"q": "wedo-1"
+},
+{
+"k": "sequencecards",
+"l": "pk-talk-about-time",
+"q": "pre-0"
+},
+{
+"k": "sequencecards",
+"l": "pk-order-and-sequence-time",
+"q": "ido-1"
+},
+{
+"k": "sequencecards",
+"l": "pk-order-and-sequence-time",
+"q": "wedo-2"
+},
+{
+"k": "sequencecards",
+"l": "g2-use-am-and-pm",
+"q": "pre-2"
+},
+{
+"k": "sequencecards",
+"l": "pk-talk-about-time",
+"q": "youdo-3"
+},
+{
+"k": "seqcards",
+"l": "k-ordinal-numbers",
+"q": "wedo-3"
+},
+{
+"k": "seqcards",
+"l": "k-ordinal-numbers",
+"q": "ido-0"
+},
+{
+"k": "seqcards",
+"l": "k-ordinal-numbers",
+"q": "youdo-6"
+},
+{
+"k": "seqcards",
+"l": "g2-years-months-and-days",
+"q": "pre-1"
+},
+{
+"k": "seqcards",
+"l": "g3-years-months-weeks-and-days",
+"q": "pre-1"
+},
+{
+"k": "cube",
+"l": "k-20-30-40-and-50",
+"q": "wedo-4"
+},
+{
+"k": "cube",
+"l": "k-compare-capacity",
+"q": "exit-0"
+},
+{
+"k": "cube",
+"l": "k-find-a-half-of-an-object-or-a-shape",
+"q": "warm-3"
+},
+{
+"k": "cube",
+"l": "k-represent-objects",
+"q": "pre-0"
+},
+{
+"k": "cube",
+"l": "k-count-on-from-any-number",
+"q": "youdo-8"
+},
+{
+"k": "areatiles",
+"l": "g4-extend-growing-shape-patterns",
+"q": "pre-0"
+},
+{
+"k": "areatiles",
+"l": "g4-perimeter-of-rectilinear-shapes",
+"q": "youdo-7"
+},
+{
+"k": "areatiles",
+"l": "k-compose-shapes-from-smaller-shapes",
+"q": "wedo-1"
+},
+{
+"k": "areatiles",
+"l": "g4-place-value-10-times-and-one-tenth-of-a-digit-s-value",
+"q": "warm-3"
+},
+{
+"k": "areatiles",
+"l": "g3-what-is-area",
+"q": "youdo-2"
+},
+{
+"k": "perimeter",
+"l": "g4-perimeter-of-polygons",
+"q": "youdo-5"
+},
+{
+"k": "perimeter",
+"l": "g5-rules-of-divisibility",
+"q": "warm-3"
+},
+{
+"k": "perimeter",
+"l": "g3-perimeter-of-rectilinear-shapes",
+"q": "pre-0"
+},
+{
+"k": "perimeter",
+"l": "g3-perimeter-of-rectilinear-shapes",
+"q": "youdo-5"
+},
+{
+"k": "symmetry",
+"l": "g4-lines-of-symmetry",
+"q": "wedo-2"
+},
+{
+"k": "symmetry",
+"l": "g4-lines-of-symmetry",
+"q": "ido-0"
+},
+{
+"k": "symmetry",
+"l": "g1-use-lines-of-symmetry-to-complete-shapes",
+"q": "youdo-5"
+},
+{
+"k": "symmetry",
+"l": "g3-complete-a-symmetric-figure",
+"q": "youdo-0"
+},
+{
+"k": "symmetry",
+"l": "g3-complete-a-symmetric-figure",
+"q": "youdo-3"
+},
+{
+"k": "tangram",
+"l": "pk-decompose-shapes",
+"q": "exit-0"
+},
+{
+"k": "tangram",
+"l": "pk-manipulate-shapes",
+"q": "ido-1"
+},
+{
+"k": "tangram",
+"l": "pk-decompose-shapes",
+"q": "pre-1"
+},
+{
+"k": "tangram",
+"l": "pk-manipulate-shapes",
+"q": "ido-0"
+},
+{
+"k": "tangram",
+"l": "pk-rotate-shapes",
+"q": "wedo-1"
+},
+{
+"k": "shapehunt",
+"l": "pk-compare-mass-spring",
+"q": "warm-3"
+},
+{
+"k": "shapehunt",
+"l": "g4-3d-shapes",
+"q": "exit-1"
+},
+{
+"k": "shapehunt",
+"l": "g1-recognise-2d-and-3d-shapes",
+"q": "youdo-2"
+},
+{
+"k": "shapehunt",
+"l": "pk-identify-more-complex-patterns",
+"q": "warm-1"
+},
+{
+"k": "shapehunt",
+"l": "pk-compare-circles-and-triangles",
+"q": "wedo-0"
+},
+{
+"k": "shapepicture",
+"l": "pk-copy-2-d-shape-pictures",
+"q": "pre-1"
+},
+{
+"k": "shapepicture",
+"l": "pk-copy-2-d-shape-pictures",
+"q": "youdo-0"
+},
+{
+"k": "shapepicture",
+"l": "pk-manipulate-shapes",
+"q": "youdo-1"
+},
+{
+"k": "shapepicture",
+"l": "pk-explain-shape-arrangements",
+"q": "wedo-1"
+},
+{
+"k": "shapepicture",
+"l": "pk-explain-shape-arrangements",
+"q": "youdo-3"
+},
+{
+"k": "perimeter",
+"l": "g3-perimeter-of-rectilinear-shapes",
+"q": "wedo-2"
+},
+{
+"k": "perimeter",
+"l": "g3-perimeter-of-rectilinear-shapes",
+"q": "ido-2"
+},
+{
+"k": "perimeter",
+"l": "g3-perimeter-on-a-grid",
+"q": "youdo-5"
+},
+{
+"k": "perimeter",
+"l": "g2-measure-perimeter",
+"q": "youdo-0"
+},
+{
+"k": "perimeter",
+"l": "g5-area-and-perimeter",
+"q": "ido-0"
+},
+{
+"k": "perimeter",
+"l": "g5-area-and-perimeter",
+"q": "ido-2"
+},
+{
+"k": "perimeter",
+"l": "g5-area-and-perimeter",
+"q": "ido-1"
+},
+{
+"k": "areatiles",
+"l": "g5-area-and-perimeter",
+"q": "pre-0"
+},
+{
+"k": "areatiles",
+"l": "g5-formulae",
+"q": "youdo-1"
+},
+{
+"k": "areatiles",
+"l": "g5-shapes-same-area",
+"q": "youdo-1"
+},
+{
+"k": "areatiles",
+"l": "g5-shapes-same-area",
+"q": "youdo-0"
+},
+{
+"k": "areatiles",
+"l": "g5-shapes-same-area",
+"q": "exit-0"
+},
+{
+"k": "areatiles",
+"l": "g5-shapes-same-area",
+"q": "pre-0"
+},
+{
+"k": "areatiles",
+"l": "g5-volume-of-a-cuboid",
+"q": "pre-1"
+},
+{
+"k": "areatiles",
+"l": "g5-calculate-angles",
+"q": "warm-2"
+},
+{
+"k": "perimeter",
+"l": "g3-perimeter-on-a-grid",
+"q": "youdo-4"
+},
+{
+"k": "perimeter",
+"l": "g3-perimeter-on-a-grid",
+"q": "wedo-2"
+},
+{
+"k": "perimeter",
+"l": "g3-perimeter-on-a-grid",
+"q": "ido-2"
+},
+{
+"k": "perimeter",
+"l": "g3-perimeter-of-polygons",
+"q": "youdo-3"
+}
 ]

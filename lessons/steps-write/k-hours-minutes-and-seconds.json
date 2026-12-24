@@ -502,5 +502,22 @@
   ],
   "answer": "seconds",
   "keep": [{"k": "gk", "p": [["opt", ["seconds", "minutes", "hours"], {"per": 3}]]}, {"k": "gk", "p": [["em", "🦘", "jump 1 time"]]}, {"k": "gk", "p": [["opt", [["very short", "now"], "long", "very long"], {"per": 3}]]}, {"k": "gk", "p": [["opt", [["seconds", "now"], "minutes", "hours"], {"per": 3}]]}]
+ },
+ "youdo-7": {
+  "goal": "We find: who was faster.",
+  "steps": [
+   "Noor took 11 seconds. Hamad took 8 seconds.",
+   "8 is less than 11.",
+   "Faster means less time.",
+   "So Hamad was faster. Circle Hamad."
+  ],
+  "why": "The faster child takes less time.",
+  "say": [
+   "8 is less than 11.",
+   "Less time is faster.",
+   "Hamad was faster."
+  ],
+  "answer": "Hamad was faster. 8 seconds is less time than 11 seconds.",
+  "pic": {"fp": "mmopap", "make": [["Make a row of cubes for Noor: 11 cubes.", {"k": "bar", "rows": [{"lab": "Noor", "n": [11, 1, "", "b"]}]}], ["Make a row of cubes for Hamad: 8 cubes.", {"k": "bar", "rows": [{"lab": "Noor", "n": [11, 1, "", "b"]}, {"lab": "Hamad", "n": [8, 1, "", "g"]}]}], ["1 cube is 1 second. Which row is less time?", {"k": "bar", "rows": [{"lab": "Noor", "n": [11, 1, "", "b"]}, {"lab": "Hamad", "n": [8, 1, "", "g"]}]}]], "see": [["Read the times. Noor: 11 seconds. Hamad: 8 seconds.", {"k": "own"}], ["Both start at 0. Mark when Noor stops: 11.", [{"k": "own", "marks": [["path", "M4,66 h410 v62 h-410 Z", "b"]], "h": 150}, {"k": "line", "lo": 0, "hi": 13, "step": 1, "pts": [[11, "Noor", "b"]]}]], ["Mark when Hamad stops: 8.", [{"k": "own", "marks": [["path", "M4,128 h410 v62 h-410 Z", "b"]], "h": 150}, {"k": "line", "lo": 0, "hi": 13, "step": 1, "pts": [[11, "Noor", "b"], [8, "Hamad", "g"]]}]], ["Faster means less time. Who stopped first?", [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 13, "step": 1, "pts": [[11, "Noor", "b"], [8, "Hamad", "g"]]}]], ["So circle the name.", [{"k": "own"}, {"k": "gk", "p": [["opt", ["Noor", "Hamad"]]]}]]], "first": true, "write": [{"k": "own"}, [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 13, "step": 1, "pts": [[11, "Noor", "b"], [8, "Hamad", "g"]]}], [{"k": "own", "h": 150}, {"k": "line", "lo": 0, "hi": 13, "step": 1, "pts": [[11, "Noor", "b"], [8, "Hamad", "g"]]}], [{"k": "own", "marks": [["path", "M4,128 h410 v62 h-410 Z", "b"]]}, {"k": "gk", "p": [["opt", ["Noor", ["Hamad", "now"]]]]}]]}
  }
 }

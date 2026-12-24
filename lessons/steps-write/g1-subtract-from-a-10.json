@@ -208,21 +208,23 @@
    "39 is more than 30.",
    "30 − 9 = 21."
   ],
-  "answer": "30 − 9 = 39 is wrong. 30 − 9 = 21."
+  "answer": "30 − 9 = 39 is wrong. 30 − 9 = 21.",
+  "keep": [0, 1, {"k": "gk", "p": [["b10", 0, 2, 10, {"x": [0, 0, 9]}], ["eq", "10 − 9 = 1", 38]]}, {"k": "gk", "p": [["tbl", [["40 − 9 = 31", "right"], ["30 − 9 = 39", "wrong"]], {"hl": [[1, 1]]}], ["nl", 20, 40, 1, {"j": [[30, 21, "−9"]], "m": {"30": "r", "21": "b"}, "l": 10}], ["eq", "30 − 9 = {b:21}", 38]]}]
  },
  "warm-1": {
   "goal": "We find: the day after Monday.",
   "steps": [
-   "Say the days in order: Sunday, Monday, Tuesday.",
+   "Say the days in order. Start at Sunday.",
    "Sunday is before Monday.",
-   "So Tuesday comes after Monday."
+   "So circle Tuesday. Tuesday comes after Monday."
   ],
   "why": "The days always come in the same order.",
   "say": [
    "Sunday, Monday, Tuesday.",
    "Tuesday is after Monday."
   ],
-  "answer": "Tuesday comes after Monday."
+  "answer": "Tuesday comes after Monday.",
+  "keep": [{"k": "gk", "p": [["trk", ["Sunday", "Monday", "?"], {}]]}, {"k": "gk", "p": [["trk", ["Sunday", "Monday", "?"], {"now": 0}]]}, {"k": "gk", "p": [["trk", ["Sunday", "Monday", "Tuesday"], {}]]}]
  },
  "wedo-1": {
   "goal": "We find: Tamim’s mistake, 20 − 7 and 30 − 7.",
@@ -326,5 +328,22 @@
     ["So count the full boxes and the pens in the last box. Write how many are left.", [{"k": "own", "marks": [["ring", 193, 1, 46, 58]], "h": 130}, {"k": "eq", "rows": ["50 − 6 = ?"]}]]
    ]
   }
+ },
+ "youdo-5": {
+  "goal": "We find: how many dates Maryam gives, and how many are left.",
+  "steps": [
+   "7 packs of 10 are 70 dates.",
+   "2 + 6 = 8. Maryam gives 8 dates.",
+   "10 − 8 = 2. Take 8 from 1 pack.",
+   "So 70 − 8 = 62. There are 62 dates left."
+  ],
+  "why": "First find how many Maryam gives. Then take it from 1 ten.",
+  "say": [
+   "2 and 6 make 8.",
+   "70 take away 8.",
+   "62 dates are left."
+  ],
+  "answer": "Maryam gives 8 dates. 70 − 8 = 62 dates are left.",
+  "pic": {"fp": "1lhtteq", "make": [["Put 1 rod for each pack of 10. How many dates?", {"k": "gk", "p": [["b10", 0, 7, 0, {}]]}], ["7 rods are 70 dates.", {"k": "gk", "p": [["b10", 0, 7, 0, {"lab": "70"}]]}], ["Exchange 1 rod for 10 cubes.", {"k": "gk", "p": [["b10", 0, 6, 10, {"lab": "70"}]]}], ["Give Hamad 2 cubes and Aisha 6 cubes. How many cubes is that?", {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "6 rods"}], ["b10", 0, 0, 2, {"lab": "Hamad"}], ["b10", 0, 0, 6, {"lab": "Aisha"}], {"gap": 50}]]}], ["Maryam gave 8 cubes. Look at your rods and cubes. How many are left?", {"k": "gk", "p": [["row", ["b10", 0, 6, 0, {"lab": "6 rods"}], ["t", "and ? cubes", "b", 26], {"gap": 40}]]}]], "see": [["Read it two times. Teacher reads, class says it back. Point to the 7 packs.", {"k": "own"}], ["Count the packs in tens. How many dates?", {"k": "own", "marks": [["t", 168, 80, "? dates", "b", 30]], "crop": [0, 0, 336, 98]}], ["7 packs are 70 dates.", {"k": "own", "marks": [["t", 168, 80, "70 dates", "b", 30]], "crop": [0, 0, 336, 98]}], ["Maryam gives 2 and 6. 2 + 6 = ?", [{"k": "own", "h": 120}, {"k": "bar", "rows": [{"lab": "gives", "parts": [[2, "2", "r"], [6, "6", "g"]], "top": "?"}]}]], ["2 + 6 = 8. Maryam gives 8 dates.", [{"k": "own", "h": 120}, {"k": "bar", "rows": [{"lab": "gives", "parts": [[2, "2", "r"], [6, "6", "g"]], "top": "8"}]}]], ["Open the last pack of 10. Take 8 from it.", [{"k": "own", "marks": [["ring", 289, 1, 46, 58]], "h": 120}, {"k": "bar", "rows": [{"lab": "last pack", "parts": [[8, "8", "r"], [2, "?", "w"]], "top": "10"}]}]], ["So write how many are left.", [{"k": "own", "marks": [["ring", 289, 1, 46, 58]], "h": 120}, {"k": "eq", "rows": ["2 + 6 = 8", "70 − 8 = ?"]}]]]}
  }
 }

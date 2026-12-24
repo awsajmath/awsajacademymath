@@ -14,7 +14,7 @@
   "1f2789a34a": "Fewer: show only the cheese and egg rows. Ask, which row is longer?",
   "c6f4048239": "Pair it: point to the chicken row (3), then the tuna row. Ask, how many symbols?",
   "b9ef284897": "Give the first step: egg 5 and chicken 3 are written. Student adds 5 + 3.",
-  "fecb7779cb": "Give the first step: butterfly 5, ladybug 2, ant 0 are written. Student adds.",
+  "7b937065c8": "Give the first step: butterfly 5, ladybug 2, ant 0 are written. Student adds.",
   "7464763c18": "Smaller: cover all but 3 circles. Count, then uncover and count all 6.",
   "9495f742e8": "Give the first step: purple 5 and blue 2 are written. Student rings the extra.",
   "ff8a6e845c": "Give the first step: 6, 1, 2, 5 are written. Student adds 6 + 1, then 2 + 5.",
@@ -24,6 +24,8 @@
   "5a0d3fadb0": "Fewer: check 2 rows only, yellow (6) and blue (2). Ask, is it more than 4?",
   "958b4b9a97": "Give the first step: yellow 6 and purple 5 are written. Student adds 6 + 5.",
   "f3d9bb235c": "Give the first step: rice 6 and fish 3 are written. Student rings the extra.",
-  "cc54ddf4ec": "Give the first step: yellow 6 and green 1 are written. Student finds 6 − 1, then says yes or no."
+  "cc54ddf4ec": "Give the first step: yellow 6 and green 1 are written. Student finds 6 − 1, then says yes or no.",
+  "1a98c6f842": "Give the first step: butterfly 4, bee 0, ant 5 are written. Student adds.",
+  "88c73b4f50": "Give the first step: cheese 7 and chicken 3 are written. Student adds 7 + 3."
  }
 }

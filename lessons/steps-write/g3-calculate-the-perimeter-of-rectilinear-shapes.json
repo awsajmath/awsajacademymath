@@ -376,9 +376,9 @@
    "The left side: 2 + 4 = 6 cm.",
    "So Asma forgot 2 sides. 5 + 2 + 3 + 4 + 8 + 6 = 28. The perimeter is 28 cm."
   ],
-  "why": "Perimeter is the length all the way round. We add every side, also the sides with no number.",
+  "why": "Perimeter is the length all the way around. We add every side, also the sides with no number.",
   "say": [
-   "Go all the way round.",
+   "Go all the way around.",
    "Find the missing sides.",
    "Add every side."
   ],
@@ -392,7 +392,7 @@
    ],
    "see": [
     ["Asma added the 4 numbers and got 19. Trace the sides that Asma used.", {"k": "own", "marks": [["line", 112, 58, 362, 58, "r"], ["line", 362, 58, 362, 158, "r"], ["line", 512, 158, 512, 358, "r"], ["line", 112, 358, 512, 358, "r"]], "crop": [-4, 0, 628, 416]}],
-    ["Perimeter goes all the way round. Which sides have no number?", {"k": "own", "marks": [["t", 70, 208, "?", "r", 40], ["t", 437, 194, "?", "r", 40]], "crop": [-4, 0, 628, 416]}],
+    ["Perimeter goes all the way around. Which sides have no number?", {"k": "own", "marks": [["t", 70, 208, "?", "r", 40], ["t", 437, 194, "?", "r", 40]], "crop": [-4, 0, 628, 416]}],
     ["Go across. The bottom is 8 cm. The top is 5 cm. The short side: 8 − 5 = ?", {"k": "own", "marks": [["t", 437, 190, "8 − 5 = ?", "r", 28], ["line", 362, 158, 512, 158, "r"]], "crop": [-4, 0, 628, 416]}],
     ["8 − 5 = 3. The short side is 3 cm.", {"k": "own", "marks": [["t", 437, 190, "3 cm", "r", 34], ["line", 362, 158, 512, 158, "r"]], "crop": [-4, 0, 628, 416]}],
     ["Go down. The right sides are 2 cm and 4 cm. The left side: 2 + 4 = ?", {"k": "own", "marks": [["t", 437, 190, "3 cm", "r", 34], ["t", 190, 208, "2 + 4 = ?", "r", 28], ["line", 112, 58, 112, 358, "r"]], "crop": [-4, 0, 628, 416]}],

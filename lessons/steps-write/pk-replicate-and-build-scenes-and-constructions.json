@@ -1,0 +1,424 @@
+{
+ "warm-0": {
+  "goal": "We find: how many dots there are.",
+  "steps": [
+   "Look at the dots.",
+   "Touch each dot. Count. How many?",
+   "So there are 5 dots."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3, 4, 5.",
+   "5 dots."
+  ],
+  "answer": "There are 5 dots.",
+  "pic": {
+   "fp": "i74i53",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 146, 146]},
+    {"k": "own", "crop": [-4, -4, 146, 146], "marks": [["paint", "M19.6 32.6a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y"], ["t", 32.6, 32.6, "1", "k", 26], ["paint", "M92.4 32.6a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y"], ["t", 105.4, 32.6, "2", "k", 26], ["paint", "M56 69a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y"], ["t", 69, 69, "3", "k", 26], ["paint", "M19.6 105.4a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y"], ["t", 32.6, 105.4, "4", "k", 26], ["paint", "M92.4 105.4a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y"], ["t", 105.4, 105.4, "?", "k", 26]]},
+    {"k": "own", "crop": [-4, -4, 146, 146], "marks": [["paint", "M19.6 32.6a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y"], ["t", 32.6, 32.6, "1", "k", 26], ["paint", "M92.4 32.6a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y"], ["t", 105.4, 32.6, "2", "k", 26], ["paint", "M56 69a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y"], ["t", 69, 69, "3", "k", 26], ["paint", "M19.6 105.4a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y"], ["t", 32.6, 105.4, "4", "k", 26], ["paint", "M92.4 105.4a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y"], ["t", 105.4, 105.4, "5", "b", 32]]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: the taller tower.",
+  "steps": [
+   "Look at the 2 towers.",
+   "Look at the tops. Which goes up higher?",
+   "So the blue tower is taller. Circle it."
+  ],
+  "why": "Taller means it goes up higher.",
+  "say": [
+   "Blue goes up higher.",
+   "Blue is taller."
+  ],
+  "answer": "The blue tower on the right is taller.",
+  "pic": {
+   "fp": "1hmmj3u",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 238, 334]},
+    {"k": "own", "crop": [-8, -8, 238, 334], "marks": [["line", -4, 186, 74, 186, "o"], ["line", 148, 1, 226, 1, "o"]]},
+    {"k": "own", "crop": [-8, -8, 238, 334], "marks": [["path", "M163 -3h48a14 14 0 0 1 14 14v296a14 14 0 0 1 -14 14h-48a14 14 0 0 1 -14 -14v-296a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the plates shared equally.",
+  "steps": [
+   "Look at the apples on the plates.",
+   "Count each plate. Which 2 are the same?",
+   "So 2 and 2 are equal. Circle them."
+  ],
+  "why": "Equal means the same number on each plate.",
+  "say": [
+   "2 here and 2 here.",
+   "The plates are equal."
+  ],
+  "answer": "The 2 plates on the left are equal. Each has 2 apples.",
+  "pic": {
+   "fp": "1mr6hpv",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 790, 202]},
+    {"k": "own", "crop": [-8, -8, 790, 202], "marks": [["t", 96, 163, "2", "k", 36], ["t", 276, 163, "2", "k", 36], ["t", 498, 163, "3", "k", 36], ["t", 678, 163, "1", "k", 36]]},
+    {"k": "own", "crop": [-8, -8, 790, 202], "marks": [["t", 96, 163, "2", "k", 36], ["t", 276, 163, "2", "k", 36], ["t", 498, 163, "3", "k", 36], ["t", 678, 163, "1", "k", 36], ["path", "M11 -3h350a14 14 0 0 1 14 14v110a14 14 0 0 1 -14 14h-350a14 14 0 0 1 -14 -14v-110a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: what comes next.",
+  "steps": [
+   "Say it: apple, banana, apple, banana, apple.",
+   "Look at each pair. What comes next?",
+   "So the banana is next. Draw it."
+  ],
+  "why": "Apple, banana goes again and again.",
+  "say": [
+   "Apple, banana, apple, banana, apple.",
+   "Banana is next."
+  ],
+  "answer": "The banana comes next.",
+  "pic": {
+   "fp": "c0uruc",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 418, 78]},
+    {"k": "own", "crop": [-8, -8, 418, 78], "marks": [["path", "M18 -2h96a14 14 0 0 1 14 14v38a14 14 0 0 1 -14 14h-96a14 14 0 0 1 -14 -14v-38a14 14 0 0 1 14 -14Z", "y"], ["path", "M154 -2h96a14 14 0 0 1 14 14v38a14 14 0 0 1 -14 14h-96a14 14 0 0 1 -14 -14v-38a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-8, -8, 418, 78], "marks": [["path", "M18 -2h96a14 14 0 0 1 14 14v38a14 14 0 0 1 -14 14h-96a14 14 0 0 1 -14 -14v-38a14 14 0 0 1 14 -14Z", "y"], ["path", "M154 -2h96a14 14 0 0 1 14 14v38a14 14 0 0 1 -14 14h-96a14 14 0 0 1 -14 -14v-38a14 14 0 0 1 14 -14Z", "y"], ["fill", 348, 8, 46, 46, "w"], ["paint", "M352.4 44.8C352.4 43.9 353.2 43.1 354.2 43.1H355.5C356.5 43.1 357.3 43.9 357.3 44.8C357.3 45.8 356.5 46.6 355.5 46.6H354.2C353.2 46.6 352.4 45.8 352.4 44.8Z", "o"], ["paint", "M376.0 33.7H388.5C389.4 33.7 389.9 32.5 389.3 31.8L386.4 28.8C384.1 26.4 380.4 26.4 378.2 28.8L375.3 31.8C374.6 32.5 375.1 33.7 376.0 33.7Z", "y", 1], ["paint", "M356.1 33.7H368.6C369.6 33.7 370.0 32.5 369.4 31.8L366.5 28.8C364.2 26.4 360.6 26.4 358.3 28.8L355.4 31.8C354.8 32.5 355.2 33.7 356.1 33.7Z", "y", 1], ["paint", "M371.9 12.5C378.5 11.5 382.5 28.3 379.5 35.0C376.6 41.8 370.3 43.2 363.6 45.9C362.8 46.2 362.0 46.3 361.3 46.3C358.7 46.3 357.4 48.4 356.4 45.8C355.1 42.5 356.8 38.7 360.0 37.4C363.6 36.0 365.5 33.3 366.9 29.7C368.4 26.0 368.5 24.5 368.5 20.4C368.5 17.2 368.2 13.0 371.9 12.5Z", "w"], ["paint", "M379.5 35.0L367.0 29.3C365.6 32.6 363.0 35.1 359.7 36.4C355.8 37.9 353.3 42.0 355.4 46.2C359.6 54.5 379.5 46.1 379.5 35.0Z", "y", 1], ["paint", "M380.6 44.9L367.1 29.3H379.0C381.8 29.4 384.1 31.8 384.1 34.7V44.7C384.1 46.5 382.5 47.0 380.6 44.9Z", "y"]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the cat behind the tree.",
+  "steps": [
+   "Look at both pictures.",
+   "Look at each cat. Which one hides?",
+   "So this cat is behind the tree. Circle it."
+  ],
+  "why": "Behind means at the back. The tree hides the cat.",
+  "say": [
+   "The tree hides the cat.",
+   "The cat is behind the tree."
+  ],
+  "answer": "The cat is behind the tree in the picture on the right.",
+  "pic": {
+   "fp": "1s4tjmm",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 490, 238]},
+    {"k": "own", "crop": [-8, -8, 490, 238], "marks": [["oval", 112, 124, 68, 76], ["oval", 376, 60, 56, 72]]},
+    {"k": "own", "crop": [-8, -8, 490, 238], "marks": [["path", "M265 -1h196a14 14 0 0 1 14 14v196a14 14 0 0 1 -14 14h-196a14 14 0 0 1 -14 -14v-196a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the 2 towers that are the same.",
+  "steps": [
+   "Look at the 3 towers.",
+   "Look at the bottom blocks. Which 2 match?",
+   "So the first and last match. Circle them."
+  ],
+  "why": "The same means every block matches.",
+  "say": [
+   "Red, blue, yellow.",
+   "Red, blue, yellow.",
+   "They are the same."
+  ],
+  "answer": "The first tower and the last tower are the same.",
+  "pic": {
+   "fp": "gh5ufp",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 310, 174]},
+    {"k": "own", "crop": [-8, -8, 310, 174], "marks": [["path", "M15 101h28a14 14 0 0 1 14 14v28a14 14 0 0 1 -14 14h-28a14 14 0 0 1 -14 -14v-28a14 14 0 0 1 14 -14Z", "y"], ["path", "M133 101h28a14 14 0 0 1 14 14v28a14 14 0 0 1 -14 14h-28a14 14 0 0 1 -14 -14v-28a14 14 0 0 1 14 -14Z", "y"], ["path", "M251 101h28a14 14 0 0 1 14 14v28a14 14 0 0 1 -14 14h-28a14 14 0 0 1 -14 -14v-28a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-8, -8, 310, 174], "marks": [["path", "M12 -2h34a14 14 0 0 1 14 14v134a14 14 0 0 1 -14 14h-34a14 14 0 0 1 -14 -14v-134a14 14 0 0 1 14 -14Z", "b"], ["path", "M248 -2h34a14 14 0 0 1 14 14v134a14 14 0 0 1 -14 14h-34a14 14 0 0 1 -14 -14v-134a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: where each thing goes.",
+  "steps": [
+   "The tree and girl are opposite. What is between?",
+   "The house is between. Where is the cat?",
+   "The cat is behind the tree. Find the car.",
+   "So the car is in front of the house."
+  ],
+  "why": "Place words tell where each thing is.",
+  "say": [
+   "The house is between.",
+   "The cat is behind the tree.",
+   "The car is in front."
+  ],
+  "answer": "The girl is opposite the tree. The house is between. The cat is behind the tree. The car is in front of the house.",
+  "pic": {
+   "fp": "1clrggh",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 448, 258], "marks": [["path", "M51 30h88a14 14 0 0 1 14 14v132a14 14 0 0 1 -14 14h-88a14 14 0 0 1 -14 -14v-132a14 14 0 0 1 14 -14Z", "y"], ["path", "M332 104h46a14 14 0 0 1 14 14v64a14 14 0 0 1 -14 14h-46a14 14 0 0 1 -14 -14v-64a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-4, -4, 448, 258], "marks": [["path", "M174 63h102a14 14 0 0 1 14 14v92a14 14 0 0 1 -14 14h-102a14 14 0 0 1 -14 -14v-92a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-4, -4, 448, 258], "marks": [["oval", 127, 95, 50, 56]]},
+    {"k": "own", "crop": [-4, -4, 448, 258], "marks": [["path", "M200 166h50a14 14 0 0 1 14 14v30a14 14 0 0 1 -14 14h-50a14 14 0 0 1 -14 -14v-30a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: how to make the same scene.",
+  "steps": [
+   "Look at both scenes. What is missing here?",
+   "Put the girl opposite the tree.",
+   "Put the cat behind the tree.",
+   "So put the car in front. The scenes match."
+  ],
+  "why": "A copy has the same things in the same places.",
+  "say": [
+   "The girl is opposite the tree.",
+   "The cat is behind the tree.",
+   "The car is in front."
+  ],
+  "answer": "Both scenes have the same things in the same places.",
+  "pic": {
+   "fp": "10bo9wf",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 684, 228], "marks": [["t", 610, 125, "?", "k", 40]]},
+    {"k": "own", "crop": [-8, -8, 684, 228], "marks": [["paint", "M576.6 156L583 125.6Q599 119.2 615 125.6L621.4 156Z", "r"], ["paint", "M584.6 109.6a14.4 14.4 0 1 0 28.8 0a14.4 14.4 0 1 0 -28.8 0Z", "o"], ["line", 594.2, 108, 594.2, 108.1, "k"], ["line", 603.8, 108, 603.8, 108.1, "k"]]},
+    {"k": "own", "crop": [-8, -8, 684, 228], "marks": [["paint", "M576.6 156L583 125.6Q599 119.2 615 125.6L621.4 156Z", "r"], ["paint", "M584.6 109.6a14.4 14.4 0 1 0 28.8 0a14.4 14.4 0 1 0 -28.8 0Z", "o"], ["line", 594.2, 108, 594.2, 108.1, "k"], ["line", 603.8, 108, 603.8, 108.1, "k"], ["paint", "M447.9 106.2L448.2 110.0L448.8 112.1L450.4 115.5L451.8 117.2L453.4 118.7L456.5 120.7L458.6 121.5L460.8 122.0L464.5 122.1L466.7 121.7L468.8 121.0L472.2 119.0L472.2 95.6L464.6 95.6L475.0 88.0L474.6 86.0L467.2 92.5L463.7 91.9L461.5 92.0L458.8 92.5L458.6 92.3L456.7 95.9L454.0 99.8L450.9 103.5L447.9 106.2Z", "n"], ["line", 458.5, 105, 458.5, 105.1, "k"], ["line", 467.5, 105, 467.5, 105.1, "k"]]},
+    {"k": "own", "crop": [-8, -8, 684, 228], "marks": [["paint", "M576.6 156L583 125.6Q599 119.2 615 125.6L621.4 156Z", "r"], ["paint", "M584.6 109.6a14.4 14.4 0 1 0 28.8 0a14.4 14.4 0 1 0 -28.8 0Z", "o"], ["line", 594.2, 108, 594.2, 108.1, "k"], ["line", 603.8, 108, 603.8, 108.1, "k"], ["paint", "M447.9 106.2L448.2 110.0L448.8 112.1L450.4 115.5L451.8 117.2L453.4 118.7L456.5 120.7L458.6 121.5L460.8 122.0L464.5 122.1L466.7 121.7L468.8 121.0L472.2 119.0L472.2 95.6L464.6 95.6L475.0 88.0L474.6 86.0L467.2 92.5L463.7 91.9L461.5 92.0L458.8 92.5L458.6 92.3L456.7 95.9L454.0 99.8L450.9 103.5L447.9 106.2Z", "n"], ["line", 458.5, 105, 458.5, 105.1, "k"], ["line", 467.5, 105, 467.5, 105.1, "k"], ["paint", "M497 141.4h26v13h-26Z", "r", 1], ["paint", "M485.3 153.1h49.4v15.6h-49.4Z", "r", 1], ["oval", 493.4, 166.4, 7.2, 7.2, "k"], ["oval", 519.4, 166.4, 7.2, 7.2, "k"]]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: if the scenes are the same or different.",
+  "steps": [
+   "Look at both scenes. Same or different?",
+   "Check 1, 2, 3, 4. Are they the same?",
+   "They are the same. Now find each car.",
+   "So the car moved. The scenes are different."
+  ],
+  "why": "The same means each thing is in the same place.",
+  "say": [
+   "The car is by the tree.",
+   "The scenes are different."
+  ],
+  "answer": "The scenes are different. The car is next to the tree, not in front of the house.",
+  "pic": {
+   "fp": "1ut95j8",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 684, 228]},
+    {"k": "own", "crop": [-8, -8, 684, 228], "marks": [["t", 76, 77, "1", "k", 30], ["t", 164, 84, "2", "k", 26], ["t", 253, 142, "3", "k", 30], ["t", 121, 128, "4", "k", 26], ["t", 422, 77, "1", "k", 30], ["t", 510, 84, "2", "k", 26], ["t", 599, 142, "3", "k", 30], ["t", 467, 128, "4", "k", 26]]},
+    {"k": "own", "crop": [-8, -8, 684, 228], "marks": [["path", "M146 134h36a14 14 0 0 1 14 14v20a14 14 0 0 1 -14 14h-36a14 14 0 0 1 -14 -14v-20a14 14 0 0 1 14 -14Z", "y"], ["path", "M394 132h36a14 14 0 0 1 14 14v20a14 14 0 0 1 -14 14h-36a14 14 0 0 1 -14 -14v-20a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-8, -8, 684, 228], "marks": [["path", "M394 132h36a14 14 0 0 1 14 14v20a14 14 0 0 1 -14 14h-36a14 14 0 0 1 -14 -14v-20a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the place for the ball.",
+  "steps": [
+   "Look at the left scene. Where is the ball?",
+   "It is under the bench. Find this bench.",
+   "So put the ball under the bench."
+  ],
+  "why": "Under means below the seat.",
+  "say": [
+   "Under means below.",
+   "The ball is under the bench."
+  ],
+  "answer": "The ball goes under the bench.",
+  "pic": {
+   "fp": "1b4m3o0",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 684, 238], "marks": [["oval", 137, 137, 48, 48]]},
+    {"k": "own", "crop": [-8, -8, 684, 238], "marks": [["t", 507, 161, "?", "k", 36]]},
+    {"k": "own", "crop": [-8, -8, 684, 238], "marks": [["paint", "M489.4 161a17.6 17.6 0 1 0 35.2 0a17.6 17.6 0 1 0 -35.2 0Z", "y", 1], ["paint", "M489.4 161Q507 149.56 524.6 161Q507 149.56 489.4 161Z", "y", 1], ["oval", 483, 137, 48, 48, "b"]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: how to make the same tower.",
+  "steps": [
+   "Look at the bottom block. What color is it?",
+   "Make the bottom red. What is next?",
+   "Make the next one blue. What is on top?",
+   "So the top is yellow. The towers match."
+  ],
+  "why": "We build a tower from the bottom up.",
+  "say": [
+   "Red, then blue, then yellow.",
+   "The towers are the same."
+  ],
+  "answer": "The tower is red at the bottom, then blue, then yellow at the top.",
+  "pic": {
+   "fp": "1jhfs32",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 322, 234], "marks": [["path", "M15 141h48a14 14 0 0 1 14 14v48a14 14 0 0 1 -14 14h-48a14 14 0 0 1 -14 -14v-48a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-8, -8, 322, 234], "marks": [["paint", "M232 144h70v70h-70Z", "r", 1], ["path", "M15 71h48a14 14 0 0 1 14 14v48a14 14 0 0 1 -14 14h-48a14 14 0 0 1 -14 -14v-48a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-8, -8, 322, 234], "marks": [["paint", "M232 144h70v70h-70Z", "r", 1], ["paint", "M232 74h70v70h-70Z", "b", 1], ["path", "M15 1h48a14 14 0 0 1 14 14v48a14 14 0 0 1 -14 14h-48a14 14 0 0 1 -14 -14v-48a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-8, -8, 322, 234], "marks": [["paint", "M232 144h70v70h-70Z", "r", 1], ["paint", "M232 74h70v70h-70Z", "b", 1], ["paint", "M232 4h70v70h-70Z", "y", 1]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: how to make the same tower.",
+  "steps": [
+   "Look at the bottom block. What color is it?",
+   "Color the bottom green. What is next?",
+   "Color the next one red. What is on top?",
+   "So the top is blue. The towers match."
+  ],
+  "why": "We build a tower from the bottom up.",
+  "say": [
+   "Green, then red, then blue.",
+   "The towers are the same."
+  ],
+  "answer": "The tower is green at the bottom, then red, then blue at the top.",
+  "pic": {
+   "fp": "1ahj06x",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 358, 258], "marks": [["path", "M15 157h56a14 14 0 0 1 14 14v56a14 14 0 0 1 -14 14h-56a14 14 0 0 1 -14 -14v-56a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-8, -8, 358, 258], "marks": [["paint", "M260 160h78v78h-78Z", "g", 1], ["path", "M15 79h56a14 14 0 0 1 14 14v56a14 14 0 0 1 -14 14h-56a14 14 0 0 1 -14 -14v-56a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-8, -8, 358, 258], "marks": [["paint", "M260 160h78v78h-78Z", "g", 1], ["paint", "M260 82h78v78h-78Z", "r", 1], ["path", "M15 1h56a14 14 0 0 1 14 14v56a14 14 0 0 1 -14 14h-56a14 14 0 0 1 -14 -14v-56a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-8, -8, 358, 258], "marks": [["paint", "M260 160h78v78h-78Z", "g", 1], ["paint", "M260 82h78v78h-78Z", "r", 1], ["paint", "M260 4h78v78h-78Z", "b", 1]]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: how to build the same house.",
+  "steps": [
+   "Look at the 2 bottom blocks. What colors?",
+   "Put red, then blue. What is on top?",
+   "So put the yellow roof on top."
+  ],
+  "why": "The same blocks go in the same places.",
+  "say": [
+   "Red and blue go side by side.",
+   "The yellow roof goes on top."
+  ],
+  "answer": "The house has a red block, a blue block and a yellow roof on top.",
+  "pic": {
+   "fp": "j58073",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 502, 184], "marks": [["path", "M14 80h140a14 14 0 0 1 14 14v60a14 14 0 0 1 -14 14h-140a14 14 0 0 1 -14 -14v-60a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-8, -8, 502, 184], "marks": [["paint", "M322 84h80v80h-80Z", "r", 1], ["paint", "M402 84h80v80h-80Z", "b", 1], ["path", "M-4 87L84 -3L172 87Z", "y"]]},
+    {"k": "own", "crop": [-8, -8, 502, 184], "marks": [["paint", "M322 84h80v80h-80Z", "r", 1], ["paint", "M402 84h80v80h-80Z", "b", 1], ["paint", "M322 84L402 4L482 84Z", "y", 1]]}
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the copy that is the same.",
+  "steps": [
+   "Look at the top. Where is the ball?",
+   "It is by the house. Check both copies.",
+   "So the right copy is the same. Circle it."
+  ],
+  "why": "In both, the ball is in front of the house.",
+  "say": [
+   "The ball is in front.",
+   "This copy is the same."
+  ],
+  "answer": "The copy on the right is the same. The ball is in front of the house.",
+  "pic": {
+   "fp": "epzimc",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 584, 422], "marks": [["oval", 313, 134, 42, 42]]},
+    {"k": "own", "crop": [-8, -8, 584, 422], "marks": [["oval", 60, 352, 42, 42], ["oval", 461, 348, 42, 42]]},
+    {"k": "own", "crop": [-8, -8, 584, 422], "marks": [["path", "M308 212h248a14 14 0 0 1 14 14v168a14 14 0 0 1 -14 14h-248a14 14 0 0 1 -14 -14v-168a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the same place for the ball.",
+  "steps": [
+   "Look at the left picture. Where is the ball?",
+   "It is under the table. Find this table.",
+   "So draw the ball under the table."
+  ],
+  "why": "Under means below the table top.",
+  "say": [
+   "Under means below.",
+   "The ball is under the table."
+  ],
+  "answer": "The ball is under the table.",
+  "pic": {
+   "fp": "jmz63s",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 500, 258], "marks": [["oval", 87, 150, 58, 58]]},
+    {"k": "own", "crop": [-8, -8, 500, 258], "marks": [["t", 368, 179, "?", "k", 40]]},
+    {"k": "own", "crop": [-8, -8, 500, 258], "marks": [["paint", "M345.6 179a22.4 22.4 0 1 0 44.8 0a22.4 22.4 0 1 0 -44.8 0Z", "y", 1], ["paint", "M345.6 179Q368 164.44 390.4 179Q368 164.44 345.6 179Z", "y", 1], ["oval", 339, 150, 58, 58, "b"]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: the cat behind the tree.",
+  "steps": [
+   "Look at both pictures.",
+   "Look at each cat. Is the tree in front?",
+   "So this cat is behind the tree. Circle it."
+  ],
+  "why": "Behind means at the back. The tree is in front.",
+  "say": [
+   "The tree is in front.",
+   "The cat is behind the tree."
+  ],
+  "answer": "The cat is behind the tree in the picture on the right.",
+  "pic": {
+   "fp": "1s4tjmm",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -10, 944, 282]},
+    {"k": "own", "crop": [-10, -10, 944, 282], "marks": [["oval", 104, 146, 66, 70], ["oval", 638, 108, 66, 70]]},
+    {"k": "own", "crop": [-10, -10, 944, 282], "marks": [["path", "M493 -3h420a14 14 0 0 1 14 14v240a14 14 0 0 1 -14 14h-420a14 14 0 0 1 -14 -14v-240a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: what is different.",
+  "steps": [
+   "Look at both pictures.",
+   "Check 1, 2 and 3. What moved?",
+   "So the cat moved. Circle the cat."
+  ],
+  "why": "The cat was on the bench. Now it is under.",
+  "say": [
+   "The cat was on the bench.",
+   "Now it is under the bench."
+  ],
+  "answer": "The cat is different. It moved from on the bench to under the bench.",
+  "pic": {
+   "fp": "3chg60",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 298, 460]},
+    {"k": "own", "crop": [-8, -8, 298, 460], "marks": [["t", 80, 102, "1", "k", 26], ["t", 231, 165, "2", "k", 26], ["t", 131, 86, "3", "k", 26], ["t", 80, 334, "1", "k", 26], ["t", 231, 397, "2", "k", 26], ["t", 131, 396, "3", "k", 26]]},
+    {"k": "own", "crop": [-8, -8, 298, 460], "marks": [["oval", 104, 46, 54, 64, "b"], ["oval", 105, 358, 52, 59, "b"]]}
+   ]
+  }
+ }
+}

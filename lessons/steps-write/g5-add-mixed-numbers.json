@@ -472,5 +472,24 @@
    ]
   },
   "fill": ["3 1/10"]
+ },
+ "youdo-8": {
+  "goal": "We find: 1 4/5 + 3 1/2.",
+  "steps": [
+   "Make the denominators the same: 10.",
+   "4/5 = 8/10 and 1/2 = 5/10.",
+   "Put the wholes together. 1 and 3 make 4 wholes.",
+   "Parts: 8/10 + 5/10 = 13/10.",
+   "13/10 is 1 whole and 3/10. 4 + 1 = 5 wholes.",
+   "So 1 4/5 + 3 1/2 = 5 3/10. It is the same as 53/10."
+  ],
+  "why": "Parts must be the same size to add. A full set of parts makes 1 more whole.",
+  "say": [
+   "Same denominators first.",
+   "Wholes: 4. Parts: 13/10.",
+   "13/10 is 1 3/10.",
+   "The total is 5 3/10."
+  ],
+  "answer": "1 4/5 + 3 1/2 = 5 3/10."
  }
 }

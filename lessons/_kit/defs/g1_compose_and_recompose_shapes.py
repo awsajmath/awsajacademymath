@@ -252,7 +252,7 @@ L["wedo"].insert(2, dict(prompt="Draw lines in the hexagon. Show 4 triangles and
         say="“Where do the pieces fit? Do they cover the hexagon with no gaps?”",
         student="“I see 4 triangles and 1 rhombus. They make the hexagon.”",
         ell="Point and name: hexagon, triangle, rhombus. Frame: “I drew ___ triangles and ___ rhombus.”",
-        tier2="Lay real pattern blocks on the hexagon first. Trace round each block. Then draw the lines.",
+        tier2="Lay real pattern blocks on the hexagon first. Trace around each block. Then draw the lines.",
         watch="Drawing 6 triangles (no rhombus). Response: “Which 2 triangles can join to make the rhombus? Rub out the line between them.”")))
 L["youdo"].insert(4, dict(stars=2, prompt="Draw lines in the circle. Show 1 half circle and 2 quarter circles.",
     svg=_with_pieces(_CIRC_OUT, P(SEMI, "orange", 44), svg.side_by_side(P(QUART, "purple", 44), P(QUART2, "purple", 44), gap=8)),
@@ -293,19 +293,19 @@ _sup(L["prereq"][2], concrete=["Hold a ball, a cube and a cone.", "Feel the face
      visual=["Look for flat square faces in the picture.", "Circle the solid with only square faces."],
      say="“A cube has 6 flat faces. Every face is a square.”", tools=[S3("sphere", "cube", "cone"), {"k": "shapes3d", "shape": "cube", "show": ["faces"]}])
 _sup(L["ido"][0], concrete=["Cut a paper circle in half along a fold.", "Join the 2 straight sides again.", "No gap: it is a circle."],
-     visual=["Draw a half circle.", "Draw the other half under the straight side.", "Trace round the outside: a circle."],
+     visual=["Draw a half circle.", "Draw the other half under the straight side.", "Trace around the outside: a circle."],
      say="“The straight sides match, so 2 half circles make a circle.”", tools=[SH("semicircle", "semicircle", "circle")])
 _sup(L["ido"][1], **_cubes(4, "Put 3 cubes in a row and 1 on top of the end cube.", 3))
 _sup(L["ido"][2], concrete=["Join 2 blue squares: a rectangle.", "Join 2 pink squares: a rectangle.", "Push the 2 rectangles together: a big square."],
-     visual=["Draw a box round the blue rectangle and the pink rectangle.", "Trace round the outside: 4 equal sides, a square."],
+     visual=["Draw a box around the blue rectangle and the pink rectangle.", "Trace around the outside: 4 equal sides, a square."],
      say="“2 rectangles, each made of 2 squares, make a bigger square.”", tools=[PB("square", "square", "square", "square", outline="square"), SH("square", "rectangle")])
 _sup(L["wedo"][0], concrete=["Hold 2 trapezoid pattern blocks.", "Join the 2 long sides.", "Count the sides of the new shape: 6."],
-     visual=["Draw the 2 trapezoids touching on the long sides.", "Trace round the outside and tally the sides: 6, a hexagon."],
+     visual=["Draw the 2 trapezoids touching on the long sides.", "Trace around the outside and tally the sides: 6, a hexagon."],
      say="“2 trapezoids make a hexagon. Count the sides to check.”", tools=[PB("trapezoid", "trapezoid", outline="hexagon"), SH("trapezoid", "hexagon")])
 _sup(L["wedo"][1], concrete=["Fill a hexagon outline with 6 triangle blocks.", "Swap 2 triangles side by side for 1 rhombus.", "Swap 2 more for a rhombus: 2 rhombuses, 2 triangles."],
      visual=["Color 2 triangles next to each other blue: a rhombus.", "Color 2 more blue, not touching the first.", "The 2 white ones are triangles."],
      say="“2 triangles make 1 rhombus.”", tools=[PB("triangle", "triangle", "blue rhombus", "blue rhombus", outline="hexagon"), SH("hexagon", "rhombus", "equilateral triangle")])
-_sup(L["wedo"][2], concrete=["Lay 4 triangle blocks and 1 rhombus block on the hexagon.", "Push them together: no gaps.", "Trace round each block. Lift the blocks."],
+_sup(L["wedo"][2], concrete=["Lay 4 triangle blocks and 1 rhombus block on the hexagon.", "Push them together: no gaps.", "Trace around each block. Lift the blocks."],
      visual=["Put a dot in the center of the hexagon.", "Draw lines from the dot to 5 corners next to each other.", "Count: 4 triangles and 1 rhombus."],
      say="“The rhombus is 2 triangles with no line between them.”", tools=[PB("triangle", "triangle", "triangle", "triangle", "blue rhombus", outline="hexagon"), SH("hexagon", "rhombus")])
 _sup(L["wedo"][3], **_cubes(5, "Put 3 cubes in a row and 2 more on top of the middle cube.", 3))
@@ -313,32 +313,32 @@ _sup(L["wedo"][4], concrete=["Fold a paper rectangle corner to corner.", "Open i
      visual=["Put a dot on 2 corners across from each other.", "Join the dots with 1 straight line.", "Count the 3-sided pieces: 2."],
      say="“Corner to corner makes 2 triangles. Each piece has 3 sides.”", tools=[SH("rectangle", "right triangle"), PB(outline="rectangle")])
 _sup(L["youdo"][0], concrete=["Hold 2 square blocks.", "Join them on 1 side.", "Feel the sides: 2 long and 2 short."],
-     visual=["Draw 2 squares touching.", "Trace round the outside: a rectangle."],
+     visual=["Draw 2 squares touching.", "Trace around the outside: a rectangle."],
      say="“2 squares side by side make a rectangle.”", tools=[PB("square", "square", outline="rectangle"), SH("square", "rectangle")])
 _sup(L["youdo"][1], concrete=["Fold a paper square corner to corner, then the other way.", "Open it and cut on the folds.", "Count the pieces: 4 triangles."],
      visual=["Color each triangle a different color.", "Count the colors: 4."],
      say="“The 2 dashed lines cut the square into 4 triangles.”", tools=[SH("square", "right triangle"), {"k": "counters", "n": 4, "rows": 4}])
 _sup(L["youdo"][2], **_cubes(5, "Stack the cubes into a tower of 5.", 1))
 _sup(L["youdo"][3], concrete=["Fold a paper circle in half, then in half again. Cut: 4 quarter circles.", "Join 2 quarter circles on a straight side.", "It makes a half circle."],
-     visual=["Draw the 2 quarter circles touching.", "Trace round the outside: 1 straight side and 1 curve."],
+     visual=["Draw the 2 quarter circles touching.", "Trace around the outside: 1 straight side and 1 curve."],
      say="“2 quarter circles make 1 half circle.”", tools=[SH("semicircle", "circle")])
-_sup(L["youdo"][4], concrete=["Cut a paper circle into 1 half and 2 quarters.", "Lay the pieces on the circle: no gaps.", "Trace round each piece."],
+_sup(L["youdo"][4], concrete=["Cut a paper circle into 1 half and 2 quarters.", "Lay the pieces on the circle: no gaps.", "Trace around each piece."],
      visual=["Draw 1 line across the middle.", "In the bottom half, draw 1 line from the center down.", "Count: 1 half, 2 quarters."],
      say="“2 quarters make 1 half. 1 half and 2 quarters make a circle.”", tools=[SH("circle", "semicircle")])
 _sup(L["youdo"][5], concrete=["Fold a paper circle in half.", "Open it and trace the fold.", "Count the pieces: 2 halves."],
      visual=["Choose 1 dashed line that goes right across.", "Trace it. Color each half a different color."],
      say="“1 line through the center makes 2 half circles.”", tools=[SH("circle", "semicircle")])
-_sup(L["youdo"][6], concrete=["Lay 1 trapezoid block on half of the hexagon.", "Fill the other half with 3 triangle blocks.", "Trace round each block."],
+_sup(L["youdo"][6], concrete=["Lay 1 trapezoid block on half of the hexagon.", "Fill the other half with 3 triangle blocks.", "Trace around each block."],
      visual=["Trace the dashed line across the middle.", "In the other half, trace 2 lines from the center.", "Count: 1 trapezoid, 3 triangles."],
      say="“3 triangles make 1 trapezoid. Half stays a trapezoid, half is 3 triangles.”", tools=[PB("trapezoid", "triangle", "triangle", "triangle", outline="hexagon"), SH("hexagon", "trapezoid")])
 _sup(L["youdo"][7], concrete=["Join 2 yellow triangles: a square.", "Join 2 orange triangles: a square.", "Push the 2 squares together: a rectangle."],
-     visual=["Draw a box round each square.", "Trace round the outside: 2 long and 2 short sides."],
+     visual=["Draw a box around each square.", "Trace around the outside: 2 long and 2 short sides."],
      say="“Each square is 2 triangles. 2 squares make a rectangle.”", tools=[PB("square", "square", outline="rectangle"), SH("right triangle", "square", "rectangle")])
 _sup(L["youdo"][8], concrete=["Cut a paper square corner to corner: 2 triangles.", "Join them one way: a square.", "Join them the other way: a big triangle."],
-     visual=["Trace round Lulwa's shape.", "Tally the sides: 3. It is a triangle."],
+     visual=["Trace around Lulwa's shape.", "Tally the sides: 3. It is a triangle."],
      say="“The same 2 pieces can make different shapes.”", tools=[SH("right triangle", "square", "triangle")])
 _sup(L["exit"][0], concrete=["Cut a paper square corner to corner.", "Join the 2 long sides again.", "It is a square."],
-     visual=["Draw the 2 triangles touching on the long side.", "Trace round the outside: 4 equal sides."],
+     visual=["Draw the 2 triangles touching on the long side.", "Trace around the outside: 4 equal sides."],
      say="“2 triangles joined on the long side make a square.”", tools=[SH("right triangle", "square"), PB(outline="square")])
 _sup(L["exit"][1], **_cubes(4, "Put 2 cubes in a row and 2 more on top.", 2))
 

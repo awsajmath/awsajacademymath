@@ -32,16 +32,17 @@
  "warm-3": {
   "goal": "We find: 6,750 rounded to the nearest thousand.",
   "steps": [
-   "6,750 is between 6,000 and 7,000.",
-   "Mark halfway: 6,500.",
-   "6,750 is after halfway.",
-   "6,750 is nearer 7,000 than 6,000.",
+   "Circle the thousands digit: 6.",
+   "Underline its neighbor: 7. The neighbor decides.",
+   "Look at 7. Is it 4 or less, or 5 or more? || 7 is 5 or more. Up the score.",
+   "6 thousands and 1 more is how many? || 7 thousands.",
+   "Every digit to the right of the thousands becomes 0.",
    "So 6,750 rounds to 7,000."
   ],
   "why": "6,750 is after halfway, 6,500, so it is nearer 7,000.",
   "say": [
-   "6,750 is between 6,000 and 7,000.",
-   "It is after halfway.",
+   "7 is 5 or more.",
+   "Up the score.",
    "6,750 rounds to 7,000."
   ],
   "answer": "6,750 rounds to 7,000."

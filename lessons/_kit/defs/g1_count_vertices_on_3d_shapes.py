@@ -217,10 +217,10 @@ L = dict(
              notes="Hold a real cube. SAY: 'A vertex is a corner point. Edges meet here.' Put a sticker on each vertex: 4 on the top, 4 on the bottom. Turn the cube: the pale dot is the vertex at the back. Count the stickers: 8."),
         dict(prompt="Count the vertices of a triangular prism.", svg=mh(vsolid("prism", 190, "pink", dots=True), 26),
              work=frame(f'{SBOX} + {SBOX} = {SBOX}'), a="3 at the front and 3 at the back. A triangular prism has 6 vertices.",
-             notes="Hold a triangular prism. Touch the 3 vertices of the front triangle: 1, 2, 3. Turn it round: 3 more at the back: 4, 5, 6. SAY: 'A triangular prism has 6 vertices.' ASK: 'Why is counting front, then back, a good way?' (We do not miss one or count one twice.)"),
+             notes="Hold a triangular prism. Touch the 3 vertices of the front triangle: 1, 2, 3. Turn it around: 3 more at the back: 4, 5, 6. SAY: 'A triangular prism has 6 vertices.' ASK: 'Why is counting front, then back, a good way?' (We do not miss one or count one twice.)"),
         dict(prompt="How many vertices?", svg=mh(vsolids(["sphere", "cylinder"], 150, ["red", "yellow"], box=True), 26),
              work="", a="sphere 0 · cylinder 0",
-             notes="Pass round a ball and a tin. ASK: 'Can you find a corner point?' SAY: 'A sphere has no edges, so no vertices: 0.' The cylinder has 2 curved edges, but they never meet: 0 vertices."),
+             notes="Pass around a ball and a tin. ASK: 'Can you find a corner point?' SAY: 'A sphere has no edges, so no vertices: 0.' The cylinder has 2 curved edges, but they never meet: 0 vertices."),
     ],
     wedo=[
         dict(prompt="Rashid says: “A cube has 7 vertices.” Is Rashid right?", svg=mh(vsolid("cube", 160, "green", dots="visible"), 26),
@@ -239,7 +239,7 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="How many vertices?", svg=mh(vsolid("tetra", 170, "orange"), 26), work=verts("triangle-based pyramid"), a="A triangle-based pyramid has 4 vertices."),
         dict(stars=1, prompt="Count the vertices. Write the number in the box.", svg=mh(vsolids(["tall", "cylinder"], 150, ["purple", "orange"], box=True, names=True), 26),
-             a="cuboid 8 · cylinder 0"),
+             a="rectangular prism 8 · cylinder 0"),
         dict(stars=1, prompt="A cylinder has 0 vertices. Circle another shape with 0 vertices.", svg=mh(vsolids(["cone", "sphere", "cube"], 110, ["yellow", "green", "blue"]), 26),
              work=choices(["A", "B", "C"]), a="B, the sphere"),
         dict(stars=2, wide=True, prompt="Order the shapes by vertices. Write the letters. Start with the fewest.",
@@ -271,9 +271,9 @@ L["guide"] = {
 <h4>Avoid</h4><p>Counting from a flat picture with no solid to check. Mixing up vertex, edge and face.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Add facts, sides of a 2D shape, tens and ones, add tens.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Count the faces of a cube: 6.</li><li>Name a cylinder.</li><li>Count the vertices of a triangle: 3.</li></ul>
-<div class="dnm"><b>Gate:</b> if a student can not count faces with a system (touch and mark each one), run the WR instructional assistant pre-teach first: hold a cube, mark each part as you count it. Vertex counting uses the same mark-as-you-count method.</div>""",
+<div class="dnm"><b>Gate:</b> if a student cannot count faces with a system (touch and mark each one), run the WR instructional assistant pre-teach first: hold a cube, mark each part as you count it. Vertex counting uses the same mark-as-you-count method.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>vertex (vertices)</b> = a corner point where edges meet</li><li><b>edge</b> = a line where 2 faces meet</li><li><b>face</b> = a flat surface on a 3D shape</li></ul>
-<h4>Teacher words</h4><ul><li>“Point to a vertex. Edges meet here.”</li><li>“Put a sticker on each vertex you count.”</li><li>“Turn the shape. Is there a vertex you can not see?”</li><li>“Does a sphere have a corner point? How many vertices?”</li></ul>
+<h4>Teacher words</h4><ul><li>“Point to a vertex. Edges meet here.”</li><li>“Put a sticker on each vertex you count.”</li><li>“Turn the shape. Is there a vertex you cannot see?”</li><li>“Does a sphere have a corner point? How many vertices?”</li></ul>
 <h4>Routine</h4><p>Touch it, sticker it, say it, write it.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Point to a vertex, an edge and a face on one cube.</li><li>Count a cube's vertices with stickers: 4 on the top, 4 on the bottom.</li><li>Count a triangular prism: 3 at the front, 3 at the back.</li><li>Sphere and cylinder: no corner points, 0.</li></ol>
 <h4>Watch for</h4><ul><li><b>Says 7 for a cube:</b> “Turn the cube. Find the vertex at the back.”</li></ul>""",
@@ -322,12 +322,12 @@ for p, g in zip(L["ido"], [
         tools=[S3("triangular prism")],
         point="Count in parts so no vertex is missed: 3 at the front and 3 at the back is 6.", say="“Count the front, then the back.”", student="“3 at the front and 3 at the back. 6 vertices.”",
         ell="Teach “front” and “back” with a real prism.", tier2="Put stickers on the front triangle in one color, the back in another.",
-        watch="Writing 3 (only the front triangle). Response: “Turn it round. Are there vertices at the back?”"),
+        watch="Writing 3 (only the front triangle). Response: “Turn it around. Are there vertices at the back?”"),
     _gd(intro="In this problem we look for vertices on a sphere and a cylinder.",
         steps=["Feel the sphere: no corner points.", "Feel the cylinder: the edges are curved.", "The edges never meet at a point.", "Write 0 and 0."],
         tools=[S3s("sphere", "cylinder")],
         point="No corner points means 0 vertices: a sphere and a cylinder have 0.", say="“Do any edges meet at a point? No, so 0 vertices.”", student="“Both shapes have 0 vertices.”",
-        ell="Gesture: a pinch for a vertex; an open round hand for curved.", tier2="Roll a real ball and a tin; run a finger round them.",
+        ell="Gesture: a pinch for a vertex; an open round hand for curved.", tier2="Roll a real ball and a tin; run a finger around them.",
         watch="Counting the cylinder's 2 curved edges as vertices. Response: “An edge is a line. A vertex is a point.”"),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
@@ -335,7 +335,7 @@ for p, g in zip(L["wedo"], [
         steps=["Count Rashid's dots: 7.", "Turn a real cube.", "Find the vertex at the back.", "Say: “A cube has 8 vertices.”"],
         tools=[S3("cube")],
         point="A picture hides a vertex: a cube has 8.", say="“Is Rashid right? Count on a real cube.”", student="“Rashid is not right. A cube has 8 vertices.”",
-        ell="Teach “hidden” = at the back, we can not see it.", tier2="Real cube with stickers on all 8 vertices.",
+        ell="Teach “hidden” = at the back, we cannot see it.", tier2="Real cube with stickers on all 8 vertices.",
         watch="Agreeing with Rashid. Response: “Turn the cube. Is there a vertex at the back?”", reveals="Whether students count the hidden vertex."),
     _gd(intro="In this problem we check Esraa: a cuboid has 8 vertices like a cube.",
         steps=["Count the top vertices: 4.", "Count the bottom vertices: 4.", "4 and 4 make 8.", "Say: “Esraa is right.”"],
@@ -382,7 +382,7 @@ for p, g in zip(L["youdo"], [
         tools=[S3s("cube", "sphere")],
         point="★★ Compare counts: 8 is more than 0.", tell="“Count both shapes first.”",
         ell="Read both words aloud: more, fewer.", tier2="Put 8 cubes and 0 cubes side by side.",
-        watch="Writing “fewer” (reading the sentence the wrong way round). Response: “Read it again. Does the cube have more?”"),
+        watch="Writing “fewer” (reading the sentence the wrong way around). Response: “Read it again. Does the cube have more?”"),
     _gd(intro="In this problem we compare the vertices of a sphere and a cone.", steps=["Count the sphere: 0.", "Count the cone: 1.", "0 is fewer than 1.", "Write “fewer”."],
         tools=[S3s("sphere", "cone")],
         point="★★ 0 is fewer than 1: the cone's point is a vertex.", tell="“Does the cone have a point?”",
@@ -441,7 +441,7 @@ def V3(kind, n, top=None):
 add_support(L, {
     "prereq": [
         S(["Hold a cube.", "Put a sticky dot on each face.", "Count: 6."], ["Draw the cube net: 6 squares."], "“A cube has 6 faces.”", [S3("cube", ["faces", "net"])]),
-        S(["Hold a cone and a tin.", "Stand each on paper and draw round the flat faces.", "The tin has 2 circles: cylinder."], ["Draw the faces of each."], "“A cylinder has 2 circle faces.”",
+        S(["Hold a cone and a tin.", "Stand each on paper and draw around the flat faces.", "The tin has 2 circles: cylinder."], ["Draw the faces of each."], "“A cylinder has 2 circle faces.”",
           [S3s("cone", "cylinder")]),
         S(["Make a triangle with 3 straws.", "Put a counter where 2 straws meet.", "Count: 3."], ["Draw the triangle. Dot each vertex."], "“3 vertices.”",
           [{"k": "shapes2d", "shape": "triangle", "show": ["vertices"]}]),
@@ -449,13 +449,13 @@ add_support(L, {
     "ido": [
         V3("cube", 8, (4, 4)),
         V3("triangular prism", 6, (3, 3)),
-        S(["Pass round a ball and a tin.", "Look for a corner point.", "There is none: 0."], ["Draw a ball and a tin.", "Write 0 under each."], "“No corner points: 0 vertices.”",
+        S(["Pass around a ball and a tin.", "Look for a corner point.", "There is none: 0."], ["Draw a ball and a tin.", "Write 0 under each."], "“No corner points: 0 vertices.”",
           [S3s("sphere", "cylinder")]),
     ],
     "wedo": [
-        S(["Put a sticky dot on each vertex of a cube you can see: 7.", "Turn it round: 1 more at the back.", "Count: 8."], ["Draw the cube with a dashed back corner.", "Dot it: 8."],
+        S(["Put a sticky dot on each vertex of a cube you can see: 7.", "Turn it around: 1 more at the back.", "Count: 8."], ["Draw the cube with a dashed back corner.", "Dot it: 8."],
           "“Rashid counted only what he can see. 8 vertices.”", [S3("cube"), {"k": "counters", "n": 8, "rows": 4}]),
-        S(["Feel a real cone.", "Put a sticky dot on the point.", "Run a finger round the curved edge: no corner."], ["Draw the cone.", "Dot the point."], "“1 vertex: the point at the top.”",
+        S(["Feel a real cone.", "Put a sticky dot on the point.", "Run a finger around the curved edge: no corner."], ["Draw the cone.", "Dot the point."], "“1 vertex: the point at the top.”",
           [S3("cone")]),
         S(["Put stickers on the vertices of each real solid.", "Write the number on a card: 0, 8, 5, 6.", "Move the cards into order."], ["Write 0, 8, 5, 6 under the shapes.", "Circle the number out of order."],
           "“8 is the most, so the cube goes last.”", [S3s("sphere", "cube", "square pyramid", "triangular prism"), {"k": "numberline", "from": 0, "to": 10, "marks": [0, 5, 6, 8]}]),
@@ -615,7 +615,7 @@ set_nopencil(L, {
     ],
     "youdo": [
         dict(mode='hold_up', card='fingers', prompt='Show how many vertices on your fingers or a card.', choices=[3, 4, 5], answer=4, correct_when='Shows 4 (fingers or the 4 card): A triangle-based pyramid has 4 vertices.', tool={'k': 'shapes3d', 'shape': 'triangular pyramid', 'show': ['vertices']}),
-        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'cuboid ___.', 'choices': [7, 8, 9], 'answer': 8, 'card': 'fingers'}, {'prompt': 'cylinder ___.', 'choices': [0, 1, 2], 'answer': 0, 'card': 'number'}], correct_when='Says 8 and 0 (or holds up the cards): cuboid 8 · cylinder 0', tool={'k': 'shapes3d', 'shape': 'cuboid', 'show': ['vertices']}),
+        dict(mode='hold_up', card='fingers', prompt='Show each answer with your fingers or number cards, one at a time.', steps=[{'prompt': 'cuboid ___.', 'choices': [7, 8, 9], 'answer': 8, 'card': 'fingers'}, {'prompt': 'cylinder ___.', 'choices': [0, 1, 2], 'answer': 0, 'card': 'number'}], correct_when='Says 8 and 0 (or holds up the cards): rectangular prism 8 · cylinder 0', tool={'k': 'shapes3d', 'shape': 'cuboid', 'show': ['vertices']}),
         dict(mode='point', prompt='Point to the another shape with 0 vertices.', at=2, correct_when='Points to B, the sphere', tool={'k': 'shapes3d', 'shapes': ['cone', 'sphere', 'cube']}),
         dict(mode='tap', card='word', prompt='Point to them in order.', steps=[{'prompt': 'Point to the first one.', 'choices': ['A', 'B', 'C', 'D'], 'answer': 'D', 'card': 'word'}, {'prompt': 'Point to the second one.', 'choices': ['A', 'B', 'C', 'D'], 'answer': 'C', 'card': 'word'}, {'prompt': 'Point to the third one.', 'choices': ['A', 'B', 'C', 'D'], 'answer': 'A', 'card': 'word'}, {'prompt': 'Point to the fourth one.', 'choices': ['A', 'B', 'C', 'D'], 'answer': 'B', 'card': 'word'}], correct_when='Says 4, 6, 8 and 10 (or holds up the cards): D (4), C (6), A (8), B (10)', tool={'k': 'shapes3d', 'shapes': ['cube', 'triangular prism', 'triangular pyramid']}),
         dict(mode='hold_up', card='word', prompt='Show the right word card.', choices=['more', 'fewer'], answer='more', correct_when='Shows more: A cube has more vertices than a sphere (8 and 0).', tool={'k': 'shapes3d', 'shapes': ['cube', 'sphere']}),

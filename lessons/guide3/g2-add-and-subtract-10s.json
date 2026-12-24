@@ -23,6 +23,6 @@
   {"n": 21, "say": "Look at the tens digit to find what changed.", "ask": "What is the missing number in 487 − ___ = 417?", "look_for": {"right": "295 · 70", "mistake": "Answering 7 instead of 70."}},
   {"n": 22, "say": "Add 20 first, then take away 40.", "ask": "How many riyals does Mona have now?", "look_for": {"right": "277 · 277 − 40 = 237 riyals", "mistake": "Writes 277 riyals: stops after the first step."}},
   {"n": 23, "say": "Take 7 tens away and look at each digit.", "ask": "What is 694 − 70?", "look_for": {"right": "624 · hundreds and ones", "mistake": "Circling tens as the digit that stays the same."}},
-  {"n": 24, "say": "Change only the tens digit each time.", "ask": "What is 742 + 30?", "look_for": {"right": "772 · 722", "mistake": "Writes 1,042 for 742 + 30: adds 3 hundreds, not 3 tens."}},
+  {"n": 24, "say": "Change only the tens digit each time.", "ask": "What is 863 + 30?", "look_for": {"right": "893 · 823", "mistake": "Writes 1,163 for 863 + 30: adds 3 hundreds, not 3 tens."}},
   {"n": 25, "say": "Count back 3 tens from 282.", "ask": "What is 282 − 30?", "look_for": {"right": "252", "mistake": "Circles 279: counts back 3 ones, not 3 tens."}}
  ]}

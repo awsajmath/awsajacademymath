@@ -146,20 +146,23 @@
   "makePics": [{"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 3}, {}]}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 3}, {"T": 1, "O": 1}], "gone": {"H": 1, "T": 1}}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 3}, {"T": 1, "O": 3}], "gone": {"H": 1, "T": 3}, "hl": ["T", "O"]}, {"k": "pv", "cols": "H T O", "cnt": [{"T": 1, "O": 3}], "rows": ["??"]}]
  },
  "youdo-0": {
-  "goal": "We find: 30 ÷ 10.",
+  "goal": "We find: the missing numbers.",
   "steps": [
-   "Write 30 in a place value chart: 3 tens.",
-   "÷ 10: every digit moves 1 place to the right.",
-   "3 tens become 3 ones.",
-   "So 30 ÷ 10 = 3."
+   "Use the inverse: × 10.",
+   "52 × 10: digits move 1 place left. 520.",
+   "9 × 10: the 9 moves 1 place left. 90.",
+   "So 520 ÷ 10 = 52 and 90 ÷ 10 = 9."
   ],
-  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 3 × 10 = 30.",
+  "why": "Check: 520 ÷ 10 = 52 and 90 ÷ 10 = 9.",
   "say": [
-   "÷ 10: 1 place right.",
-   "The digits move.",
-   "30 ÷ 10 = 3."
+   "Use the inverse.",
+   "52 × 10 = 520.",
+   "9 × 10 = 90."
   ],
-  "answer": "30 ÷ 10 = 3."
+  "answer": "520 and 90.",
+  "keep": [{"k": "eq", "rows": ["? ÷ 10 = 52", "52 × 10 = ?"]}, {"k": "pv", "cols": "H T O", "rows": [["", "52"], ["× 10", "520"]], "move": [0, 1]}, {"k": "pv", "cols": "H T O", "rows": [["", "9"], ["× 10", "90"]], "move": [0, 1]}, {"k": "eq", "rows": ["[520] ÷ 10 = 52", "[90] ÷ 10 = 9"]}],
+  "seePics": [{"k": "pv", "cols": "H T O", "rows": [["", "52"], ["× 10", ""]]}, {"k": "pv", "cols": "H T O", "rows": [["", "52"], ["× 10", "??_"]], "move": [0, 1]}, {"k": "pv", "cols": "H T O", "rows": [["", "52"], ["× 10", "52_"]]}, {"k": "pv", "cols": "H T O", "rows": [["", "52"], ["× 10", "52?"]]}, {"k": "pv", "cols": "H T O", "rows": [["", "52?"], ["÷ 10", "52"]], "move": [0, 1]}, {"k": "pv", "cols": "H T O", "rows": [["", "9"], ["× 10", "?_"]], "move": [0, 1]}],
+  "makePics": [{"k": "pv", "cols": "H T O", "cnt": [{"T": 5, "O": 2}, {}]}, {"k": "eq", "rows": ["? ÷ 10 = 52", "52 × 10 = ?"]}, {"k": "pv", "cols": "H T O", "cnt": [{"T": 5, "O": 2}, {"H": 1, "T": 1}], "gone": {"T": 1, "O": 1}}, {"k": "pv", "cols": "H T O", "cnt": [{"T": 5, "O": 2}, {"H": 5, "T": 2}], "gone": {"T": 5, "O": 2}, "hl": ["H", "T"]}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 2}], "rows": ["???"]}, {"k": "pv", "cols": "H T O", "cnt": [{"O": 9}, {"T": 9}], "gone": {"O": 9}}]
  },
  "youdo-3": {
   "goal": "We find: 410 ÷ 10.",
@@ -313,23 +316,20 @@
   "keep": [[{"k": "pv", "cols": "H T O", "rows": [["start", "36"], ["× 10", ""]], "same": true}, {"k": "gk", "p": [["eq", "[?] ÷ 10 = 36", 36], ["eq", "36 × 10 = [?]", 36]]}], [{"k": "pv", "cols": "H T O", "rows": [["start", "36"], ["× 10", "36?"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "36 × 10 = [?]", 36]]}], [{"k": "pv", "cols": "H T O", "rows": [["start", "36"], ["× 10", "360"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "[?] ÷ 10 = 36", 36]]}], [{"k": "pv", "cols": "H T O", "rows": [["start", "36"], ["× 10", "360"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "{b:360} ÷ 10 = 36", 36]]}]]
  },
  "youdo-5": {
-  "goal": "We find: the missing numbers.",
+  "goal": "We find: 30 ÷ 10.",
   "steps": [
-   "Use the inverse: × 10.",
-   "52 × 10: digits move 1 place left. 520.",
-   "9 × 10: the 9 moves 1 place left. 90.",
-   "So 520 ÷ 10 = 52 and 90 ÷ 10 = 9."
+   "Write 30 in a place value chart: 3 tens.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "3 tens become 3 ones.",
+   "So 30 ÷ 10 = 3."
   ],
-  "why": "Check: 520 ÷ 10 = 52 and 90 ÷ 10 = 9.",
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 3 × 10 = 30.",
   "say": [
-   "Use the inverse.",
-   "52 × 10 = 520.",
-   "9 × 10 = 90."
+   "÷ 10: 1 place right.",
+   "The digits move.",
+   "30 ÷ 10 = 3."
   ],
-  "answer": "520 and 90.",
-  "keep": [{"k": "eq", "rows": ["? ÷ 10 = 52", "52 × 10 = ?"]}, {"k": "pv", "cols": "H T O", "rows": [["", "52"], ["× 10", "520"]], "move": [0, 1]}, {"k": "pv", "cols": "H T O", "rows": [["", "9"], ["× 10", "90"]], "move": [0, 1]}, {"k": "eq", "rows": ["[520] ÷ 10 = 52", "[90] ÷ 10 = 9"]}],
-  "seePics": [{"k": "pv", "cols": "H T O", "rows": [["", "52"], ["× 10", ""]]}, {"k": "pv", "cols": "H T O", "rows": [["", "52"], ["× 10", "??_"]], "move": [0, 1]}, {"k": "pv", "cols": "H T O", "rows": [["", "52"], ["× 10", "52_"]]}, {"k": "pv", "cols": "H T O", "rows": [["", "52"], ["× 10", "52?"]]}, {"k": "pv", "cols": "H T O", "rows": [["", "52?"], ["÷ 10", "52"]], "move": [0, 1]}, {"k": "pv", "cols": "H T O", "rows": [["", "9"], ["× 10", "?_"]], "move": [0, 1]}],
-  "makePics": [{"k": "pv", "cols": "H T O", "cnt": [{"T": 5, "O": 2}, {}]}, {"k": "eq", "rows": ["? ÷ 10 = 52", "52 × 10 = ?"]}, {"k": "pv", "cols": "H T O", "cnt": [{"T": 5, "O": 2}, {"H": 1, "T": 1}], "gone": {"T": 1, "O": 1}}, {"k": "pv", "cols": "H T O", "cnt": [{"T": 5, "O": 2}, {"H": 5, "T": 2}], "gone": {"T": 5, "O": 2}, "hl": ["H", "T"]}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 2}], "rows": ["???"]}, {"k": "pv", "cols": "H T O", "cnt": [{"O": 9}, {"T": 9}], "gone": {"O": 9}}]
+  "answer": "30 ÷ 10 = 3."
  },
  "warm-3": {
   "goal": "We find: 1 m = ? cm.",
@@ -405,5 +405,44 @@
    "83 − 47 = 36."
   ],
   "answer": "83 − 47 = 36."
+ },
+ "youdo-8": {
+  "goal": "We decide: is 460 ÷ 10 = 406?",
+  "steps": [
+   "Maryam moved only the 6. The 4 is still in the hundreds.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "4 hundreds become 4 tens. 6 tens become 6 ones.",
+   "So 460 ÷ 10 = 46. No, Maryam is not correct."
+  ],
+  "why": "Every digit moves, not only the 6. Check: 46 × 10 = 460.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "Every digit moves.",
+   "460 ÷ 10 = 46."
+  ],
+  "answer": "No. Maryam moved only the tens. 460 ÷ 10 = 46.",
+  "pic": {"fp": "1pky8mw", "make": [["Make 460 with 4 hundred flats and 6 ten rods.", {"k": "gk", "p": [["b10", 4, 6, 0]]}], ["460 ÷ 10: how many tens are in 460? Exchange 1 hundred for 10 tens.", {"k": "gk", "p": [["b10", 3, 16, 0]]}], ["Exchange the other 3 hundreds too. Now count all the tens.", {"k": "gk", "p": [["b10", 0, 46, 0]]}]], "see": [["Look at the chart. Maryam writes 406 under 460.", {"k": "own", "marks": [["ring", 134, 110, 328, 66]]}], ["The 6 moved 1 place right. Look at the 4. Did it move?", {"k": "own", "marks": [["arrow", 312, 92, 392, 136, "o"], ["ring", 150, 46, 74, 124]]}], ["÷ 10: every digit moves 1 place right. The 4 moves from the hundreds to the tens.", {"k": "pv", "cols": "H T O", "rows": ["460", ["÷ 10", "4 "]], "hl": ["T"], "move": [0, 1]}], ["So move the 6 too. Write 460 ÷ 10. Circle Yes or No.", {"k": "pv", "cols": "H T O", "rows": ["460", ["÷ 10", "4?"]], "hl": ["O"]}]]},
+  "fill": [
+   "6"
+  ]
+ },
+ "youdo-9": {
+  "goal": "We find: 180 ÷ 10.",
+  "steps": [
+   "Write 180 in a place value chart: 1 hundred and 8 tens.",
+   "÷ 10: every digit moves 1 place to the right.",
+   "1 hundred becomes 1 ten. 8 tens become 8 ones.",
+   "So 180 ÷ 10 = 18."
+  ],
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 18 × 10 = 180.",
+  "say": [
+   "÷ 10: 1 place right.",
+   "The digits move.",
+   "180 ÷ 10 = 18."
+  ],
+  "answer": "180 ÷ 10 = 18.",
+  "keep": [{"k": "pv", "cols": "H T O", "rows": [["", "180"], ["÷ 10", ""]]}, {"k": "pv", "cols": "H T O", "rows": [["", "180"], ["÷ 10", "??"]], "move": [0, 1]}, {"k": "pv", "cols": "H T O", "rows": [["", "180"], ["÷ 10", "18"]], "hl": ["O", "T"]}, {"k": "pv", "cols": "H T O", "rows": [["", "180"], ["÷ 10", "18"]], "ring": [[1, "T"], [1, "O"]]}],
+  "seePics": [{"k": "pv", "cols": "H T O", "rows": [["", "180"], ["÷ 10", ""]]}, {"k": "pv", "cols": "H T O", "rows": [["", "180"], ["÷ 10", "??"]], "move": [0, 1]}, {"k": "pv", "cols": "H T O", "rows": [["", "180"], ["÷ 10", "1?"]], "hl": ["O"]}],
+  "makePics": [{"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 8}, {}]}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 8}, {"T": 1, "O": 1}], "gone": {"H": 1, "T": 1}}, {"k": "pv", "cols": "H T O", "cnt": [{"H": 1, "T": 8}, {"T": 1, "O": 8}], "gone": {"H": 1, "T": 8}, "hl": ["T", "O"]}, {"k": "pv", "cols": "H T O", "cnt": [{"T": 1, "O": 8}], "rows": ["??"]}]
  }
 }

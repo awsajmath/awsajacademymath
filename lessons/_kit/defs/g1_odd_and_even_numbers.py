@@ -56,7 +56,7 @@ L = dict(
              notes="ASK: “Look at the shaded numbers. What do their ones digits have?” (0, 2, 4, 6, 8.) SAY: “38 ends in 8. It is even. Only the ones digit tells us.”"),
     ],
     wedo=[
-        dict(prompt="Draw loops round pairs. Is 9 odd or even?", svg=loose(9, per_row=5), work=OE, a="odd",
+        dict(prompt="Draw loops around pairs. Is 9 odd or even?", svg=loose(9, per_row=5), work=OE, a="odd",
              notes="Partners loop 2 at a time. ASK: “Is 1 left over?” (Yes.) “So 9 is ___.” (odd.)"),
         dict(prompt="Make groups of 2. Is 16 odd or even?", svg=pairs(16), work=OE, a="even",
              notes="Count in 2s together. ASK: “Any left over?” Students say the stem."),
@@ -68,7 +68,7 @@ L = dict(
     youdo=[
         dict(stars=1, prompt="Is 8 odd or even?", svg=pairs(8), work=OE, a="even"),
         dict(stars=1, prompt="Is 11 odd or even?", svg=pairs(11), work=OE, a="odd"),
-        dict(stars=1, prompt="Draw loops round pairs. Is 10 odd or even?", svg=loose(10, per_row=5), work=OE, a="even"),
+        dict(stars=1, prompt="Draw loops around pairs. Is 10 odd or even?", svg=loose(10, per_row=5), work=OE, a="even"),
         dict(stars=2, prompt="Circle the even numbers.", work=choices([12, 15, 26, 31, 40]), a="12, 26 and 40"),
         dict(stars=2, prompt="Is 45 odd or even?", work=big("45") + fr(f'The ones digit is {BOX}') + OE, a="5 · odd"),
         dict(stars=2, prompt="Write the next 2 even numbers.", work=big("14, 16, {B}, {B}"), a="18, 20"),
@@ -76,7 +76,7 @@ L = dict(
         dict(stars=3, prompt="Add 2 odd numbers. Is the total odd or even?", work=big("3 + 5 = {B}") + OE, a="8 · even"),
     ],
     exit=[
-        dict(wide=True, prompt="1. Draw loops round pairs. 2. Is 18 odd or even?", svg=loose(18, per_row=9), work=OE, a="even (9 groups of 2, none left over)"),
+        dict(wide=True, prompt="1. Draw loops around pairs. 2. Is 18 odd or even?", svg=loose(18, per_row=9), work=OE, a="even (9 groups of 2, none left over)"),
         dict(wide=True, prompt="A number ends in 5. Is it odd or even?", work=OE, a="odd"),
     ],
 )
@@ -211,7 +211,7 @@ add_support(L, {
         S(["Make each number with cubes in pairs: 12, 15, 26, 31, 40.", "Which have no cube left over?"], ["Look at the ones digit of each.", "Ends in 0, 2, 4, 6 or 8: even."],
           "“Even numbers end in 0, 2, 4, 6 or 8.”", [_EV(40, shade=[12, 26, 40]), CNT(12, rows=2)]),
         S(["Build 45 with rods and cubes.", "Pair up the 5 cubes: 1 left over.", "45 is odd."], ["Write 4 under T and 5 under O.", "5 is odd."], "“The ones digit is 5: odd.”", [BUN(45), _EV(50, shade=[45])]),
-        S(["Hop along a number line in 2s: 14, 16 ...", "Next: 18, 20."], ["Draw jumps of 2 from 14.", "Write 18 and 20."], "“Even numbers go up in 2s.”",
+        S(["Jump along a number line in 2s: 14, 16 ...", "Next: 18, 20."], ["Draw jumps of 2 from 14.", "Write 18 and 20."], "“Even numbers go up in 2s.”",
           [NL(10, 22, [14, 16, "+2"], [16, 18, "+2"], [18, 20, "+2"]), _EV(30, shade=[14, 16, 18, 20])]),
         S(["Cover the tens digit with your hand.", "Look at the ones digit: 6.", "6 is even, so the number is even."], ["Draw ?6. Circle the 6."], "“Only the ones digit tells us odd or even.”",
           [_EV(30, shade=[16, 26]), CNT(6, rows=2)]),
@@ -230,7 +230,7 @@ warm_guides(L, [
       S(["Put out 3 rods of 10.", "Count in 10s: 30."], ["Draw 3 sticks of 10.", "Count in 10s."], "“3 tens is 30.”", [BUN(30), EQG(3, 10, total=30)])),
     W("In this box we tell the time.", ["The minute hand points to 6.", "The hour hand is just past 6.", "It is half past 6."], "Minute hand on 6 means half past.",
       "Frame: “It is half past ___.”", "Use a toy clock.", "Circling 6 o’clock. Response: “Where is the minute hand? On 6: half past.”", [CLOCK("6:30", digital=False, hands=True)],
-      S(["Set a toy clock to 6 o’clock.", "Move the minute hand half way round, to 6.", "It is half past 6."], ["Draw the clock. Shade half of it."], "“Half way round: half past.”",
+      S(["Set a toy clock to 6 o’clock.", "Move the minute hand half way around, to 6.", "It is half past 6."], ["Draw the clock. Shade half of it."], "“Half way around: half past.”",
         [CLOCK("6:30", digital=False, hands=True)])),
     W("In this box we count money.", ["Start with the biggest coin: 10.", "Count on: 20, 25.", "Then 26."], "Start with the biggest coin. Count on.",
       "Frame: “It is ___ dirhams.”", "Use play coins.", "Writing 4 (counting coins). Response: “Count the value on each coin.”", [COINS([10, 10, 5, 1]), NL(0, 30, [10, 20, "+10"], [20, 25, "+5"], [25, 26, "+1"])],

@@ -94,7 +94,8 @@
    "A finger is a part.",
    "A shoe is not a part."
   ],
-  "answer": "The parts of a hand are finger, thumb and nail."
+  "answer": "The parts of a hand are finger, thumb and nail.",
+  "keep": [{"k": "gk", "p": [["em", "✋", "the whole: a hand", 110]]}, {"k": "gk", "p": [["row", ["em", "✋", "the whole", 84], ["em", "☝️", "finger", 72], ["em", "👍", "thumb", 72], ["em", "💅", "nail", 72], {"gap": 24}]]}, {"k": "gk", "p": [["row", ["em", "✋", "the whole", 100], ["em", "👟", "shoe: not on the hand", 100], {"gap": 60}]]}, {"k": "gk", "p": [["row", ["em", "☝️", "finger", 72], ["em", "👍", "thumb", 72], ["em", "💅", "nail", 72], ["em", "👟", "shoe", 72], {"gap": 30}], ["opt", ["finger", "thumb", "nail", "shoe"], {}]]}]
  },
  "youdo-7": {
   "goal": "We find: 4 + 3 + 2 = ?",
@@ -266,7 +267,7 @@
    "fp": "jk2lok",
    "see": [
     ["Look at the pizza. It is cut into slices.", {"k": "own"}],
-    ["Trace all the way round. This is the whole pizza.", {"k": "own", "marks": [["path", "M230 120A100 100 0 1 1 200.7 49.3L213.6 43.9A100 100 0 0 1 242.9 114.6Z", "r"]]}],
+    ["Trace all the way around. This is the whole pizza.", {"k": "own", "marks": [["path", "M230 120A100 100 0 1 1 200.7 49.3L213.6 43.9A100 100 0 0 1 242.9 114.6Z", "r"]]}],
     ["Trace 1 slice. Is it all of the pizza?", {"k": "own", "marks": [["path", "M130 120L130 20A100 100 0 0 1 200.7 49.3Z", "r"]]}],
     ["So is a slice a part or the whole? Circle.", [{"k": "own", "marks": [["path", "M130 120L130 20A100 100 0 0 1 200.7 49.3Z", "r"]], "h": 230}, {"k": "cards", "items": ["part", "whole"]}]]
    ]
@@ -564,6 +565,14 @@
    "The whole is 7."
   ],
   "answer": "The whole is 7.",
-  "keep": [{"k": "own", "crop": [-34, -4, 198, 136], "h": 300, "marks": [["t", -16, 97, "part", "r", 28], ["t", 146, 97, "part", "r", 28]]}, {"k": "own", "crop": [-34, -4, 198, 136], "h": 300, "marks": [["t", -16, 97, "part", "r", 28], ["t", 146, 97, "part", "r", 28], ["arrow", 22, 62, 38, 32], ["arrow", 108, 62, 92, 32], ["t", 118, 18, "whole", "b", 28]]}, [{"k": "own", "crop": [-34, -4, 198, 136], "h": 300, "marks": [["ring", 36, 1, 58, 58], ["t", -16, 97, "part", "r", 28], ["t", 146, 97, "part", "r", 28], ["t", 118, 18, "whole", "b", 28]]}, {"k": "gk", "p": [["eq", "4 + 3 = {b:7}", 36]]}]]
+  "keep": [{"k": "own", "crop": [-34, -4, 198, 136], "h": 300, "marks": [["t", -16, 97, "part", "r", 28], ["t", 146, 97, "part", "r", 28]]}, {"k": "own", "crop": [-34, -4, 198, 136], "h": 300, "marks": [["t", -16, 97, "part", "r", 28], ["t", 146, 97, "part", "r", 28], ["arrow", 22, 62, 38, 32], ["arrow", 108, 62, 92, 32], ["t", 118, 18, "whole", "b", 28]]}, [{"k": "own", "crop": [-34, -4, 198, 136], "h": 300, "marks": [["ring", 36, 1, 58, 58], ["t", -16, 97, "part", "r", 28], ["t", 146, 97, "part", "r", 28], ["t", 118, 18, "whole", "b", 28]]}, {"k": "gk", "p": [["eq", "4 + 3 = {b:7}", 36]]}]],
+  "pic": {"fp": "fq3u8c", "make": [
+    ["Take 4 red cubes. Take 3 blue cubes. These are the parts.", {"k": "bar", "rows": [{"lab": "part", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"]]}, {"lab": "part", "parts": [[1, "", "b"], [1, "", "b"], [1, "", "b"]]}]}],
+    ["Snap the 2 parts together. This makes the whole.", {"k": "bar", "rows": [{"lab": "whole", "parts": [[1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "r"], [1, "", "b"], [1, "", "b"], [1, "", "b"]], "under": [[0, 3, "part"], [4, 6, "part"]]}]}],
+    ["Count all the cubes. What number is the whole?", {"k": "bar", "rows": [{"lab": "whole", "top": "?", "parts": [[1, "1", "r"], [1, "2", "r"], [1, "3", "r"], [1, "4", "r"], [1, "5", "b"], [1, "6", "b"], [1, "?", "b"]], "under": [[0, 3, "part"], [4, 6, "part"]]}]}]], "see": [
+    ["Look at the 3 numbers. Which number is the whole?", {"k": "own", "crop": [-34, -4, 198, 136], "h": 300}],
+    ["Look at the 2 bottom circles. 4 and 3 are the parts.", {"k": "own", "marks": [["ring", 1, 69, 58, 58, "r"], ["ring", 71, 69, 58, 58, "r"], ["t", -16, 97, "part", "r", 32], ["t", 146, 97, "part", "r", 32]], "crop": [-34, -4, 198, 136], "h": 300}],
+    ["The parts come together. Follow the arrows to the whole.", {"k": "own", "marks": [["t", -16, 97, "part", "r", 32], ["t", 146, 97, "part", "r", 32], ["arrow", 22, 62, 38, 32], ["arrow", 108, 62, 92, 32], ["t", 122, 16, "whole", "b", 32]], "crop": [-34, -4, 198, 136], "h": 300}],
+    ["So write the number in the whole circle.", [{"k": "own", "marks": [["ring", 36, 1, 58, 58], ["t", -16, 97, "part", "r", 32], ["t", 146, 97, "part", "r", 32], ["t", 122, 16, "whole", "b", 32]], "crop": [-34, -4, 198, 136], "h": 300}, {"k": "eq", "rows": ["4 + 3 = ?"]}]]]}
  }
 }

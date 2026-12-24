@@ -76,7 +76,7 @@ L["guide_src"] = "Guide D · WRM Y6 · Autumn · Block 3 · Step 8 · Subtract m
 L["guide_url"] = gurl("G5", 3, 8)
 L["guide"] = guide(
     one="Change the fraction parts to a common denominator, compare them, break 1 whole if the first part is too small, then subtract the wholes and the parts: “The first part is too small, so I break 1 whole.”",
-    dnm="compare the parts AFTER making the denominators the same (1/5 = 2/10 is less than 1/2 = 5/10). Never take the small part from the big one the wrong way round.",
+    dnm="compare the parts AFTER making the denominators the same (1/5 = 2/10 is less than 1/2 = 5/10). Never take the small part from the big one the wrong way around.",
     model="Bars of the first number cut into the common denominator; cross out whole bars, then the parts from the right (the broken whole shows).",
     avoid="Saying it is impossible (Amal). Taking the parts in the wrong order. Always changing to improper fractions. Subtracting unlike parts.",
     strands=["multiply facts (fluency)", "add mixed numbers (last week)", "add (last month)", "divide (last term)"],

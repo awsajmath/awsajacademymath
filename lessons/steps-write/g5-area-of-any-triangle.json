@@ -593,6 +593,26 @@
    "20 ÷ 2 = 10."
   ],
   "answer": "The area is 10 square cm.",
-  "keep": [[{"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [3, 4]], "sides": ["5 cm", "", ""], "cut": [[3, 0, 3, 4]]}]}, {"k": "gk", "p": [["t", "base 5 cm, red line: height 4 cm", "k", 28]]}], [{"k": "grid", "x": [0, 5], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 0], [5, 0], [5, 4], [0, 4]], "c": "y"}, {"p": [[0, 0], [5, 0], [3, 4]], "c": "b"}], "arrows": []}, {"k": "gk", "p": [["eq", "5 × 4 = 20 square cm", 38]]}], [{"k": "grid", "x": [0, 5], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 0], [5, 0], [5, 4], [0, 4]], "c": "y"}, {"p": [[0, 0], [5, 0], [3, 4]], "c": "b"}], "arrows": []}, {"k": "gk", "p": [["eq", "20 ÷ 2 = [?]", 38]]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [3, 4]], "sides": ["5 cm", "", ""], "cut": [[3, 0, 3, 4]]}]}, {"k": "gk", "p": [["eq", "20 ÷ 2 = {b:10} square cm", 38]]}]]
+  "keep": [{"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [3, 4]], "sides": ["5 cm", "", ""], "cut": [[3, 0, 3, 4, "4 cm"]]}]}, [{"k": "grid", "x": [0, 5], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 0], [5, 0], [5, 4], [0, 4]], "c": "y"}, {"p": [[0, 0], [5, 0], [3, 4]], "c": "b"}]}, {"k": "gk", "p": [["eq", "5 × 4 = 20 square cm", 38]]}], [{"k": "grid", "x": [0, 5], "y": [0, 4], "noax": true, "polys": [{"p": [[0, 0], [5, 0], [5, 4], [0, 4]], "c": "y"}, {"p": [[0, 0], [5, 0], [3, 4]], "c": "b"}]}, {"k": "gk", "p": [["eq", "20 ÷ 2 = [?]", 38]]}], [{"k": "shape", "shapes": [{"p": [[0, 0], [5, 0], [3, 4]], "sides": ["5 cm", "", ""], "cut": [[3, 0, 3, 4, "4 cm"]]}]}, {"k": "gk", "p": [["eq", "5 × 4 = 20,   20 ÷ 2 = {b:10} square cm", 32]]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: the height of the triangle.",
+  "steps": [
+   "The triangle is half of a rectangle. The rectangle is 2 × 21 = 42 square cm.",
+   "Base times height is the rectangle: 7 × ? = 42.",
+   "So 42 ÷ 7 = 6. The height is 6 cm."
+  ],
+  "why": "Double the triangle to get the rectangle. Then divide by the base to find the other side.",
+  "say": [
+   "The triangle is half.",
+   "The rectangle is 42.",
+   "I divide by 7."
+  ],
+  "answer": "The height is 6 cm.",
+  "pic": {"fp": "1hyq2vs", "make": [["Cut out 2 equal paper triangles. Each one has an area of 21 squares.", {"k": "shape", "shapes": [{"p": [[0, 0], [7, 0], [3, 6]], "c": "o", "t": "21 squares"}, {"p": [[0, 0], [7, 0], [3, 6]], "c": "g", "t": "21 squares"}]}], ["Cut the 2nd one down from the top corner. The 2 pieces fill the corners: 2 × 21 = 42 squares.", {"k": "grid", "noax": true, "x": [0, 7], "y": [0, 6], "polys": [{"p": [[0, 0], [7, 0], [3, 6]], "c": "o"}, {"p": [[0, 0], [3, 6], [0, 6]], "c": "g"}, {"p": [[7, 0], [7, 6], [3, 6]], "c": "g"}]}], ["Take 42 square tiles. The base is 7. Put 7 tiles in the first row.", {"k": "arr", "r": 1, "c": 7, "as": "sq", "top": "7"}], ["Make more rows of 7 until all 42 tiles are used. Count the rows.", {"k": "arr", "r": 6, "c": 7, "as": "sq", "top": "7", "side": "?"}]], "see": [["Draw the triangle. The base is 7 cm. We do not know the height.", {"k": "shape", "shapes": [{"p": [[0, 0], [7, 0], [3, 6]], "c": "o", "t": "21 square cm", "sides": ["7 cm", "", ""], "cut": [[3, 0, 3, 6, "?"]]}]}], ["Draw a rectangle around it. The triangle is half, and the rectangle is 2 × 21 = 42.", {"k": "grid", "noax": true, "x": [0, 7], "y": [0, 6], "polys": [{"p": [[0, 0], [7, 0], [7, 6], [0, 6]], "c": "g", "dash": true}, {"p": [[0, 0], [7, 0], [3, 6]], "c": "o", "t": "21"}]}], ["How many rows of 7 make 42? Count in 7s: 7, 14, 21, 28, 35, 42.", {"k": "line", "lo": 0, "hi": 42, "step": 7, "lab": 7, "jumps": [[0, 7, "7"], [7, 14, "7"], [14, 21, "7"], [21, 28, "7"], [28, 35, "7"], [35, 42, "7"]]}], ["So count the rows of 7. That is the height in cm.", [{"k": "arr", "r": 6, "c": 7, "as": "sq", "top": "7", "side": "?"}, {"k": "eq", "rows": ["7 × ? = 42"]}]]]},
+  "fill": [
+   "6",
+   "6"
+  ]
  }
 }

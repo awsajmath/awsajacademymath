@@ -33,16 +33,17 @@
  "warm-1": {
   "goal": "We find: 5,349 rounded to the nearest hundred.",
   "steps": [
-   "5,349 is between 5,300 and 5,400.",
-   "Mark halfway: 5,350.",
-   "5,349 is before halfway.",
-   "5,349 is nearer 5,300 than 5,400.",
+   "Circle the hundreds digit: 3.",
+   "Underline its neighbor: 4. The neighbor decides.",
+   "Look at 4. Is it 4 or less, or 5 or more? || 4 is 4 or less. Let it rest.",
+   "The hundreds digit stays the same: 3.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 5,349 rounds to 5,300."
   ],
   "why": "5,349 is before halfway, 5,350, so it is nearer 5,300.",
   "say": [
-   "5,349 is between 5,300 and 5,400.",
-   "It is before halfway.",
+   "4 is 4 or less.",
+   "Let it rest.",
    "5,349 rounds to 5,300."
   ],
   "answer": "5,349 rounds to 5,300."
@@ -503,6 +504,14 @@
    "2 times."
   ],
   "answer": "Each Add 8 term is 2 times the Add 4 term.",
-  "keep": [{"k": "tab", "head": ["Term", "1", "2", "3", "4"], "rows": [["Add 4", "0", "4", "8", "12"], ["Add 8", "0", "8", "16", "24"]], "first": true}, [{"k": "tab", "head": ["Term", "1", "2", "3", "4"], "rows": [["Add 4", "0", "4", "8", "12"], ["Add 8", "0", "8", "16", "24"]], "first": true, "hc": [2]}, {"k": "eq", "rows": ["4 × ? = 8"]}], [{"k": "tab", "head": ["Term", "1", "2", "3", "4"], "rows": [["Add 4", "0", "4", "8", "12"], ["Add 8", "0", "8", "16", "24"]], "first": true, "hc": [3, 4]}, {"k": "eq", "rows": ["8 × 2 = 16", "12 × 2 = 24"]}], [{"k": "tab", "head": ["Term", "1", "2", "3", "4"], "rows": [["Add 4", "0", "4", "8", "12"], ["Add 8", "0", "8", "16", "24"]], "first": true}, {"k": "gk", "p": [["eq", "Add 8 term = {b:2} × Add 4 term", 36]]}]]
+  "keep": [{"k": "tab", "head": ["Term", "1", "2", "3", "4"], "rows": [["Add 4", "0", "4", "8", "12"], ["Add 8", "0", "8", "16", "24"]], "first": true}, [{"k": "tab", "head": ["Term", "1", "2", "3", "4"], "rows": [["Add 4", "0", "4", "8", "12"], ["Add 8", "0", "8", "16", "24"]], "first": true, "hc": [2]}, {"k": "eq", "rows": ["4 × ? = 8"]}], [{"k": "tab", "head": ["Term", "1", "2", "3", "4"], "rows": [["Add 4", "0", "4", "8", "12"], ["Add 8", "0", "8", "16", "24"]], "first": true, "hc": [3, 4]}, {"k": "eq", "rows": ["8 × 2 = 16", "12 × 2 = 24"]}], [{"k": "tab", "head": ["Term", "1", "2", "3", "4"], "rows": [["Add 4", "0", "4", "8", "12"], ["Add 8", "0", "8", "16", "24"]], "first": true}, {"k": "gk", "p": [["eq", "Add 8 term = {b:2} × Add 4 term", 36]]}]],
+  "pic": {"fp": "s31w03", "make": [
+    ["Term 2: take 4 cubes and 8 cubes. How many 4s make 8?", {"k": "bar", "rows": [{"n": [4, 1, "", "o"], "lab": "Add 4"}, {"n": [8, 1, "", "g"], "lab": "Add 8", "under": [[0, 3, "4"], [4, 7, "4"]]}]}],
+    ["Term 3: take 8 cubes and 16 cubes. How many 8s make 16?", {"k": "bar", "rows": [{"n": [8, 1, "", "o"], "lab": "Add 4"}, {"n": [16, 1, "", "g"], "lab": "Add 8", "under": [[0, 7, "8"], [8, 15, "8"]]}]}],
+    ["Term 4: take 12 cubes and 24 cubes. Is it the same number of times?", {"k": "bar", "rows": [{"n": [12, 1, "", "o"], "lab": "Add 4"}, {"n": [24, 1, "", "g"], "lab": "Add 8", "under": [[0, 11, "12"], [12, 23, "12"]]}]}]], "see": [
+    ["Write the 2 patterns in a table. Both start at 0.", {"k": "tab", "rows": [["Add 4", "0", "4", "8", "12"], ["Add 8", "0", "8", "16", "24"]], "head": ["Term", "1", "2", "3", "4"], "first": true}],
+    ["Look down the column for Term 2: 4 and 8. 4 times what is 8?", [{"k": "tab", "rows": [["Add 4", "0", "4", "8", "12"], ["Add 8", "0", "8", "16", "24"]], "head": ["Term", "1", "2", "3", "4"], "first": true, "hc": [2], "side": [[0, 1, "× ?"]]}, {"k": "eq", "rows": ["4 × ? = 8"]}]],
+    ["Test the same number with Term 3 and Term 4.", [{"k": "tab", "rows": [["Add 4", "0", "4", "8", "12"], ["Add 8", "0", "8", "16", "24"]], "head": ["Term", "1", "2", "3", "4"], "first": true, "hc": [3, 4], "side": [[0, 1, "× ?"]]}, {"k": "eq", "rows": ["8 × ? = 16", "12 × ? = 24"]}]],
+    ["So write the number that works in every column.", [{"k": "tab", "rows": [["Add 4", "0", "4", "8", "12"], ["Add 8", "0", "8", "16", "24"]], "head": ["Term", "1", "2", "3", "4"], "first": true, "side": [[0, 1, "× ?"]]}, {"k": "eq", "rows": ["Add 8 term = ? × Add 4 term"], "size": 30}]]]}
  }
 }

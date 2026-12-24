@@ -440,22 +440,22 @@
   "answer": "Circle the 2 coins of 25 dh."
  },
  "exit-0": {
-  "goal": "We find: coins that make 35 dh.",
+  "goal": "We find: coins that make 45 dh.",
   "steps": [
    "Start with the biggest coin that fits: 25 dh.",
-   "35 is 10 more: add a 10 dh coin.",
-   "Check: 25, 35.",
-   "So circle 25 dh and 10 dh."
+   "45 is 20 more: add two 10 dh coins.",
+   "Check: 25, 35, 45.",
+   "So circle 25 dh, 10 dh and 10 dh."
   ],
-  "why": "25 + 10 = 35, so the 2 coins make 35 dh.",
+  "why": "25 + 10 + 10 = 45, so the 3 coins make 45 dh.",
   "say": [
    "Biggest first: 25.",
-   "Count on 10.",
-   "25 and 10 make 35."
+   "Count on 10, then 10.",
+   "25, 35, 45."
   ],
-  "answer": "Circle 25 dh and 10 dh.",
+  "answer": "Circle 25 dh, 10 dh and 10 dh.",
   "note": "Exit answer key is empty; the guide gives 25 + 10 (or 25 + 5 + 5).",
-  "keep": [{"k": "own", "crop": [-6, -6, 550, 170], "marks": [["ring", 0, 0, 110, 110], ["t", 55, 140, "25", "k", 32]]}, {"k": "own", "crop": [-6, -6, 550, 170], "marks": [["ring", 0, 0, 110, 110], ["ring", 118, 3, 103, 104], ["t", 55, 140, "25", "k", 32], ["t", 112, 140, "+", "k", 32], ["t", 170, 140, "10", "k", 32]]}, {"k": "own", "crop": [-6, -6, 550, 170], "marks": [["ring", 0, 0, 110, 110], ["ring", 118, 3, 103, 104], ["t", 55, 140, "25", "k", 34], ["t", 170, 140, "35", "k", 34]]}, [{"k": "own", "h": 150, "marks": [["ring", 0, 0, 110, 110], ["ring", 118, 3, 103, 104]]}, {"k": "gk", "p": [["eq", "25 dh + 10 dh = {b:35 dh}", 36]]}]]
+  "keep": [{"k": "gk", "p": [["mon", ["c25"]]]}, {"k": "gk", "p": [["mon", ["c25", "c10", "c10"]]]}, [{"k": "gk", "p": [["mon", ["c25", "c10", "c10"]]]}, {"k": "gk", "p": [["trk", ["25", "35", "45"], {"j": "+10"}]]}], [{"k": "gk", "p": [["mon", ["c25", "c10", "c10"]]]}, {"k": "gk", "p": [["eq", "25 + 10 + 10 = {b:45} dh", 36]]}]]
  },
  "youdo-4": {
   "goal": "We find: 2 ways to make 20 dh.",

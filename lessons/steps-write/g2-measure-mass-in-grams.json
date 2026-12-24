@@ -287,7 +287,8 @@
    "The ones stay the same.",
    "52 + 40 = 92."
   ],
-  "answer": "52 + 40 = 92."
+  "answer": "52 + 40 = 92.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 5, 2, {"a": [0, 4, 0]}], ["eq", "5 tens + 4 tens = {b:9} tens", 30]]}, {"k": "gk", "p": [["b10", 0, 5, 2, {"a": [0, 4, 0]}], ["eq", "9 tens and {r:2} ones", 30]]}, {"k": "gk", "p": [["nl", 50, 100, 10, {"j": [[52, 62, "+10"], [62, 72, "+10"], [72, 82, "+10"], [82, 92, "+10"]], "m": {"52": "r", "92": "b"}, "l": [60, 70, 80, 100]}], ["eq", "52 + 40 = {b:92}", 38]]}]
  },
  "pre-1": {
   "goal": "We find: 100, 150, 200, ?, ?",
@@ -414,7 +415,7 @@
     ["Put 3 equal boxes on one side. Put 100 g and 50 g on the other side.", {"k": "own"}],
     ["Take counters. Each counter is 10 g. Take 10 for 100 g and 5 for 50 g. How many g?", {"k": "gk", "p": [["cu", [[10, "o"]], {"per": 11, "lab": "100 g"}], ["cu", [[5, "g"]], {"per": 11, "lab": "50 g"}]]}],
     ["That is 150 g. Take 3 cups, 1 for each box.", {"k": "gk", "p": [["cu", [[10, "o"], [5, "g"]], {"per": 15, "lab": "150 g"}], ["grp", 3, 0, {"lab": "box"}]]}],
-    ["Put 1 counter in each cup. Go round again until no counters are left.", {"k": "gk", "p": [["cu", [[7, "o"], [5, "g"]], {"per": 15, "lab": "12 left to share"}], ["grp", 3, 1, {"lab": "box", "c": ["o", "o", "o"]}]]}]
+    ["Put 1 counter in each cup. Go around again until no counters are left.", {"k": "gk", "p": [["cu", [[7, "o"], [5, "g"]], {"per": 15, "lab": "12 left to share"}], ["grp", 3, 1, {"lab": "box", "c": ["o", "o", "o"]}]]}]
    ],
    "see": [
     ["Look at the balance. It is level. 3 equal boxes have the same mass as 100 g and 50 g.", {"k": "own"}],

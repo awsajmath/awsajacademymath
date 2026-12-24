@@ -130,7 +130,7 @@ _NOTES = {
           student="“6 × 10 = 60. 60 − 6 = 54. 6 × 9 = 54.”", tools=[ARR10(6), ARR_T(6, 9)]),
     ],
     "wedo": [
-        N("In this problem we share into 9 groups.", "27 fish shared into 9 tanks: 3 in each, because 9 × 3 = 27.", ["Draw 1 fish in each tank.", "Go round again.", "Stop at 27."],
+        N("In this problem we share into 9 groups.", "27 fish shared into 9 tanks: 3 in each, because 9 × 3 = 27.", ["Draw 1 fish in each tank.", "Go around again.", "Stop at 27."],
           "Pre-teach “tank”, “each”. Frame: “Each tank has ___.”", "27 counters and 9 cups.", "Writing 9. Response: “How many in EACH tank?”",
           tools=[BAR_T(27, 9, 3)]),
         N("In this problem we write a fact family.", "3 rows of 9 = 27, 9 columns of 3 = 27; 27 ÷ 3 = 9, 27 ÷ 9 = 3.",
@@ -190,7 +190,7 @@ _SUP = {
           "“9 is 1 less than 10. Each row has 1 too many, so we take away 1 group of 6.”", "Try 2 × 9 first: 20 − 2 = 18.", [ARR10(6)]),
     ],
     "wedo": [
-        S(["Put 9 cups on the table.", "Share 27 counters, 1 in each cup, round and round.", "Count 1 cup: 3."],
+        S(["Put 9 cups on the table.", "Share 27 counters, 1 in each cup, around and around.", "Count 1 cup: 3."],
           ["Draw 9 circles for the tanks.", "Draw 1 dot in each, then again, until 27.", "Count the dots in 1 circle."],
           "“We share 27 into 9 equal groups. 9 × 3 = 27, so each tank has 3.”", "Share 9 counters into 9 cups first.", [BAR_T(27, 9, 3), EQG_T(9, 3)]),
         S(["Make 3 rows of 9 counters.", "Say: 3 rows of 9 = 27. 9 columns of 3 = 27.", "Share the 27 back into 3 rows, then into 9 columns."],
@@ -251,7 +251,7 @@ L["warm4_guides"] = [
        support=S(["Make 75 and 18 with tens and ones.", "Put the ones together: 13.", "Exchange 10 ones for 1 ten.", "Count: 9 tens and 3 ones."],
                  ["Draw a number line.", "Jump 10 from 75 to 85.", "Jump 8 from 85 to 93."],
                  "“13 ones is 1 ten and 3 ones, so we exchange.”", "Try 75 + 10 first, then add 8.", [{"k": "column", "op": "+", "a": 75, "b": 18}])),
-    gd(intro="In this box we find a time.", steps=["Start at 4:15.", "30 minutes: the minute hand goes half way round.", "Write 4:45."],
+    gd(intro="In this box we find a time.", steps=["Start at 4:15.", "30 minutes: the minute hand goes half way around.", "Write 4:45."],
        point="30 minutes is half an hour. 15 + 30 = 45 minutes past 4.", ell="Frame: “30 minutes after 4:15 is ___.”", tier2="Give a clock with hands to move.",
        watch="Writing 4:30 or 5:15. Response: “Add 30 minutes to the minutes: 15 + 30.”", tools=[{"k": "clock", "time": "4:15", "to": "4:45"}],
        support=S(["Set a clock to 4:15.", "Move the minute hand on 30 minutes, 5 at a time.", "Read the time: 4:45."], ["Draw a time line from 4:15.", "Jump 30 minutes.", "Write 4:45."],

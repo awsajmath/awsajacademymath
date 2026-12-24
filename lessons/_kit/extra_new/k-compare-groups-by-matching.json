@@ -1,0 +1,1098 @@
+{
+ "id": "K_Compare_groups_by_matching",
+ "module": "k_compare_groups_by_matching",
+ "items": [
+  {
+   "for": "wedo-4",
+   "k": 8,
+   "item": "dict(prompt=\"5 children get on a small bus. The bus has 6 seats. Draw lines. Can each child sit?\", svg=match(\"child\", 5, \"seat\", 6), work=YN,\n             a=\"Yes (1 seat is left over)\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;objects&quot;, &quot;items&quot;: [{&quot;kind&quot;: &quot;teddy&quot;, &quot;n&quot;: 5}, {&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 6}]}]\"></div><h4>Introduce</h4><p>In this problem we match children to seats.</p><h4>Teaching point</h4><p>5 children, 6 seats: each child sits, 1 seat is empty.</p><h4>How to do it</h4><ol><li>Draw 1 line from each child.</li><li>Check every child has a seat.</li><li>Circle Yes.</li></ol><h4>Teacher words</h4><p>“Draw 1 line from each child to a seat.”</p><h4>ELL access</h4><p>Students say: “*Match* means 1 with 1. / 1 seat is empty. | Each child / can sit. / I circle [Yes].”</p><h4>Tier 2-3 access</h4><p>Act it out: 2 children and 3 chairs first. Ask, can each child sit?</p><h4>Watch for</h4><p>Circling No because a seat is empty. Response: “Does each child have a seat?”</p><h4>If stuck</h4><p>Reteach the prerequisite: 1 to 1 matching. Act it out with children and chairs.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;objects&quot;, &quot;items&quot;: [{&quot;kind&quot;: &quot;teddy&quot;, &quot;n&quot;: 5}, {&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 6}]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put out 5 cubes for the children and 6 counters for the seats.</li><li>Push 1 counter next to each cube for the children.</li><li>Look for any left over.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;matchline&quot;, &quot;a&quot;: 5, &quot;b&quot;: 6, &quot;kind_a&quot;: &quot;cube&quot;, &quot;kind_b&quot;: &quot;counter&quot;, &quot;mode&quot;: &quot;objects&quot;}]\"></div><h5>Visual</h5><ol><li>Put a finger on the first child.</li><li>Draw a line to 1 seat.</li><li>Do the same for each child.</li><li>Look for any left over.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;matchline&quot;, &quot;a&quot;: 5, &quot;b&quot;: 6, &quot;kind_a&quot;: &quot;counter&quot;, &quot;kind_b&quot;: &quot;counter&quot;, &quot;spread&quot;: &quot;even&quot;, &quot;mode&quot;: &quot;objects&quot;}]\"></div><h5>Teacher words</h5><p>“1 line, 1 each. Are any children left over?”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;matchline&quot;, &quot;a&quot;: 5, &quot;b&quot;: 6, &quot;kind_a&quot;: &quot;teddy&quot;, &quot;kind_b&quot;: &quot;cube&quot;, &quot;mode&quot;: &quot;objects&quot;}, {&quot;k&quot;: &quot;objects&quot;, &quot;items&quot;: [{&quot;kind&quot;: &quot;teddy&quot;, &quot;n&quot;: 5}, {&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 6}]}, {&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [5, 6]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: can each child sit?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;yes&quot;, &quot;correct_when&quot;: &quot;Shows yes (card or thumb up): Yes (1 seat is left over)&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;matchline&quot;, &quot;a&quot;: 5, &quot;b&quot;: 6, &quot;kind_a&quot;: &quot;teddy&quot;, &quot;kind_b&quot;: &quot;cube&quot;, &quot;mode&quot;: &quot;objects&quot;}, &quot;key&quot;: &quot;wedo-4&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: can each child sit?",
+    "steps": [
+     "There are 5 children and 6 seats.",
+     "Draw 1 line from each child to 1 seat.",
+     "Look for a child with no line.",
+     "So circle Yes. Each child has 1 seat. 1 seat is left over."
+    ],
+    "why": "Each child needs only 1 seat. It is OK when seats are left over.",
+    "say": [
+     "1 seat for each child.",
+     "Every child has a line.",
+     "1 left over is OK."
+    ],
+    "answer": "Yes. Each child has 1 seat. 1 seat is left over.",
+    "pic": {
+     "make": [
+      [
+       "Put 5 cubes in a row for the children.",
+       {
+        "k": "own",
+        "crop": [
+         -120,
+         0,
+         722,
+         260
+        ],
+        "marks": [
+         [
+          "fill",
+          -130,
+          -10,
+          762,
+          300,
+          "w"
+         ],
+         [
+          "t",
+          -62,
+          45,
+          "children",
+          "k",
+          24
+         ],
+         [
+          "fill",
+          32,
+          26,
+          38,
+          38,
+          "b"
+         ],
+         [
+          "fill",
+          32,
+          26,
+          38,
+          38,
+          "b"
+         ],
+         [
+          "path",
+          "M32,26 h38 v38 h-38 Z",
+          "k"
+         ],
+         [
+          "fill",
+          132,
+          26,
+          38,
+          38,
+          "b"
+         ],
+         [
+          "fill",
+          132,
+          26,
+          38,
+          38,
+          "b"
+         ],
+         [
+          "path",
+          "M132,26 h38 v38 h-38 Z",
+          "k"
+         ],
+         [
+          "fill",
+          232,
+          26,
+          38,
+          38,
+          "b"
+         ],
+         [
+          "fill",
+          232,
+          26,
+          38,
+          38,
+          "b"
+         ],
+         [
+          "path",
+          "M232,26 h38 v38 h-38 Z",
+          "k"
+         ],
+         [
+          "fill",
+          332,
+          26,
+          38,
+          38,
+          "b"
+         ],
+         [
+          "fill",
+          332,
+          26,
+          38,
+          38,
+          "b"
+         ],
+         [
+          "path",
+          "M332,26 h38 v38 h-38 Z",
+          "k"
+         ],
+         [
+          "fill",
+          432,
+          26,
+          38,
+          38,
+          "b"
+         ],
+         [
+          "fill",
+          432,
+          26,
+          38,
+          38,
+          "b"
+         ],
+         [
+          "path",
+          "M432,26 h38 v38 h-38 Z",
+          "k"
+         ]
+        ]
+       }
+      ],
+      [
+       "Put out 6 counters for the seats.",
+       {
+        "k": "own",
+        "crop": [
+         -120,
+         0,
+         722,
+         260
+        ],
+        "marks": [
+         [
+          "fill",
+          -130,
+          -10,
+          762,
+          300,
+          "w"
+         ],
+         [
+          "t",
+          -62,
+          45,
+          "children",
+          "k",
+          24
+         ],
+         [
+          "t",
+          -62,
+          215,
+          "seats",
+          "k",
+          24
+         ],
+         [
+          "fill",
+          32,
+          26,
+          38,
+          38,
+          "b"
+         ],
+         [
+          "fill",
+          32,
+          26,
+          38,
+          38,
+          "b"
+         ],
+         [
+          "path",
+          "M32,26 h38 v38 h-38 Z",
+          "k"
+         ],
+         [
+          "fill",
+          132,
+          26,
+          38,
+          38,
+          "b"
+         ],
+         [
+          "fill",
+          132,
+          26,
+          38,
+          38,
+          "b"
+         ],
+         [
+          "path",
+          "M132,26 h38 v38 h-38 Z",
+          "k"
+         ],
+         [
+          "fill",
+          232,
+          26,
+          38,
+          38,
+          "b"
+         ],
+         [
+          "fill",
+          232,
+          26,
+          38,
+          38,
+          "b"
+         ],
+         [
+          "path",
+          "M232,26 h38 v38 h-38 Z",
+          "k"
+         ],
+         [
+          "fill",
+          332,
+          26,
+          38,
+          38,
+          "b"
+         ],
+         [
+          "fill",
+          332,
+          26,
+          38,
+          38,
+          "b"
+         ],
+         [
+          "path",
+          "M332,26 h38 v38 h-38 Z",
+          "k"
+         ],
+         [
+          "fill",
+          432,
+          26,
+          38,
+          38,
+          "b"
+         ],
+         [
+          "fill",
+          432,
+          26,
+          38,
+          38,
+          "b"
+         ],
+         [
+          "path",
+          "M432,26 h38 v38 h-38 Z",
+          "k"
+         ],
+         [
+          "path",
+          "M33,215 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 M35,215 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 M37,215 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0 M39,215 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0 M41,215 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 M43,215 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0 M45,215 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M47,215 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 M49,215 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0",
+          "r"
+         ],
+         [
+          "path",
+          "M133,215 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 M135,215 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 M137,215 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0 M139,215 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0 M141,215 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 M143,215 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0 M145,215 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M147,215 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 M149,215 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0",
+          "r"
+         ],
+         [
+          "path",
+          "M233,215 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 M235,215 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 M237,215 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0 M239,215 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0 M241,215 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 M243,215 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0 M245,215 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M247,215 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 M249,215 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0",
+          "r"
+         ],
+         [
+          "path",
+          "M333,215 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 M335,215 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 M337,215 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0 M339,215 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0 M341,215 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 M343,215 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0 M345,215 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M347,215 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 M349,215 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0",
+          "r"
+         ],
+         [
+          "path",
+          "M433,215 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 M435,215 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 M437,215 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0 M439,215 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0 M441,215 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 M443,215 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0 M445,215 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M447,215 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 M449,215 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0",
+          "r"
+         ],
+         [
+          "path",
+          "M533,215 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 M535,215 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 M537,215 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0 M539,215 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0 M541,215 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 M543,215 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0 M545,215 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M547,215 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 M549,215 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0",
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "Push 1 counter under the first cube.",
+       {
+        "k": "own",
+        "crop": [
+         -120,
+         0,
+         722,
+         260
+        ],
+        "marks": [
+         [
+          "fill",
+          -130,
+          -10,
+          762,
+          300,
+          "w"
+         ],
+         [
+          "t",
+          -62,
+          45,
+          "children",
+          "k",
+          24
+         ],
+         [
+          "t",
+          -62,
+          215,
+          "seats",
+          "k",
+          24
+         ],
+         [
+          "fill",
+          32,
+          26,
+          38,
+          38,
+          "b"
+         ],
+         [
+          "fill",
+          32,
+          26,
+          38,
+          38,
+          "b"
+         ],
+         [
+          "path",
+          "M32,26 h38 v38 h-38 Z",
+          "k"
+         ],
+         [
+          "fill",
+          132,
+          26,
+          38,
+          38,
+          "b"
+         ],
+         [
+          "fill",
+          132,
+          26,
+          38,
+          38,
+          "b"
+         ],
+         [
+          "path",
+          "M132,26 h38 v38 h-38 Z",
+          "k"
+         ],
+         [
+          "fill",
+          232,
+          26,
+          38,
+          38,
+          "b"
+         ],
+         [
+          "fill",
+          232,
+          26,
+          38,
+          38,
+          "b"
+         ],
+         [
+          "path",
+          "M232,26 h38 v38 h-38 Z",
+          "k"
+         ],
+         [
+          "fill",
+          332,
+          26,
+          38,
+          38,
+          "b"
+         ],
+         [
+          "fill",
+          332,
+          26,
+          38,
+          38,
+          "b"
+         ],
+         [
+          "path",
+          "M332,26 h38 v38 h-38 Z",
+          "k"
+         ],
+         [
+          "fill",
+          432,
+          26,
+          38,
+          38,
+          "b"
+         ],
+         [
+          "fill",
+          432,
+          26,
+          38,
+          38,
+          "b"
+         ],
+         [
+          "path",
+          "M432,26 h38 v38 h-38 Z",
+          "k"
+         ],
+         [
+          "path",
+          "M33,100 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 M35,100 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 M37,100 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0 M39,100 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0 M41,100 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 M43,100 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0 M45,100 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M47,100 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 M49,100 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0",
+          "r"
+         ],
+         [
+          "path",
+          "M133,215 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 M135,215 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 M137,215 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0 M139,215 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0 M141,215 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 M143,215 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0 M145,215 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M147,215 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 M149,215 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0",
+          "r"
+         ],
+         [
+          "path",
+          "M233,215 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 M235,215 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 M237,215 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0 M239,215 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0 M241,215 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 M243,215 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0 M245,215 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M247,215 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 M249,215 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0",
+          "r"
+         ],
+         [
+          "path",
+          "M333,215 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 M335,215 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 M337,215 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0 M339,215 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0 M341,215 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 M343,215 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0 M345,215 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M347,215 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 M349,215 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0",
+          "r"
+         ],
+         [
+          "path",
+          "M433,215 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 M435,215 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 M437,215 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0 M439,215 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0 M441,215 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 M443,215 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0 M445,215 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M447,215 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 M449,215 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0",
+          "r"
+         ],
+         [
+          "path",
+          "M533,215 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 M535,215 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 M537,215 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0 M539,215 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0 M541,215 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 M543,215 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0 M545,215 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M547,215 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 M549,215 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0",
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "Do the rest. Does every cube get a counter?",
+       {
+        "k": "own",
+        "crop": [
+         -120,
+         0,
+         722,
+         260
+        ],
+        "marks": [
+         [
+          "fill",
+          -130,
+          -10,
+          762,
+          300,
+          "w"
+         ],
+         [
+          "t",
+          -62,
+          45,
+          "children",
+          "k",
+          24
+         ],
+         [
+          "t",
+          -62,
+          215,
+          "seats",
+          "k",
+          24
+         ],
+         [
+          "fill",
+          32,
+          26,
+          38,
+          38,
+          "b"
+         ],
+         [
+          "fill",
+          32,
+          26,
+          38,
+          38,
+          "b"
+         ],
+         [
+          "path",
+          "M32,26 h38 v38 h-38 Z",
+          "k"
+         ],
+         [
+          "fill",
+          132,
+          26,
+          38,
+          38,
+          "b"
+         ],
+         [
+          "fill",
+          132,
+          26,
+          38,
+          38,
+          "b"
+         ],
+         [
+          "path",
+          "M132,26 h38 v38 h-38 Z",
+          "k"
+         ],
+         [
+          "fill",
+          232,
+          26,
+          38,
+          38,
+          "b"
+         ],
+         [
+          "fill",
+          232,
+          26,
+          38,
+          38,
+          "b"
+         ],
+         [
+          "path",
+          "M232,26 h38 v38 h-38 Z",
+          "k"
+         ],
+         [
+          "fill",
+          332,
+          26,
+          38,
+          38,
+          "b"
+         ],
+         [
+          "fill",
+          332,
+          26,
+          38,
+          38,
+          "b"
+         ],
+         [
+          "path",
+          "M332,26 h38 v38 h-38 Z",
+          "k"
+         ],
+         [
+          "fill",
+          432,
+          26,
+          38,
+          38,
+          "b"
+         ],
+         [
+          "fill",
+          432,
+          26,
+          38,
+          38,
+          "b"
+         ],
+         [
+          "path",
+          "M432,26 h38 v38 h-38 Z",
+          "k"
+         ],
+         [
+          "path",
+          "M33,100 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 M35,100 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 M37,100 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0 M39,100 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0 M41,100 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 M43,100 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0 M45,100 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M47,100 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 M49,100 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0",
+          "r"
+         ],
+         [
+          "path",
+          "M133,100 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 M135,100 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 M137,100 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0 M139,100 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0 M141,100 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 M143,100 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0 M145,100 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M147,100 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 M149,100 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0",
+          "r"
+         ],
+         [
+          "path",
+          "M233,100 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 M235,100 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 M237,100 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0 M239,100 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0 M241,100 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 M243,100 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0 M245,100 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M247,100 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 M249,100 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0",
+          "r"
+         ],
+         [
+          "path",
+          "M333,100 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 M335,100 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 M337,100 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0 M339,100 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0 M341,100 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 M343,100 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0 M345,100 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M347,100 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 M349,100 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0",
+          "r"
+         ],
+         [
+          "t",
+          451,
+          100,
+          "?",
+          "b",
+          30
+         ],
+         [
+          "path",
+          "M433,215 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 M435,215 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 M437,215 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0 M439,215 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0 M441,215 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 M443,215 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0 M445,215 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M447,215 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 M449,215 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0",
+          "r"
+         ],
+         [
+          "path",
+          "M533,215 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 M535,215 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0 M537,215 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0 M539,215 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0 M541,215 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 M543,215 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0 M545,215 a6,6 0 1,0 12,0 a6,6 0 1,0 -12,0 M547,215 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0 M549,215 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0",
+          "r"
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read it two times. Teacher reads, class says it back. Point to the children, then the seats.",
+       {
+        "k": "own",
+        "crop": [
+         -6,
+         -2,
+         614,
+         262
+        ],
+        "marks": [
+         [
+          "path",
+          "M3,3 h499 v84.7 h-499 Z",
+          "b"
+         ],
+         [
+          "path",
+          "M3,172.3 h596 v82 h-596 Z",
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "Start at the first child. Draw 1 line to 1 seat.",
+       {
+        "k": "own",
+        "crop": [
+         -6,
+         -2,
+         614,
+         262
+        ],
+        "marks": [
+         [
+          "line",
+          51,
+          87.7,
+          51,
+          170.3,
+          "g"
+         ]
+        ]
+       }
+      ],
+      [
+       "Do the next 3 children. Draw 1 line from each.",
+       {
+        "k": "own",
+        "crop": [
+         -6,
+         -2,
+         614,
+         262
+        ],
+        "marks": [
+         [
+          "line",
+          51,
+          87.7,
+          51,
+          170.3,
+          "g"
+         ],
+         [
+          "line",
+          151,
+          87.7,
+          151,
+          170.3,
+          "g"
+         ],
+         [
+          "line",
+          251,
+          87.7,
+          251,
+          170.3,
+          "g"
+         ],
+         [
+          "line",
+          351,
+          87.7,
+          351,
+          170.3,
+          "g"
+         ]
+        ]
+       }
+      ],
+      [
+       "Now do the last child. Is there a seat for this child?",
+       {
+        "k": "own",
+        "crop": [
+         -6,
+         -2,
+         614,
+         262
+        ],
+        "marks": [
+         [
+          "line",
+          51,
+          87.7,
+          51,
+          170.3,
+          "g"
+         ],
+         [
+          "line",
+          151,
+          87.7,
+          151,
+          170.3,
+          "g"
+         ],
+         [
+          "line",
+          251,
+          87.7,
+          251,
+          170.3,
+          "g"
+         ],
+         [
+          "line",
+          351,
+          87.7,
+          351,
+          170.3,
+          "g"
+         ],
+         [
+          "path",
+          "M405,3 h92 v84.7 h-92 Z",
+          "b"
+         ],
+         [
+          "t",
+          451,
+          129,
+          "?",
+          "b",
+          36
+         ]
+        ]
+       }
+      ],
+      [
+       "So circle Yes or No.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -6,
+          -2,
+          614,
+          262
+         ],
+         "marks": [
+          [
+           "line",
+           51,
+           87.7,
+           51,
+           170.3,
+           "g"
+          ],
+          [
+           "line",
+           151,
+           87.7,
+           151,
+           170.3,
+           "g"
+          ],
+          [
+           "line",
+           251,
+           87.7,
+           251,
+           170.3,
+           "g"
+          ],
+          [
+           "line",
+           351,
+           87.7,
+           351,
+           170.3,
+           "g"
+          ],
+          [
+           "t",
+           451,
+           129,
+           "?",
+           "b",
+           36
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "t",
+           "Can each child sit?",
+           "k",
+           28
+          ],
+          [
+           "opt",
+           [
+            "Yes",
+            "No"
+           ]
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "crop": [
+        -6,
+        -2,
+        614,
+        262
+       ],
+       "marks": [
+        [
+         "path",
+         "M3,3 h499 v84.7 h-499 Z",
+         "b"
+        ],
+        [
+         "path",
+         "M3,172.3 h596 v82 h-596 Z",
+         "r"
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -6,
+        -2,
+        614,
+        262
+       ],
+       "marks": [
+        [
+         "line",
+         51,
+         87.7,
+         51,
+         170.3,
+         "g"
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -6,
+        -2,
+        614,
+        262
+       ],
+       "marks": [
+        [
+         "line",
+         51,
+         87.7,
+         51,
+         170.3,
+         "g"
+        ],
+        [
+         "line",
+         151,
+         87.7,
+         151,
+         170.3,
+         "g"
+        ],
+        [
+         "line",
+         251,
+         87.7,
+         251,
+         170.3,
+         "g"
+        ],
+        [
+         "line",
+         351,
+         87.7,
+         351,
+         170.3,
+         "g"
+        ],
+        [
+         "path",
+         "M405,3 h92 v84.7 h-92 Z",
+         "b"
+        ],
+        [
+         "t",
+         451,
+         129,
+         "?",
+         "b",
+         36
+        ]
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "crop": [
+         -6,
+         -2,
+         614,
+         262
+        ],
+        "marks": [
+         [
+          "line",
+          51,
+          87.7,
+          51,
+          170.3,
+          "g"
+         ],
+         [
+          "line",
+          151,
+          87.7,
+          151,
+          170.3,
+          "g"
+         ],
+         [
+          "line",
+          251,
+          87.7,
+          251,
+          170.3,
+          "g"
+         ],
+         [
+          "line",
+          351,
+          87.7,
+          351,
+          170.3,
+          "g"
+         ],
+         [
+          "line",
+          451,
+          87.7,
+          451,
+          170.3,
+          "g"
+         ]
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "t",
+          "Can each child sit?",
+          "k",
+          28
+         ],
+         [
+          "opt",
+          [
+           "Yes",
+           "No"
+          ]
+         ]
+        ]
+       }
+      ]
+     ],
+     "fp": "527021"
+    }
+   },
+   "g3": {
+    "say": "Let's match children to seats.",
+    "ask": "Can each child sit?",
+    "right": "Yes (1 seat is left over)",
+    "mistake": "Circles No because a seat is empty."
+   },
+   "materials": "5 linking cubes, 6 counters"
+  }
+ ]
+}

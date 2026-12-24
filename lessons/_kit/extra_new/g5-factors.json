@@ -1,0 +1,494 @@
+{
+ "id": "G5_Factors",
+ "module": "g5_factors",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Circle Yes or No: 7 is a factor of 28. Complete the sentence.\",\n             work=yes_no() + S(\"□ is a factor of □ because □ × □ = □.\"), a=\"Yes. 7 is a factor of 28 because 7 × 4 = 28.\",\n             notes=\"Partners say the stem. Then the ÷ stem: “7 is a factor of 28 because 28 ÷ 7 = 4.” Then: “7 is a factor of 28 because 28 is in the 7 times table.”\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 4, &quot;cols&quot;: 7, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 7, &quot;hit&quot;: [4, 7]}]\"></div><h4>Introduce</h4><p>In this problem we show that 7 is a factor of 28.</p><h4>Teaching point</h4><p>Justify a factor with the stem.</p><h4>How to do it</h4><ol><li>A factor divides exactly.</li><li>7 × 4 = 28.</li><li>So 7 is a factor of 28.</li></ol><h4>Teacher words</h4><p>“How do you know 7 is a factor of 28?”</p><h4>Students say</h4><p>“A factor divides exactly. 7 × 4 = 28. So 7 is a factor of 28.”</p><h4>ELL access</h4><p>Students say: “A *factor* divides exactly. | 7 × [4] = 28. / So 7 [is] a factor of 28.” Stem strip on the desk. Choral, then partner.</p><h4>Tier 2-3 access</h4><p>Choice of 2: 7 × 4 or 7 × 5, which makes 28?</p><h4>Watch for</h4><p>Saying “28 is a factor of 7”. “The factor divides the number exactly: 28 ÷ 7 = 4.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 4, &quot;cols&quot;: 7, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 7, &quot;hit&quot;: [4, 7]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Take 28 counters.</li><li>Share into 7 rows: 4 in each, none left.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 28, &quot;rows&quot;: 7}]\"></div><h5>Visual</h5><ol><li>Draw 7 rows of 4 dots.</li><li>7 × 4 = 28, so 7 is a factor.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 4, &quot;cols&quot;: 7, &quot;showTotal&quot;: true}]\"></div><h5>Teacher words</h5><p>“7 divides 28 exactly, so 7 is a factor of 28.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;factorpairs&quot;, &quot;n&quot;: 28}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 4, &quot;cols&quot;: 7, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 7, &quot;hit&quot;: [4, 7]}]\"></div>",
+   "steps": {
+    "goal": "We decide: is 7 a factor of 28?",
+    "steps": [
+     "A factor divides with no remainder.",
+     "Count in 7s: 7, 14, 21, 28.",
+     "We land on 28 after 4 jumps.",
+     "So circle Yes: 7 × 4 = 28."
+    ],
+    "why": "28 ÷ 7 = 4 with no remainder.",
+    "say": [
+     "A factor divides exactly.",
+     "7 is a factor of 28."
+    ],
+    "answer": "Yes. 7 × 4 = 28.",
+    "pic": {
+     "fp": "13k7ww3",
+     "make": [
+      [
+       "Take 28 counters.",
+       {
+        "k": "arr",
+        "r": 2,
+        "c": 14
+       }
+      ],
+      [
+       "Share them into 7 equal rows. How many are in each row?",
+       {
+        "k": "arr",
+        "r": 7,
+        "c": 4,
+        "side": "7",
+        "top": "?"
+       }
+      ],
+      [
+       "Look for counters left over. Are all 28 counters in the rows?",
+       "="
+      ]
+     ],
+     "see": [
+      [
+       "Draw a bar for 28. Cut it into 7 equal parts.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "top": "28",
+          "n": [
+           7,
+           4,
+           "",
+           "o"
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Jump in 7s on a number line. Look at 28.",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 28,
+        "step": 1,
+        "lab": 7,
+        "jumps": [
+         [
+          0,
+          7,
+          "7"
+         ],
+         [
+          7,
+          14,
+          "7"
+         ],
+         [
+          14,
+          21,
+          "7"
+         ],
+         [
+          21,
+          28,
+          "7"
+         ]
+        ],
+        "pts": [
+         [
+          28,
+          "28",
+          "b"
+         ]
+        ]
+       }
+      ],
+      [
+       "The jumps land on 28. Count the jumps. This is the number in 7 × ? = 28.",
+       [
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 28,
+         "step": 1,
+         "lab": 7,
+         "jumps": [
+          [
+           0,
+           7,
+           "7"
+          ],
+          [
+           7,
+           14,
+           "7"
+          ],
+          [
+           14,
+           21,
+           "7"
+          ],
+          [
+           21,
+           28,
+           "7"
+          ]
+         ],
+         "pts": [
+          [
+           28,
+           "28",
+           "b"
+          ]
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "7 × ? = 28"
+         ]
+        }
+       ]
+      ],
+      [
+       "So circle Yes or No. Then finish the sentence.",
+       {
+        "k": "eq",
+        "rows": [
+         "? is a factor of ?",
+         "because ? × ? = ?"
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "top": "28",
+         "n": [
+          7,
+          4,
+          "",
+          "o"
+         ]
+        }
+       ]
+      },
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 28,
+       "step": 1,
+       "lab": 7,
+       "jumps": [
+        [
+         0,
+         7,
+         "7"
+        ],
+        [
+         7,
+         14,
+         "7"
+        ],
+        [
+         14,
+         21,
+         "7"
+        ],
+        [
+         21,
+         28,
+         "7"
+        ]
+       ],
+       "pts": [
+        [
+         28,
+         "28",
+         "b"
+        ]
+       ]
+      },
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 28,
+       "step": 1,
+       "lab": 7,
+       "jumps": [
+        [
+         0,
+         7,
+         "7"
+        ],
+        [
+         7,
+         14,
+         "7"
+        ],
+        [
+         14,
+         21,
+         "7"
+        ],
+        [
+         21,
+         28,
+         "7"
+        ]
+       ],
+       "pts": [
+        [
+         28,
+         "28",
+         "b"
+        ]
+       ]
+      },
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 28,
+       "step": 1,
+       "lab": 7,
+       "jumps": [
+        [
+         0,
+         7,
+         "7"
+        ],
+        [
+         7,
+         14,
+         "7"
+        ],
+        [
+         14,
+         21,
+         "7"
+        ],
+        [
+         21,
+         28,
+         "7"
+        ]
+       ],
+       "pts": [
+        [
+         28,
+         "28",
+         "b"
+        ]
+       ]
+      }
+     ]
+    },
+    "ask": "Circle Yes or No: 7 is a factor of 28. {*Yes|No} // [7] is a factor of [28] because [7] × [4] = [28]."
+   },
+   "g3": {
+    "say": "A factor divides the number with none left over.",
+    "ask": "Is 7 a factor of 28? How do you know?",
+    "right": "Yes. 7 is a factor of 28 because 7 × 4 = 28.",
+    "mistake": "Writes “28 is a factor of 7”: mixes up the factor and the number."
+   },
+   "materials": "28 counters"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(prompt=\"Noor says: “3.5 × 6 = 21, so 3.5 is a factor of 21.” Circle Yes or No. Explain.\",\n             work=yes_no() + lines(1), a=\"No. Factors are whole numbers. The factors of 21 are 1, 3, 7 and 21.\",\n             notes=\"SAY: “3.5 × 6 is 21, that is true. But factors are whole numbers.” ASK: “What are the factors of 21?” 1, 3, 7 and 21.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;factorpairs&quot;, &quot;n&quot;: 21}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 7, &quot;showTotal&quot;: true}]\"></div><h4>Introduce</h4><p>In this problem we check what Noor says about 3.5.</p><h4>Teaching point</h4><p>Factors are whole numbers only.</p><h4>How to do it</h4><ol><li>Factors are whole numbers.</li><li>3.5 is not a factor.</li><li>The factors of 21 are 1, 3, 7 and 21.</li></ol><h4>Teacher words</h4><p>“Is 3.5 a whole number?”</p><h4>Students say</h4><p>“Factors are whole numbers. 3.5 is not a factor. The factors of 21 are 1, 3, 7 and 21.”</p><h4>ELL access</h4><p>Students say: “Factors are / *whole numbers*. | 3.5 is [not] a factor. / The factors of 21 are / [1], [3], [7] and [21].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: is 3.5 a whole number, yes or no? Then say the factors of 21.</p><h4>Watch for</h4><p>Agreeing because the product is right. “True product, but factors are whole numbers.”</p><h4>This shows</h4><p>Knows factors are integers.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;factorpairs&quot;, &quot;n&quot;: 21}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 7, &quot;showTotal&quot;: true}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Take 21 counters.</li><li>Try to make 3.5 rows: we cannot. Rows are whole.</li><li>Make 3 rows of 7 and 1 row of 21.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 21, &quot;rows&quot;: 7}]\"></div><h5>Visual</h5><ol><li>Draw arrays 1 × 21 and 3 × 7.</li><li>No array has 3.5 rows.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 7, &quot;showTotal&quot;: true}]\"></div><h5>Teacher words</h5><p>“Factors are whole numbers: you cannot make half a row.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;factorpairs&quot;, &quot;n&quot;: 21}, {&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 3, &quot;cols&quot;: 7, &quot;showTotal&quot;: true}, {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 7, &quot;hit&quot;: [3, 7]}]\"></div>",
+   "steps": {
+    "goal": "We decide: is Noor right that 3.5 is a factor of 21?",
+    "steps": [
+     "Factors are whole numbers.",
+     "3.5 is not a whole number.",
+     "The factors of 21: 1 × 21 and 3 × 7.",
+     "So circle No. The factors of 21 are 1, 3, 7 and 21."
+    ],
+    "why": "3.5 × 6 = 21 is true, but factors must be whole numbers.",
+    "say": [
+     "Factors are whole numbers.",
+     "3.5 is not a factor.",
+     "The factors are 1, 3, 7, 21."
+    ],
+    "answer": "No. Factors are whole numbers. The factors of 21 are 1, 3, 7 and 21.",
+    "pic": {
+     "fp": "1wu0bv3",
+     "make": [
+      [
+       "Take 21 counters. Make 3 equal rows of 7. 3 and 7 are factors of 21.",
+       {
+        "k": "arr",
+        "r": 3,
+        "c": 7
+       }
+      ],
+      [
+       "Make 1 row of 21. 1 and 21 are factors of 21.",
+       {
+        "k": "arr",
+        "r": 1,
+        "c": 21
+       }
+      ],
+      [
+       "Try 3.5 rows of 6. The last row is only half a row. Is it a whole row?",
+       {
+        "k": "arr",
+        "r": 4,
+        "c": 6,
+        "on": 21,
+        "hr": [
+         3
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "6 jumps of 3.5 land on 21. The multiplication 3.5 × 6 = 21 is true.",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 21,
+        "step": 0.5,
+        "lab": 7,
+        "jumps": [
+         [
+          0.0,
+          3.5,
+          "3.5"
+         ],
+         [
+          3.5,
+          7.0,
+          "3.5"
+         ],
+         [
+          7.0,
+          10.5,
+          "3.5"
+         ],
+         [
+          10.5,
+          14.0,
+          "3.5"
+         ],
+         [
+          14.0,
+          17.5,
+          "3.5"
+         ],
+         [
+          17.5,
+          21.0,
+          "3.5"
+         ]
+        ]
+       }
+      ],
+      [
+       "Now look at 3.5. It is between 3 and 4. Is it a whole number?",
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 5,
+        "step": 0.5,
+        "lab": 1,
+        "pts": [
+         [
+          3.5,
+          "3.5",
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "Factors are whole numbers. Draw all the full rows of 21 squares. Look at the side numbers.",
+       {
+        "k": "shape",
+        "shapes": [
+         {
+          "p": [
+           [
+            0,
+            0
+           ],
+           [
+            21,
+            0
+           ],
+           [
+            21,
+            1
+           ],
+           [
+            0,
+            1
+           ]
+          ],
+          "grid": true,
+          "t": "1 × 21"
+         },
+         {
+          "p": [
+           [
+            0,
+            0
+           ],
+           [
+            7,
+            0
+           ],
+           [
+            7,
+            3
+           ],
+           [
+            0,
+            3
+           ]
+          ],
+          "grid": true,
+          "t": "3 × 7"
+         }
+        ]
+       }
+      ],
+      [
+       "So circle Yes or No for Noor. Write why. List the factors of 21.",
+       [
+        {
+         "k": "eq",
+         "rows": [
+          "3.5 is a factor of 21."
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "Yes",
+          "No"
+         ]
+        }
+       ]
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Look at 3.5. Can a factor be a decimal?",
+    "ask": "Is 3.5 a factor of 21?",
+    "right": "No. Factors are whole numbers. The factors of 21 are 1, 3, 7 and 21.",
+    "mistake": "Circles Yes: 3.5 × 6 = 21 is true, but 3.5 is not a whole number."
+   },
+   "materials": "21 counters"
+  }
+ ]
+}

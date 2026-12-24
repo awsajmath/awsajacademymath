@@ -76,7 +76,15 @@
   ],
   "answer": "2 + 2 + 2 = 6",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "own", "marks": [["t", 57, 90, "2", "b", 32], ["t", 179, 90, "2", "b", 32], ["t", 301, 90, "2", "b", 32]], "crop": [0, -2, 358, 112]}, [{"k": "own", "marks": [["t", 57, 90, "2", "b", 32], ["t", 179, 90, "2", "b", 32], ["t", 301, 90, "2", "b", 32]], "crop": [0, -2, 358, 112]}, {"k": "gk", "p": [["eq", "2 + 2 + 2 = [?]", 38]]}], [{"k": "own", "marks": [["t", 57, 90, "2", "r", 32], ["t", 179, 90, "4", "r", 32], ["t", 301, 90, "?", "r", 32]], "crop": [0, -2, 358, 112]}, {"k": "gk", "p": [["eq", "2 + 2 + 2 = [?]", 38]]}], [{"k": "own", "marks": [["t", 57, 90, "2", "b", 32], ["t", 179, 90, "4", "b", 32], ["t", 301, 90, "6", "b", 32]], "crop": [0, -2, 358, 112]}, {"k": "gk", "p": [["eq", "2 + 2 + 2 = {b:6}", 38]]}]]
+  "keep": [{"k": "own", "marks": [["t", 57, 90, "2", "b", 32], ["t", 179, 90, "2", "b", 32], ["t", 301, 90, "2", "b", 32]], "crop": [0, -2, 358, 112]}, [{"k": "own", "marks": [["t", 57, 90, "2", "b", 32], ["t", 179, 90, "2", "b", 32], ["t", 301, 90, "2", "b", 32]], "crop": [0, -2, 358, 112]}, {"k": "gk", "p": [["eq", "2 + 2 + 2 = [?]", 38]]}], [{"k": "own", "marks": [["t", 57, 90, "2", "r", 32], ["t", 179, 90, "4", "r", 32], ["t", 301, 90, "?", "r", 32]], "crop": [0, -2, 358, 112]}, {"k": "gk", "p": [["eq", "2 + 2 + 2 = [?]", 38]]}], [{"k": "own", "marks": [["t", 57, 90, "2", "b", 32], ["t", 179, 90, "4", "b", 32], ["t", 301, 90, "6", "b", 32]], "crop": [0, -2, 358, 112]}, {"k": "gk", "p": [["eq", "2 + 2 + 2 = {b:6}", 38]]}]],
+  "pic": {"fp": "1ligu3q", "first": true, "make": [
+    ["Put out 3 plates, 1 for each group.", {"k": "gk", "p": [["row", ["grp", 1, 0, {}], ["grp", 1, 0, {}], ["grp", 1, 0, {}]]]}],
+    ["Put 2 counters on each plate.", {"k": "gk", "p": [["row", ["grp", 1, 2, {}], ["grp", 1, 2, {}], ["grp", 1, 2, {}]]]}],
+    ["Put them in a line. Count in 2s: 2, 4 ...", {"k": "gk", "p": [["cu", [[2, "r"], [2, "b"], [2, "r"]], {"lab": "?", "per": 11}]]}]], "see": [
+    ["Look at the plates. How many plates are there?", {"k": "own", "marks": [["t", 57, 90, "1", "b", 32], ["t", 179, 90, "2", "b", 32], ["t", 301, 90, "?", "b", 32]], "crop": [0, -2, 358, 112]}],
+    ["There are 3 plates. How many candies are on 1 plate?", {"k": "own", "marks": [["oval", 2, 2, 110, 72], ["t", 57, 90, "?", "b", 32]], "crop": [0, -2, 358, 112]}],
+    ["Each plate has 2. Count in 2s: 2, 4 ...", {"k": "own", "marks": [["t", 57, 90, "2", "b", 32], ["t", 179, 90, "4", "b", 32], ["t", 301, 90, "?", "b", 32]], "crop": [0, -2, 358, 112]}],
+    ["So write 1 number for each plate. Then write how many in all.", [{"k": "own", "crop": [0, -2, 358, 112]}, {"k": "gk", "p": [["eq", "[?] + [?] + [?] = [?]", 38]]}]]]}
  },
  "exit-1": {
   "goal": "We find: how many fingers on 4 hands.",
@@ -457,5 +465,23 @@
     ["So circle True or False.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", ["True", "False"]]]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We decide: is Hamad right?",
+  "steps": [
+   "Count each plate: 3, 2, 3.",
+   "One plate has 2. The groups are not equal.",
+   "Add all the candies: 3 + 2 + 3.",
+   "So there are 8 candies, not 9. Circle False."
+  ],
+  "why": "Equal groups have the same number on every plate.",
+  "say": [
+   "One plate has 2.",
+   "The groups are not equal.",
+   "There are 8 candies, not 9."
+  ],
+  "answer": "False. The groups are not equal. 3 + 2 + 3 = 8.",
+  "pic": {"fp": "i11u9p", "make": [["Put 3, 2, 3 counters on 3 plates.", {"k": "gk", "p": [["row", ["grp", 1, 3, {}], ["grp", 1, 2, {}], ["grp", 1, 3, {}]]]}], ["Count each plate. Is it always 3?", "="], ["Put them all in a line. Count.", {"k": "gk", "p": [["cu", [[3, "r"], [2, "b"], [3, "r"]], {"lab": "?", "per": 11}]]}]], "see": [["Read what Hamad says two times. Look at the 3 plates.", {"k": "own"}], ["Count plate 1. It has 3 candies.", {"k": "own", "crop": [0, 0, 478, 126], "marks": [["t", 77, 98, "3", "b", 30]]}], ["Count the other plates. Is it always 3?", {"k": "own", "crop": [0, 0, 478, 126], "marks": [["t", 77, 98, "3", "b", 30], ["t", 239, 98, "?", "b", 30], ["t", 401, 98, "?", "b", 30]]}], ["Count all the candies. Are there 9?", {"k": "own", "crop": [0, 0, 478, 126], "marks": [["t", 37, 98, "1", "b", 30], ["t", 77, 98, "2", "b", 30], ["t", 117, 98, "3", "b", 30], ["t", 219, 98, "4", "b", 30], ["t", 259, 98, "5", "b", 30], ["t", 361, 98, "6", "b", 30], ["t", 401, 98, "7", "b", 30], ["t", 441, 98, "?", "b", 30]]}], ["So circle True or False.", [{"k": "own"}, {"k": "gk", "p": [["opt", ["True", "False"]]]}]]], "first": true, "write": [{"k": "own", "crop": [0, -6, 478, 132], "marks": [["t", 77, 98, "3", "b", 30], ["t", 239, 98, "2", "b", 30], ["t", 401, 98, "3", "b", 30]]}, {"k": "own", "crop": [0, -6, 478, 132], "marks": [["t", 77, 98, "3", "b", 30], ["t", 239, 98, "2", "b", 30], ["t", 401, 98, "3", "b", 30], ["oval", 162, 0, 154, 76]]}, {"k": "own", "crop": [0, -6, 478, 132], "marks": [["t", 37, 98, "1", "b", 30], ["t", 77, 98, "2", "b", 30], ["t", 117, 98, "3", "b", 30], ["t", 219, 98, "4", "b", 30], ["t", 259, 98, "5", "b", 30], ["t", 361, 98, "6", "b", 30], ["t", 401, 98, "7", "b", 30], ["t", 441, 98, "?", "b", 30]]}, [{"k": "own"}, {"k": "gk", "p": [["opt", ["True", "False"]]]}]]},
+  "ask": "Hamad says: “Each plate has 3. There are 9 candies.” Circle True or False. // {True|*False}"
  }
 }

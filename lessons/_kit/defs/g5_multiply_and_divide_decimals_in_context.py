@@ -172,7 +172,7 @@ for p, g in zip(L["wedo"], [
         ell="Teach “change” = money back. Teach “note” (a QR note).", tier2="Play money; count on from QR 16.45.",
         watch="Stopping at QR 16.45. “You found the cost. Now the change.”"),
     _gd(point="Square: 4 equal sides, ÷ 4.", say="“How many equal sides?”",
-        ell="Teach “perimeter” = all the way round.", tier2="Draw the square; label each side ?.",
+        ell="Teach “perimeter” = all the way around.", tier2="Draw the square; label each side ?.",
         watch="Dividing by 2. “A square has 4 sides.”"),
 ]): p["guide"] = g
 for p, g in zip(L["youdo"], [

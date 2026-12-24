@@ -25,7 +25,7 @@
   {"n": 23, "say": "6 + 9 = 15 ones, so exchange 10 ones for 1 ten.", "ask": "How many beads does Mona have now?", "look_for": {"right": "355 beads", "mistake": "Writing 345: not adding the exchanged ten."}},
   {"n": 24, "say": "Remember the exchanged ten when you find the digits.", "ask": "What are the missing digits?", "look_for": {"right": "357 + 49 = 406 (7 and 4)", "mistake": "Writing 5 in the tens: forgetting the exchange."}},
   {"n": 25, "say": "The 8 in 84 is worth 80.", "ask": "Which column does the 8 go in?", "look_for": {"right": "tens (value 80) · 391", "mistake": "Putting the 8 in the hundreds column."}},
-  {"n": 26, "say": "8 + 2 = 10 ones, so we exchange.", "ask": "How many dates does the shop have now?", "look_for": {"right": "8 + 2 = 10 · 6 + 4 + 1 = 11 · 1 + 1 = 2 · 210 dates", "mistake": "Writing 200: forgetting the exchanged ten."}},
-  {"n": 27, "say": "Add the tens first, then the ones.", "ask": "What is 234 + 57?", "look_for": {"right": "234 + 50 = 284 · 284 + 7 = 291", "mistake": "Jumping +5 instead of +50."}},
-  {"n": 28, "say": "Add the ones, then the tens, and count the exchanges.", "ask": "What is 754 + 66?", "look_for": {"right": "820 (2 exchanges)", "mistake": "Writing 82 with no 0 ones."}}
+  {"n": 26, "say": "5 + 5 = 10 ones, so we exchange.", "ask": "How many books does the library have now?", "look_for": {"right": "5 + 5 = 10 · 7 + 3 + 1 = 11 · 2 + 1 = 3 · 310 books", "mistake": "Writing 300: forgetting the exchanged ten."}},
+  {"n": 27, "say": "Add the tens first, then the ones.", "ask": "What is 346 + 48?", "look_for": {"right": "346 + 40 = 386 · 386 + 8 = 394", "mistake": "Jumping +4 instead of +40."}},
+  {"n": 28, "say": "Add the ones, then the tens, and count the exchanges.", "ask": "What is 583 + 57?", "look_for": {"right": "640 (2 exchanges)", "mistake": "Writing 64 with no 0 ones."}}
  ]}

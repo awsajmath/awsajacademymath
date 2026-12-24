@@ -97,14 +97,15 @@
    "“Altogether” asks for the whole.",
    "We know the parts.",
    "We put parts together to find the whole.",
-   "So we add."
+   "So we add: circle add +."
   ],
   "why": "Adding puts parts together to make the whole.",
   "say": [
    "The ? is the whole.",
    "Put parts together: add."
   ],
-  "answer": "We add."
+  "answer": "We add.",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[10, "whole: ?", "e"]]]], {}]]}, {"k": "gk", "p": [["bar", [["", [[6, "part: 6", "r"], [4, "part: 4", "b"]]]], {"top": "whole: ?"}]]}, {"k": "gk", "p": [["bar", [["", [[6, "6", "r"], [4, "4", "b"]]]], {"top": "?"}], ["eq", "6 + 4 = [?]", 38]]}, {"k": "gk", "p": [["bar", [["", [[6, "6", "r"], [4, "4", "b"]]]], {"top": "10"}], ["eq", "6 {b:+} 4 = {b:10}", 44], ["opt", ["add +", "subtract −"], {}]]}]
  },
  "pre-1": {
   "goal": "We decide: add or subtract?",
@@ -112,14 +113,15 @@
    "The difference is the gap between 2 numbers.",
    "Line up the 2 bars. The gap is the extra part.",
    "Take the smaller number from the bigger number.",
-   "So we subtract."
+   "So we subtract: circle subtract −."
   ],
   "why": "The gap is what is left after we take away the smaller number.",
   "say": [
    "The ? is the gap.",
    "To find the gap: subtract."
   ],
-  "answer": "We subtract."
+  "answer": "We subtract.",
+  "keep": [{"k": "gk", "p": [["bar", [["A", [[9, "9", "r"]]], ["B", [[5, "5", "b"]]]], {}]]}, {"k": "gk", "p": [["bar", [["A", [[9, "9", "r"]]], ["B", [[5, "5", "b"], [4, "?", "e"]]]], {}]]}, {"k": "gk", "p": [["bar", [["A", [[9, "9", "r"]]], ["B", [[5, "5", "b"], [4, "?", "e"]]]], {}], ["eq", "9 and 5: take 5 from 9", 30]]}, {"k": "gk", "p": [["bar", [["A", [[9, "9", "r"]]], ["B", [[5, "5", "b"], [4, "4", "e"]]]], {}], ["eq", "9 {b:−} 5 = {b:4}", 44], ["opt", ["add +", "subtract −"], {}]]}]
  },
  "wedo-1": {
   "goal": "We decide: + or − for each story.",
@@ -127,7 +129,7 @@
    "A: the ? is the whole. Put 34 and 25 together: add.",
    "B: 50 is the whole. Take away the 20 spent: subtract.",
    "C: the ? is the gap. Take 43 from 72: subtract.",
-   "So circle + for A, − for B and − for C."
+   "So circle A +, B − and C −."
   ],
   "why": "Add to find the whole. Subtract to find a part or a gap.",
   "say": [
@@ -135,7 +137,8 @@
    "B: part, subtract.",
    "C: gap, subtract."
   ],
-  "answer": "A is add. B is subtract. C is subtract."
+  "answer": "A is add. B is subtract. C is subtract.",
+  "keep": [1, 2, 3, {"k": "gk", "p": [["row", ["t", "34 and 25 altogether", "k", 26], ["opt", ["A +", "A −"], {}], {"gap": 20}], ["row", ["t", "50, spent 20", "k", 26], ["opt", ["B +", "B −"], {}], {"gap": 20}], ["row", ["t", "72 and 43, the gap", "k", 26], ["opt", ["C +", "C −"], {}], {"gap": 20}]]}]
  },
  "youdo-2": {
   "goal": "We decide: which number sentence finds how much more?",
@@ -507,5 +510,45 @@
   ],
   "answer": "Add. 46 + 37 = 83.",
   "keep": [-1, -1, {"k": "gk", "p": [["bar", [["", [[46, "46", "r"], [37, "37", "b"]]]], {"top": "?"}]]}, {"k": "gk", "p": [["bar", [["", [[46, "46", "r"], [37, "37", "b"]]]], {"top": "?"}], ["eq", "46 + 37 = [?]", 38]]}, {"k": "gk", "p": [["bar", [["", [[46, "46", "r"], [37, "37", "b"]]]], {"top": "83"}], ["eq", "46 + 37 = {b:83}", 38]]}]
+ },
+ "youdo-8": {
+  "goal": "We find: 54 + 39.",
+  "steps": [
+   "39 is close to 40. Add 40: 54 + 40 = 94.",
+   "40 is 1 too many. Take 1 back.",
+   "So 94 − 1 = 93. 54 + 39 = 93."
+  ],
+  "why": "39 is 1 less than 40. We add 40 and take 1 back.",
+  "say": [
+   "Add 40 first.",
+   "Take 1 back.",
+   "54 + 39 = 93."
+  ],
+  "answer": "54 + 39 = 93. The boxes are 54, 94, 93.",
+  "pic": {"fp": "uc7mmi", "make": [["Build 54: 5 rods and 4 cubes.", {"k": "gk", "p": [["b10", 0, 5, 4, {"lab": "54"}]]}], ["We want to add 39. That is close to 40. Add 4 rods.", {"k": "gk", "p": [["b10", 0, 5, 4, {"a": [0, 4, 0], "lab": "54 + 40"}]]}], ["40 is 1 more than 39. How many cubes must you take away?", [{"k": "gk", "p": [["b10", 0, 9, 4, {"lab": "54 + 40"}]]}, {"k": "bar", "rows": [{"parts": [[40, "40", "b"]]}, {"parts": [[39, "39", "o"], [1, "", "w", "d"]]}]}]]], "see": [["Look at the boxes. Start at 54. Jump 40. Then go back 1.", {"k": "own"}], ["Why? We add 39. 40 is 1 more than 39.", {"k": "bar", "rows": [{"parts": [[40, "40", "b"]]}, {"parts": [[39, "39", "o"], [1, "", "w", "d"]], "under": [[1, 1, "1"]]}]}], ["Jump 40 from 54. Write 94 in the first empty box.", {"k": "own", "marks": [["t", 189, 46, "94", "b", 28]]}], ["So go back 1 from 94. Write the last number and the answer.", {"k": "own", "marks": [["t", 189, 46, "94", "b", 28], ["t", 343, 46, "?", "r", 26]]}]], "first": true, "write": [{"k": "own", "marks": [["t", 189, 46, "?", "b", 26]]}, [{"k": "own", "marks": [["t", 189, 46, "94", "b", 28]]}, {"k": "bar", "rows": [{"parts": [[40, "40", "b"]]}, {"parts": [[39, "39", "o"], [1, "", "w", "d"]], "under": [[1, 1, "1"]]}]}], {"k": "own", "marks": [["t", 189, 46, "94", "b", 28], ["t", 343, 46, "?", "b", 26]]}]},
+  "fill": [
+   "93"
+  ],
+  "mid": {"1": ["94"]},
+  "ask": "54 + 39. Use a quick way: + 40, then − 1. // 54 + 39 = [93]"
+ },
+ "youdo-9": {
+  "goal": "We find: how many boxes the 3 factories pack altogether.",
+  "steps": [
+   "We know the 3 parts. Find the whole: add.",
+   "Tens: 40 + 10 + 20 = 70.",
+   "Ones: 5 + 7 + 9 = 21.",
+   "So add 70 and 21. They pack 91 boxes altogether."
+  ],
+  "why": "We know all the parts. We add to find the whole.",
+  "say": [
+   "3 parts: add.",
+   "70 and 21.",
+   "The total is 91."
+  ],
+  "answer": "Add. 45 + 17 + 29 = 91. They pack 91 boxes altogether.",
+  "pic": {"fp": "quq00l", "make": [["Build 45, 17 and 29. Each cube is 1 box.", {"k": "gk", "p": [["row", ["b10", 0, 4, 5, {"lab": "A: 45"}], ["b10", 0, 1, 7, {"lab": "B: 17"}], ["b10", 0, 2, 9, {"lab": "C: 29"}]]]}], ["Put all the rods together. 4 + 1 + 2 = ?", {"k": "gk", "p": [["b10", 0, 7, 0, {"lab": "? rods"}]]}], ["4 + 1 + 2 = 7 rods. 7 rods are 70.", {"k": "gk", "p": [["b10", 0, 7, 0, {"lab": "7 rods = 70"}]]}], ["Put all the cubes together. 5 + 7 + 9 = ?", {"k": "gk", "p": [["row", ["b10", 0, 7, 0, {"lab": "70"}], ["b10", 0, 0, 21, {"lab": "? cubes"}]]]}], ["5 + 7 + 9 = 21. There are 21 cubes.", {"k": "gk", "p": [["row", ["b10", 0, 7, 0, {"lab": "70"}], ["b10", 0, 0, 21, {"lab": "21 cubes"}]]]}], ["Exchange 20 cubes for 2 rods. Count the rods and the cubes.", [{"k": "gk", "p": [["row", ["b10", 0, 7, 0, {"lab": "70"}], ["b10", 0, 0, 21, {"lab": "21 cubes"}]]]}, {"k": "eq", "rows": ["20 cubes = 2 rods"]}]]], "see": [["Read the story two times. Circle 45, 17 and 29. Find them in the bar.", {"k": "own"}], ["45, 17 and 29 are the parts. The top is the whole. Do we put together or take away?", [{"k": "own", "marks": [["path", "M4,4 H364 V50 H4 Z", "r"]]}, {"k": "cards", "items": ["add", "subtract"]}]], ["Cut each part into tens and ones. Add the tens: 40 + 10 + 20 = ?", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "?", "parts": [[40, "40", "b"], [10, "10", "g"], [20, "20", "b"], [5, "5", "b"], [7, "7", "g"], [9, "9", "b"]], "under": [[0, 2, "tens: ?"]]}]}]], ["40 + 10 + 20 = 70. The tens make 70.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "?", "parts": [[40, "40", "b"], [10, "10", "g"], [20, "20", "b"], [5, "5", "b"], [7, "7", "g"], [9, "9", "b"]], "under": [[0, 2, "tens: 70"]]}]}]], ["Add the ones: 5 + 7 + 9 = ?", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "?", "parts": [[40, "40", "b"], [10, "10", "g"], [20, "20", "b"], [5, "5", "b"], [7, "7", "g"], [9, "9", "b"]], "under": [[0, 2, "tens: 70"], [3, 5, "ones: ?"]]}]}]], ["5 + 7 + 9 = 21. The ones make 21.", [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "?", "parts": [[40, "40", "b"], [10, "10", "g"], [20, "20", "b"], [5, "5", "b"], [7, "7", "g"], [9, "9", "b"]], "under": [[0, 2, "tens: 70"], [3, 5, "ones: 21"]]}]}]], ["So circle add or subtract. Add the tens and the ones. Write the total.", [{"k": "own", "h": 150}, {"k": "cards", "items": ["add", "subtract"]}]]], "first": true, "write": [[{"k": "own", "marks": [["path", "M4,4 H364 V50 H4 Z", "r"]]}, {"k": "cards", "items": ["add", "subtract"], "now": [0]}], [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "?", "parts": [[40, "40", "b"], [10, "10", "g"], [20, "20", "b"], [5, "5", "b"], [7, "7", "g"], [9, "9", "b"]], "under": [[0, 2, "tens: ?"]]}]}], [{"k": "own", "h": 150}, {"k": "bar", "rows": [{"top": "?", "parts": [[40, "40", "b"], [10, "10", "g"], [20, "20", "b"], [5, "5", "b"], [7, "7", "g"], [9, "9", "b"]], "under": [[0, 2, "tens: 70"], [3, 5, "ones: ?"]]}]}], [{"k": "own", "marks": [["fill", 160, 8, 48, 38, "w"], ["t", 184, 27, "91", "b", 40]]}, {"k": "cards", "items": ["add", "subtract"], "now": [0]}]]},
+  "mid": {"2": [null, null, "70"], "3": [null, null, "21"]},
+  "ask": "Factory A packs 45 boxes. B packs 17. C packs 29. Find how many altogether. // I need to {*add|subtract}. 45 [+] 17 [+] 29 = [91]"
  }
 }

@@ -1,0 +1,493 @@
+{
+ "id": "G1_Recognise_a_quarter",
+ "module": "g1_recognise_a_quarter",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Lulwa and Yousef each color 1 fourth. Are they both right? Circle.\", svg=labeled([pie(4, shaded=(0,), r=62), pie(4, shaded=(2,), r=62)]), work=yes_no(), a=\"Yes. Any 1 of the 4 equal parts is a fourth.\", notes=\"ASK: “Same shape? 4 equal parts? 1 shaded?” Both yes. “The fourth can be any of the 4 parts.”\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;circle&quot;]}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 1}]\"></div><h4>Introduce</h4><p>In this problem 2 children color different parts.</p><h4>Teaching point</h4><p>Any 1 of the 4 equal parts is a fourth, so both are right.</p><h4>How to do it</h4><ol><li>Look at Lulwa's circle: 1 of 4.</li><li>Look at Yousef's circle: 1 of 4.</li><li>Both are fourths: circle yes.</li></ol><h4>ELL access</h4><p>Students say: “*Any 1* of the / 4 equal parts / is a fourth. | They are both right. / I circle [Yes].” Partners: A points to Lulwa's fourth, B points to Yousef's.</p><h4>Tier 2-3 access</h4><p>Prerequisite first: show 1 fourth of a circle, then turn the circle. Ask, is it still 1 of 4?</p><h4>Watch for</h4><p>Circling no (different place). Response: “Count the equal parts. Is 1 shaded?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;circle&quot;]}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 1}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Fold 2 paper circles into 4.</li><li>Color the top right part of one, the bottom left of the other.</li><li>Cut out the 2 colored parts.</li><li>Lay one part on the other.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;circle&quot;, &quot;parts&quot;: 4, &quot;shade&quot;: 1}]\"></div><h5>Visual</h5><ol><li>Point to the blue part in circle A.</li><li>Point to the blue part in circle B.</li><li>Count the equal parts in each circle.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;circle&quot;, &quot;parts&quot;: 4, &quot;shade&quot;: 1}]\"></div><h5>Teacher words</h5><p>“Any 1 of the 4 equal parts is a fourth.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;rectangle&quot;, &quot;parts&quot;: 4, &quot;shade&quot;: 1}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 1}, {&quot;k&quot;: &quot;paperfold&quot;, &quot;shape&quot;: &quot;strip&quot;, &quot;parts&quot;: 4, &quot;shade&quot;: 1}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: are they both right?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;yes&quot;, &quot;correct_when&quot;: &quot;Shows yes: Yes. Any 1 of the 4 equal parts is a fourth.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;rectangle&quot;, &quot;parts&quot;: 4, &quot;shade&quot;: 1}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: are Lulwa and Yousef both right?",
+    "steps": [
+     "Look at Lulwa's circle: 1 of 4 equal parts colored.",
+     "Look at Yousef's circle: 1 of 4 equal parts colored.",
+     "Any 1 of the 4 equal parts is a fourth.",
+     "So yes, they are both right. Circle Yes."
+    ],
+    "why": "Each of them colored 1 of 4 equal parts, and any 1 of the 4 is a fourth.",
+    "say": [
+     "Any 1 of the 4 equal parts",
+     "is a fourth.",
+     "They are both right.",
+     "I circle Yes."
+    ],
+    "answer": "Yes, Lulwa and Yousef are both right."
+   },
+   "g3": {
+    "say": "Look at the part each child colors.",
+    "ask": "Can a fourth be any of the 4 parts?",
+    "right": "Yes. Any 1 of the 4 equal parts is a fourth.",
+    "mistake": "Says only one of them is right."
+   },
+   "materials": "2 paper circles"
+  },
+  {
+   "for": "wedo-3",
+   "k": 7,
+   "item": "dict(prompt=\"How much is shaded? Circle.\", svg=square_x(shaded=(1,), s=132), work=mc(\"one half\", \"one whole\", \"one fourth\", \"two fourths\"), a=\"C. one fourth\", notes=\"Assessment format: read all 4 choices aloud. Count the equal parts (4) and the shaded parts (1): one fourth.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 1}]\"></div><h4>Introduce</h4><p>In this problem we choose the words for the shaded part.</p><h4>Teaching point</h4><p>4 equal parts and 1 is shaded: one fourth.</p><h4>How to do it</h4><ol><li>Count the equal parts: 4.</li><li>Count the shaded parts: 1.</li><li>Read the 4 choices.</li><li>Circle C, one fourth.</li></ol><h4>ELL access</h4><p>Students say: “A *fourth* is 1 / of 4 equal parts. | I circle [C], / [one fourth].” Read each choice aloud; students point to it.</p><h4>Tier 2-3 access</h4><p>Choice of 2: show only one fourth and one half. Ask, how many equal parts?</p><h4>Watch for</h4><p>Circling one half. Response: “Half is 2 equal parts. Here there are 4.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 1}, {&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;square&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Fold a paper square corner to corner, 2 times, like the picture.</li><li>Color the parts that are blue on the slide.</li><li>Count all the parts.</li><li>Count the colored parts.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;square&quot;, &quot;parts&quot;: 4}]\"></div><h5>Visual</h5><ol><li>Point to each part of the square.</li><li>Count the equal parts.</li><li>Count the blue parts.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;den&quot;: 4, &quot;k&quot;: &quot;fractioncircles&quot;, &quot;shaded&quot;: 1}]\"></div><h5>Teacher words</h5><p>“4 equal parts. 1 part is a fourth, because 4 of them make the whole.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;rectangle&quot;, &quot;parts&quot;: 4, &quot;shade&quot;: 1}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 1}, {&quot;k&quot;: &quot;paperfold&quot;, &quot;shape&quot;: &quot;strip&quot;, &quot;parts&quot;: 4, &quot;shade&quot;: 1}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;tap&quot;, &quot;card&quot;: &quot;picture&quot;, &quot;prompt&quot;: &quot;Point to the fraction that is shaded.&quot;, &quot;choices&quot;: [&quot;one half&quot;, &quot;one whole&quot;, &quot;one fourth&quot;, &quot;two fourths&quot;], &quot;answer&quot;: &quot;one fourth&quot;, &quot;correct_when&quot;: &quot;Points to or taps 1 fourth: C. one fourth&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;rectangle&quot;, &quot;parts&quot;: 4, &quot;shade&quot;: 1}, &quot;pics&quot;: {&quot;1 quarter&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;rect x=\\&quot;5.00\\&quot; y=\\&quot;8\\&quot; width=\\&quot;22.50\\&quot; height=\\&quot;34\\&quot; fill=\\&quot;#7b4bb7\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;2.5\\&quot;/&gt;&lt;rect x=\\&quot;27.50\\&quot; y=\\&quot;8\\&quot; width=\\&quot;22.50\\&quot; height=\\&quot;34\\&quot; fill=\\&quot;white\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;2.5\\&quot;/&gt;&lt;rect x=\\&quot;50.00\\&quot; y=\\&quot;8\\&quot; width=\\&quot;22.50\\&quot; height=\\&quot;34\\&quot; fill=\\&quot;white\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;2.5\\&quot;/&gt;&lt;rect x=\\&quot;72.50\\&quot; y=\\&quot;8\\&quot; width=\\&quot;22.50\\&quot; height=\\&quot;34\\&quot; fill=\\&quot;white\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;2.5\\&quot;/&gt;&lt;text x=\\&quot;50\\&quot; y=\\&quot;66\\&quot; font-size=\\&quot;22\\&quot; font-weight=\\&quot;700\\&quot; text-anchor=\\&quot;middle\\&quot; font-family=\\&quot;sans-serif\\&quot;&gt;1&lt;/text&gt;&lt;line x1=\\&quot;38\\&quot; y1=\\&quot;73\\&quot; x2=\\&quot;62\\&quot; y2=\\&quot;73\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;3\\&quot;/&gt;&lt;text x=\\&quot;50\\&quot; y=\\&quot;95\\&quot; font-size=\\&quot;22\\&quot; font-weight=\\&quot;700\\&quot; text-anchor=\\&quot;middle\\&quot; font-family=\\&quot;sans-serif\\&quot;&gt;4&lt;/text&gt;&lt;/svg&gt;&quot;, &quot;2 quarters&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;rect x=\\&quot;5.00\\&quot; y=\\&quot;8\\&quot; width=\\&quot;22.50\\&quot; height=\\&quot;34\\&quot; fill=\\&quot;#7b4bb7\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;2.5\\&quot;/&gt;&lt;rect x=\\&quot;27.50\\&quot; y=\\&quot;8\\&quot; width=\\&quot;22.50\\&quot; height=\\&quot;34\\&quot; fill=\\&quot;#7b4bb7\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;2.5\\&quot;/&gt;&lt;rect x=\\&quot;50.00\\&quot; y=\\&quot;8\\&quot; width=\\&quot;22.50\\&quot; height=\\&quot;34\\&quot; fill=\\&quot;white\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;2.5\\&quot;/&gt;&lt;rect x=\\&quot;72.50\\&quot; y=\\&quot;8\\&quot; width=\\&quot;22.50\\&quot; height=\\&quot;34\\&quot; fill=\\&quot;white\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;2.5\\&quot;/&gt;&lt;text x=\\&quot;50\\&quot; y=\\&quot;66\\&quot; font-size=\\&quot;22\\&quot; font-weight=\\&quot;700\\&quot; text-anchor=\\&quot;middle\\&quot; font-family=\\&quot;sans-serif\\&quot;&gt;2&lt;/text&gt;&lt;line x1=\\&quot;38\\&quot; y1=\\&quot;73\\&quot; x2=\\&quot;62\\&quot; y2=\\&quot;73\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;3\\&quot;/&gt;&lt;text x=\\&quot;50\\&quot; y=\\&quot;95\\&quot; font-size=\\&quot;22\\&quot; font-weight=\\&quot;700\\&quot; text-anchor=\\&quot;middle\\&quot; font-family=\\&quot;sans-serif\\&quot;&gt;4&lt;/text&gt;&lt;/svg&gt;&quot;, &quot;1 half&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;rect x=\\&quot;5.00\\&quot; y=\\&quot;8\\&quot; width=\\&quot;45.00\\&quot; height=\\&quot;34\\&quot; fill=\\&quot;#7b4bb7\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;2.5\\&quot;/&gt;&lt;rect x=\\&quot;50.00\\&quot; y=\\&quot;8\\&quot; width=\\&quot;45.00\\&quot; height=\\&quot;34\\&quot; fill=\\&quot;white\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;2.5\\&quot;/&gt;&lt;text x=\\&quot;50\\&quot; y=\\&quot;66\\&quot; font-size=\\&quot;22\\&quot; font-weight=\\&quot;700\\&quot; text-anchor=\\&quot;middle\\&quot; font-family=\\&quot;sans-serif\\&quot;&gt;1&lt;/text&gt;&lt;line x1=\\&quot;38\\&quot; y1=\\&quot;73\\&quot; x2=\\&quot;62\\&quot; y2=\\&quot;73\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;3\\&quot;/&gt;&lt;text x=\\&quot;50\\&quot; y=\\&quot;95\\&quot; font-size=\\&quot;22\\&quot; font-weight=\\&quot;700\\&quot; text-anchor=\\&quot;middle\\&quot; font-family=\\&quot;sans-serif\\&quot;&gt;2&lt;/text&gt;&lt;/svg&gt;&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how much is shaded.",
+    "steps": [
+     "Count the equal parts. There are 4.",
+     "Count the shaded parts. There is 1.",
+     "1 of 4 equal parts is shaded.",
+     "So circle C, one fourth."
+    ],
+    "why": "1 of 4 equal parts is one fourth. It is not one half.",
+    "say": [
+     "4 equal parts.",
+     "1 part is shaded.",
+     "It is one fourth."
+    ],
+    "answer": "C: one fourth is shaded.",
+    "pic": {
+     "fp": "1w7lpc2",
+     "first": true,
+     "make": [
+      [
+       "Fold a paper square in half, corner to corner.",
+       {
+        "k": "shape",
+        "shapes": [
+         {
+          "p": [
+           [
+            0,
+            0
+           ],
+           [
+            10,
+            0
+           ],
+           [
+            10,
+            10
+           ],
+           [
+            0,
+            10
+           ]
+          ],
+          "t": "square",
+          "c": "o"
+         },
+         {
+          "p": [
+           [
+            0,
+            0
+           ],
+           [
+            10,
+            0
+           ],
+           [
+            10,
+            10
+           ]
+          ],
+          "t": "fold 1",
+          "c": "o"
+         }
+        ]
+       }
+      ],
+      [
+       "Fold it in half again.",
+       {
+        "k": "shape",
+        "shapes": [
+         {
+          "p": [
+           [
+            0,
+            0
+           ],
+           [
+            10,
+            0
+           ],
+           [
+            10,
+            10
+           ],
+           [
+            0,
+            10
+           ]
+          ],
+          "t": "square",
+          "c": "o"
+         },
+         {
+          "p": [
+           [
+            0,
+            0
+           ],
+           [
+            10,
+            0
+           ],
+           [
+            10,
+            10
+           ]
+          ],
+          "t": "fold 1",
+          "c": "o"
+         },
+         {
+          "p": [
+           [
+            5,
+            5
+           ],
+           [
+            10,
+            0
+           ],
+           [
+            10,
+            10
+           ]
+          ],
+          "t": "fold 2",
+          "c": "o"
+         }
+        ]
+       }
+      ],
+      [
+       "Open the square. Count the equal parts.",
+       {
+        "k": "shape",
+        "shapes": [
+         {
+          "p": [
+           [
+            0,
+            0
+           ],
+           [
+            10,
+            0
+           ],
+           [
+            10,
+            10
+           ],
+           [
+            0,
+            10
+           ]
+          ],
+          "c": "w",
+          "cut": [
+           [
+            0,
+            2
+           ],
+           [
+            1,
+            3
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Color 1 part. How many parts are colored?",
+       [
+        {
+         "k": "own",
+         "h": 230
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "? of 4 parts"
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Look at the square. Count the equal parts.",
+       {
+        "k": "own",
+        "h": 300
+       }
+      ],
+      [
+       "There are 4 equal parts.",
+       {
+        "k": "own",
+        "h": 300,
+        "marks": [
+         [
+          "t",
+          70,
+          30,
+          "1",
+          "n",
+          44
+         ],
+         [
+          "t",
+          110,
+          70,
+          "2",
+          "n",
+          44
+         ],
+         [
+          "t",
+          70,
+          110,
+          "3",
+          "n",
+          44
+         ],
+         [
+          "t",
+          30,
+          70,
+          "4",
+          "n",
+          44
+         ]
+        ]
+       }
+      ],
+      [
+       "Now count the shaded parts.",
+       {
+        "k": "own",
+        "h": 300,
+        "marks": [
+         [
+          "path",
+          "M136 4L136 136L70 70Z",
+          "y"
+         ]
+        ]
+       }
+      ],
+      [
+       "1 part is shaded.",
+       {
+        "k": "own",
+        "h": 300,
+        "marks": [
+         [
+          "path",
+          "M136 4L136 136L70 70Z",
+          "y"
+         ],
+         [
+          "t",
+          110,
+          70,
+          "1",
+          "n",
+          44
+         ]
+        ]
+       }
+      ],
+      [
+       "So read the choices. Circle the words for 1 of 4 equal parts.",
+       {
+        "k": "own",
+        "h": 300,
+        "marks": [
+         [
+          "path",
+          "M136 4L136 136L70 70Z",
+          "y"
+         ],
+         [
+          "t",
+          110,
+          70,
+          "1",
+          "n",
+          44
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      [
+       {
+        "k": "own",
+        "h": 240,
+        "marks": [
+         [
+          "t",
+          70,
+          30,
+          "1",
+          "n",
+          44
+         ],
+         [
+          "t",
+          110,
+          70,
+          "2",
+          "n",
+          44
+         ],
+         [
+          "t",
+          70,
+          110,
+          "3",
+          "n",
+          44
+         ],
+         [
+          "t",
+          30,
+          70,
+          "4",
+          "n",
+          44
+         ]
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "4 equal parts"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 240,
+        "marks": [
+         [
+          "path",
+          "M136 4L136 136L70 70Z",
+          "y"
+         ],
+         [
+          "t",
+          110,
+          70,
+          "1",
+          "n",
+          44
+         ]
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "1 part is shaded"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 240,
+        "marks": [
+         [
+          "path",
+          "M136 4L136 136L70 70Z",
+          "y"
+         ],
+         [
+          "t",
+          70,
+          30,
+          "1",
+          "n",
+          44
+         ],
+         [
+          "t",
+          110,
+          70,
+          "2",
+          "n",
+          44
+         ],
+         [
+          "t",
+          70,
+          110,
+          "3",
+          "n",
+          44
+         ],
+         [
+          "t",
+          30,
+          70,
+          "4",
+          "n",
+          44
+         ]
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "1 of 4 equal parts"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 240,
+        "marks": [
+         [
+          "path",
+          "M136 4L136 136L70 70Z",
+          "y"
+         ]
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "C. one fourth"
+        ]
+       }
+      ]
+     ]
+    },
+    "ask": "How much is shaded? // {A. one half|B. one whole|*C. one fourth|D. two fourths}"
+   },
+   "g3": {
+    "say": "Count the parts, then the shaded parts.",
+    "ask": "How many parts are shaded?",
+    "right": "C. one fourth",
+    "mistake": "Circles one half: thinks any 1 shaded part is a half."
+   },
+   "materials": "1 paper square"
+  }
+ ]
+}

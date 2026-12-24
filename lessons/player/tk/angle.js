@@ -7,6 +7,7 @@
    picture). Under the picture: Angle − / +, Part a − / + (split), Turn it − / + (the base arm picked), Protractor, Right
    angle check. Behind the gear: Split into 2 angles / Make one angle, Hide the degrees / Show the degrees. The kind of
    angle (acute, right ...) is a "?" under the picture. Show steps: measure (or add / take away the parts), then the kind.
+   job: the pictures of tk/turns.js (order, onto, facts, lines, angles, house ...): { k: 'angle', job: 'order', items: [{ l: 'A', deg: 130 }], from: 'small' }.
    The protractor reads both ways: outer scale from the left, inner scale from the right, as on a real protractor and the slides; a tick every degree. */
 (function () {
   'use strict';
@@ -15,7 +16,7 @@
   // tight round the arms and the protractor: the angle draws as big as its room allows
   const CX = 390, CY = 380, RAY = 320, R1 = 300, D2R = Math.PI / 180;
   const type = d => d === 90 ? 'right angle' : d < 90 ? 'acute angle' : d < 180 ? 'obtuse angle' : d === 180 ? 'straight angle' : d < 360 ? 'reflex angle' : 'full turn';
-  const KIND = d => d === 90 ? 'It fits the square corner: a right angle' : d < 90 ? 'Smaller than a right angle: an acute angle' : d < 180 ? 'Bigger than a right angle: an obtuse angle' : d === 180 ? 'A straight line: a straight angle' : d < 360 ? 'More than a straight line: a reflex angle' : 'All the way round: a full turn';
+  const KIND = d => d === 90 ? 'It fits the square corner: a right angle' : d < 90 ? 'Smaller than a right angle: an acute angle' : d < 180 ? 'Bigger than a right angle: an obtuse angle' : d === 180 ? 'A straight line: a straight angle' : d < 360 ? 'More than a straight line: a reflex angle' : 'All the way around: a full turn';
   const HK = { deg: 'd', d: 'd', a: 'a', b: 'b', type: 't', t: 't' };
   /* DM-BEGIN */
   /* ---------------- Show me (Tim, 22 Dec: every Best tool works through its own problems, step by step, animated)
@@ -194,7 +195,7 @@
       return fan([{ say: 'Take any triangle. It has 3 corners: 1, 2, 3.', D: B, mo: ['shape'] }, { say: 'Tear off the 3 corners. Put them together at 1 point.', D: ln, mo: ['sec:0', 'sec:1', 'sec:2'] }, { say: `They make a straight line: ${a('180°')}.` + SM.end('A straight line is 90 + 90 = 180 degrees.', "A triangle's angles make <b>180</b> degrees."), D: { ...ln, whole: [0, 180, '180°'] }, mo: ['whole'] }], 'triangle sum', eqT('3 angles', '180°'));
     }
     if (/triangle can have 2 obtuse/.test(Q)) return I.tf !== false ? null : fan([{ say: `An obtuse angle is more than 90°. Take ${o('100°')}.`, D: { span: 180, rays: [0, 100], sec: [{ a: 0, b: 100, c: 'o', t: '100°' }] }, mo: ['ray:1', 'sec:0'] }, { say: `Add 1 more obtuse angle: ${g('100°')}. 100 + 100 = 200°.`, D: { span: 360, rays: [0, 100, 200], sec: [{ a: 0, b: 100, c: 'o', t: '100°' }, { a: 100, b: 200, c: 'g', t: '100°' }] }, mo: ['sec:1'] }, { say: `A triangle's 3 angles make a straight line: 180°. 2 obtuse angles are more. ${a('False')}.` + SM.end('90 + 90 is 180 already. No room for angle 3.', '3 angles make <b>180</b> degrees.'), D: { span: 360, rays: [0, 100, 200], dash: 180, dl: '180°', sec: [{ a: 0, b: 100, c: 'o', t: '100°' }, { a: 100, b: 200, c: 'g', t: '100°' }] }, mo: ['dash'] }], 'triangle', eqT('2 obtuse angles', 'too big'));
-    if (/360° turn is the same as a 300/.test(Q)) return fan([{ say: `Turn all the way round: ${y('360°')}. That is a full turn.`, D: { span: 360, rays: [0], sec: [], whole: [0, 360, '360°'] }, mo: ['whole'] }, { say: `Turn 300°. It stops ${o('before')} the start.`, D: { span: 360, rays: [0, 300], sec: [{ a: 0, b: 300, c: 'o', t: '300°' }], whole: [0, 360, '360°'] }, mo: ['sec:0', 'ray:1'] }, { say: `360 − 300 = ${a('60°')} is left. The turns are not the same.${verdict(I, false)}` + SM.end('A full turn is 360 degrees.', '<b>300</b> degrees is not a full turn.'), D: { span: 360, rays: [0, 300], sec: [{ a: 0, b: 300, c: 'o', t: '300°' }, { a: 300, b: 360, c: 'b', t: '60°' }], whole: [0, 360, '360°'] }, mo: ['sec:1'] }], 'around a point', eqT('360 − 300', '60°'));
+    if (/360° turn is the same as a 300/.test(Q)) return fan([{ say: `Turn all the way around: ${y('360°')}. That is a full turn.`, D: { span: 360, rays: [0], sec: [], whole: [0, 360, '360°'] }, mo: ['whole'] }, { say: `Turn 300°. It stops ${o('before')} the start.`, D: { span: 360, rays: [0, 300], sec: [{ a: 0, b: 300, c: 'o', t: '300°' }], whole: [0, 360, '360°'] }, mo: ['sec:0', 'ray:1'] }, { say: `360 − 300 = ${a('60°')} is left. The turns are not the same.${verdict(I, false)}` + SM.end('A full turn is 360 degrees.', '<b>300</b> degrees is not a full turn.'), D: { span: 360, rays: [0, 300], sec: [{ a: 0, b: 300, c: 'o', t: '300°' }, { a: 300, b: 360, c: 'b', t: '60°' }], whole: [0, 360, '360°'] }, mo: ['sec:1'] }], 'around a point', eqT('360 − 300', '60°'));
     if (/count the rays/.test(Q) && has(3)) { const R = n => ({ span: 180, rays: [0, 40, 80].slice(0, n), sec: [], nums: n }); return fan([{ say: 'A ray starts at a point and goes on 1 way. Start at O.', D: R(0), mo: [] }, { say: `Count each ray from O: ${o('1, 2, 3')}.`, D: R(3), mo: ['rays'] }, { say: `There are ${a('3 rays')}.` + SM.end('Each ray starts at O.', '<b>3</b> rays from 1 point.'), D: { ...R(3), ans: 1 }, mo: [] }], 'count rays', eqT('Rays', 3)); }
     if (/what do you draw first/.test(Q) && all.length > 1 && /base/.test(ANS)) { const [p1, p2] = all, cmx = (Q.match(/(\d+) cm/) || [])[1], B = { tri: [p1, p2, 180 - p1 - p2], tl: [dg(p1), dg(p2), ''], tc: ['o', 'g', 'w'], bl: cmx + ' cm' }; return fan([{ say: `The angles ${o(dg(p1))} and ${g(dg(p2))} sit at the 2 ends of the base.`, D: B, mo: ['shape', 'tri:0', 'tri:1'] }, { say: `So we need the ends first. Draw ${y(cmx + ' cm')}.`, D: { ...B, part: 1 }, mo: ['shape'] }, { say: 'Now the 2 angles fit on the ends.', D: { ...B, part: 2 }, mo: ['tri:0', 'tri:1', 'arms'] }, { say: `First draw ${a('the ' + cmx + ' cm base')}. Circle b).` + SM.end('An angle needs an arm to start from.', 'First the <b>base</b>. Then the angles.'), D: B, mo: ['tri:2'] }], 'draw a triangle', eqT('First', 'the base')); }
     if (/1 horizontal line and 1 vertical/.test(Q)) return fan([{ say: `Draw a line straight across: ${o('horizontal')}.`, D: { span: 360, lines: 1 }, mo: ['ray:0'] }, { say: `Draw a line straight up and down: ${a('vertical')}.` + SM.end('They meet at a square corner.', '<b>Horizontal</b>: across. <b>Vertical</b>: up and down.'), D: { span: 360, lines: 2, cor: 0 }, mo: ['ray:1'] }], 'lines', () => '<span class="eq-op">Across, then up and down</span>');
@@ -213,7 +214,7 @@
         const sets = []; let cur = []; for (const z of I.text.split(/a point\. ?/i).pop().matchAll(/(\d+)°(,)?/g)) { cur.push(+z[1]); if (!z[2]) { sets.push(cur); cur = []; } }
         const sum = l => l.reduce((t, z) => t + z, 0), good = sets.filter(l => sum(l) === 360), bad = sets.filter(l => sum(l) !== 360), nm = l => l.map(dg).join(', '); if (good.length < 2 || !bad.length || sets.length > 5 || !good.every(l => has(l[0]))) return null;
         const P1 = l => { let at = 0; const sec = l.map((k, i) => ({ a: at, b: (at += k), c: 'ogp'[i], t: dg(k) })); return { span: 360, rays: [0].concat(sec.map(x => x.b)).filter(x => x < 360), sec, whole: null }; }, add = l => `${l.join(' + ')} = ${sum(l)}`;
-        return fan([{ say: `All the way round a point is ${y('360°')}. Add each set.`, D: { span: 360, rays: [0], sec: [], whole: [0, 360, '360°'] }, mo: ['whole'] }, { say: `${add(good[0])}. It goes all the way round.`, D: { ...P1(good[0]), whole: [0, 360, '360°'] }, mo: ['sec:0', 'sec:1', 'sec:2'] }, { say: `${add(bad[0])}. There is a gap. It does not fit.`, D: P1(bad[0]), mo: ['sec:0', 'sec:1', 'sec:2'] },
+        return fan([{ say: `All the way around a point is ${y('360°')}. Add each set.`, D: { span: 360, rays: [0], sec: [], whole: [0, 360, '360°'] }, mo: ['whole'] }, { say: `${add(good[0])}. It goes all the way around.`, D: { ...P1(good[0]), whole: [0, 360, '360°'] }, mo: ['sec:0', 'sec:1', 'sec:2'] }, { say: `${add(bad[0])}. There is a gap. It does not fit.`, D: P1(bad[0]), mo: ['sec:0', 'sec:1', 'sec:2'] },
           { say: `${good.slice(1).map(add).join('. ')}. ${good.length > 2 ? 'They fit' : 'It fits'} too. Circle ${good.map(l => a(nm(l))).join(' and ')}.` + SM.end('The angles around a point make a full turn.', 'Around a point: <b>360</b> degrees.'), D: { ...P1(good[good.length - 1]), whole: [0, 360, '360°'] }, mo: ['sec:0', 'sec:1', 'sec:2', 'whole'] }], 'around a point', eqT('Each set', '360°'));
       }
     }
@@ -234,7 +235,8 @@
     const tw = T => T === 180 ? 'a straight line' : T === 90 ? 'a right angle' : T === 360 ? 'a full turn' : 'the whole angle';
     const mk = (T, ks) => { let at = 0; const sec = ks.map((k, i) => ({ a: at, b: (at += k), c: CS[i], t: dg(k), sq: k === 90 })); return { sec, at, D: (n, last) => { const S = sec.slice(0, n).concat(last || []); return { span: T, rays: [0].concat(sec.map(x => x.b), T < 360 ? [T] : []).filter((x, i, l) => x < 360 && l.indexOf(x) === i), sec: S, whole: [0, T, dg(T)] }; } }; };
     // 2 or 3 parts to add
-    if (addW || /2 equilateral triangles|3 equilateral triangles/.test(Q)) {
+    const meet = /a square and 2 equilateral triangles meet at a point/.test(Q);
+    if (addW || !meet && /2 equilateral triangles|3 equilateral triangles/.test(Q)) {
       const ks = /equilateral/.test(Q) ? [60, 60] : (/turns? (\d+)°/.test(Q) ? K0.slice(0, 2) : K0), sum = ks.reduce((x, z) => x + z, 0); if (ks.length < 2 || ks.length > 3 || !has(sum)) return null;
       let at = 0; const sec = ks.map((k, i) => ({ a: at, b: (at += k), c: CS[i], t: dg(k) })), D = n => ({ span: sum, rays: [0].concat(sec.slice(0, n).map(x => x.b)), sec: sec.slice(0, n) });
       return fan(sec.map((x, i) => ({ say: i ? `Put the next part on: ${cg[x.c](x.t)}. It starts where the last one ends.` : `Start with the first part: ${o(x.t)}.${/equilateral/.test(Q) ? ' Each corner of an equilateral triangle is 60°.' : ''}`, D: D(i + 1), mo: ['ray:' + (i + 1), 'sec:' + i] })).concat({ say: `Add the parts: ${ks.join(' + ')} = ${a(dg(sum))}.` + SM.end('The parts do not overlap. They make the whole.', `The whole angle is <b>${sum}</b> degrees.`), D: { ...D(ks.length), whole: [0, sum, dg(sum)] }, mo: ['whole'] }), 'add parts', eqT(ks.join(' + '), dg(sum)));
@@ -251,13 +253,14 @@
     }
     // two equal angles after a known one
     if (/2 angles marked c are equal/.test(Q) && K0[0]) { const k = K0[0], r = 360 - k, v = r / 2; if (!has(v)) return null; const m = mk(360, [k]), rays = [0, k, k + v];
-      return fan([{ say: `All the way round is ${y('360°')}.`, D: m.D(0), mo: ['whole'] }, { say: `We know ${o(dg(k))}. 360 − ${k} = ${r}° is left.`, D: m.D(1), mo: ['sec:0'] },
+      return fan([{ say: `All the way around is ${y('360°')}.`, D: m.D(0), mo: ['whole'] }, { say: `We know ${o(dg(k))}. 360 − ${k} = ${r}° is left.`, D: m.D(1), mo: ['sec:0'] },
         { say: `2 equal angles share ${r}°. ${r} ÷ 2 = ${a(dg(v))}.` + SM.end(`${k} + ${v} + ${v} = 360.`, `Each angle is <b>${v}</b> degrees.`), D: { ...m.D(1, [{ a: k, b: k + v, c: 'b', t: dg(v) }, { a: k + v, b: 360, c: 'b', t: dg(v) }]), rays }, mo: ['sec:1', 'sec:2'] }], 'around a point', eqT(`(360 − ${k}) ÷ 2`, dg(v))); }
     // reflex from the small angle; 360 = the 4 corners of a quadrilateral
     const refl = Q.match(/small angle is (\d+)°/), quad = /parallelogram|quadrilateral/.test(Q + title) && !/vertically/.test(Q);
     const one1 = Q.match(/one (?:part )?is (\d+)°/) || Q.match(/^(\d+)° and [a-z] are on/);
-    let ks = one1 ? [+one1[1]] : refl ? [+refl[1]] : K0.slice(), T = 0;
-    if (wh) { T = +wh[1]; ks = ks.filter(x => x !== T); }
+    let ks = meet ? [90, 60, 60] : /circle the fact you use/.test(Q) ? K0.slice(0, 1) : one1 ? [+one1[1]] : refl ? [+refl[1]] : K0.slice(), T = 0;
+    if (meet) T = 360;
+    else if (wh) { T = +wh[1]; ks = ks.filter(x => x !== T); }
     else if (refl || quad) T = 360;
     else if (/missing angle/.test(Q) && /^\D*\d+°\s*\?/.test(L) && ks.length > 1 || /^\D*(\d+°)?\s*\?.*\d+°[\s−=]*$/.test(L) && ks.length > 1 && /missing/.test(Q)) T = ks.pop();
     else if (/right angle is split|the right angle is 90/.test(Q)) T = 90;
@@ -348,7 +351,7 @@
     if (k === 'straight') return null;
     const span = D1 > 180 ? 360 : D1 <= 90 ? 100 : 180, tl = lt.length ? lt[0] : '', B = { span: span === 100 ? 180 : span, rays: [0, D1], tag: tl }, sec1 = c => D1 > 90 && k === 'obtuse' ? [{ a: 0, b: 90, c: 'y', t: '90°' }, { a: 90, b: D1, c, t: '' }] : k === 'reflex' ? [{ a: 0, b: 180, c: 'y', t: '180°' }, { a: 180, b: D1, c, t: '' }] : [{ a: 0, b: D1, c, t: known || (k === 'right' ? '90°' : ''), sq: k === 'right' }];
     const S = [{ say: deg3 ? `Start with a right angle: ${y('90°')}. The angle is ${deg3[1]}° more: ${o(dg(D1))}.` : `${tl ? `Look at angle ${tl}.` : 'Look at the angle.'}${known ? ` It is ${y(known)}.` : ''} ${k === 'reflex' ? 'Trace the marked side.' : 'Is it like a square corner?'}`, D: { ...B, top: known, sec: k === 'reflex' ? [{ a: 0, b: D1, c: 'o', t: '' }] : [] }, mo: ['arm'].concat(k === 'reflex' ? ['sec:0'] : []) },
-      { say: k === 'reflex' ? `Half way round is a straight line: ${y('180°')}.` : `Put a square corner on it. A right angle is ${y('90°')}.`, D: { ...B, top: known, cor: k !== 'reflex', dash: k === 'reflex' ? 180 : null, sec: k === 'reflex' ? [{ a: 0, b: 180, c: 'y', t: '180°' }] : [] }, mo: k === 'reflex' ? ['dash', 'sec:0'] : ['cor'] },
+      { say: k === 'reflex' ? `Half way around is a straight line: ${y('180°')}.` : `Put a square corner on it. A right angle is ${y('90°')}.`, D: { ...B, top: known, cor: k !== 'reflex', dash: k === 'reflex' ? 180 : null, sec: k === 'reflex' ? [{ a: 0, b: 180, c: 'y', t: '180°' }] : [] }, mo: k === 'reflex' ? ['dash', 'sec:0'] : ['cor'] },
       { say: `${cmp}${k === 'right' ? ': 90°' : k === 'reflex' ? ': more than 180°' : ''}.${known && k !== 'right' ? ` ${D1} is ${D1 < 90 ? 'less' : 'more'} than ${k === 'reflex' ? 180 : 90}.` : ''}`, D: { ...B, top: known, cor: k !== 'reflex', dash: k === 'reflex' ? 180 : null, sec: sec1(k === 'acute' ? 'o' : 'g') }, mo: k === 'right' ? ['light:0'] : ['sec:' + (k === 'acute' ? 0 : 1)] },
       { say: fin + SM.end({ acute: 'Acute angles are less than 90°.', right: 'A right angle can be turned any way. The corner still fits.', obtuse: 'Obtuse angles are more than 90° and less than 180°.', reflex: 'Reflex angles are more than 180°.' }[k], { acute: 'Acute: <b>less</b> than a right angle.', right: 'It <b>fits</b>: a right angle.', obtuse: 'Obtuse: <b>more</b> than a right angle.', reflex: 'Reflex: <b>more</b> than a straight line.' }[k]), D: { ...B, top: known, sec: [{ a: 0, b: D1, c: 'b', t: known, sq: k === 'right' }], foot: isR && k !== 'right' ? 'not right' : k, footH: 1 }, mo: ['foot'] }];
     S.forEach(x => { x.D.footH = 1; });
@@ -661,5 +664,13 @@
     type,
   };
   if (window.AwsajJobs) window.AwsajJobs.wrap(def);
+  function handOf(p, X) {
+    const st = p.steps, n = st.length, last = st[n - 1], L = X.text(last.say);
+    // the middle is the question; an answer that says it again is only read
+    if (p.kind === 'estimate') st.forEach((q, i) => { const m = X.text(q.say).match(/^Think of the middle: halfway from (\d+)° to (\d+)° is (\d+)°\. (.*)$/); if (!m) return; const on = /on this line/.test(m[4]); q.try = { ask: `Think of the middle. Halfway from ${m[1]}° to ${m[2]}° is [[${m[3]}]]°.${on ? ' The arm is on this line.' : ''}` }; if (on && i === n - 2 && new RegExp(`about ${m[3]}°`).test(L)) last.try = false; });
+    // the letters in order: touch the angles
+    { const m = L.match(/^Write the (smallest|greatest) first: ([A-F](?:, [A-F])+)/); if (m && p.kind === 'order angles') { const O = m[2].split(', '); last.try = X.move({ t: 'order', round: 1, ask: `Tap the letters in order. Start with the ${m[1]} angle.`, hint: `Start with the ${m[1]} angle.`, places: c => { const T = X.els(c.v.box, 'svg text').filter(e => !e.closest('[data-tt]')); return O.map((l, k) => { const e = T.find(z => z.textContent.trim() === l), r = e && X.boxOf(e); return r && X.grow(r, 6, { ok: k, l }); }).filter(Boolean).sort((a, b) => a.y - b.y || a.x - b.x); } }); } }
+  }
+  if (window.AwsajTap) window.AwsajTap.wrap(def, (p, X) => { const T = window.AwsajTurnsDM; if (T && T.hand) T.hand(p, X); handOf(p, X); });      // Try it by hand (tk/shapes2d.js)
   TK.define(def);
 })();

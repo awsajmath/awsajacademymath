@@ -45,7 +45,8 @@
    "4 × 3 = 12.",
    "12 × 2 = 24 cm³."
   ],
-  "answer": "The volume is 24 cm³."
+  "answer": "The volume is 24 cm³.",
+  "keep": [[{"k": "box", "l": 4, "w": 3, "h": 1, "cubes": true}, {"k": "eq", "rows": ["4 × 3 = 12"], "size": 36}], [{"k": "box", "l": 4, "w": 3, "h": 2, "cubes": true}, {"k": "eq", "rows": ["12 × 2 = ?"], "size": 36}], [{"k": "box", "l": 4, "w": 3, "h": 2, "cubes": true}, {"k": "eq", "rows": ["12 × 2 = 24"], "size": 34}]]
  },
  "warm-2": {
   "goal": "We find: the volume of a 6 cm by 4 cm by 2 cm cuboid.",
@@ -60,7 +61,8 @@
    "6 × 4 = 24.",
    "24 × 2 = 48 cm³."
   ],
-  "answer": "The volume is 48 cm³."
+  "answer": "The volume is 48 cm³.",
+  "keep": [[{"k": "box", "l": 6, "w": 4, "h": 1, "cubes": true}, {"k": "eq", "rows": ["6 × 4 = 24"], "size": 36}], [{"k": "box", "l": 6, "w": 4, "h": 2, "cubes": true}, {"k": "eq", "rows": ["24 × 2 = ?"], "size": 36}], [{"k": "box", "l": 6, "w": 4, "h": 2, "cubes": true}, {"k": "eq", "rows": ["24 × 2 = 48"], "size": 34}]]
  },
  "exit-0": {
   "goal": "We find: how many children had school lunch on Thursday.",
@@ -483,7 +485,8 @@
     ["So find the last 2 differences. Circle the sport with a difference of 3.", [{"k": "tab", "head": ["Sport", "Grade 4", "Grade 5", "Difference"], "rows": [["Football", "14", "10", "4"], ["Basketball", "8", "12", "4"], ["Swimming", "10", "6", "?"], ["Running", "6", "9", "?"]]}, {"k": "cards", "items": ["a) Football", "b) Basketball", "c) Swimming", "d) Running"]}]]
    ]
   },
-  "fill": ["4", "3"]
+  "fill": ["4", "3"],
+  "mid": {"3": ["4", null]}
  },
  "youdo-7": {
   "goal": "We decide: why is Mo wrong?",

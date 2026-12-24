@@ -81,19 +81,22 @@
   "answer": "The total volume is 20 L."
  },
  "youdo-2": {
-  "goal": "We find: the total volume of milk in 10 bottles of 2 L.",
+  "goal": "We find: 45 mL + 32 mL = ? mL",
   "steps": [
-   "There are 10 bottles. Each has 2 L.",
-   "Count in 2s, 10 times: 2, 4, 6, 8, 10, 12, 14, 16, 18, 20.",
-   "That is 10 jumps.",
-   "So 10 × 2 = 20. The total is 20 L."
+   "Draw a bar model. The parts are 45 mL and 32 mL.",
+   "Write 45 and 32 in columns, ones under ones.",
+   "Ones: 5 + 2 = 7.",
+   "Tens: 4 + 3 = 7. That is 70.",
+   "So 45 mL + 32 mL = 77 mL."
   ],
-  "why": "10 jumps of 2 land on 20.",
+  "why": "We add ones with ones and tens with tens.",
   "say": [
-   "Count in 2s, 10 times.",
-   "10 × 2 = 20 L."
+   "Ones, then tens.",
+   "5 + 2 = 7.",
+   "4 + 3 = 7.",
+   "45 + 32 = 77 mL."
   ],
-  "answer": "The total volume is 20 L."
+  "answer": "45 mL + 32 mL = 77 mL."
  },
  "youdo-4": {
   "goal": "We find: where to draw the line for 5 spoons of 5 mL.",
@@ -301,22 +304,19 @@
   "answer": "70 mL − 20 mL = 50 mL."
  },
  "youdo-3": {
-  "goal": "We find: 45 mL + 32 mL = ? mL",
+  "goal": "We find: the total volume of milk in 10 bottles of 2 L.",
   "steps": [
-   "Draw a bar model. The parts are 45 mL and 32 mL.",
-   "Write 45 and 32 in columns, ones under ones.",
-   "Ones: 5 + 2 = 7.",
-   "Tens: 4 + 3 = 7. That is 70.",
-   "So 45 mL + 32 mL = 77 mL."
+   "There are 10 bottles. Each has 2 L.",
+   "Count in 2s, 10 times: 2, 4, 6, 8, 10, 12, 14, 16, 18, 20.",
+   "That is 10 jumps.",
+   "So 10 × 2 = 20. The total is 20 L."
   ],
-  "why": "We add ones with ones and tens with tens.",
+  "why": "10 jumps of 2 land on 20.",
   "say": [
-   "Ones, then tens.",
-   "5 + 2 = 7.",
-   "4 + 3 = 7.",
-   "45 + 32 = 77 mL."
+   "Count in 2s, 10 times.",
+   "10 × 2 = 20 L."
   ],
-  "answer": "45 mL + 32 mL = 77 mL."
+  "answer": "The total volume is 20 L."
  },
  "youdo-6": {
   "goal": "We find: how much drink Majid has left.",
@@ -385,7 +385,8 @@
    "5 + 6 = 11.",
    "11 is not 13."
   ],
-  "answer": "False. 12 − 7 = 5 L and 5 + 6 = 11 L."
+  "answer": "False. 12 − 7 = 5 L and 5 + 6 = 11 L.",
+  "keep": [{"k": "gk", "p": [["nl", 0, 14, 1, {"j": [[12, 5, "−7"]], "m": {"12": "r", "5": "b"}, "l": [0, 14]}], ["eq", "12 − 7 = {b:5}", 34]]}, {"k": "gk", "p": [["nl", 0, 14, 1, {"j": [[12, 5, "−7", 0], [5, 11, "+6"]], "m": {"12": "r", "5": "k", "11": "b"}, "l": [0, 14]}], ["eq", "5 + 6 = {b:11}", 34]]}, {"k": "gk", "p": [["row", ["jug", 15, 1, 11, {"u": "L", "l": 5, "lab": "now: 11 L"}], ["jug", 15, 1, 13, {"u": "L", "l": 5, "lab": "Hamad: 13 L"}], {"gap": 80}]]}, {"k": "gk", "p": [["eq", "12 − 7 = 5 L", 32], ["eq", "5 + 6 = {b:11} L, not 13 L", 32], ["opt", ["True", "False"], {}]]}]
  },
  "warm-3": {
   "goal": "We find: the next number after 5, 10, 15.",
@@ -409,5 +410,42 @@
    ]
   },
   "fill": ["20"]
+ },
+ "youdo-8": {
+  "goal": "We find: how much water Rashid has left.",
+  "steps": [
+   "Draw a bar model. First put 60 mL and 18 mL together.",
+   "60 + 18 = 78 mL.",
+   "Then take away 40 mL from the total: 78 − 40.",
+   "So 38 mL is left."
+  ],
+  "why": "He adds, so we add first; he drinks, so then we take away.",
+  "say": [
+   "First add.",
+   "60 + 18 = 78 mL.",
+   "Then take away.",
+   "78 − 40 = 38 mL."
+  ],
+  "answer": "60 + 18 = 78 mL; 78 − 40 = 38 mL. 38 mL is left.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[60, "60 mL", "r"], [18, "18 mL", "b"]]}]}, 0, 1, {"k": "bar", "rows": [{"parts": [[60, "60 mL", "r"], [18, "18 mL", "b"]], "top": "78 mL"}, {"parts": [[40, "40 mL", "g", "x"], [38, "38 mL", "y"]]}]}],
+  "seePics": [{"k": "bar", "rows": [{"parts": [[60, "60 mL", "r"], [18, "18 mL", "b"]], "top": "?"}]}, {"k": "bar", "rows": [{"parts": [[60, "60 mL", "r"], [18, "18 mL", "b"]], "top": "78 mL"}, {"parts": [[40, "40 mL", "g", "x"], [38, "?", "y", "d"]]}]}, {"k": "eq", "rows": ["78 mL − 40 mL = ? mL"]}]
+ },
+ "youdo-9": {
+  "goal": "We find: how much juice is in each cup.",
+  "steps": [
+   "Share 50 mL of juice equally into 2 cups.",
+   "50 is 5 tens. Give each cup 2 tens.",
+   "1 ten is left. Exchange it for 10 ones. Give each cup 5 ones.",
+   "So each cup has 25 mL. Circle b) 25 mL."
+  ],
+  "why": "2 equal parts of 25 make 50: 25 + 25 = 50.",
+  "say": [
+   "Share 50 into 2 cups.",
+   "20 and 5 in each.",
+   "50 ÷ 2 = 25."
+  ],
+  "answer": "Each cup has b) 25 mL.",
+  "ask": "50 mL of juice is shared equally into 2 cups. How much is in each cup? Circle it. // {a) 100 mL|*b) 25 mL|c) 48 mL}",
+  "pic": {"fp": "rn8q8x", "first": true, "make": [["Build 50 with 5 tens.", {"k": "gk", "p": [["b10", 0, 5, 0, {"lab": "50"}]]}], ["Share the tens into 2 cups. 1 ten is left.", {"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "cup 1"}], ["b10", 0, 2, 0, {"lab": "cup 2"}], ["b10", 0, 1, 0, {"lab": "left"}], {"gap": 80}]]}], ["Exchange the last ten for 10 ones. Share them too.", {"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "cup 1"}], ["b10", 0, 2, 0, {"lab": "cup 2"}], ["b10", 0, 0, 10, {"lab": "10 ones"}], {"gap": 70}]]}]], "see": [["Draw a bar for 50 mL.", {"k": "gk", "p": [["bar", [["", [[50, "50 mL", "b"]]]]]]}], ["Cut it into 2 equal parts. Each part is 1 cup.", {"k": "gk", "p": [["bar", [["", [[25, "?", "b"], [25, "?", "b"]]]], {"top": "50 mL"}]]}], ["50 is 5 tens. How many tens for each cup? Is any left?", {"k": "gk", "p": [["bar", [["", [[25, "?", "b"], [25, "?", "b"]]]], {"top": "50 mL"}], ["b10", 0, 5, 0]]}], ["So how much is in each cup? Circle a, b or c.", {"k": "gk", "p": [["bar", [["", [[25, "?", "b"], [25, "?", "b"]]]], {"top": "50 mL"}], ["opt", ["a) 100 mL", "b) 25 mL", "c) 48 mL"]]]}]], "write": [{"k": "gk", "p": [["bar", [["", [[25, "?", "b"], [25, "?", "b"]]]], {"top": "50 mL"}]]}, {"k": "gk", "p": [["row", ["b10", 0, 2, 0, {"lab": "cup 1"}], ["b10", 0, 2, 0, {"lab": "cup 2"}], ["b10", 0, 1, 0, {"lab": "left"}], {"gap": 80}]]}, {"k": "gk", "p": [["row", ["b10", 0, 2, 5, {"lab": "cup 1"}], ["b10", 0, 2, 5, {"lab": "cup 2"}], {"gap": 90}]]}, {"k": "gk", "p": [["bar", [["", [[25, "25 mL", "b"], [25, "25 mL", "b"]]]], {"top": "50 mL"}], ["opt", ["a) 100 mL", "b) 25 mL", "c) 48 mL"]]]}]}
  }
 }

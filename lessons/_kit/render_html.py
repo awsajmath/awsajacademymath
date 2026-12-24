@@ -738,6 +738,35 @@ def aval_eq(w):
     return "= " if re.search(r"=\s*(?:___|\{B\}|$)", str(w["slide"]).strip()) and not re.match(r"[<>=]|yes\b|no\b", a, re.I) else ""
 
 
+def pbody(p):
+    v = visual(p, "pvis") if (p.get("img") or p.get("svg")) else ""
+    if not v and outer_svg(_wk(p)): v = f'<div class="pvis">{outer_svg(_wk(p))}</div>'   # a picture inside the work
+    work = plain(mark_choices(_wk(p)))
+    lt = letters_only(_wk(p)) if v else None
+    if lt:
+        bv = box_letters(v, lt)
+        if bv: v, work = bv, ""
+    if v and more_pics(p, _wk(p)): v = v[:-len("</div>")] + more_pics(p, _wk(p)) + "</div>"   # the other pictures inside the work
+    if "\u27e6" in work or "___" in work:   # a sentence with answer boxes: one clause per line (Tim, 4 Dec)
+        work = re.sub(r"(\u27e7|_{3,})[ \t\u00a0]+([.,?!])", r"\1\2", work)
+        work = re.sub(r"(?<!\b0)([.?!])[ \t\u00a0]+(?=[A-Z0-9\u27e6_])", r"\1\n", work)   # never inside "0. ___"
+    if work.strip() == "___" and num_of(p.get("a")):
+        work = "\x05"                       # replaced by the joined box below (after escaping)
+    if p.get("big"):
+        return f'<div class="bignum">{esc(p["big"])}</div>'
+    jb = lambda t: t.replace("\x05", f"\u27e6{num_of(p.get('a'))}\u27e7")   # drawn by slide() (MARK_RE) as the joined box
+    if v:
+        return v + (f'<div class="frame">{jb(lines_html(work))}</div>' if work else "")
+    return f'<div class="frame huge">{jb(lines_html(work))}</div>' if work else ""
+
+
+def xp_slide(p, n, T, kind="youdo"):
+    """the Extra Practice slide of problem p, numbered n + 1 (T: the small title in the bar)"""
+    p = annotated(p); st = "★" * p.get("stars", 0) + " " if p.get("stars") and kind == "youdo" else ""
+    return slide("You Do", bar("Extra Practice", T, "You Do") + f'<b class="badge pb">{n + 1}</b>' + gside(f'<div class="prompt">{esc(st)}{which_prompt(plain(p["prompt"]), bool(p.get("img") or p.get("svg") or outer_svg(_wk(p))), bool(plain(strip_svgs(_wk(p))) or p.get("big")))}</div>', fitwrap(pbody(p))),
+                 teacher_notes(p, "Extra Practice sheet, problem " + str(n + 1) + ". For early finishers or another day."), p["a"])
+
+
 def build(L, youdo=None, extra=None, exits=None):
     """youdo: indexes of the You Do problems on the main sheet (default all); extra: indexes of the ones on the
     Extra Practice sheet (an index of a You Do problem, or a pair (kind, index), kind 'wedo', 'youdo' or 'exit').
@@ -816,26 +845,6 @@ def build(L, youdo=None, extra=None, exits=None):
                    notes_text(L.get("student_intro", ""), say="Say each word; students repeat. Then the Arabic word, if it helps.",
                               do="Point to the picture as you say the rule.")))
     # problems
-    def pbody(p):
-        v = visual(p, "pvis") if (p.get("img") or p.get("svg")) else ""
-        if not v and outer_svg(_wk(p)): v = f'<div class="pvis">{outer_svg(_wk(p))}</div>'   # a picture inside the work
-        work = plain(mark_choices(_wk(p)))
-        lt = letters_only(_wk(p)) if v else None
-        if lt:
-            bv = box_letters(v, lt)
-            if bv: v, work = bv, ""
-        if v and more_pics(p, _wk(p)): v = v[:-len("</div>")] + more_pics(p, _wk(p)) + "</div>"   # the other pictures inside the work
-        if "\u27e6" in work or "___" in work:   # a sentence with answer boxes: one clause per line (Tim, 4 Dec)
-            work = re.sub(r"(\u27e7|_{3,})[ \t\u00a0]+([.,?!])", r"\1\2", work)
-            work = re.sub(r"(?<!\b0)([.?!])[ \t\u00a0]+(?=[A-Z0-9\u27e6_])", r"\1\n", work)   # never inside "0. ___"
-        if work.strip() == "___" and num_of(p.get("a")):
-            work = "\x05"                       # replaced by the joined box below (after escaping)
-        if p.get("big"):
-            return f'<div class="bignum">{esc(p["big"])}</div>'
-        jb = lambda t: t.replace("\x05", f"\u27e6{num_of(p.get('a'))}\u27e7")   # drawn by slide() (MARK_RE) as the joined box
-        if v:
-            return v + (f'<div class="frame">{jb(lines_html(work))}</div>' if work else "")
-        return f'<div class="frame huge">{jb(lines_html(work))}</div>' if work else ""
     def prob(sec, n, p, stars=0):
         p = annotated(p)                      # number answers print as joined digit boxes, like the paper
         st = "★" * stars + " " if stars else ""
@@ -889,9 +898,7 @@ def build(L, youdo=None, extra=None, exits=None):
     # Extra Practice: the You Do problems that did not fit on the sheet (they are on extra.pdf), one slide each
     for n, x in enumerate(extra or []):
         kind, i = ("youdo", x) if isinstance(x, int) else x
-        p = annotated(L[kind][i]); st = "★" * p.get("stars", 0) + " " if p.get("stars") and kind == "youdo" else ""
-        S.append(slide("You Do", bar("Extra Practice", T, "You Do") + f'<b class="badge pb">{n + 1}</b>' + gside(f'<div class="prompt">{esc(st)}{which_prompt(plain(p["prompt"]), bool(p.get("img") or p.get("svg") or outer_svg(_wk(p))), bool(plain(strip_svgs(_wk(p))) or p.get("big")))}</div>', fitwrap(pbody(p))),
-                       teacher_notes(p, "Extra Practice sheet, problem " + str(n + 1) + ". For early finishers or another day."), p["a"]))
+        S.append(xp_slide(L[kind][i], n, T, kind))
     return S
 
 TEMPLATE = open(os.path.join(B, "deck_template.html"), encoding="utf-8").read()

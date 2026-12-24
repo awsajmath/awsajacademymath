@@ -1,0 +1,581 @@
+{
+ "id": "G3_Describe_translation_on_a_grid",
+ "module": "g3_describe_translation_on_a_grid",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Which describes the translation from X to Y? Circle it.\", svg=g([(1, 5, \"X\"), (6, 2, \"Y\")]),\n             work=mc([\"3 right and 5 down\", \"5 left and 3 down\", \"5 right and 3 down\", \"6 right and 2 down\"]), a=\"c) 5 squares right and 3 squares down\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coordgrid&quot;, &quot;xmax&quot;: 8, &quot;ymax&quot;: 6, &quot;points&quot;: [[1, 5, &quot;X&quot;], [6, 2, &quot;Y&quot;]]}]\"></div><h4>Introduce</h4><p>In this problem we choose the description.</p><h4>Teaching point</h4><p>X to Y: 5 right, then 3 down.</p><h4>How to do it</h4><ol><li>Count across: 5 right.</li><li>Count down: 3.</li><li>Circle c).</li></ol><h4>ELL access</h4><p>Students say: “*Across* first, / then down. | [5] right and [3] down. / I circle [c].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: show only c) and one wrong choice. Count across first.</p><h4>Watch for</h4><p>Circling a). Response: “Across first.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coordgrid&quot;, &quot;xmax&quot;: 8, &quot;ymax&quot;: 6, &quot;points&quot;: [[1, 5, &quot;X&quot;], [6, 2, &quot;Y&quot;]]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put a counter on X.</li><li>Count the squares as you slide it right to above Y.</li><li>Count the squares as you slide it down to Y.</li><li>Say the 2 counts.</li></ol><h5>Visual</h5><ol><li>Draw an arrow across from X, then an arrow down.</li><li>Count the squares under each arrow, not the dots.</li></ol><h5>Teacher words</h5><p>“Across first, then up or down. Count the squares.”</p></details>",
+   "steps": {
+    "goal": "We find: the translation from X to Y.",
+    "steps": [
+     "Start at X. Go right to get above Y.",
+     "Count the squares across: 1, 2, 3, 4, 5.",
+     "Then count the squares down: 1, 2, 3.",
+     "So X to Y is 5 right and 3 down. Circle c)."
+    ],
+    "why": "Go across first, then down. Count the squares, not the dots.",
+    "say": [
+     "Across first, then down.",
+     "5 right and 3 down."
+    ],
+    "answer": "c) 5 right and 3 down.",
+    "pic": {
+     "fp": "153igpt",
+     "first": true,
+     "make": [
+      [
+       "Put a counter on X. We want to slide it to Y.",
+       {
+        "k": "grid",
+        "x": [
+         0,
+         8
+        ],
+        "y": [
+         0,
+         6
+        ],
+        "pts": [
+         [
+          1,
+          5,
+          "X",
+          "b"
+         ],
+         [
+          6,
+          2,
+          "Y",
+          "b"
+         ]
+        ],
+        "arrows": []
+       }
+      ],
+      [
+       "Slide it across, 1 square at a time. Stop above Y. Count the squares.",
+       {
+        "k": "grid",
+        "x": [
+         0,
+         8
+        ],
+        "y": [
+         0,
+         6
+        ],
+        "pts": [
+         [
+          1,
+          5,
+          "X",
+          "b"
+         ],
+         [
+          6,
+          2,
+          "Y",
+          "b"
+         ]
+        ],
+        "arrows": [
+         [
+          1,
+          5,
+          6,
+          5,
+          "?"
+         ]
+        ]
+       }
+      ],
+      [
+       "Now slide it down to Y. Count the squares.",
+       {
+        "k": "grid",
+        "x": [
+         0,
+         8
+        ],
+        "y": [
+         0,
+         6
+        ],
+        "pts": [
+         [
+          1,
+          5,
+          "X",
+          "b"
+         ],
+         [
+          6,
+          2,
+          "Y",
+          "b"
+         ]
+        ],
+        "arrows": [
+         [
+          1,
+          5,
+          6,
+          5,
+          ""
+         ],
+         [
+          6,
+          5,
+          6,
+          2,
+          "?"
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at X and Y. We go from X to Y.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          74.8,
+          46.400000000000006,
+          56,
+          60
+         ],
+         [
+          "ring",
+          294.8,
+          178.4,
+          56,
+          60
+         ]
+        ]
+       }
+      ],
+      [
+       "Go across first. Is it left or right? Count the squares until you are above Y.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "arrow",
+          113.8,
+          82.4,
+          316.8,
+          82.4,
+          "r"
+         ],
+         [
+          "t",
+          118.8,
+          102.4,
+          "1",
+          "r",
+          24
+         ],
+         [
+          "t",
+          162.8,
+          102.4,
+          "2",
+          "r",
+          24
+         ],
+         [
+          "t",
+          206.8,
+          102.4,
+          "3",
+          "r",
+          24
+         ],
+         [
+          "t",
+          250.8,
+          102.4,
+          "4",
+          "r",
+          24
+         ],
+         [
+          "t",
+          294.8,
+          102.4,
+          "?",
+          "r",
+          24
+         ]
+        ]
+       }
+      ],
+      [
+       "Then go down to Y. Count the squares.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "arrow",
+          113.8,
+          82.4,
+          316.8,
+          82.4,
+          "r"
+         ],
+         [
+          "arrow",
+          316.8,
+          82.4,
+          316.8,
+          214.4,
+          "g"
+         ],
+         [
+          "t",
+          118.8,
+          102.4,
+          "1",
+          "r",
+          24
+         ],
+         [
+          "t",
+          162.8,
+          102.4,
+          "2",
+          "r",
+          24
+         ],
+         [
+          "t",
+          206.8,
+          102.4,
+          "3",
+          "r",
+          24
+         ],
+         [
+          "t",
+          250.8,
+          102.4,
+          "4",
+          "r",
+          24
+         ],
+         [
+          "t",
+          294.8,
+          102.4,
+          "?",
+          "r",
+          24
+         ],
+         [
+          "t",
+          362,
+          104.4,
+          "1",
+          "g",
+          24
+         ],
+         [
+          "t",
+          362,
+          148.4,
+          "2",
+          "g",
+          24
+         ],
+         [
+          "t",
+          362,
+          190,
+          "?",
+          "g",
+          24
+         ]
+        ]
+       }
+      ],
+      [
+       "So find the same moves in the list. Circle a), b), c) or d).",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "arrow",
+          113.8,
+          82.4,
+          316.8,
+          82.4,
+          "r"
+         ],
+         [
+          "arrow",
+          316.8,
+          82.4,
+          316.8,
+          214.4,
+          "g"
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "arrow",
+         113.8,
+         82.4,
+         316.8,
+         82.4,
+         "r"
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "arrow",
+         113.8,
+         82.4,
+         316.8,
+         82.4,
+         "r"
+        ],
+        [
+         "t",
+         118.8,
+         102.4,
+         "1",
+         "r",
+         24
+        ],
+        [
+         "t",
+         162.8,
+         102.4,
+         "2",
+         "r",
+         24
+        ],
+        [
+         "t",
+         206.8,
+         102.4,
+         "3",
+         "r",
+         24
+        ],
+        [
+         "t",
+         250.8,
+         102.4,
+         "4",
+         "r",
+         24
+        ],
+        [
+         "t",
+         294.8,
+         102.4,
+         "5",
+         "r",
+         24
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "arrow",
+         113.8,
+         82.4,
+         316.8,
+         82.4,
+         "r"
+        ],
+        [
+         "arrow",
+         316.8,
+         82.4,
+         316.8,
+         214.4,
+         "g"
+        ],
+        [
+         "t",
+         118.8,
+         102.4,
+         "1",
+         "r",
+         24
+        ],
+        [
+         "t",
+         162.8,
+         102.4,
+         "2",
+         "r",
+         24
+        ],
+        [
+         "t",
+         206.8,
+         102.4,
+         "3",
+         "r",
+         24
+        ],
+        [
+         "t",
+         250.8,
+         102.4,
+         "4",
+         "r",
+         24
+        ],
+        [
+         "t",
+         294.8,
+         102.4,
+         "5",
+         "r",
+         24
+        ],
+        [
+         "t",
+         362,
+         104.4,
+         "1",
+         "g",
+         24
+        ],
+        [
+         "t",
+         362,
+         148.4,
+         "2",
+         "g",
+         24
+        ],
+        [
+         "t",
+         362,
+         190,
+         "3",
+         "g",
+         24
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "arrow",
+         113.8,
+         82.4,
+         316.8,
+         82.4,
+         "r"
+        ],
+        [
+         "arrow",
+         316.8,
+         82.4,
+         316.8,
+         214.4,
+         "g"
+        ],
+        [
+         "t",
+         118.8,
+         102.4,
+         "1",
+         "r",
+         24
+        ],
+        [
+         "t",
+         162.8,
+         102.4,
+         "2",
+         "r",
+         24
+        ],
+        [
+         "t",
+         206.8,
+         102.4,
+         "3",
+         "r",
+         24
+        ],
+        [
+         "t",
+         250.8,
+         102.4,
+         "4",
+         "r",
+         24
+        ],
+        [
+         "t",
+         294.8,
+         102.4,
+         "5",
+         "r",
+         24
+        ],
+        [
+         "t",
+         362,
+         104.4,
+         "1",
+         "g",
+         24
+        ],
+        [
+         "t",
+         362,
+         148.4,
+         "2",
+         "g",
+         24
+        ],
+        [
+         "t",
+         362,
+         190,
+         "3",
+         "g",
+         24
+        ]
+       ]
+      }
+     ]
+    },
+    "ask": "Which describes the translation from X to Y? Circle it. // {a) 3 right and 5 down|b) 5 left and 3 down|*c) 5 right and 3 down|d) 6 right and 2 down}"
+   },
+   "g3": {
+    "say": "Start at X. Count across first, then down.",
+    "ask": "Which describes the translation from X to Y?",
+    "right": "c) 5 squares right and 3 squares down",
+    "mistake": "Circles a): mixes up the across and the down numbers."
+   },
+   "materials": "1 counter"
+  }
+ ]
+}

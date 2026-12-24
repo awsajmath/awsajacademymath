@@ -149,7 +149,7 @@ for p, g in zip(L["wedo"], [
         tools=[{"k": "shapes2d", "shape": "square"}],
         point="2 squares side by side make a rectangle: 2 long sides and 2 short sides.", say="“Which shape do they make? How do you know?”", student="“The shapes make a rectangle.”",
         ell="Frame: “The shapes make a ___.”", tier2="Join real squares on a rectangle outline.",
-        watch="Saying “2 squares”. Response: “Yes, and together they make 1 new shape. Trace round the outside.”"),
+        watch="Saying “2 squares”. Response: “Yes, and together they make 1 new shape. Trace around the outside.”"),
     _gd(intro="We fold a rectangle.",
         steps=["Fold on the dashed line.", "Count the sides: 4, all the same.", "Say: “I can fold this shape to make a square.”"],
         tools=[{"k": "shapes2d", "shape": "rectangle"}],
@@ -230,11 +230,11 @@ def _add26(L, cards):
 
 SH = lambda *n, **k: {"k": "shapes2d", "shapes": list(n), **k}
 JOIN_RR = _S(["Cut 2 paper rectangles, long and thin.", "Push the long sides together. No gap.", "Count the sides of the new shape: 4, all the same."],
-             ["Draw 2 rectangles side by side.", "Trace round the outside: a square."], "“2 rectangles joined make a square.”", [SH("rectangle", "rectangle", "square", show=["sides"])])
+             ["Draw 2 rectangles side by side.", "Trace around the outside: a square."], "“2 rectangles joined make a square.”", [SH("rectangle", "rectangle", "square", show=["sides"])])
 FOLD_SR = _S(["Take a paper square.", "Fold it so the edges meet.", "Look at the folded shape: 2 long and 2 short sides."],
              ["Draw the square and its fold line.", "Color one half: a rectangle."], "“Half of a square is a rectangle.”", [SH("square", "rectangle", show=["sides"])])
 JOIN_SS = _S(["Take 2 paper squares.", "Push 2 sides together. No gap.", "Count the sides: 2 long, 2 short."],
-             ["Draw 2 squares side by side.", "Trace round the outside: a rectangle."], "“2 squares joined make a long rectangle.”", [SH("square", "square", "rectangle", show=["sides"])])
+             ["Draw 2 squares side by side.", "Trace around the outside: a rectangle."], "“2 squares joined make a long rectangle.”", [SH("square", "square", "rectangle", show=["sides"])])
 _add26(L, {
     "prereq": [
         (None, None, _S(["Hold a rectangle, a square and a circle.", "Run a finger along each side. Find 4 sides, all the same."], ["Number the 4 sides of the square.", "Point to each corner."],

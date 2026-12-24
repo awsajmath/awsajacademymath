@@ -18,7 +18,7 @@
   {"n": 16, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "only flat faces: B, D · curved surface: A, C", "mistake": "Guesses without looking at the picture."}},
   {"n": 17, "say": "Mark your work with a colored pen.", "ask": "Which problems did you get right?", "look_for": {"right": "1: B, the cuboid · 2: A and C · 3: the cube in the spheres hoop · 4: only flat faces: B, D · curved surface: A, C", "mistake": "2: puts the cone with flat faces, sees its flat bottom."}},
   {"n": 18, "say": "Show me what you learned today.", "ask": "Which one is the odd one out?", "look_for": {"right": "C, the cube", "mistake": "Circles a cone: does not compare the shapes."}},
-  {"n": 19, "say": "Let's check Khadija.", "ask": "Is Khadija right?", "look_for": {"right": "False. A turned cylinder is still a cylinder.", "mistake": "Says true: thinks turning a shape changes its name."}},
+  {"n": 19, "say": "Let's check Khalid.", "ask": "Is Khalid right?", "look_for": {"right": "False. A turned cone is still a cone.", "mistake": "Says true: thinks turning a shape changes its name."}},
   {"n": 20, "say": "Let's match an object to a shape.", "ask": "Which object is a cone?", "look_for": {"right": "B (the party hat)", "mistake": "Circles A, the tent (a pyramid)."}},
   {"n": 21, "say": "Let's sort flat and solid shapes.", "ask": "Which shapes are solid?", "look_for": {"right": "Blue: A, C, E (flat). Red: B, D, F (solid).", "mistake": "Colors the square red: thinks it is a cube."}},
   {"n": 22, "say": "Let's find the sorting rule.", "ask": "What is the rule?", "look_for": {"right": "b) flat faces or curved surface", "mistake": "Chooses a) by color: misses flat faces and curved surfaces."}},

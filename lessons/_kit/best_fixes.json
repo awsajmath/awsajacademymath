@@ -20464,7 +20464,7 @@
    "why": [
     "Same glasses with the problem's levels; a jug, cup and bucket are different sizes, so the higher water was not always more."
    ],
-   "ctx": "he same, so higher water is more water. glass A has more. glass B has less.”</p></details>"
+   "ctx": "he same, so higher water is more water. Glass A has more. Glass B has less.”</p></details>"
   },
   {
    "q": "fit-18dec k-compare-volume#3",
@@ -20547,7 +20547,7 @@
    "why": [
     "Same glasses with the problem's levels; a jug, cup and bucket are different sizes, so the higher water was not always more."
    ],
-   "ctx": "he same, so higher water is more water. glass B has more. glass A has less.”</p></details>"
+   "ctx": "he same, so higher water is more water. Glass B has more. Glass A has less.”</p></details>"
   },
   {
    "q": "fit-18dec k-compare-volume#4",
@@ -20687,7 +20687,7 @@
    "why": [
     "Two same bottles with the problem's levels; a jug and a cup are different sizes, so the level did not show which has more."
    ],
-   "ctx": " same, so higher water is more water. bottle B has more. bottle A has less.”</p></details>"
+   "ctx": " same, so higher water is more water. Bottle B has more. Bottle A has less.”</p></details>"
   },
   {
    "q": "fit-18dec k-compare-volume#6",
@@ -21017,7 +21017,7 @@
    "why": [
     "Same glasses with the problem's levels; a jug, cup and bucket are different sizes, so the higher water was not always more."
    ],
-   "ctx": "he same, so higher water is more water. glass A has more. glass B has less.”</p></details>"
+   "ctx": "he same, so higher water is more water. Glass A has more. Glass B has less.”</p></details>"
   },
   {
    "q": "fit-18dec k-compare-volume#10",
@@ -21100,7 +21100,7 @@
    "why": [
     "Same glasses with the problem's levels; a jug, cup and bucket are different sizes, so the higher water was not always more."
    ],
-   "ctx": "he same, so higher water is more water. glass B has more. glass A has less.”</p></details>"
+   "ctx": "he same, so higher water is more water. Glass B has more. Glass A has less.”</p></details>"
   },
   {
    "q": "fit-18dec k-compare-volume#11",
@@ -21339,7 +21339,7 @@
    "why": [
     "Same glasses with the problem's levels; a jug, cup and bucket are different sizes, so the higher water was not always more."
    ],
-   "ctx": "he same, so higher water is more water. glass A has more. glass B has less.”</p></details>"
+   "ctx": "he same, so higher water is more water. Glass A has more. Glass B has less.”</p></details>"
   },
   {
    "q": "fit-18dec k-compare-volume#16",
@@ -21422,7 +21422,7 @@
    "why": [
     "Two same jugs with the problem's levels; a jug and a cup are different sizes, so the level did not show which has more."
    ],
-   "ctx": "re the same, so higher water is more water. jug A has more. jug B has less.”</p></details>"
+   "ctx": "re the same, so higher water is more water. Jug A has more. Jug B has less.”</p></details>"
   },
   {
    "q": "fit-18dec k-compare-volume#17",
@@ -31434,7 +31434,7 @@
    "why": [
     "Two same glasses, one full: find the full one."
    ],
-   "ctx": "0]}]\"></div><h5>Teacher words</h5><p>“Full means it can not hold any more.”</p></details>"
+   "ctx": "0]}]\"></div><h5>Teacher words</h5><p>“Full means it cannot hold any more.”</p></details>"
   },
   {
    "q": "fit-18dec-all k-compare-capacity#1",
@@ -33900,7 +33900,7 @@
    "why": [
     "The marker rings the answer day; the calendar is the task."
    ],
-   "ctx": "er words</h5><p>“Find the date, then go up its column. 14 June is a Sunday.”</p></details>"
+   "ctx": "er words</h5><p>“Find the date, then go up its column. June 14 is a Sunday.”</p></details>"
   },
   {
    "q": "fit-18dec-all k-months-of-the-year#9",
@@ -33964,7 +33964,7 @@
    "why": [
     "The marker rings the answer day; the calendar is the task."
    ],
-   "ctx": "r words</h5><p>“Find the date, then go up its column. 3 March is a Tuesday.”</p></details>"
+   "ctx": "r words</h5><p>“Find the date, then go up its column. March 3 is a Tuesday.”</p></details>"
   }
  ],
  "k-ordinal-numbers": [

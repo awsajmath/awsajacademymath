@@ -210,6 +210,24 @@
   },
   {
    "n": 24,
+   "say": "Read the table. How many science books does Grade 5 read?",
+   "ask": "Which row do we need?",
+   "look_for": {
+    "right": "21",
+    "mistake": "Writes 12: reads the Grade 4 row."
+   }
+  },
+  {
+   "n": 25,
+   "say": "Find a. Then find b.",
+   "ask": "Is a a part or a total?",
+   "look_for": {
+    "right": "8; 28",
+    "mistake": "Writes a = 38: adds the total and the part."
+   }
+  },
+  {
+   "n": 26,
    "say": "Each child is counted once in the grand total.",
    "ask": "Why is Mo wrong?",
    "look_for": {

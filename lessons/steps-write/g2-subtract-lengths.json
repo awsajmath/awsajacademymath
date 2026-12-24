@@ -182,6 +182,25 @@
   "makePics": [{"k": "line", "lo": 0, "hi": 70, "step": 1, "lab": 10, "shade": [[0, 65, "b"]], "pts": [[65, "65 cm", "b"]]}, {"k": "line", "lo": 0, "hi": 70, "step": 1, "lab": 10, "shade": [[0, 42, "b"], [42, 65, "r"]], "jumps": [[65, 42, "cut off 23 cm"]]}, {"k": "line", "lo": 0, "hi": 70, "step": 1, "lab": 10, "shade": [[0, 42, "b"]], "pts": [[42, "?", "b"]]}]
  },
  "youdo-3": {
+  "goal": "We find: 30 mm = ? cm and 8 cm − 30 mm = ? cm",
+  "steps": [
+   "Change 30 mm to cm: 10 mm make 1 cm.",
+   "30 mm = 3 cm.",
+   "Draw a bar. The whole is 8 cm. One part is 3 cm.",
+   "Take away: 8 − 3.",
+   "So 30 mm = 3 cm and 8 cm − 30 mm = 5 cm."
+  ],
+  "why": "We make the units the same before we subtract.",
+  "say": [
+   "Convert first.",
+   "30 mm is 3 cm.",
+   "8 − 3 = 5 cm."
+  ],
+  "answer": "30 mm = 3 cm. 8 cm − 30 mm = 5 cm.",
+  "keep": [{"k": "bar", "rows": [{"parts": [[1, "10 mm", "b"]], "top": "10 mm"}, {"parts": [[1, "1 cm", "g"]]}], "fit": true}, {"k": "bar", "rows": [{"parts": [[1, "10 mm", "b"], [1, "10 mm", "b"], [1, "10 mm", "b"]], "top": "30 mm"}, {"parts": [[1, "1 cm", "g"], [1, "1 cm", "g"], [1, "1 cm", "g"]], "under": [[0, 2, "3 cm"]]}], "fit": true}, {"k": "bar", "rows": [{"parts": [[3, "3 cm", "b"], [5, "?", "y", "d"]], "top": "8 cm"}]}, {"k": "bar", "rows": [{"parts": [[1, "1 cm", "b", "x"], [1, "1 cm", "b", "x"], [1, "1 cm", "b", "x"], [5, "?", "y", "d"]], "top": "8 cm"}]}, {"k": "bar", "rows": [{"parts": [[3, "3 cm", "b"], [5, "5 cm", "y"]], "top": "8 cm"}]}],
+  "seePics": [-1, -1, {"k": "bar", "rows": [{"parts": [[1, "1 cm", "b", "x"], [1, "1 cm", "b", "x"], [1, "1 cm", "b", "x"], [5, "?", "y", "d"]], "top": "8 cm"}]}, {"k": "eq", "rows": ["8 cm − 3 cm = ? cm"]}]
+ },
+ "youdo-4": {
   "goal": "We find: how much rope is left.",
   "steps": [
    "Change 2 m to cm: 2 m = 200 cm.",
@@ -200,25 +219,6 @@
   "answer": "2 m = 200 cm. 200 − 65 = 135 cm. 135 − 40 = 95 cm.",
   "keep": [{"k": "bar", "rows": [{"parts": [[1, "1 m", "b"], [1, "1 m", "b"]]}, {"parts": [[1, "100 cm", "g"], [1, "100 cm", "g"]], "under": [[0, 1, "200 cm"]]}], "fit": true}, {"k": "bar", "rows": [{"parts": [[65, "65 cm", "b"], [40, "40 cm", "g"], [95, "?", "y", "d"]], "top": "200 cm"}]}, {"k": "bar", "rows": [{"parts": [[65, "65 cm", "b", "x"], [135, "135 cm", "y"]], "top": "200 cm"}]}, {"k": "bar", "rows": [{"parts": [[65, "65 cm", "b", "x"], [40, "40 cm", "g", "x"], [95, "?", "y", "d"]], "top": "200 cm"}]}, {"k": "bar", "rows": [{"parts": [[65, "65 cm", "b", "x"], [40, "40 cm", "g", "x"], [95, "95 cm", "y"]], "top": "200 cm"}]}],
   "seePics": [-1, -1, {"k": "bar", "rows": [{"parts": [[65, "65 cm", "b", "x"], [40, "40 cm", "g", "x"], [95, "?", "y", "d"]], "top": "200 cm"}]}, {"k": "eq", "rows": ["200 cm − 65 cm − 40 cm = ? cm"]}]
- },
- "youdo-4": {
-  "goal": "We find: 30 mm = ? cm and 8 cm − 30 mm = ? cm",
-  "steps": [
-   "Change 30 mm to cm: 10 mm make 1 cm.",
-   "30 mm = 3 cm.",
-   "Draw a bar. The whole is 8 cm. One part is 3 cm.",
-   "Take away: 8 − 3.",
-   "So 30 mm = 3 cm and 8 cm − 30 mm = 5 cm."
-  ],
-  "why": "We make the units the same before we subtract.",
-  "say": [
-   "Convert first.",
-   "30 mm is 3 cm.",
-   "8 − 3 = 5 cm."
-  ],
-  "answer": "30 mm = 3 cm. 8 cm − 30 mm = 5 cm.",
-  "keep": [{"k": "bar", "rows": [{"parts": [[1, "10 mm", "b"]], "top": "10 mm"}, {"parts": [[1, "1 cm", "g"]]}], "fit": true}, {"k": "bar", "rows": [{"parts": [[1, "10 mm", "b"], [1, "10 mm", "b"], [1, "10 mm", "b"]], "top": "30 mm"}, {"parts": [[1, "1 cm", "g"], [1, "1 cm", "g"], [1, "1 cm", "g"]], "under": [[0, 2, "3 cm"]]}], "fit": true}, {"k": "bar", "rows": [{"parts": [[3, "3 cm", "b"], [5, "?", "y", "d"]], "top": "8 cm"}]}, {"k": "bar", "rows": [{"parts": [[1, "1 cm", "b", "x"], [1, "1 cm", "b", "x"], [1, "1 cm", "b", "x"], [5, "?", "y", "d"]], "top": "8 cm"}]}, {"k": "bar", "rows": [{"parts": [[3, "3 cm", "b"], [5, "5 cm", "y"]], "top": "8 cm"}]}],
-  "seePics": [-1, -1, {"k": "bar", "rows": [{"parts": [[1, "1 cm", "b", "x"], [1, "1 cm", "b", "x"], [1, "1 cm", "b", "x"], [5, "?", "y", "d"]], "top": "8 cm"}]}, {"k": "eq", "rows": ["8 cm − 3 cm = ? cm"]}]
  },
  "pre-2": {
   "goal": "We find: 72 − 45.",
@@ -480,5 +480,44 @@
    ]
   },
   "fill": ["3", "3"]
+ },
+ "youdo-8": {
+  "goal": "We find: 94 cm − 38 cm = ? cm",
+  "steps": [
+   "Draw a bar. The whole is 94 cm. One part is 38 cm.",
+   "Write the numbers in columns, ones under ones.",
+   "Ones: 4 − 8? Not enough. Exchange 1 ten for 10 ones.",
+   "Ones: 14 − 8 = 6.",
+   "Tens: 8 − 3 = 5.",
+   "So 94 cm − 38 cm = 56 cm."
+  ],
+  "why": "Exchanging 1 ten for 10 ones does not change the number.",
+  "say": [
+   "Exchange 1 ten.",
+   "14 − 8 = 6.",
+   "8 − 3 = 5.",
+   "It is 56 cm."
+  ],
+  "answer": "94 cm − 38 cm = 56 cm.",
+  "ask": "Subtract in columns. The lengths are in cm. // 94 cm − 38 cm = [56] cm",
+  "pic": {"fp": "1ab0pj5", "first": true, "make": [["Cut a paper strip 94 cm long.", {"k": "bar", "rows": [{"parts": [[94, "94 cm", "o"]]}]}], ["Measure 38 cm. Cut it off.", {"k": "bar", "rows": [{"parts": [[56, "", "o"], [38, "38 cm", "o", "x"]], "top": "94 cm"}]}], ["Measure the strip that is left. How long is it?", {"k": "bar", "rows": [{"parts": [[56, "?", "y"], [38, "38 cm", "o", "x"]], "top": "94 cm"}]}]], "see": [["Look at the columns. The tens are together. The ones are together.", {"k": "own", "h": 330}], ["Draw a bar. The whole is 94 cm. One part is 38 cm. Find the other part.", {"k": "bar", "rows": [{"parts": [[38, "38 cm", "b"], [56, "?", "w", "d"]], "top": "94 cm"}]}], ["Start with the ones: 4 − 8. Are there enough ones?", {"k": "col", "op": "−", "rows": ["94", "38"], "heads": true, "hi": [0], "ans": "?"}], ["Not enough. Exchange 1 ten for 10 ones. Now there are 8 tens and 14 ones.", {"k": "col", "op": "−", "rows": ["94", "38"], "heads": true, "hi": [0, 1], "ex": {"0": "14", "1": "8"}, "ans": "?"}], ["So take away the ones, then the tens. Write what is left in cm.", {"k": "col", "op": "−", "rows": ["94", "38"], "heads": true, "ex": {"0": "14", "1": "8"}, "ans": "?"}]], "write": [{"k": "bar", "rows": [{"parts": [[38, "38 cm", "b"], [56, "?", "w", "d"]], "top": "94 cm"}]}, {"k": "col", "op": "−", "rows": ["94", "38"], "heads": true, "ans": "?"}, {"k": "col", "op": "−", "rows": ["94", "38"], "heads": true, "hi": [0], "ex": {"0": "14", "1": "8"}, "ans": "?"}, {"k": "col", "op": "−", "rows": ["94", "38"], "heads": true, "hi": [0], "ex": {"0": "14", "1": "8"}, "ans": "_6"}, {"k": "col", "op": "−", "rows": ["94", "38"], "heads": true, "hi": [1], "ex": {"0": "14", "1": "8"}, "ans": "56"}, [{"k": "col", "op": "−", "rows": ["94", "38"], "heads": true, "ex": {"0": "14", "1": "8"}, "ans": "56"}, {"k": "eq", "rows": ["94 cm − 38 cm = 56 cm"]}]]}
+ },
+ "youdo-9": {
+  "goal": "We decide: is each row true or false?",
+  "steps": [
+   "Row 1: change 40 mm to cm. 40 mm = 4 cm.",
+   "7 cm − 4 cm = 3 cm. The card has 3 mm.",
+   "Row 2: 1 m = 100 cm. Take away 60 cm.",
+   "100 cm − 60 cm = 40 cm. The card is the same.",
+   "So circle False, then True. Row 1 is 3 cm, not 3 mm."
+  ],
+  "why": "We change to the same unit first, and we check the unit in the answer.",
+  "say": [
+   "40 mm is 4 cm.",
+   "3 cm is not 3 mm."
+  ],
+  "answer": "Row 1 is false. Row 2 is true.",
+  "ask": "Circle True or False for each one. // 7 cm − 40 mm = 3 mm {True|*False} // 1 m − 60 cm = 40 cm {*True|False}",
+  "pic": {"fp": "612yuj", "first": true, "make": [["Put a 7 cm strip on a ruler.", {"k": "gk", "p": [["ruler", 10, {"o": [0, 7, "7 cm"], "mm": 1}]]}], ["Cut off 40 mm. That is 4 long parts of the ruler. How much is left?", {"k": "gk", "p": [["ruler", 10, {"o": [[0, 3, "?"], [3, 7, "40 mm"]], "mm": 1}]]}], ["Take a string of 1 m. It is 100 cm long. Cut off 60 cm. How much is left?", {"k": "bar", "rows": [{"parts": [[40, "?", "y"], [60, "60 cm", "b", "x"]], "top": "1 m = 100 cm"}]}]], "see": [["Row 1: draw a 7 cm bar. We take away 40 mm. How many cm is that?", [{"k": "bar", "rows": [{"parts": [[3, "", "y"], [4, "40 mm", "o", "x"]], "top": "7 cm"}]}, {"k": "eq", "rows": ["40 mm = ? cm"]}]], ["40 mm is 4 cm. Look at what is left. Is it 3 mm or 3 cm?", [{"k": "bar", "rows": [{"parts": [[3, "?", "y"], [4, "40 mm = 4 cm", "o", "x"]], "top": "7 cm"}]}, {"k": "eq", "rows": ["7 cm − 40 mm = 3 mm"]}]], ["Row 2: draw a 1 m bar. It is 100 cm. Take away 60 cm. Is 40 cm left?", [{"k": "bar", "rows": [{"parts": [[40, "?", "y"], [60, "60 cm", "b", "x"]], "top": "1 m = 100 cm"}]}, {"k": "eq", "rows": ["1 m − 60 cm = 40 cm"]}]], ["So circle True or False for each row. Check the units.", {"k": "gk", "p": [["tbl", [["7 cm − 40 mm = 3 mm", "?"], ["1 m − 60 cm = 40 cm", "?"]]]]}]], "write": [[{"k": "bar", "rows": [{"parts": [[3, "", "y"], [4, "40 mm", "o", "x"]], "top": "7 cm"}]}, {"k": "eq", "rows": ["40 mm = 4 cm"]}], [{"k": "bar", "rows": [{"parts": [[3, "3 cm", "y"], [4, "4 cm", "o", "x"]], "top": "7 cm"}]}, {"k": "eq", "rows": ["7 cm − 4 cm = 3 cm"]}], [{"k": "bar", "rows": [{"parts": [[40, "?", "y"], [60, "60 cm", "b", "x"]], "top": "1 m = 100 cm"}]}, {"k": "eq", "rows": ["100 cm − 60 cm = ?"]}], [{"k": "bar", "rows": [{"parts": [[40, "40 cm", "y"], [60, "60 cm", "b", "x"]], "top": "1 m = 100 cm"}]}, {"k": "eq", "rows": ["100 cm − 60 cm = 40 cm"]}], {"k": "gk", "p": [["tbl", [["7 cm − 40 mm = 3 cm", "not 3 mm"], ["1 m − 60 cm = 40 cm", "yes"]]]]}]}
  }
 }

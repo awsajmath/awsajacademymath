@@ -28,20 +28,23 @@
    "6 is 6 ones.",
    "60 + 6 = 66."
   ],
-  "answer": "60 + 6 = 66."
+  "answer": "60 + 6 = 66.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 6, 0, {"a": [0, 0, 0], "lab": "60"}]]}, {"k": "gk", "p": [["b10", 0, 0, 0, {"a": [0, 0, 6], "lab": "6"}]]}, {"k": "gk", "p": [["b10", 0, 6, 0, {"a": [0, 0, 6]}], ["eq", "6 tens + 6 ones = [?]", 30]]}, {"k": "gk", "p": [["b10", 0, 6, 0, {"a": [0, 0, 6]}], ["nl", 58, 68, 1, {"j": [[60, 66, "+6"]], "m": {"60": "r", "66": "b"}, "l": 1}], ["eq", "60 + 6 = {b:66}", 36]]}]
  },
  "warm-2": {
   "goal": "We find: 67 rounded to the nearest 10.",
   "steps": [
-   "67 is between 60 and 70.",
-   "Look at the ones digit: 7.",
-   "7 is 5 or more, so round up.",
+   "Circle the tens digit: 6.",
+   "Underline its neighbor: 7. The neighbor decides.",
+   "Look at 7. Is it 4 or less, or 5 or more? || 7 is 5 or more. Up the score.",
+   "6 tens and 1 more is how many? || 7 tens.",
+   "The digit to the right of the tens becomes 0.",
    "So 67 rounds to 70."
   ],
   "why": "67 is 3 away from 70 and 7 away from 60.",
   "say": [
-   "67 is between 60 and 70.",
-   "7 ones. Round up.",
+   "7 is 5 or more.",
+   "Up the score.",
    "67 rounds to 70."
   ],
   "answer": "67 rounds to 70."

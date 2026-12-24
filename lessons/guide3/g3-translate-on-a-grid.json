@@ -24,5 +24,5 @@
   {"n": 22, "say": "Move every vertex 3 right and 1 down.", "ask": "Where does each vertex go?", "look_for": {"right": "New vertices (4, 2), (6, 2), (6, 4), (4, 4)", "mistake": "Moves 1 up instead of 1 down."}},
   {"n": 23, "say": "Count the squares from A to B.", "ask": "How many squares left?", "look_for": {"right": "4; 4", "mistake": "Counts the start square and says 5."}},
   {"n": 24, "say": "Add 3 to each across and 2 to each up.", "ask": "Where does (1, 2) go?", "look_for": {"right": "(4, 4), (6, 4), (6, 6), (4, 6)", "mistake": "Adds 3 to the up number and 2 to across."}},
-  {"n": 25, "say": "Amal says the square moved 3 squares right.", "ask": "Did every vertex move 3 squares?", "look_for": {"right": "False. The yellow shape is wider, not the same size. Every vertex must move 3 squares.", "mistake": "Says true: checks only one vertex."}}
+  {"n": 25, "say": "Hamad says the rectangle moved 4 squares right.", "ask": "Did every vertex move 4 squares?", "look_for": {"right": "False. The yellow shape is wider, not the same size. Every vertex must move 4 squares.", "mistake": "Says true: checks only one vertex."}}
  ]}

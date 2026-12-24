@@ -1,0 +1,3622 @@
+{
+ "id": "K_Fewer_more_same",
+ "module": "k_fewer_more_same",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Noor has 6 balls. Rami has 6 balls. Does Noor have fewer, more or the same? Circle the word.\", svg=kcompare([(\"Noor\", 6), (\"Rami\", 6)], kind=\"ball\", s=50), work=FMS, a=\"same\",\n notes=\"Match: every ball has a partner. Same.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 6, &quot;b&quot;: 6}]\"></div><h4>Introduce</h4><p>In this problem the balls match.</p><h4>Teaching point</h4><p>Every ball has a partner: same.</p><h4>How to do it</h4><ol><li>Match.</li><li>No extra.</li><li>Same.</li></ol><h4>Teacher words</h4><p>“Match the balls. Any extra?”</p><h4>ELL access</h4><p>Students say: “Every ball has a partner. / No extra is the *same*. | The balls are [the same].”</p><h4>Tier 2-3 access</h4><p>Smaller: 2 and 2 first. Match them; ask, any extra?</p><h4>Watch for</h4><p>Circling more. Response: “Is there an extra ball?”</p><h4>If stuck</h4><p>Reteach the prerequisite: match one to one. Give each child 1 cube: are there cubes left over, or children with none?</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 6, &quot;b&quot;: 6}, {&quot;k&quot;: &quot;objects&quot;, &quot;items&quot;: [{&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 6, &quot;color&quot;: &quot;red&quot;}, {&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 6, &quot;color&quot;: &quot;blue&quot;}]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make a row of 6 cubes for Noor.</li><li>Make a row of 6 for Rami under it, lined up from the left.</li><li>Match each cube with a cube in the other row.</li><li>Look for cubes with no partner.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [6, 6]}]\"></div><h5>Visual</h5><ol><li>Point to Noor's 6 balls and Rami's 6 balls on the slide.</li><li>Match each ball with a finger to a partner.</li><li>Point to any balls with no partner.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;matchline&quot;, &quot;a&quot;: 6, &quot;b&quot;: 6, &quot;kind_a&quot;: &quot;ball&quot;, &quot;kind_b&quot;: &quot;ball&quot;, &quot;mode&quot;: &quot;objects&quot;}]\"></div><h5>Teacher words</h5><p>“6 and 6. No extra. They have the same.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;matchline&quot;, &quot;a&quot;: 6, &quot;b&quot;: 6, &quot;kind_a&quot;: &quot;ball&quot;, &quot;kind_b&quot;: &quot;ball&quot;, &quot;mode&quot;: &quot;objects&quot;}, {&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [6, 6]}, {&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 6, &quot;b&quot;: 6}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Show the more card, the fewer card or the same card.&quot;, &quot;choices&quot;: [&quot;more&quot;, &quot;fewer&quot;, &quot;same&quot;], &quot;answer&quot;: &quot;same&quot;, &quot;correct_when&quot;: &quot;Shows same: same&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;matchline&quot;, &quot;a&quot;: 6, &quot;b&quot;: 6, &quot;kind_a&quot;: &quot;ball&quot;, &quot;kind_b&quot;: &quot;ball&quot;, &quot;mode&quot;: &quot;objects&quot;}, &quot;pics&quot;: {&quot;more&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;circle cx=\\&quot;20\\&quot; cy=\\&quot;38\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;35\\&quot; cy=\\&quot;38\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;50\\&quot; cy=\\&quot;38\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;65\\&quot; cy=\\&quot;38\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;80\\&quot; cy=\\&quot;38\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;20\\&quot; cy=\\&quot;60\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;35\\&quot; cy=\\&quot;60\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;50\\&quot; cy=\\&quot;60\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;fewer&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;circle cx=\\&quot;20\\&quot; cy=\\&quot;38\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;circle cx=\\&quot;35\\&quot; cy=\\&quot;38\\&quot; r=\\&quot;6\\&quot; fill=\\&quot;#111\\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;same&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;circle cx=\\&quot;28\\&quot; cy=\\&quot;50\\&quot; r=\\&quot;18\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;circle cx=\\&quot;72\\&quot; cy=\\&quot;50\\&quot; r=\\&quot;18\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;4\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: does Noor have fewer, more or the same.",
+    "steps": [
+     "Count the balls. Noor has 6. Rami has 6.",
+     "Match each ball with a partner. Every ball has a partner.",
+     "So they have the same. Circle same."
+    ],
+    "why": "When every ball has a partner, the two rows are the same.",
+    "say": [
+     "Every ball has a partner.",
+     "No extra balls."
+    ],
+    "answer": "Noor and Rami have the same.",
+    "pic": {
+     "fp": "b21dav",
+     "first": true,
+     "make": [
+      [
+       "Put 6 red counters in a row for Noor.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "col",
+          [
+           "row",
+           [
+            "t",
+            "Noor",
+            "r",
+            26
+           ],
+           [
+            "cu",
+            [
+             [
+              6,
+              "r"
+             ]
+            ]
+           ],
+           {
+            "gap": 24
+           }
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Put 6 blue counters under them for Rami.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "col",
+          [
+           "row",
+           [
+            "t",
+            "Noor",
+            "r",
+            26
+           ],
+           [
+            "cu",
+            [
+             [
+              6,
+              "r"
+             ]
+            ]
+           ],
+           {
+            "gap": 24
+           }
+          ],
+          [
+           "row",
+           [
+            "t",
+            "Rami",
+            "b",
+            26
+           ],
+           [
+            "cu",
+            [
+             [
+              6,
+              "b"
+             ]
+            ]
+           ],
+           {
+            "gap": 24
+           }
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Look down. Does every red counter have a blue partner?",
+       "="
+      ]
+     ],
+     "see": [
+      [
+       "Noor has 6 balls. Rami has 6 balls.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         504,
+         150
+        ],
+        "marks": [
+         [
+          "t",
+          482,
+          35,
+          "6",
+          "b",
+          34
+         ],
+         [
+          "t",
+          482,
+          115,
+          "6",
+          "b",
+          34
+         ]
+        ]
+       }
+      ],
+      [
+       "Draw a line from each ball to a partner.",
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         504,
+         150
+        ],
+        "marks": [
+         [
+          "line",
+          123.4,
+          57,
+          123.4,
+          93,
+          "b"
+         ],
+         [
+          "line",
+          183.4,
+          57,
+          183.4,
+          93,
+          "b"
+         ],
+         [
+          "line",
+          243.4,
+          57,
+          243.4,
+          93,
+          "b"
+         ],
+         [
+          "line",
+          303.4,
+          57,
+          303.4,
+          93,
+          "b"
+         ],
+         [
+          "line",
+          363.4,
+          57,
+          363.4,
+          93,
+          "b"
+         ],
+         [
+          "line",
+          423.4,
+          57,
+          423.4,
+          93,
+          "b"
+         ]
+        ]
+       }
+      ],
+      [
+       "Is there a ball with no partner?",
+       "="
+      ],
+      [
+       "So circle fewer, more or same.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          0,
+          0,
+          504,
+          150
+         ],
+         "marks": [
+          [
+           "line",
+           123.4,
+           57,
+           123.4,
+           93,
+           "b"
+          ],
+          [
+           "line",
+           183.4,
+           57,
+           183.4,
+           93,
+           "b"
+          ],
+          [
+           "line",
+           243.4,
+           57,
+           243.4,
+           93,
+           "b"
+          ],
+          [
+           "line",
+           303.4,
+           57,
+           303.4,
+           93,
+           "b"
+          ],
+          [
+           "line",
+           363.4,
+           57,
+           363.4,
+           93,
+           "b"
+          ],
+          [
+           "line",
+           423.4,
+           57,
+           423.4,
+           93,
+           "b"
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "opt",
+           [
+            "fewer",
+            "more",
+            "same"
+           ]
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "crop": [
+        0,
+        0,
+        504,
+        150
+       ],
+       "marks": [
+        [
+         "t",
+         482,
+         35,
+         "6",
+         "b",
+         34
+        ],
+        [
+         "t",
+         482,
+         115,
+         "6",
+         "b",
+         34
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        0,
+        0,
+        504,
+        150
+       ],
+       "marks": [
+        [
+         "line",
+         123.4,
+         57,
+         123.4,
+         93,
+         "b"
+        ],
+        [
+         "line",
+         183.4,
+         57,
+         183.4,
+         93,
+         "b"
+        ],
+        [
+         "line",
+         243.4,
+         57,
+         243.4,
+         93,
+         "b"
+        ],
+        [
+         "line",
+         303.4,
+         57,
+         303.4,
+         93,
+         "b"
+        ],
+        [
+         "line",
+         363.4,
+         57,
+         363.4,
+         93,
+         "b"
+        ],
+        [
+         "line",
+         423.4,
+         57,
+         423.4,
+         93,
+         "b"
+        ]
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "crop": [
+         0,
+         0,
+         504,
+         150
+        ],
+        "marks": [
+         [
+          "line",
+          123.4,
+          57,
+          123.4,
+          93,
+          "b"
+         ],
+         [
+          "line",
+          183.4,
+          57,
+          183.4,
+          93,
+          "b"
+         ],
+         [
+          "line",
+          243.4,
+          57,
+          243.4,
+          93,
+          "b"
+         ],
+         [
+          "line",
+          303.4,
+          57,
+          303.4,
+          93,
+          "b"
+         ],
+         [
+          "line",
+          363.4,
+          57,
+          363.4,
+          93,
+          "b"
+         ],
+         [
+          "line",
+          423.4,
+          57,
+          423.4,
+          93,
+          "b"
+         ]
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           "fewer",
+           "more",
+           "same"
+          ]
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    "ask": "Noor has 6 balls. Rami has 6 balls. Does Noor have fewer, more or the same? Circle the word. // {fewer|more|*same}"
+   },
+   "g3": {
+    "say": "Let's match Noor's balls and Rami's balls.",
+    "ask": "Is it fewer, more or the same?",
+    "right": "same",
+    "mistake": "Circles more: does not see each ball has a partner."
+   },
+   "materials": "12 linking cubes"
+  },
+  {
+   "for": "wedo-4",
+   "k": 9,
+   "item": "dict(prompt=\"Who has fewer cookies? Circle the name.\", svg=kcompare([(\"Khalid\", 7), (\"Yousef\", 9)], kind=\"cookie\", s=44), work=choices([\"Khalid\", \"Yousef\"]), a=\"Khalid\",\n notes=\"Match them. Yousef has 2 with no partner: Yousef has more. Khalid has fewer.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 7, &quot;b&quot;: 9}]\"></div><h4>Introduce</h4><p>In this problem we find fewer.</p><h4>Teaching point</h4><p>Yousef has 2 extra, so Khalid has fewer.</p><h4>How to do it</h4><ol><li>Match.</li><li>Yousef has extra.</li><li>Circle Khalid.</li></ol><h4>Teacher words</h4><p>“Who has extra? The other one has fewer.”</p><h4>ELL access</h4><p>Students say: “Yousef has 2 *extra*. / Yousef has more. | Khalid has [fewer]. / I circle [Khalid].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: point to the rows. Ask, who has extra? The other has fewer.</p><h4>Watch for</h4><p>Circling Yousef. Response: “Who has extra? The other has fewer.”</p><h4>If stuck</h4><p>Reteach the prerequisite: match one to one. Give each child 1 cube: are there cubes left over, or children with none?</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 7, &quot;b&quot;: 9}, {&quot;k&quot;: &quot;objects&quot;, &quot;items&quot;: [{&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 7, &quot;color&quot;: &quot;red&quot;}, {&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 9, &quot;color&quot;: &quot;blue&quot;}]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make a row of 7 cubes for Khalid.</li><li>Make a row of 9 for Yousef under it, lined up from the left.</li><li>Match each cube with a cube in the other row.</li><li>Find the row with no extra cubes.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [7, 9]}]\"></div><h5>Visual</h5><ol><li>Point to Khalid's 7 cookies and Yousef's 9 cookies on the slide.</li><li>Match each cookie with a finger to a partner.</li><li>Point to any cookies with no partner.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;matchline&quot;, &quot;a&quot;: 7, &quot;b&quot;: 9, &quot;kind_a&quot;: &quot;cookie&quot;, &quot;kind_b&quot;: &quot;cookie&quot;, &quot;mode&quot;: &quot;objects&quot;}]\"></div><h5>Teacher words</h5><p>“Yousef has extra, so Yousef has more. Khalid has fewer.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;matchline&quot;, &quot;a&quot;: 7, &quot;b&quot;: 9, &quot;kind_a&quot;: &quot;ball&quot;, &quot;kind_b&quot;: &quot;ball&quot;, &quot;mode&quot;: &quot;objects&quot;}, {&quot;k&quot;: &quot;cube&quot;, &quot;towers&quot;: [7, 9]}, {&quot;k&quot;: &quot;compare&quot;, &quot;a&quot;: 7, &quot;b&quot;: 9}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;point&quot;, &quot;prompt&quot;: &quot;Point to the answer.&quot;, &quot;correct_when&quot;: &quot;Points to Khalid&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;matchline&quot;, &quot;a&quot;: 7, &quot;b&quot;: 9, &quot;kind_a&quot;: &quot;ball&quot;, &quot;kind_b&quot;: &quot;ball&quot;, &quot;mode&quot;: &quot;objects&quot;}, &quot;key&quot;: &quot;wedo-4&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: who has fewer cookies?",
+    "steps": [
+     "Khalid has 7 cookies.",
+     "Yousef has 9 cookies.",
+     "Match 1 with 1. See who runs out first.",
+     "So 7 is fewer than 9. Circle Khalid."
+    ],
+    "why": "Fewer means not as many. The row with fewer runs out first.",
+    "say": [
+     "Khalid has 7.",
+     "Yousef has 9.",
+     "7 is fewer than 9."
+    ],
+    "answer": "Khalid has fewer cookies. 7 is fewer than 9.",
+    "pic": {
+     "fp": "sd92gm",
+     "make": [
+      [
+       "Take 7 cubes for Khalid. Make a row.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          -20,
+          -20,
+          900,
+          400,
+          "w"
+         ],
+         [
+          "t",
+          49.0,
+          29.0,
+          "Khalid",
+          "k",
+          26
+         ],
+         [
+          "fill",
+          110,
+          8,
+          42,
+          42,
+          "r"
+         ],
+         [
+          "fill",
+          110,
+          8,
+          42,
+          42,
+          "r"
+         ],
+         [
+          "path",
+          "M110,8 h42 v42 h-42 Z",
+          "k"
+         ],
+         [
+          "fill",
+          164,
+          8,
+          42,
+          42,
+          "r"
+         ],
+         [
+          "fill",
+          164,
+          8,
+          42,
+          42,
+          "r"
+         ],
+         [
+          "path",
+          "M164,8 h42 v42 h-42 Z",
+          "k"
+         ],
+         [
+          "fill",
+          218,
+          8,
+          42,
+          42,
+          "r"
+         ],
+         [
+          "fill",
+          218,
+          8,
+          42,
+          42,
+          "r"
+         ],
+         [
+          "path",
+          "M218,8 h42 v42 h-42 Z",
+          "k"
+         ],
+         [
+          "fill",
+          272,
+          8,
+          42,
+          42,
+          "r"
+         ],
+         [
+          "fill",
+          272,
+          8,
+          42,
+          42,
+          "r"
+         ],
+         [
+          "path",
+          "M272,8 h42 v42 h-42 Z",
+          "k"
+         ],
+         [
+          "fill",
+          326,
+          8,
+          42,
+          42,
+          "r"
+         ],
+         [
+          "fill",
+          326,
+          8,
+          42,
+          42,
+          "r"
+         ],
+         [
+          "path",
+          "M326,8 h42 v42 h-42 Z",
+          "k"
+         ],
+         [
+          "fill",
+          380,
+          8,
+          42,
+          42,
+          "r"
+         ],
+         [
+          "fill",
+          380,
+          8,
+          42,
+          42,
+          "r"
+         ],
+         [
+          "path",
+          "M380,8 h42 v42 h-42 Z",
+          "k"
+         ],
+         [
+          "fill",
+          434,
+          8,
+          42,
+          42,
+          "r"
+         ],
+         [
+          "fill",
+          434,
+          8,
+          42,
+          42,
+          "r"
+         ],
+         [
+          "path",
+          "M434,8 h42 v42 h-42 Z",
+          "k"
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         604,
+         60
+        ]
+       }
+      ],
+      [
+       "Take 9 cubes for Yousef. Start at the same place.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          -20,
+          -20,
+          900,
+          400,
+          "w"
+         ],
+         [
+          "t",
+          49.0,
+          29.0,
+          "Khalid",
+          "k",
+          26
+         ],
+         [
+          "fill",
+          110,
+          8,
+          42,
+          42,
+          "r"
+         ],
+         [
+          "fill",
+          110,
+          8,
+          42,
+          42,
+          "r"
+         ],
+         [
+          "path",
+          "M110,8 h42 v42 h-42 Z",
+          "k"
+         ],
+         [
+          "fill",
+          164,
+          8,
+          42,
+          42,
+          "r"
+         ],
+         [
+          "fill",
+          164,
+          8,
+          42,
+          42,
+          "r"
+         ],
+         [
+          "path",
+          "M164,8 h42 v42 h-42 Z",
+          "k"
+         ],
+         [
+          "fill",
+          218,
+          8,
+          42,
+          42,
+          "r"
+         ],
+         [
+          "fill",
+          218,
+          8,
+          42,
+          42,
+          "r"
+         ],
+         [
+          "path",
+          "M218,8 h42 v42 h-42 Z",
+          "k"
+         ],
+         [
+          "fill",
+          272,
+          8,
+          42,
+          42,
+          "r"
+         ],
+         [
+          "fill",
+          272,
+          8,
+          42,
+          42,
+          "r"
+         ],
+         [
+          "path",
+          "M272,8 h42 v42 h-42 Z",
+          "k"
+         ],
+         [
+          "fill",
+          326,
+          8,
+          42,
+          42,
+          "r"
+         ],
+         [
+          "fill",
+          326,
+          8,
+          42,
+          42,
+          "r"
+         ],
+         [
+          "path",
+          "M326,8 h42 v42 h-42 Z",
+          "k"
+         ],
+         [
+          "fill",
+          380,
+          8,
+          42,
+          42,
+          "r"
+         ],
+         [
+          "fill",
+          380,
+          8,
+          42,
+          42,
+          "r"
+         ],
+         [
+          "path",
+          "M380,8 h42 v42 h-42 Z",
+          "k"
+         ],
+         [
+          "fill",
+          434,
+          8,
+          42,
+          42,
+          "r"
+         ],
+         [
+          "fill",
+          434,
+          8,
+          42,
+          42,
+          "r"
+         ],
+         [
+          "path",
+          "M434,8 h42 v42 h-42 Z",
+          "k"
+         ],
+         [
+          "t",
+          49.0,
+          121.0,
+          "Yousef",
+          "k",
+          26
+         ],
+         [
+          "fill",
+          110,
+          100,
+          42,
+          42,
+          "b"
+         ],
+         [
+          "fill",
+          110,
+          100,
+          42,
+          42,
+          "b"
+         ],
+         [
+          "path",
+          "M110,100 h42 v42 h-42 Z",
+          "k"
+         ],
+         [
+          "fill",
+          164,
+          100,
+          42,
+          42,
+          "b"
+         ],
+         [
+          "fill",
+          164,
+          100,
+          42,
+          42,
+          "b"
+         ],
+         [
+          "path",
+          "M164,100 h42 v42 h-42 Z",
+          "k"
+         ],
+         [
+          "fill",
+          218,
+          100,
+          42,
+          42,
+          "b"
+         ],
+         [
+          "fill",
+          218,
+          100,
+          42,
+          42,
+          "b"
+         ],
+         [
+          "path",
+          "M218,100 h42 v42 h-42 Z",
+          "k"
+         ],
+         [
+          "fill",
+          272,
+          100,
+          42,
+          42,
+          "b"
+         ],
+         [
+          "fill",
+          272,
+          100,
+          42,
+          42,
+          "b"
+         ],
+         [
+          "path",
+          "M272,100 h42 v42 h-42 Z",
+          "k"
+         ],
+         [
+          "fill",
+          326,
+          100,
+          42,
+          42,
+          "b"
+         ],
+         [
+          "fill",
+          326,
+          100,
+          42,
+          42,
+          "b"
+         ],
+         [
+          "path",
+          "M326,100 h42 v42 h-42 Z",
+          "k"
+         ],
+         [
+          "fill",
+          380,
+          100,
+          42,
+          42,
+          "b"
+         ],
+         [
+          "fill",
+          380,
+          100,
+          42,
+          42,
+          "b"
+         ],
+         [
+          "path",
+          "M380,100 h42 v42 h-42 Z",
+          "k"
+         ],
+         [
+          "fill",
+          434,
+          100,
+          42,
+          42,
+          "b"
+         ],
+         [
+          "fill",
+          434,
+          100,
+          42,
+          42,
+          "b"
+         ],
+         [
+          "path",
+          "M434,100 h42 v42 h-42 Z",
+          "k"
+         ],
+         [
+          "fill",
+          488,
+          100,
+          42,
+          42,
+          "b"
+         ],
+         [
+          "fill",
+          488,
+          100,
+          42,
+          42,
+          "b"
+         ],
+         [
+          "path",
+          "M488,100 h42 v42 h-42 Z",
+          "k"
+         ],
+         [
+          "fill",
+          542,
+          100,
+          42,
+          42,
+          "b"
+         ],
+         [
+          "fill",
+          542,
+          100,
+          42,
+          42,
+          "b"
+         ],
+         [
+          "path",
+          "M542,100 h42 v42 h-42 Z",
+          "k"
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         604,
+         152
+        ]
+       }
+      ],
+      [
+       "Match the cubes, 1 with 1. Who runs out first?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          -20,
+          -20,
+          900,
+          400,
+          "w"
+         ],
+         [
+          "t",
+          49.0,
+          29.0,
+          "Khalid",
+          "k",
+          26
+         ],
+         [
+          "fill",
+          110,
+          8,
+          42,
+          42,
+          "r"
+         ],
+         [
+          "fill",
+          110,
+          8,
+          42,
+          42,
+          "r"
+         ],
+         [
+          "path",
+          "M110,8 h42 v42 h-42 Z",
+          "k"
+         ],
+         [
+          "fill",
+          164,
+          8,
+          42,
+          42,
+          "r"
+         ],
+         [
+          "fill",
+          164,
+          8,
+          42,
+          42,
+          "r"
+         ],
+         [
+          "path",
+          "M164,8 h42 v42 h-42 Z",
+          "k"
+         ],
+         [
+          "fill",
+          218,
+          8,
+          42,
+          42,
+          "r"
+         ],
+         [
+          "fill",
+          218,
+          8,
+          42,
+          42,
+          "r"
+         ],
+         [
+          "path",
+          "M218,8 h42 v42 h-42 Z",
+          "k"
+         ],
+         [
+          "fill",
+          272,
+          8,
+          42,
+          42,
+          "r"
+         ],
+         [
+          "fill",
+          272,
+          8,
+          42,
+          42,
+          "r"
+         ],
+         [
+          "path",
+          "M272,8 h42 v42 h-42 Z",
+          "k"
+         ],
+         [
+          "fill",
+          326,
+          8,
+          42,
+          42,
+          "r"
+         ],
+         [
+          "fill",
+          326,
+          8,
+          42,
+          42,
+          "r"
+         ],
+         [
+          "path",
+          "M326,8 h42 v42 h-42 Z",
+          "k"
+         ],
+         [
+          "fill",
+          380,
+          8,
+          42,
+          42,
+          "r"
+         ],
+         [
+          "fill",
+          380,
+          8,
+          42,
+          42,
+          "r"
+         ],
+         [
+          "path",
+          "M380,8 h42 v42 h-42 Z",
+          "k"
+         ],
+         [
+          "fill",
+          434,
+          8,
+          42,
+          42,
+          "r"
+         ],
+         [
+          "fill",
+          434,
+          8,
+          42,
+          42,
+          "r"
+         ],
+         [
+          "path",
+          "M434,8 h42 v42 h-42 Z",
+          "k"
+         ],
+         [
+          "t",
+          49.0,
+          121.0,
+          "Yousef",
+          "k",
+          26
+         ],
+         [
+          "fill",
+          110,
+          100,
+          42,
+          42,
+          "b"
+         ],
+         [
+          "fill",
+          110,
+          100,
+          42,
+          42,
+          "b"
+         ],
+         [
+          "path",
+          "M110,100 h42 v42 h-42 Z",
+          "k"
+         ],
+         [
+          "fill",
+          164,
+          100,
+          42,
+          42,
+          "b"
+         ],
+         [
+          "fill",
+          164,
+          100,
+          42,
+          42,
+          "b"
+         ],
+         [
+          "path",
+          "M164,100 h42 v42 h-42 Z",
+          "k"
+         ],
+         [
+          "fill",
+          218,
+          100,
+          42,
+          42,
+          "b"
+         ],
+         [
+          "fill",
+          218,
+          100,
+          42,
+          42,
+          "b"
+         ],
+         [
+          "path",
+          "M218,100 h42 v42 h-42 Z",
+          "k"
+         ],
+         [
+          "fill",
+          272,
+          100,
+          42,
+          42,
+          "b"
+         ],
+         [
+          "fill",
+          272,
+          100,
+          42,
+          42,
+          "b"
+         ],
+         [
+          "path",
+          "M272,100 h42 v42 h-42 Z",
+          "k"
+         ],
+         [
+          "fill",
+          326,
+          100,
+          42,
+          42,
+          "b"
+         ],
+         [
+          "fill",
+          326,
+          100,
+          42,
+          42,
+          "b"
+         ],
+         [
+          "path",
+          "M326,100 h42 v42 h-42 Z",
+          "k"
+         ],
+         [
+          "fill",
+          380,
+          100,
+          42,
+          42,
+          "b"
+         ],
+         [
+          "fill",
+          380,
+          100,
+          42,
+          42,
+          "b"
+         ],
+         [
+          "path",
+          "M380,100 h42 v42 h-42 Z",
+          "k"
+         ],
+         [
+          "fill",
+          434,
+          100,
+          42,
+          42,
+          "b"
+         ],
+         [
+          "fill",
+          434,
+          100,
+          42,
+          42,
+          "b"
+         ],
+         [
+          "path",
+          "M434,100 h42 v42 h-42 Z",
+          "k"
+         ],
+         [
+          "fill",
+          488,
+          100,
+          42,
+          42,
+          "b"
+         ],
+         [
+          "fill",
+          488,
+          100,
+          42,
+          42,
+          "b"
+         ],
+         [
+          "path",
+          "M488,100 h42 v42 h-42 Z",
+          "k"
+         ],
+         [
+          "fill",
+          542,
+          100,
+          42,
+          42,
+          "b"
+         ],
+         [
+          "fill",
+          542,
+          100,
+          42,
+          42,
+          "b"
+         ],
+         [
+          "path",
+          "M542,100 h42 v42 h-42 Z",
+          "k"
+         ],
+         [
+          "line",
+          131.0,
+          54,
+          131.0,
+          96,
+          "k"
+         ],
+         [
+          "line",
+          185.0,
+          54,
+          185.0,
+          96,
+          "k"
+         ],
+         [
+          "line",
+          239.0,
+          54,
+          239.0,
+          96,
+          "k"
+         ],
+         [
+          "line",
+          293.0,
+          54,
+          293.0,
+          96,
+          "k"
+         ],
+         [
+          "line",
+          347.0,
+          54,
+          347.0,
+          96,
+          "k"
+         ],
+         [
+          "line",
+          401.0,
+          54,
+          401.0,
+          96,
+          "k"
+         ],
+         [
+          "line",
+          455.0,
+          54,
+          455.0,
+          96,
+          "k"
+         ]
+        ],
+        "crop": [
+         0,
+         0,
+         604,
+         152
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Point to Khalid's cookies. Point to Yousef's cookies.",
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         -2,
+         630,
+         146
+        ]
+       }
+      ],
+      [
+       "Count each row.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          157.6,
+          4,
+          "1",
+          "k",
+          26
+         ],
+         [
+          "t",
+          211.6,
+          4,
+          "2",
+          "k",
+          26
+         ],
+         [
+          "t",
+          265.6,
+          4,
+          "3",
+          "k",
+          26
+         ],
+         [
+          "t",
+          319.6,
+          4,
+          "4",
+          "k",
+          26
+         ],
+         [
+          "t",
+          373.6,
+          4,
+          "5",
+          "k",
+          26
+         ],
+         [
+          "t",
+          427.6,
+          4,
+          "6",
+          "k",
+          26
+         ],
+         [
+          "t",
+          481.6,
+          4,
+          "7",
+          "k",
+          26
+         ],
+         [
+          "t",
+          157.6,
+          134,
+          "1",
+          "k",
+          26
+         ],
+         [
+          "t",
+          211.6,
+          134,
+          "2",
+          "k",
+          26
+         ],
+         [
+          "t",
+          265.6,
+          134,
+          "3",
+          "k",
+          26
+         ],
+         [
+          "t",
+          319.6,
+          134,
+          "4",
+          "k",
+          26
+         ],
+         [
+          "t",
+          373.6,
+          134,
+          "5",
+          "k",
+          26
+         ],
+         [
+          "t",
+          427.6,
+          134,
+          "6",
+          "k",
+          26
+         ],
+         [
+          "t",
+          481.6,
+          134,
+          "7",
+          "k",
+          26
+         ],
+         [
+          "t",
+          535.6,
+          134,
+          "8",
+          "k",
+          26
+         ],
+         [
+          "t",
+          589.6,
+          134,
+          "9",
+          "k",
+          26
+         ]
+        ],
+        "crop": [
+         -4,
+         -14,
+         630,
+         166
+        ]
+       }
+      ],
+      [
+       "Draw lines. Match 1 cookie with 1 cookie.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "line",
+          157.6,
+          50,
+          157.6,
+          88,
+          "k"
+         ],
+         [
+          "line",
+          211.6,
+          50,
+          211.6,
+          88,
+          "k"
+         ],
+         [
+          "line",
+          265.6,
+          50,
+          265.6,
+          88,
+          "k"
+         ],
+         [
+          "line",
+          319.6,
+          50,
+          319.6,
+          88,
+          "k"
+         ],
+         [
+          "line",
+          373.6,
+          50,
+          373.6,
+          88,
+          "k"
+         ],
+         [
+          "line",
+          427.6,
+          50,
+          427.6,
+          88,
+          "k"
+         ],
+         [
+          "line",
+          481.6,
+          50,
+          481.6,
+          88,
+          "k"
+         ]
+        ],
+        "crop": [
+         -4,
+         -2,
+         630,
+         146
+        ]
+       }
+      ],
+      [
+       "Look for cookies with no line. Whose are they?",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "line",
+          157.6,
+          50,
+          157.6,
+          88,
+          "k"
+         ],
+         [
+          "line",
+          211.6,
+          50,
+          211.6,
+          88,
+          "k"
+         ],
+         [
+          "line",
+          265.6,
+          50,
+          265.6,
+          88,
+          "k"
+         ],
+         [
+          "line",
+          319.6,
+          50,
+          319.6,
+          88,
+          "k"
+         ],
+         [
+          "line",
+          373.6,
+          50,
+          373.6,
+          88,
+          "k"
+         ],
+         [
+          "line",
+          427.6,
+          50,
+          427.6,
+          88,
+          "k"
+         ],
+         [
+          "line",
+          481.6,
+          50,
+          481.6,
+          88,
+          "k"
+         ],
+         [
+          "path",
+          "M509,86 h112 v50 h-112 Z",
+          "g"
+         ]
+        ],
+        "crop": [
+         -4,
+         -2,
+         630,
+         146
+        ]
+       }
+      ],
+      [
+       "So circle the name with fewer cookies.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -4,
+          -2,
+          630,
+          146
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "opt",
+           [
+            "Khalid",
+            "Yousef"
+           ]
+          ]
+         ]
+        }
+       ]
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Let's find who has fewer cookies.",
+    "ask": "Who has fewer cookies?",
+    "right": "Khalid",
+    "mistake": "Circles Yousef: picks the row with more."
+   },
+   "materials": "16 linking cubes"
+  },
+  {
+   "for": "wedo-3",
+   "k": 10,
+   "item": "dict(prompt=\"Sara has 8 apples. Draw 8 counters.\", svg=tf_blank(0, cell=60), a=\"8 counters in the ten frame\", notes=\"Fill the top row with 5, then 3 more. Count: 8.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 8}]\"></div><h4>Introduce</h4><p>In this problem we draw 8.</p><h4>Teaching point</h4><p>Top row 5, then 3 more: 8.</p><h4>How to do it</h4><ol><li>Draw 5 on top.</li><li>Draw 3 below.</li><li>Count: 8.</li></ol><h4>Teacher words</h4><p>“Count as you draw. Stop at 8.”</p><h4>ELL access</h4><p>Students say: “The top row is *5*. / 5 and 3 more. | I draw [8].” Count aloud as you draw.</p><h4>Tier 2-3 access</h4><p>Partly done: the top row of 5 is drawn. Student draws 3 more below.</p><h4>Watch for</h4><p>Drawing 9. Response: “Count as you draw.”</p><h4>If stuck</h4><p>Reteach the prerequisite: draw 1 counter for each number you say, and stop at the number.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 8}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put counters on a ten frame, 1 at a time.</li><li>Fill the top row first: 5.</li><li>Count as you go.</li><li>Stop when you have 8.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;}]\"></div><h5>Visual</h5><ol><li>Draw counters in the frame, 1 at a time.</li><li>Fill the top row first: 5.</li><li>Stop when you have drawn 8.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;}]\"></div><h5>Teacher words</h5><p>“5 and 3 more is 8. Stop at 8.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 8}, {&quot;k&quot;: &quot;dotcards&quot;, &quot;n&quot;: 8, &quot;layout&quot;: &quot;frame&quot;}, {&quot;k&quot;: &quot;rekenrek&quot;, &quot;beads&quot;: 20, &quot;show&quot;: 8}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Put 8 counters.&quot;, &quot;correct_when&quot;: &quot;Builds it: 8 counters in the ten frame&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 8}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how to show 8 apples on a ten frame.",
+    "steps": [
+     "The top row has 5 boxes. Draw 5 counters.",
+     "8 is 3 more than 5.",
+     "Draw 3 counters in the row below.",
+     "So there are 5 on top and 3 below. That is 8 counters."
+    ],
+    "why": "8 is a full row of 5 and 3 more.",
+    "say": [
+     "5 on top.",
+     "3 below.",
+     "5 and 3 make 8."
+    ],
+    "answer": "Draw 8 counters: 5 on top and 3 below.",
+    "pic": {
+     "fp": "1c7tdu2",
+     "make": [
+      [
+       "Sara has 8 apples. Take 8 counters.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "em",
+          "🍎",
+          "8 apples",
+          70
+         ],
+         [
+          "cu",
+          [
+           [
+            8,
+            "r"
+           ]
+          ],
+          {
+           "per": 11
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Fill the top row of the ten frame. Count: 5.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M18,34 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0",
+           "r"
+          ],
+          [
+           "path",
+           "M20,34 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0",
+           "r"
+          ],
+          [
+           "path",
+           "M22.5,34 a11.5,11.5 0 1,0 23,0 a11.5,11.5 0 1,0 -23,0",
+           "r"
+          ],
+          [
+           "path",
+           "M25,34 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0",
+           "r"
+          ],
+          [
+           "path",
+           "M27.5,34 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0",
+           "r"
+          ],
+          [
+           "path",
+           "M30,34 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0",
+           "r"
+          ],
+          [
+           "path",
+           "M32.5,34 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0",
+           "r"
+          ],
+          [
+           "path",
+           "M78,34 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0",
+           "r"
+          ],
+          [
+           "path",
+           "M80,34 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0",
+           "r"
+          ],
+          [
+           "path",
+           "M82.5,34 a11.5,11.5 0 1,0 23,0 a11.5,11.5 0 1,0 -23,0",
+           "r"
+          ],
+          [
+           "path",
+           "M85,34 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0",
+           "r"
+          ],
+          [
+           "path",
+           "M87.5,34 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0",
+           "r"
+          ],
+          [
+           "path",
+           "M90,34 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0",
+           "r"
+          ],
+          [
+           "path",
+           "M92.5,34 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0",
+           "r"
+          ],
+          [
+           "path",
+           "M138,34 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0",
+           "r"
+          ],
+          [
+           "path",
+           "M140,34 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0",
+           "r"
+          ],
+          [
+           "path",
+           "M142.5,34 a11.5,11.5 0 1,0 23,0 a11.5,11.5 0 1,0 -23,0",
+           "r"
+          ],
+          [
+           "path",
+           "M145,34 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0",
+           "r"
+          ],
+          [
+           "path",
+           "M147.5,34 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0",
+           "r"
+          ],
+          [
+           "path",
+           "M150,34 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0",
+           "r"
+          ],
+          [
+           "path",
+           "M152.5,34 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0",
+           "r"
+          ],
+          [
+           "path",
+           "M198,34 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0",
+           "r"
+          ],
+          [
+           "path",
+           "M200,34 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0",
+           "r"
+          ],
+          [
+           "path",
+           "M202.5,34 a11.5,11.5 0 1,0 23,0 a11.5,11.5 0 1,0 -23,0",
+           "r"
+          ],
+          [
+           "path",
+           "M205,34 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0",
+           "r"
+          ],
+          [
+           "path",
+           "M207.5,34 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0",
+           "r"
+          ],
+          [
+           "path",
+           "M210,34 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0",
+           "r"
+          ],
+          [
+           "path",
+           "M212.5,34 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0",
+           "r"
+          ],
+          [
+           "path",
+           "M258,34 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0",
+           "r"
+          ],
+          [
+           "path",
+           "M260,34 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0",
+           "r"
+          ],
+          [
+           "path",
+           "M262.5,34 a11.5,11.5 0 1,0 23,0 a11.5,11.5 0 1,0 -23,0",
+           "r"
+          ],
+          [
+           "path",
+           "M265,34 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0",
+           "r"
+          ],
+          [
+           "path",
+           "M267.5,34 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0",
+           "r"
+          ],
+          [
+           "path",
+           "M270,34 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0",
+           "r"
+          ],
+          [
+           "path",
+           "M272.5,34 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0",
+           "r"
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "cu",
+           [
+            [
+             3,
+             "r"
+            ]
+           ],
+           {
+            "per": 11
+           }
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "3 counters are left. Where do they go?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M18,34 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0",
+           "r"
+          ],
+          [
+           "path",
+           "M20,34 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0",
+           "r"
+          ],
+          [
+           "path",
+           "M22.5,34 a11.5,11.5 0 1,0 23,0 a11.5,11.5 0 1,0 -23,0",
+           "r"
+          ],
+          [
+           "path",
+           "M25,34 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0",
+           "r"
+          ],
+          [
+           "path",
+           "M27.5,34 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0",
+           "r"
+          ],
+          [
+           "path",
+           "M30,34 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0",
+           "r"
+          ],
+          [
+           "path",
+           "M32.5,34 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0",
+           "r"
+          ],
+          [
+           "path",
+           "M78,34 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0",
+           "r"
+          ],
+          [
+           "path",
+           "M80,34 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0",
+           "r"
+          ],
+          [
+           "path",
+           "M82.5,34 a11.5,11.5 0 1,0 23,0 a11.5,11.5 0 1,0 -23,0",
+           "r"
+          ],
+          [
+           "path",
+           "M85,34 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0",
+           "r"
+          ],
+          [
+           "path",
+           "M87.5,34 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0",
+           "r"
+          ],
+          [
+           "path",
+           "M90,34 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0",
+           "r"
+          ],
+          [
+           "path",
+           "M92.5,34 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0",
+           "r"
+          ],
+          [
+           "path",
+           "M138,34 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0",
+           "r"
+          ],
+          [
+           "path",
+           "M140,34 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0",
+           "r"
+          ],
+          [
+           "path",
+           "M142.5,34 a11.5,11.5 0 1,0 23,0 a11.5,11.5 0 1,0 -23,0",
+           "r"
+          ],
+          [
+           "path",
+           "M145,34 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0",
+           "r"
+          ],
+          [
+           "path",
+           "M147.5,34 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0",
+           "r"
+          ],
+          [
+           "path",
+           "M150,34 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0",
+           "r"
+          ],
+          [
+           "path",
+           "M152.5,34 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0",
+           "r"
+          ],
+          [
+           "path",
+           "M198,34 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0",
+           "r"
+          ],
+          [
+           "path",
+           "M200,34 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0",
+           "r"
+          ],
+          [
+           "path",
+           "M202.5,34 a11.5,11.5 0 1,0 23,0 a11.5,11.5 0 1,0 -23,0",
+           "r"
+          ],
+          [
+           "path",
+           "M205,34 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0",
+           "r"
+          ],
+          [
+           "path",
+           "M207.5,34 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0",
+           "r"
+          ],
+          [
+           "path",
+           "M210,34 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0",
+           "r"
+          ],
+          [
+           "path",
+           "M212.5,34 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0",
+           "r"
+          ],
+          [
+           "path",
+           "M258,34 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0",
+           "r"
+          ],
+          [
+           "path",
+           "M260,34 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0",
+           "r"
+          ],
+          [
+           "path",
+           "M262.5,34 a11.5,11.5 0 1,0 23,0 a11.5,11.5 0 1,0 -23,0",
+           "r"
+          ],
+          [
+           "path",
+           "M265,34 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0",
+           "r"
+          ],
+          [
+           "path",
+           "M267.5,34 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0",
+           "r"
+          ],
+          [
+           "path",
+           "M270,34 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0",
+           "r"
+          ],
+          [
+           "path",
+           "M272.5,34 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0",
+           "r"
+          ],
+          [
+           "t",
+           34,
+           94,
+           "?",
+           "b",
+           34
+          ],
+          [
+           "t",
+           94,
+           94,
+           "?",
+           "b",
+           34
+          ],
+          [
+           "t",
+           154,
+           94,
+           "?",
+           "b",
+           34
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "cu",
+           [
+            [
+             3,
+             "r"
+            ]
+           ],
+           {
+            "per": 11
+           }
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Point to the top row. Count the boxes.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M4,4 h300 v60 h-300 Z",
+          "b"
+         ],
+         [
+          "t",
+          34,
+          34,
+          "1",
+          "b",
+          34
+         ],
+         [
+          "t",
+          94,
+          34,
+          "2",
+          "b",
+          34
+         ],
+         [
+          "t",
+          154,
+          34,
+          "3",
+          "b",
+          34
+         ],
+         [
+          "t",
+          214,
+          34,
+          "4",
+          "b",
+          34
+         ],
+         [
+          "t",
+          274,
+          34,
+          "5",
+          "b",
+          34
+         ]
+        ]
+       }
+      ],
+      [
+       "Draw 5 counters in the top row. We need 8.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M18,34 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0",
+          "r"
+         ],
+         [
+          "path",
+          "M20,34 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0",
+          "r"
+         ],
+         [
+          "path",
+          "M22.5,34 a11.5,11.5 0 1,0 23,0 a11.5,11.5 0 1,0 -23,0",
+          "r"
+         ],
+         [
+          "path",
+          "M25,34 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0",
+          "r"
+         ],
+         [
+          "path",
+          "M27.5,34 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0",
+          "r"
+         ],
+         [
+          "path",
+          "M30,34 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0",
+          "r"
+         ],
+         [
+          "path",
+          "M32.5,34 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0",
+          "r"
+         ],
+         [
+          "path",
+          "M78,34 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0",
+          "r"
+         ],
+         [
+          "path",
+          "M80,34 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0",
+          "r"
+         ],
+         [
+          "path",
+          "M82.5,34 a11.5,11.5 0 1,0 23,0 a11.5,11.5 0 1,0 -23,0",
+          "r"
+         ],
+         [
+          "path",
+          "M85,34 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0",
+          "r"
+         ],
+         [
+          "path",
+          "M87.5,34 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0",
+          "r"
+         ],
+         [
+          "path",
+          "M90,34 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0",
+          "r"
+         ],
+         [
+          "path",
+          "M92.5,34 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0",
+          "r"
+         ],
+         [
+          "path",
+          "M138,34 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0",
+          "r"
+         ],
+         [
+          "path",
+          "M140,34 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0",
+          "r"
+         ],
+         [
+          "path",
+          "M142.5,34 a11.5,11.5 0 1,0 23,0 a11.5,11.5 0 1,0 -23,0",
+          "r"
+         ],
+         [
+          "path",
+          "M145,34 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0",
+          "r"
+         ],
+         [
+          "path",
+          "M147.5,34 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0",
+          "r"
+         ],
+         [
+          "path",
+          "M150,34 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0",
+          "r"
+         ],
+         [
+          "path",
+          "M152.5,34 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0",
+          "r"
+         ],
+         [
+          "path",
+          "M198,34 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0",
+          "r"
+         ],
+         [
+          "path",
+          "M200,34 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0",
+          "r"
+         ],
+         [
+          "path",
+          "M202.5,34 a11.5,11.5 0 1,0 23,0 a11.5,11.5 0 1,0 -23,0",
+          "r"
+         ],
+         [
+          "path",
+          "M205,34 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0",
+          "r"
+         ],
+         [
+          "path",
+          "M207.5,34 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0",
+          "r"
+         ],
+         [
+          "path",
+          "M210,34 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0",
+          "r"
+         ],
+         [
+          "path",
+          "M212.5,34 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0",
+          "r"
+         ],
+         [
+          "path",
+          "M258,34 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0",
+          "r"
+         ],
+         [
+          "path",
+          "M260,34 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0",
+          "r"
+         ],
+         [
+          "path",
+          "M262.5,34 a11.5,11.5 0 1,0 23,0 a11.5,11.5 0 1,0 -23,0",
+          "r"
+         ],
+         [
+          "path",
+          "M265,34 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0",
+          "r"
+         ],
+         [
+          "path",
+          "M267.5,34 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0",
+          "r"
+         ],
+         [
+          "path",
+          "M270,34 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0",
+          "r"
+         ],
+         [
+          "path",
+          "M272.5,34 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0",
+          "r"
+         ]
+        ]
+       }
+      ],
+      [
+       "8 is 3 more than 5. Find the next 3 boxes.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M18,34 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0",
+          "r"
+         ],
+         [
+          "path",
+          "M20,34 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0",
+          "r"
+         ],
+         [
+          "path",
+          "M22.5,34 a11.5,11.5 0 1,0 23,0 a11.5,11.5 0 1,0 -23,0",
+          "r"
+         ],
+         [
+          "path",
+          "M25,34 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0",
+          "r"
+         ],
+         [
+          "path",
+          "M27.5,34 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0",
+          "r"
+         ],
+         [
+          "path",
+          "M30,34 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0",
+          "r"
+         ],
+         [
+          "path",
+          "M32.5,34 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0",
+          "r"
+         ],
+         [
+          "path",
+          "M78,34 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0",
+          "r"
+         ],
+         [
+          "path",
+          "M80,34 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0",
+          "r"
+         ],
+         [
+          "path",
+          "M82.5,34 a11.5,11.5 0 1,0 23,0 a11.5,11.5 0 1,0 -23,0",
+          "r"
+         ],
+         [
+          "path",
+          "M85,34 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0",
+          "r"
+         ],
+         [
+          "path",
+          "M87.5,34 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0",
+          "r"
+         ],
+         [
+          "path",
+          "M90,34 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0",
+          "r"
+         ],
+         [
+          "path",
+          "M92.5,34 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0",
+          "r"
+         ],
+         [
+          "path",
+          "M138,34 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0",
+          "r"
+         ],
+         [
+          "path",
+          "M140,34 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0",
+          "r"
+         ],
+         [
+          "path",
+          "M142.5,34 a11.5,11.5 0 1,0 23,0 a11.5,11.5 0 1,0 -23,0",
+          "r"
+         ],
+         [
+          "path",
+          "M145,34 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0",
+          "r"
+         ],
+         [
+          "path",
+          "M147.5,34 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0",
+          "r"
+         ],
+         [
+          "path",
+          "M150,34 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0",
+          "r"
+         ],
+         [
+          "path",
+          "M152.5,34 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0",
+          "r"
+         ],
+         [
+          "path",
+          "M198,34 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0",
+          "r"
+         ],
+         [
+          "path",
+          "M200,34 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0",
+          "r"
+         ],
+         [
+          "path",
+          "M202.5,34 a11.5,11.5 0 1,0 23,0 a11.5,11.5 0 1,0 -23,0",
+          "r"
+         ],
+         [
+          "path",
+          "M205,34 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0",
+          "r"
+         ],
+         [
+          "path",
+          "M207.5,34 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0",
+          "r"
+         ],
+         [
+          "path",
+          "M210,34 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0",
+          "r"
+         ],
+         [
+          "path",
+          "M212.5,34 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0",
+          "r"
+         ],
+         [
+          "path",
+          "M258,34 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0",
+          "r"
+         ],
+         [
+          "path",
+          "M260,34 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0",
+          "r"
+         ],
+         [
+          "path",
+          "M262.5,34 a11.5,11.5 0 1,0 23,0 a11.5,11.5 0 1,0 -23,0",
+          "r"
+         ],
+         [
+          "path",
+          "M265,34 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0",
+          "r"
+         ],
+         [
+          "path",
+          "M267.5,34 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0",
+          "r"
+         ],
+         [
+          "path",
+          "M270,34 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0",
+          "r"
+         ],
+         [
+          "path",
+          "M272.5,34 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0",
+          "r"
+         ],
+         [
+          "t",
+          34,
+          94,
+          "?",
+          "b",
+          34
+         ],
+         [
+          "t",
+          94,
+          94,
+          "?",
+          "b",
+          34
+         ],
+         [
+          "t",
+          154,
+          94,
+          "?",
+          "b",
+          34
+         ]
+        ]
+       }
+      ],
+      [
+       "So draw all 8 counters. Count them.",
+       {
+        "k": "own"
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M18,34 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0",
+         "r"
+        ],
+        [
+         "path",
+         "M20,34 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0",
+         "r"
+        ],
+        [
+         "path",
+         "M22.5,34 a11.5,11.5 0 1,0 23,0 a11.5,11.5 0 1,0 -23,0",
+         "r"
+        ],
+        [
+         "path",
+         "M25,34 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0",
+         "r"
+        ],
+        [
+         "path",
+         "M27.5,34 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0",
+         "r"
+        ],
+        [
+         "path",
+         "M30,34 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0",
+         "r"
+        ],
+        [
+         "path",
+         "M32.5,34 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0",
+         "r"
+        ],
+        [
+         "path",
+         "M78,34 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0",
+         "r"
+        ],
+        [
+         "path",
+         "M80,34 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0",
+         "r"
+        ],
+        [
+         "path",
+         "M82.5,34 a11.5,11.5 0 1,0 23,0 a11.5,11.5 0 1,0 -23,0",
+         "r"
+        ],
+        [
+         "path",
+         "M85,34 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0",
+         "r"
+        ],
+        [
+         "path",
+         "M87.5,34 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0",
+         "r"
+        ],
+        [
+         "path",
+         "M90,34 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0",
+         "r"
+        ],
+        [
+         "path",
+         "M92.5,34 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0",
+         "r"
+        ],
+        [
+         "path",
+         "M138,34 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0",
+         "r"
+        ],
+        [
+         "path",
+         "M140,34 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0",
+         "r"
+        ],
+        [
+         "path",
+         "M142.5,34 a11.5,11.5 0 1,0 23,0 a11.5,11.5 0 1,0 -23,0",
+         "r"
+        ],
+        [
+         "path",
+         "M145,34 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0",
+         "r"
+        ],
+        [
+         "path",
+         "M147.5,34 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0",
+         "r"
+        ],
+        [
+         "path",
+         "M150,34 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0",
+         "r"
+        ],
+        [
+         "path",
+         "M152.5,34 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0",
+         "r"
+        ],
+        [
+         "path",
+         "M198,34 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0",
+         "r"
+        ],
+        [
+         "path",
+         "M200,34 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0",
+         "r"
+        ],
+        [
+         "path",
+         "M202.5,34 a11.5,11.5 0 1,0 23,0 a11.5,11.5 0 1,0 -23,0",
+         "r"
+        ],
+        [
+         "path",
+         "M205,34 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0",
+         "r"
+        ],
+        [
+         "path",
+         "M207.5,34 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0",
+         "r"
+        ],
+        [
+         "path",
+         "M210,34 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0",
+         "r"
+        ],
+        [
+         "path",
+         "M212.5,34 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0",
+         "r"
+        ],
+        [
+         "path",
+         "M258,34 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0",
+         "r"
+        ],
+        [
+         "path",
+         "M260,34 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0",
+         "r"
+        ],
+        [
+         "path",
+         "M262.5,34 a11.5,11.5 0 1,0 23,0 a11.5,11.5 0 1,0 -23,0",
+         "r"
+        ],
+        [
+         "path",
+         "M265,34 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0",
+         "r"
+        ],
+        [
+         "path",
+         "M267.5,34 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0",
+         "r"
+        ],
+        [
+         "path",
+         "M270,34 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0",
+         "r"
+        ],
+        [
+         "path",
+         "M272.5,34 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0",
+         "r"
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M18,34 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0",
+         "r"
+        ],
+        [
+         "path",
+         "M20,34 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0",
+         "r"
+        ],
+        [
+         "path",
+         "M22.5,34 a11.5,11.5 0 1,0 23,0 a11.5,11.5 0 1,0 -23,0",
+         "r"
+        ],
+        [
+         "path",
+         "M25,34 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0",
+         "r"
+        ],
+        [
+         "path",
+         "M27.5,34 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0",
+         "r"
+        ],
+        [
+         "path",
+         "M30,34 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0",
+         "r"
+        ],
+        [
+         "path",
+         "M32.5,34 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0",
+         "r"
+        ],
+        [
+         "path",
+         "M78,34 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0",
+         "r"
+        ],
+        [
+         "path",
+         "M80,34 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0",
+         "r"
+        ],
+        [
+         "path",
+         "M82.5,34 a11.5,11.5 0 1,0 23,0 a11.5,11.5 0 1,0 -23,0",
+         "r"
+        ],
+        [
+         "path",
+         "M85,34 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0",
+         "r"
+        ],
+        [
+         "path",
+         "M87.5,34 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0",
+         "r"
+        ],
+        [
+         "path",
+         "M90,34 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0",
+         "r"
+        ],
+        [
+         "path",
+         "M92.5,34 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0",
+         "r"
+        ],
+        [
+         "path",
+         "M138,34 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0",
+         "r"
+        ],
+        [
+         "path",
+         "M140,34 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0",
+         "r"
+        ],
+        [
+         "path",
+         "M142.5,34 a11.5,11.5 0 1,0 23,0 a11.5,11.5 0 1,0 -23,0",
+         "r"
+        ],
+        [
+         "path",
+         "M145,34 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0",
+         "r"
+        ],
+        [
+         "path",
+         "M147.5,34 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0",
+         "r"
+        ],
+        [
+         "path",
+         "M150,34 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0",
+         "r"
+        ],
+        [
+         "path",
+         "M152.5,34 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0",
+         "r"
+        ],
+        [
+         "path",
+         "M198,34 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0",
+         "r"
+        ],
+        [
+         "path",
+         "M200,34 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0",
+         "r"
+        ],
+        [
+         "path",
+         "M202.5,34 a11.5,11.5 0 1,0 23,0 a11.5,11.5 0 1,0 -23,0",
+         "r"
+        ],
+        [
+         "path",
+         "M205,34 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0",
+         "r"
+        ],
+        [
+         "path",
+         "M207.5,34 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0",
+         "r"
+        ],
+        [
+         "path",
+         "M210,34 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0",
+         "r"
+        ],
+        [
+         "path",
+         "M212.5,34 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0",
+         "r"
+        ],
+        [
+         "path",
+         "M258,34 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0",
+         "r"
+        ],
+        [
+         "path",
+         "M260,34 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0",
+         "r"
+        ],
+        [
+         "path",
+         "M262.5,34 a11.5,11.5 0 1,0 23,0 a11.5,11.5 0 1,0 -23,0",
+         "r"
+        ],
+        [
+         "path",
+         "M265,34 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0",
+         "r"
+        ],
+        [
+         "path",
+         "M267.5,34 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0",
+         "r"
+        ],
+        [
+         "path",
+         "M270,34 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0",
+         "r"
+        ],
+        [
+         "path",
+         "M272.5,34 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0",
+         "r"
+        ],
+        [
+         "t",
+         34,
+         94,
+         "?",
+         "b",
+         34
+        ],
+        [
+         "t",
+         94,
+         94,
+         "?",
+         "b",
+         34
+        ],
+        [
+         "t",
+         154,
+         94,
+         "?",
+         "b",
+         34
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M18,34 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0",
+         "r"
+        ],
+        [
+         "path",
+         "M20,34 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0",
+         "r"
+        ],
+        [
+         "path",
+         "M22.5,34 a11.5,11.5 0 1,0 23,0 a11.5,11.5 0 1,0 -23,0",
+         "r"
+        ],
+        [
+         "path",
+         "M25,34 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0",
+         "r"
+        ],
+        [
+         "path",
+         "M27.5,34 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0",
+         "r"
+        ],
+        [
+         "path",
+         "M30,34 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0",
+         "r"
+        ],
+        [
+         "path",
+         "M32.5,34 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0",
+         "r"
+        ],
+        [
+         "path",
+         "M78,34 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0",
+         "r"
+        ],
+        [
+         "path",
+         "M80,34 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0",
+         "r"
+        ],
+        [
+         "path",
+         "M82.5,34 a11.5,11.5 0 1,0 23,0 a11.5,11.5 0 1,0 -23,0",
+         "r"
+        ],
+        [
+         "path",
+         "M85,34 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0",
+         "r"
+        ],
+        [
+         "path",
+         "M87.5,34 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0",
+         "r"
+        ],
+        [
+         "path",
+         "M90,34 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0",
+         "r"
+        ],
+        [
+         "path",
+         "M92.5,34 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0",
+         "r"
+        ],
+        [
+         "path",
+         "M138,34 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0",
+         "r"
+        ],
+        [
+         "path",
+         "M140,34 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0",
+         "r"
+        ],
+        [
+         "path",
+         "M142.5,34 a11.5,11.5 0 1,0 23,0 a11.5,11.5 0 1,0 -23,0",
+         "r"
+        ],
+        [
+         "path",
+         "M145,34 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0",
+         "r"
+        ],
+        [
+         "path",
+         "M147.5,34 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0",
+         "r"
+        ],
+        [
+         "path",
+         "M150,34 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0",
+         "r"
+        ],
+        [
+         "path",
+         "M152.5,34 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0",
+         "r"
+        ],
+        [
+         "path",
+         "M198,34 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0",
+         "r"
+        ],
+        [
+         "path",
+         "M200,34 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0",
+         "r"
+        ],
+        [
+         "path",
+         "M202.5,34 a11.5,11.5 0 1,0 23,0 a11.5,11.5 0 1,0 -23,0",
+         "r"
+        ],
+        [
+         "path",
+         "M205,34 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0",
+         "r"
+        ],
+        [
+         "path",
+         "M207.5,34 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0",
+         "r"
+        ],
+        [
+         "path",
+         "M210,34 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0",
+         "r"
+        ],
+        [
+         "path",
+         "M212.5,34 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0",
+         "r"
+        ],
+        [
+         "path",
+         "M258,34 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0",
+         "r"
+        ],
+        [
+         "path",
+         "M260,34 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0",
+         "r"
+        ],
+        [
+         "path",
+         "M262.5,34 a11.5,11.5 0 1,0 23,0 a11.5,11.5 0 1,0 -23,0",
+         "r"
+        ],
+        [
+         "path",
+         "M265,34 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0",
+         "r"
+        ],
+        [
+         "path",
+         "M267.5,34 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0",
+         "r"
+        ],
+        [
+         "path",
+         "M270,34 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0",
+         "r"
+        ],
+        [
+         "path",
+         "M272.5,34 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0",
+         "r"
+        ],
+        [
+         "t",
+         34,
+         94,
+         "?",
+         "b",
+         34
+        ],
+        [
+         "t",
+         94,
+         94,
+         "?",
+         "b",
+         34
+        ],
+        [
+         "t",
+         154,
+         94,
+         "?",
+         "b",
+         34
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M18,34 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0",
+         "r"
+        ],
+        [
+         "path",
+         "M20,34 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0",
+         "r"
+        ],
+        [
+         "path",
+         "M22.5,34 a11.5,11.5 0 1,0 23,0 a11.5,11.5 0 1,0 -23,0",
+         "r"
+        ],
+        [
+         "path",
+         "M25,34 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0",
+         "r"
+        ],
+        [
+         "path",
+         "M27.5,34 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0",
+         "r"
+        ],
+        [
+         "path",
+         "M30,34 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0",
+         "r"
+        ],
+        [
+         "path",
+         "M32.5,34 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0",
+         "r"
+        ],
+        [
+         "path",
+         "M78,34 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0",
+         "r"
+        ],
+        [
+         "path",
+         "M80,34 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0",
+         "r"
+        ],
+        [
+         "path",
+         "M82.5,34 a11.5,11.5 0 1,0 23,0 a11.5,11.5 0 1,0 -23,0",
+         "r"
+        ],
+        [
+         "path",
+         "M85,34 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0",
+         "r"
+        ],
+        [
+         "path",
+         "M87.5,34 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0",
+         "r"
+        ],
+        [
+         "path",
+         "M90,34 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0",
+         "r"
+        ],
+        [
+         "path",
+         "M92.5,34 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0",
+         "r"
+        ],
+        [
+         "path",
+         "M138,34 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0",
+         "r"
+        ],
+        [
+         "path",
+         "M140,34 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0",
+         "r"
+        ],
+        [
+         "path",
+         "M142.5,34 a11.5,11.5 0 1,0 23,0 a11.5,11.5 0 1,0 -23,0",
+         "r"
+        ],
+        [
+         "path",
+         "M145,34 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0",
+         "r"
+        ],
+        [
+         "path",
+         "M147.5,34 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0",
+         "r"
+        ],
+        [
+         "path",
+         "M150,34 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0",
+         "r"
+        ],
+        [
+         "path",
+         "M152.5,34 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0",
+         "r"
+        ],
+        [
+         "path",
+         "M198,34 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0",
+         "r"
+        ],
+        [
+         "path",
+         "M200,34 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0",
+         "r"
+        ],
+        [
+         "path",
+         "M202.5,34 a11.5,11.5 0 1,0 23,0 a11.5,11.5 0 1,0 -23,0",
+         "r"
+        ],
+        [
+         "path",
+         "M205,34 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0",
+         "r"
+        ],
+        [
+         "path",
+         "M207.5,34 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0",
+         "r"
+        ],
+        [
+         "path",
+         "M210,34 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0",
+         "r"
+        ],
+        [
+         "path",
+         "M212.5,34 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0",
+         "r"
+        ],
+        [
+         "path",
+         "M258,34 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0",
+         "r"
+        ],
+        [
+         "path",
+         "M260,34 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0",
+         "r"
+        ],
+        [
+         "path",
+         "M262.5,34 a11.5,11.5 0 1,0 23,0 a11.5,11.5 0 1,0 -23,0",
+         "r"
+        ],
+        [
+         "path",
+         "M265,34 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0",
+         "r"
+        ],
+        [
+         "path",
+         "M267.5,34 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0",
+         "r"
+        ],
+        [
+         "path",
+         "M270,34 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0",
+         "r"
+        ],
+        [
+         "path",
+         "M272.5,34 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0",
+         "r"
+        ],
+        [
+         "path",
+         "M18,94 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0",
+         "r"
+        ],
+        [
+         "path",
+         "M20,94 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0",
+         "r"
+        ],
+        [
+         "path",
+         "M22.5,94 a11.5,11.5 0 1,0 23,0 a11.5,11.5 0 1,0 -23,0",
+         "r"
+        ],
+        [
+         "path",
+         "M25,94 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0",
+         "r"
+        ],
+        [
+         "path",
+         "M27.5,94 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0",
+         "r"
+        ],
+        [
+         "path",
+         "M30,94 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0",
+         "r"
+        ],
+        [
+         "path",
+         "M32.5,94 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0",
+         "r"
+        ],
+        [
+         "path",
+         "M78,94 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0",
+         "r"
+        ],
+        [
+         "path",
+         "M80,94 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0",
+         "r"
+        ],
+        [
+         "path",
+         "M82.5,94 a11.5,11.5 0 1,0 23,0 a11.5,11.5 0 1,0 -23,0",
+         "r"
+        ],
+        [
+         "path",
+         "M85,94 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0",
+         "r"
+        ],
+        [
+         "path",
+         "M87.5,94 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0",
+         "r"
+        ],
+        [
+         "path",
+         "M90,94 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0",
+         "r"
+        ],
+        [
+         "path",
+         "M92.5,94 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0",
+         "r"
+        ],
+        [
+         "path",
+         "M138,94 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0",
+         "r"
+        ],
+        [
+         "path",
+         "M140,94 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0",
+         "r"
+        ],
+        [
+         "path",
+         "M142.5,94 a11.5,11.5 0 1,0 23,0 a11.5,11.5 0 1,0 -23,0",
+         "r"
+        ],
+        [
+         "path",
+         "M145,94 a9,9 0 1,0 18,0 a9,9 0 1,0 -18,0",
+         "r"
+        ],
+        [
+         "path",
+         "M147.5,94 a6.5,6.5 0 1,0 13,0 a6.5,6.5 0 1,0 -13,0",
+         "r"
+        ],
+        [
+         "path",
+         "M150,94 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0",
+         "r"
+        ],
+        [
+         "path",
+         "M152.5,94 a1.5,1.5 0 1,0 3,0 a1.5,1.5 0 1,0 -3,0",
+         "r"
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Let's draw 8 counters for Sara's apples.",
+    "ask": "Can you draw 8 counters?",
+    "right": "8 counters in the ten frame",
+    "mistake": "Draws 9: does not stop at 8."
+   },
+   "materials": "8 counters, 1 ten frame"
+  }
+ ]
+}

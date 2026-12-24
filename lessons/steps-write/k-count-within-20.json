@@ -113,38 +113,6 @@
   "answer": "There are 13 counters."
  },
  "youdo-2": {
-  "goal": "We find: how many counters?",
-  "steps": [
-   "The full frame is 10.",
-   "Start at 10. Count on: 11, 12, 13, 14, 15, 16, 17, 18.",
-   "Write the 1 first: 18, not 81.",
-   "So there are 18 counters."
-  ],
-  "why": "10 and 8 more is 18.",
-  "say": [
-   "The full frame is 10.",
-   "I count on to 18.",
-   "10 and 8 more is 18."
-  ],
-  "answer": "There are 18 counters."
- },
- "exit-0": {
-  "goal": "We find: the missing numbers. 16, 17, ?, ?, 20",
-  "steps": [
-   "Each box is 1 more.",
-   "Start at 17. Jump +1: 18.",
-   "Jump +1 again: 19.",
-   "Check: 19, then 20.",
-   "So the missing numbers are 18 and 19."
-  ],
-  "why": "16, 17, 18, 19, 20: each number is 1 more.",
-  "say": [
-   "I count on to 20.",
-   "16, 17, 18, 19, 20."
-  ],
-  "answer": "The missing numbers are 18 and 19."
- },
- "youdo-3": {
   "goal": "We find: the missing numbers. Count on: 10, 11, 12, ?, ? Count back: 20, 19, ?, ?, ?",
   "steps": [
    "Track 1 goes up. Each box is 1 more.",
@@ -161,6 +129,49 @@
    "20, 19, 18, 17, 16."
   ],
   "answer": "The missing numbers are 13, 14 and 18, 17, 16."
+ },
+ "exit-0": {
+  "fill": ["18", "19"],
+  "goal": "We find: the missing numbers. 16, 17, ?, ?, 20",
+  "steps": [
+   "Each box is 1 more.",
+   "Start at 17. Jump +1: 18.",
+   "Jump +1 again: 19.",
+   "Check: 19, then 20.",
+   "So the missing numbers are 18 and 19."
+  ],
+  "why": "16, 17, 18, 19, 20: each number is 1 more.",
+  "say": [
+   "I count on to 20.",
+   "16, 17, 18, 19, 20."
+  ],
+  "answer": "The missing numbers are 18 and 19.",
+  "pic": {"fp": "ll93le", "make": [
+    ["Put number cards 16 to 20 in order. Turn over 2 cards.", {"k": "gk", "p": [["trk", ["16", "17", "?", "?", "20"], {"per": 5}]]}],
+    ["Make 17: 1 ten and 7 ones.", {"k": "gk", "p": [["b10", 0, 1, 7, {"lab": "17"}]]}],
+    ["Add 1 cube. What number is on the first hidden card?", {"k": "gk", "p": [["b10", 0, 1, 7, {"a": [0, 0, 1], "lab": "?"}]]}],
+    ["Add 1 more cube. What number is on the next card?", {"k": "gk", "p": [["b10", 0, 1, 7, {"a": [0, 0, 2], "lab": "?"}]]}]], "see": [
+    ["Read the track: 16, 17. Each box is 1 more.", {"k": "own", "marks": [["path", "M41,0 Q68.0,-34 95,0 M95,0 l-11,-4 M95,0 l-2,-12", "b"], ["t", 68.0, -31, "+1", "b", 24]], "crop": [-4, -46, 336, 122]}],
+    ["What is 1 more than 17?", {"k": "own", "marks": [["path", "M41,0 Q68.0,-34 95,0 M95,0 l-11,-4 M95,0 l-2,-12", "b"], ["t", 68.0, -31, "+1", "b", 24], ["path", "M105,0 Q132.0,-34 159,0 M159,0 l-11,-4 M159,0 l-2,-12", "b"], ["t", 132.0, -31, "+1", "b", 24], ["t", 164, 36, "?", "b", 34]], "crop": [-4, -46, 336, 122]}],
+    ["Count on 1 more. What comes next?", {"k": "own", "marks": [["path", "M41,0 Q68.0,-34 95,0 M95,0 l-11,-4 M95,0 l-2,-12", "b"], ["t", 68.0, -31, "+1", "b", 24], ["path", "M105,0 Q132.0,-34 159,0 M159,0 l-11,-4 M159,0 l-2,-12", "b"], ["t", 132.0, -31, "+1", "b", 24], ["path", "M169,0 Q196.0,-34 223,0 M223,0 l-11,-4 M223,0 l-2,-12", "b"], ["t", 196.0, -31, "+1", "b", 24], ["t", 164, 36, "?", "b", 34], ["t", 228, 36, "?", "b", 34]], "crop": [-4, -46, 336, 122]}],
+    ["Check: 1 more must be 20.", {"k": "own", "marks": [["path", "M41,0 Q68.0,-34 95,0 M95,0 l-11,-4 M95,0 l-2,-12", "b"], ["t", 68.0, -31, "+1", "b", 24], ["path", "M105,0 Q132.0,-34 159,0 M159,0 l-11,-4 M159,0 l-2,-12", "b"], ["t", 132.0, -31, "+1", "b", 24], ["path", "M169,0 Q196.0,-34 223,0 M223,0 l-11,-4 M223,0 l-2,-12", "b"], ["t", 196.0, -31, "+1", "b", 24], ["path", "M233,0 Q260.0,-34 287,0 M287,0 l-11,-4 M287,0 l-2,-12", "b"], ["t", 260.0, -31, "+1", "b", 24], ["t", 164, 36, "?", "b", 34], ["t", 228, 36, "?", "b", 34], ["ring", 264, 8, 56, 56]], "crop": [-4, -46, 336, 122]}],
+    ["So write the 2 missing numbers.", {"k": "own", "marks": [["t", 164, 36, "?", "b", 34], ["t", 228, 36, "?", "b", 34]], "crop": [-4, -46, 336, 122]}]]}
+ },
+ "youdo-3": {
+  "goal": "We find: how many counters?",
+  "steps": [
+   "The full frame is 10.",
+   "Start at 10. Count on: 11, 12, 13, 14, 15, 16, 17, 18.",
+   "Write the 1 first: 18, not 81.",
+   "So there are 18 counters."
+  ],
+  "why": "10 and 8 more is 18.",
+  "say": [
+   "The full frame is 10.",
+   "I count on to 18.",
+   "10 and 8 more is 18."
+  ],
+  "answer": "There are 18 counters."
  },
  "youdo-4": {
   "goal": "We find: how many frogs?",
@@ -324,5 +335,23 @@
    "Ten is 10."
   ],
   "answer": "The number ten is 10."
+ },
+ "youdo-7": {
+  "goal": "We find: the number Amir misses.",
+  "steps": [
+   "Write Amir's numbers in boxes.",
+   "Count from 12. Put a gold box where 1 number is missing.",
+   "Read up to the gold box: 12, 13, 14, 15. What comes next?",
+   "So the missing number is 16. Circle 16."
+  ],
+  "why": "16 comes between 15 and 17.",
+  "say": [
+   "Every number comes once.",
+   "15, 16, 17.",
+   "Amir misses 16."
+  ],
+  "answer": "The missing number is 16.",
+  "pic": {"fp": "rnhpyu", "first": true, "make": [["Put out Amir's number cards.", {"k": "gk", "p": [["trk", ["12", "13", "14", "15", "17", "18"], {"per": 7}]]}], ["Count from 12. Say each number. Stop when 1 is missing.", "="], ["Make a space where the number is missing.", {"k": "gk", "p": [["trk", ["12", "13", "14", "15", "?", "17", "18"], {"per": 7}]]}]], "see": [["Read Amir's numbers. Amir says 15, then 17.", {"k": "gk", "p": [["trk", ["12", "13", "14", "15", "17", "18"], {"now": [3, 4], "per": 7}]]}], ["Look at the empty box. It is after 15 and before 17.", {"k": "gk", "p": [["trk", ["12", "13", "14", "15", "?", "17", "18"], {"per": 7}]]}], ["Say the numbers in order. Which number goes in the box?", "="], ["So circle the missing number.", {"k": "gk", "p": [["trk", ["12", "13", "14", "15", "?", "17", "18"], {"per": 7}], ["opt", ["19", "11", ["16", ""]], {"per": 3}]]}]], "write": [{"k": "gk", "p": [["trk", ["12", "13", "14", "15", "17", "18"], {"per": 7}]]}, {"k": "gk", "p": [["trk", ["12", "13", "14", "15", "?", "17", "18"], {"per": 7}]]}, {"k": "gk", "p": [["trk", ["12", "13", "14", "15", "?", "17", "18"], {"per": 7}], ["opt", ["19", "11", ["16", ""]], {"per": 3}]]}, {"k": "gk", "p": [["trk", ["12", "13", "14", "15", "16", "17", "18"], {"now": 4, "per": 7}], ["opt", ["19", "11", ["16", "now"]], {"per": 3}]]}]},
+  "ask": "Amir counts: 12, 13, 14, 15, 17, 18. What number is missing? Circle it. // {19|11|*16}"
  }
 }

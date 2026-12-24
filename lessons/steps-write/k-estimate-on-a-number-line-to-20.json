@@ -310,7 +310,16 @@
   ],
   "answer": "Arrow A shows 14.",
   "note": "The Exit key is empty; the answer is worked out from the card picture and the guide.",
-  "keep": [{"k": "own", "marks": [["t", 340, 152, "15", "k", 30], ["ring", 312, 134, 56, 38]], "crop": [0, 0, 680, 176]}, {"k": "own", "marks": [["t", 340, 152, "15", "k", 30], ["arrow", 338, 122, 281, 122, "r"], ["t", 294, 150, "−1", "r", 24]], "crop": [0, 0, 680, 176]}, {"k": "own", "marks": [["t", 340, 152, "15", "k", 30], ["t", 279, 152, "14", "b", 30]], "crop": [0, 0, 680, 176]}, [{"k": "own", "marks": [["t", 340, 152, "15", "k", 30], ["t", 279, 152, "14", "b", 30], ["ring", 252, 14, 54, 86]], "crop": [0, 0, 680, 176]}, {"k": "gk", "p": [["opt", [["A", "now"], "B"], {"per": 2}]]}]]
+  "keep": [{"k": "own", "marks": [["t", 340, 152, "15", "k", 30], ["ring", 312, 134, 56, 38]], "crop": [0, 0, 680, 176]}, {"k": "own", "marks": [["t", 340, 152, "15", "k", 30], ["arrow", 338, 122, 281, 122, "r"], ["t", 294, 150, "−1", "r", 24]], "crop": [0, 0, 680, 176]}, {"k": "own", "marks": [["t", 340, 152, "15", "k", 30], ["t", 279, 152, "14", "b", 30]], "crop": [0, 0, 680, 176]}, [{"k": "own", "marks": [["t", 340, 152, "15", "k", 30], ["t", 279, 152, "14", "b", 30], ["ring", 252, 14, 54, 86]], "crop": [0, 0, 680, 176]}, {"k": "gk", "p": [["opt", [["A", "now"], "B"], {"per": 2}]]}]],
+  "pic": {"fp": "1y4ce23", "make": [
+    ["Fold a 10 to 20 strip in half. The fold is 15.", {"k": "line", "lo": 10, "hi": 20, "step": 5, "lab": [10, 15, 20], "half": 15}],
+    ["Start at 15. Step back 1. Put a counter on 14.", {"k": "line", "lo": 10, "hi": 20, "step": 1, "lab": [10, 15, 20], "half": 15, "jumps": [[15, 14, "−1"]], "pts": [[14, "14"]]}],
+    ["Look at the picture. Which arrow is in the same place?", [{"k": "line", "lo": 10, "hi": 20, "step": 1, "lab": [10, 15, 20], "half": 15, "pts": [[14, "14"]]}, {"k": "own", "h": 190, "crop": [0, 0, 680, 176]}]]], "see": [
+    ["Point to 10. Point to 20. We look for 14.", {"k": "own", "marks": [["ring", 6, 132, 56, 38], ["ring", 618, 132, 56, 38]], "crop": [0, 0, 680, 176]}],
+    ["Look at the mark in the middle. What number is halfway?", {"k": "own", "marks": [["t", 340, 150, "?", "b", 34]], "crop": [0, 0, 680, 176]}],
+    ["Halfway is 15. Is 14 before 15 or after 15?", {"k": "own", "marks": [["t", 340, 150, "15", "b", 34], ["t", 180, 130, "before", "g", 26], ["t", 500, 130, "after", "g", 26]], "crop": [0, 0, 680, 176]}],
+    ["14 is just 1 before 15. Look at A. Look at B.", {"k": "own", "marks": [["t", 340, 150, "15", "b", 34], ["ring", 255, 10, 48, 92], ["ring", 469, 10, 48, 92]], "crop": [0, 0, 680, 176]}],
+    ["So circle the arrow for 14.", [{"k": "own", "marks": [["t", 340, 150, "15", "b", 34]], "crop": [0, 0, 680, 176]}, {"k": "gk", "p": [["opt", ["A", "B"]]]}]]]}
  },
  "youdo-1": {
   "goal": "We decide: is 12 closer to 10 or 20?",
@@ -593,5 +602,36 @@
     ["So circle the number with fewer jumps.", {"k": "own", "marks": [["dot", 104.4, 40, "r"], ["path", "M104.4 20Q69.2 -16 34.0 20", "g"], ["path", "M43.0 13L34.0 20L34.0 9", "g"], ["t", 69.2, -9.55, "2 jumps", "g", 21], ["path", "M107.4 20Q246.7 -16 386.0 20", "g"], ["path", "M377.0 13L386.0 20L386.0 9", "g"], ["t", 246.7, -9.55, "8 jumps", "g", 21]], "crop": [0, -38, 420, 146]}]
    ]
   }
+ },
+ "youdo-9": {
+  "goal": "We find: a number the arrow could show.",
+  "steps": [
+   "The arrow is near 15.",
+   "It is just before 15.",
+   "So it could be 14."
+  ],
+  "why": "Just before 15 is a little less than 15.",
+  "say": [
+   "The arrow is near 15.",
+   "A little less."
+  ],
+  "answer": "It could be about 14 (13 or 14).",
+  "pic": {"fp": "k0ogpt", "make": [["Lay a 10 to 20 strip on the table.", {"k": "line", "lo": 10, "hi": 20, "step": 5, "lab": [10, 15, 20]}], ["Put a counter where the arrow is.", {"k": "line", "lo": 10, "hi": 20, "step": 5, "lab": [10, 15, 20], "pts": [[14, "?"]]}], ["Jump from the counter to 15. Is it near?", {"k": "line", "lo": 10, "hi": 20, "step": 5, "lab": [10, 15, 20], "pts": [[14]], "jumps": [[14, 15, ""]]}]], "see": [["Point to the arrow.", {"k": "own", "marks": [["ring", 255.3, 8, 47, 56]]}], ["Is it near 10, near 15 or near 20?", {"k": "own", "marks": [["ring", 4.0, 84, 60, 48], ["ring", 310, 84, 60, 48], ["ring", 616.0, 84, 60, 48]]}], ["It is near 15. Is it before or after 15?", {"k": "own", "marks": [["ring", 255.3, 8, 47, 56], ["ring", 310, 84, 60, 48]]}], ["So write a number the arrow could show.", {"k": "own"}]]}
+ },
+ "youdo-10": {
+  "goal": "We decide: does the arrow show 15?",
+  "steps": [
+   "Halfway is 15.",
+   "The arrow is after halfway.",
+   "So circle False. It is about 17."
+  ],
+  "why": "15 is halfway, but the arrow is to the right of halfway.",
+  "say": [
+   "15 is halfway.",
+   "The arrow is after.",
+   "Circle False."
+  ],
+  "answer": "Circle False. It is about 17.",
+  "pic": {"fp": "1p0f0tz", "make": [["Take a paper strip from 10 to 20.", {"k": "line", "lo": 10, "hi": 20, "step": 10, "lab": "ends"}], ["Fold it in half. The fold is 15.", {"k": "line", "lo": 10, "hi": 20, "step": 5, "lab": [10, 15, 20], "half": 15}], ["Put a counter where the arrow is.", {"k": "line", "lo": 10, "hi": 20, "step": 5, "lab": [10, 15, 20], "half": 15, "pts": [[17]]}]], "see": [["Look at the arrow. Amna says it shows 15.", {"k": "own", "marks": [["ring", 438.9, 8, 47, 56]]}], ["Halfway is 15. Mark it on the line.", {"k": "own", "marks": [["line", 340, 40, 340, 88, "b"], ["t", 340, 109.8, "15", "b", 34]]}], ["Look at 15. Look at the arrow. Same place?", {"k": "own", "marks": [["line", 340, 40, 340, 88, "b"], ["t", 340, 109.8, "15", "b", 34], ["ring", 438.9, 8, 47, 56], ["ring", 314, 36, 52, 92]]}], ["So circle True or False.", [{"k": "own", "marks": [["line", 340, 40, 340, 88, "b"], ["t", 340, 109.8, "15", "b", 34]]}, {"k": "cards", "items": ["True", "False"]}]]]}
  }
 }

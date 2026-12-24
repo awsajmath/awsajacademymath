@@ -144,7 +144,7 @@ L["warm_guide"] = _gd(intro="In this warm-up we practice 4 skills from before.",
     tier2="Read every box aloud. Help: count back 4 from 10 on fingers; count in twos on a hundred square; count the rods as 10s; add 4 tens to 32 on a hundred square.")
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we find the flat shape.", steps=["Look at A and B.", "Which is flat?", "Circle A: the triangle."], tools=[SH("triangle"), S3("square pyramid")],
-        point="A 2D shape is flat; a 3D shape is solid.", say="“Which one is flat?”", ell="Gesture: flat hand for 2D, two hands round a solid for 3D.",
+        point="A 2D shape is flat; a 3D shape is solid.", say="“Which one is flat?”", ell="Gesture: flat hand for 2D, two hands around a solid for 3D.",
         tier2="Hold a triangle tile and a real pyramid.", watch="Circling the pyramid (same color). Response: “Is it flat or solid?”",
         stuck="Gate: if naming is not secure, run the instructional assistant pre-teach first."),
     _gd(intro="In this problem we find the cone.", steps=["Name each solid.", "Find the one with a point and a round face.", "Circle B."], tools=[S3("cylinder", "cone", "square pyramid")],
@@ -158,7 +158,7 @@ L["learn_guide"] = _gd(intro="In this part we learn 3 words: pattern, repeat and
                        point="A pattern has a part that repeats in the same order. Find it first, then say what comes next.",
                        ell="Pre-teach 3 words. Chant the repeating part and clap on each shape.",
                        student="“The next shape is a ___ because the pattern goes ___, ___.” Rehearse: choral, partner, on your own.",
-                       tier2="Build the pattern with real tiles. Put a hoop or a loop of string round the repeating part.")
+                       tier2="Build the pattern with real tiles. Put a hoop or a loop of string around the repeating part.")
 for p, g in zip(L["ido"], [
     _gd(intro="In this problem we find the repeating part of square, circle.", steps=["Name each shape.", "Loop square, circle: it repeats.", "Say the pattern: square, circle, square, circle.", "Draw the next shape: a circle."],
         tools=[PM("AB")], point="The repeating part is square, circle; after a square comes a circle.", say="“What is the repeating part? Show me.”",
@@ -193,7 +193,7 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem cube and sphere repeat.", steps=["Name each solid.", "Say: cube, sphere, cube, sphere.", "Next is a cube.", "Circle cube."],
         tools=[S3("cube", "sphere"), PM("AB")], point="★ Continue an AB pattern of solids.", tell="“Point to each solid as you say it.”",
         ell="Name the 2 solids first: cube, sphere.", tier2="Build it with a real cube and sphere.", watch="Circling sphere. Response: “What was the last shape? What comes after it?”"),
-    _gd(intro="In this problem we find the repeating part.", steps=["Name each shape.", "Find where it starts again.", "Draw a loop round triangle, triangle, square."],
+    _gd(intro="In this problem we find the repeating part.", steps=["Name each shape.", "Find where it starts again.", "Draw a loop around triangle, triangle, square."],
         tools=[PM("AAB")], point="★ The repeating part is triangle, triangle, square.", tell="“Find where the pattern starts again.”",
         ell="Frame: “The repeating part is ___, ___, ___.”", tier2="Cover the shapes after the first square.",
         watch="Looping only triangle, square. Response: “Does the pattern start with 1 triangle or 2?”"),
@@ -233,13 +233,13 @@ _PM = lambda p, items="shapes", **k: dict({"k": "patternmaker", "pattern": p, "i
 def _pat(unit, nxt, tools, say=None, real="card shapes"):
     """a repeating pattern: build it, say it, ring the repeating part, find what comes next."""
     return S([f"Lay out the pattern with {real}.", f"Say it aloud: {unit}, {unit} ...", f"Ring the part that repeats. The next one is a {nxt}."],
-             ["Draw the pattern as simple shapes.", f"Draw a loop round each “{unit}”.", f"Draw the next: a {nxt}."],
+             ["Draw the pattern as simple shapes.", f"Draw a loop around each “{unit}”.", f"Draw the next: a {nxt}."],
              say or f"“The pattern goes {unit}. Next is a {nxt}.”", tools)
 
 
 add_support(L, {
     "prereq": [
-        S(["Hold a flat card triangle and a solid pyramid.", "The flat one lies flat on the table: 2D."], ["Trace round the flat shape.", "A 2D shape is flat, like a drawing."],
+        S(["Hold a flat card triangle and a solid pyramid.", "The flat one lies flat on the table: 2D."], ["Trace around the flat shape.", "A 2D shape is flat, like a drawing."],
           "“2D shapes are flat.”", [SH2("triangle"), SH3("square pyramid")]),
         S(["Hold a cylinder, a cone and a pyramid.", "Feel for 1 point and 1 circle face: the cone."], ["Draw a circle at the bottom and a point at the top.", "Find the one that matches."],
           "“A cone has 1 point and a round face.”", [SH3(["cylinder", "cone", "square pyramid"])]),

@@ -2,14 +2,14 @@
  "warm-3": {
   "goal": "We find: half an hour in minutes.",
   "steps": [
-   "Draw a clock. Shade half of it: 12 round to the 6.",
+   "Draw a clock. Shade half of it: 12 around to the 6.",
    "Count the 5s in the shaded part: 5, 10, 15, 20, 25, 30.",
    "So half an hour = 30 minutes."
   ],
   "why": "The long hand moves 30 minutes from the 12 to the 6.",
   "say": [
    "Half an hour.",
-   "12 round to the 6.",
+   "12 around to the 6.",
    "It is 30 minutes."
   ],
   "answer": "Half an hour = 30 minutes."
@@ -464,5 +464,43 @@
    ]
   },
   "fill": ["49"]
+ },
+ "youdo-8": {
+  "goal": "We find: how to draw a line 7 cm and 4 mm long.",
+  "steps": [
+   "Put a dot at 0.",
+   "Count 7 cm from 0.",
+   "Count 4 small spaces more: 4 mm. Put a dot there and join the dots.",
+   "7 cm is 70 mm. Add the 4 mm: 70 + 4.",
+   "So the line is 7 cm and 4 mm long. That is 74 mm."
+  ],
+  "why": "We start at 0, because length is the space from 0 to the end.",
+  "say": [
+   "Start at 0.",
+   "Count 7 cm.",
+   "Count 4 mm more."
+  ],
+  "answer": "The line is 7 cm and 4 mm long: 74 mm.",
+  "ask": "Use a real ruler. Draw a line 7 cm and 4 mm long.",
+  "pic": {"fp": "174dfp3", "first": true, "make": [["Put a dot on your paper. Put the 0 of the ruler on it.", {"k": "gk", "p": [["ruler", 9, {"mm": 1, "o": [[0, 0.12, "dot"]]}]]}], ["Count 7 cm from 0.", {"k": "gk", "p": [["ruler", 9, {"mm": 1, "o": [0, 7, "7 cm"]}]]}], ["Count 4 small spaces more. Put a dot there.", {"k": "gk", "p": [["ruler", 9, {"mm": 1, "o": [[0, 7, "7 cm"], [7, 7.4, "4 mm"]]}]]}], ["Join the 2 dots along the ruler.", {"k": "gk", "p": [["ruler", 9, {"mm": 1, "o": [0, 7.4, "7 cm and 4 mm"]}]]}]], "see": [["Look at 1 cm. It has 10 small spaces. Each one is 1 mm.", {"k": "gk", "p": [["ruler", 9, {"mm": 1, "o": [0, 1, "10 mm"]}]]}], ["Count 7 cm. How many mm is that?", {"k": "gk", "p": [["ruler", 9, {"mm": 1, "o": [0, 7, "7 cm = ? mm"]}]]}], ["Count 4 mm more. That is 4 small spaces.", {"k": "gk", "p": [["ruler", 9, {"mm": 1, "o": [[0, 7, "7 cm"], [7, 7.4, "4 mm"]]}]]}], ["So join 0 to that mark. Check the line. How many mm long is it?", {"k": "gk", "p": [["ruler", 9, {"mm": 1, "o": [0, 7.4, "? mm"]}]]}]], "write": [{"k": "gk", "p": [["ruler", 9, {"mm": 1, "o": [[0, 0.12, "dot"]]}]]}, {"k": "gk", "p": [["ruler", 9, {"mm": 1, "o": [0, 7, "7 cm"]}]]}, {"k": "gk", "p": [["ruler", 9, {"mm": 1, "o": [[0, 7, "7 cm"], [7, 7.4, "4 mm"]]}]]}, {"k": "gk", "p": [["ruler", 9, {"mm": 1, "o": [[0, 7, "70 mm"], [7, 7.4, "4 mm"]]}]]}, {"k": "gk", "p": [["ruler", 9, {"mm": 1, "o": [0, 7.4, "7 cm and 4 mm = 74 mm"]}]]}]}
+ },
+ "youdo-9": {
+  "goal": "We find: 7 cm and 2 mm = ? mm",
+  "steps": [
+   "1 cm = 10 mm.",
+   "7 cm is 7 tens: 70 mm.",
+   "70 mm + 2 mm = 72 mm.",
+   "So circle 72 mm."
+  ],
+  "why": "7 cm is 70 mm, and 2 mm more is 72 mm.",
+  "say": [
+   "1 cm is 10 mm.",
+   "7 cm is 70 mm.",
+   "70 + 2 = 72."
+  ],
+  "answer": "7 cm and 2 mm is the same as 72 mm.",
+  "mid": {"3": ["72"]},
+  "ask": "Circle the length that is the same as 7 cm and 2 mm. // {72 cm|9 mm|*72 mm}",
+  "pic": {"fp": "1vbheqz", "first": true, "make": [["Take 7 rods and 2 cubes. 1 rod is 1 cm. 1 cube is 1 mm.", {"k": "gk", "p": [["row", ["b10", 0, 7, 0, {"lab": "7 cm"}], ["b10", 0, 0, 2, {"lab": "2 mm"}]]]}], ["1 rod is 10 mm. Count the rods in 10s. How many mm?", {"k": "gk", "p": [["row", ["b10", 0, 7, 0, {"lab": "? mm"}], ["b10", 0, 0, 2, {"lab": "2 mm"}]]]}]], "see": [["This line is 7 cm and 2 mm long.", {"k": "gk", "p": [["ruler", 8, {"mm": 1, "o": [[0, 7, "7 cm"], [7, 7.2, "2 mm"]]}]]}], ["1 cm is 10 mm.", {"k": "gk", "p": [["ruler", 8, {"mm": 1, "o": [0, 1, "10 mm"]}]]}], ["7 cm is 7 groups of 10 mm. How many mm?", {"k": "gk", "p": [["ruler", 8, {"mm": 1, "o": [[0, 7, "7 cm = ? mm"], [7, 7.2, "2 mm"]]}]]}], ["So add the 2 mm. Circle the length that is the same.", {"k": "gk", "p": [["ruler", 8, {"mm": 1, "o": [0, 7.2, "? mm"]}], ["opt", ["72 cm", "9 mm", "72 mm"], {"per": 3}]]}]], "write": [{"k": "gk", "p": [["ruler", 8, {"mm": 1, "o": [0, 1, "10 mm"]}]]}, {"k": "gk", "p": [["ruler", 8, {"mm": 1, "o": [[0, 7, "70 mm"], [7, 7.2, "2 mm"]]}]]}, [{"k": "gk", "p": [["ruler", 8, {"mm": 1, "o": [[0, 7, "70 mm"], [7, 7.2, "2 mm"]]}]]}, {"k": "eq", "rows": ["70 + 2 = ?"]}], {"k": "gk", "p": [["ruler", 8, {"mm": 1, "o": [0, 7.2, "72 mm"]}], ["opt", ["72 cm", "9 mm", "72 mm"], {"per": 3}]]}]}
  }
 }

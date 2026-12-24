@@ -190,7 +190,7 @@ attach(L, {
           ["Draw 2 bars.", "40 − 12 = 28.", "28 ÷ 2 = 14.", "14 + 12 = 26."], "Frame: “The sum is ___. The difference is ___.”",
           "Give a 2-bar frame to label.", "Writing 52 and 14 (40 + 12). Response: “Do we take the 12 off or add it?”",
           tell="“Draw the bars before you calculate.”", tools=[CMPB(26, 14, "larger", "smaller"), GRID]),
-        N("In this problem we circle all that fit.", "y is double x: 3 and 6 fit, 5 and 10 fit. 4 and 2 is the wrong way round. 7 and 9 is not double.",
+        N("In this problem we circle all that fit.", "y is double x: 3 and 6 fit, 5 and 10 fit. 4 and 2 is the wrong way around. 7 and 9 is not double.",
           ["For each pair: is y = 2 × x?", "Circle each one that fits."], "Frame: “2 × ___ = ___, so it fits.”", "Check each pair with a multiplication chart.",
           "Circling 4 and 2. Response: “Which letter is double? Read it again.”", tell="“Check every pair. Which letter is double?”"),
         N("In this problem we compare 2 totals.", "Both have 1 pen and 1 ruler. The second has 2 more rulers and costs QR 6 more. 1 ruler = QR 3, so 1 pen = QR 9 − QR 3 = QR 6.",

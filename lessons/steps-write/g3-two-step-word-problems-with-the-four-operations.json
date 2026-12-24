@@ -173,9 +173,170 @@
    "QR 20 is left."
   ],
   "answer": "2 × 15 = 30. n = QR 20.",
-  "keep": [0, {"k": "open", "stops": ["0", "QR 15", "?"], "jumps": [[0, 1, "QR 15"], [1, 2, "QR 15"]]}, {"k": "open", "stops": ["QR 30", "QR 40", "QR 50"], "jumps": [[0, 1, "QR 10"], [1, 2, "QR 10"]]}, {"k": "open", "stops": ["QR 30", "QR 40", "QR 50"], "jumps": [[0, 1, "QR 10"], [1, 2, "QR 10"], [0, 2, "QR 20", "b"]]}],
-  "seePics": [-1, {"k": "open", "stops": ["0", "QR 15", "?"], "jumps": [[0, 1, "QR 15"], [1, 2, "QR 15"]]}, -1],
-  "makePics": [-1, {"k": "gk", "p": [["mon", ["n10", "n5"], {}], ["mon", ["n10", "n5"], {}]]}, -1, {"k": "open", "stops": ["QR 30", "QR 50"], "jumps": []}, {"k": "gk", "p": [["mon", ["n10", "n10"], {}], ["t", "QR 30 → QR 50", "b", 30]]}, {"k": "gk", "p": [["mon", ["n10", "n10"], {}], ["t", "?", "r", 40]]}]
+  "keep": [
+   0,
+   {
+    "k": "open",
+    "stops": [
+     "0",
+     "QR 15",
+     "?"
+    ],
+    "jumps": [
+     [
+      0,
+      1,
+      "QR 15"
+     ],
+     [
+      1,
+      2,
+      "QR 15"
+     ]
+    ]
+   },
+   {
+    "k": "open",
+    "stops": [
+     "QR 30",
+     "QR 40",
+     "QR 50"
+    ],
+    "jumps": [
+     [
+      0,
+      1,
+      "QR 10"
+     ],
+     [
+      1,
+      2,
+      "QR 10"
+     ]
+    ]
+   },
+   {
+    "k": "open",
+    "stops": [
+     "QR 30",
+     "QR 40",
+     "QR 50"
+    ],
+    "jumps": [
+     [
+      0,
+      1,
+      "QR 10"
+     ],
+     [
+      1,
+      2,
+      "QR 10"
+     ],
+     [
+      0,
+      2,
+      "QR 20",
+      "b"
+     ]
+    ]
+   }
+  ],
+  "seePics": [
+   -1,
+   {
+    "k": "open",
+    "stops": [
+     "0",
+     "QR 15",
+     "?"
+    ],
+    "jumps": [
+     [
+      0,
+      1,
+      "QR 15"
+     ],
+     [
+      1,
+      2,
+      "QR 15"
+     ]
+    ]
+   },
+   -1
+  ],
+  "makePics": [
+   -1,
+   {
+    "k": "gk",
+    "p": [
+     [
+      "mon",
+      [
+       "n10",
+       "n5"
+      ],
+      {}
+     ],
+     [
+      "mon",
+      [
+       "n10",
+       "n5"
+      ],
+      {}
+     ]
+    ]
+   },
+   -1,
+   {
+    "k": "open",
+    "stops": [
+     "QR 30",
+     "QR 50"
+    ],
+    "jumps": []
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "mon",
+      [
+       "n10",
+       "n10"
+      ],
+      {}
+     ],
+     [
+      "t",
+      "QR 30 → QR 50",
+      "b",
+      30
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "mon",
+      [
+       "n10",
+       "n10"
+      ],
+      {}
+     ],
+     [
+      "t",
+      "?",
+      "r",
+      40
+     ]
+    ]
+   }
+  ]
  },
  "exit-1": {
   "goal": "We find: 2 × QR 7, then what is left of QR 30.",
@@ -194,14 +355,153 @@
   ],
   "answer": "QR 16",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the card's numbers.",
-  "keep": [{"k": "bar", "rows": [{"lab": "Money", "parts": [[30, "QR 30", "y"]]}]}, {"k": "bar", "rows": [{"lab": "Money", "parts": [[30, "QR 30", "y"]]}, {"lab": "Pens", "parts": [[7, "QR 7", "r"], [7, "QR 7", "r"], [16, "?", "b", "d"]], "under": [[0, 1, "QR 14"]]}]}, {"k": "open", "stops": ["QR 14", "QR 20", "QR 30"], "jumps": [[0, 1, "QR 6"]], "at": [0, 6, 16]}, {"k": "open", "stops": ["QR 14", "QR 20", "QR 30"], "jumps": [[0, 1, "QR 6"], [1, 2, "QR 10"]], "at": [0, 6, 16]}, [{"k": "open", "stops": ["QR 14", "QR 20", "QR 30"], "jumps": [[0, 1, "QR 6"], [1, 2, "QR 10"]], "at": [0, 6, 16], "h": 150}, {"k": "eq", "rows": ["6 + 10 = 16"], "h": 60}]]
+  "keep": [
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "lab": "Money",
+      "parts": [
+       [
+        30,
+        "QR 30",
+        "y"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "lab": "Money",
+      "parts": [
+       [
+        30,
+        "QR 30",
+        "y"
+       ]
+      ]
+     },
+     {
+      "lab": "Pens",
+      "parts": [
+       [
+        7,
+        "QR 7",
+        "r"
+       ],
+       [
+        7,
+        "QR 7",
+        "r"
+       ],
+       [
+        16,
+        "?",
+        "b",
+        "d"
+       ]
+      ],
+      "under": [
+       [
+        0,
+        1,
+        "QR 14"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "k": "open",
+    "stops": [
+     "QR 14",
+     "QR 20",
+     "QR 30"
+    ],
+    "jumps": [
+     [
+      0,
+      1,
+      "QR 6"
+     ]
+    ],
+    "at": [
+     0,
+     6,
+     16
+    ]
+   },
+   {
+    "k": "open",
+    "stops": [
+     "QR 14",
+     "QR 20",
+     "QR 30"
+    ],
+    "jumps": [
+     [
+      0,
+      1,
+      "QR 6"
+     ],
+     [
+      1,
+      2,
+      "QR 10"
+     ]
+    ],
+    "at": [
+     0,
+     6,
+     16
+    ]
+   },
+   [
+    {
+     "k": "open",
+     "stops": [
+      "QR 14",
+      "QR 20",
+      "QR 30"
+     ],
+     "jumps": [
+      [
+       0,
+       1,
+       "QR 6"
+      ],
+      [
+       1,
+       2,
+       "QR 10"
+      ]
+     ],
+     "at": [
+      0,
+      6,
+      16
+     ],
+     "h": 150
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "6 + 10 = 16"
+     ],
+     "h": 60
+    }
+   ]
+  ]
  },
  "warm-3": {
   "goal": "We find: 58 + 36 = ?",
   "steps": [
    "Add the tens: 50 + 30 = 80.",
    "Add the ones: 8 + 6 = 14.",
-   "Put them together: 80 + 14 = 94.",
+   "Put them together: 80 + 14.",
    "So 58 + 36 = 94."
   ],
   "why": "Add tens to tens and ones to ones.",
@@ -209,7 +509,203 @@
    "Add the tens.",
    "58 + 36 = 94."
   ],
-  "answer": "58 + 36 = 94."
+  "answer": "58 + 36 = 94.",
+  "keep": [
+   {
+    "k": "gk",
+    "p": [
+     [
+      "pv",
+      [
+       "Tens",
+       "Ones"
+      ],
+      [
+       [
+        "5",
+        "8"
+       ],
+       [
+        "3",
+        "6"
+       ],
+       [
+        "8",
+        "0"
+       ],
+       [
+        "",
+        ""
+       ],
+       [
+        "",
+        ""
+       ]
+      ],
+      {
+       "names": [
+        "58",
+        "+ 36",
+        "tens",
+        "ones",
+        "total"
+       ],
+       "hl": 0
+      }
+     ],
+     [
+      "eq",
+      "50 + 30 = {b:80}",
+      34
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "pv",
+      [
+       "Tens",
+       "Ones"
+      ],
+      [
+       [
+        "5",
+        "8"
+       ],
+       [
+        "3",
+        "6"
+       ],
+       [
+        "8",
+        "0"
+       ],
+       [
+        "1",
+        "4"
+       ],
+       [
+        "",
+        ""
+       ]
+      ],
+      {
+       "names": [
+        "58",
+        "+ 36",
+        "tens",
+        "ones",
+        "total"
+       ],
+       "hl": 1
+      }
+     ],
+     [
+      "eq",
+      "8 + 6 = {b:14}",
+      34
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "pv",
+      [
+       "Tens",
+       "Ones"
+      ],
+      [
+       [
+        "5",
+        "8"
+       ],
+       [
+        "3",
+        "6"
+       ],
+       [
+        "8",
+        "0"
+       ],
+       [
+        "1",
+        "4"
+       ],
+       [
+        "?",
+        "?"
+       ]
+      ],
+      {
+       "names": [
+        "58",
+        "+ 36",
+        "tens",
+        "ones",
+        "total"
+       ]
+      }
+     ],
+     [
+      "eq",
+      "80 + 14 = [?]",
+      34
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "pv",
+      [
+       "Tens",
+       "Ones"
+      ],
+      [
+       [
+        "5",
+        "8"
+       ],
+       [
+        "3",
+        "6"
+       ],
+       [
+        "8",
+        "0"
+       ],
+       [
+        "1",
+        "4"
+       ],
+       [
+        "9",
+        "4"
+       ]
+      ],
+      {
+       "names": [
+        "58",
+        "+ 36",
+        "tens",
+        "ones",
+        "total"
+       ]
+      }
+     ],
+     [
+      "eq",
+      "58 + 36 = {b:94}",
+      34
+     ]
+    ]
+   }
+  ]
  },
  "warm-2": {
   "goal": "We find: what fraction of the bar is shaded.",
@@ -228,13 +724,83 @@
   "pic": {
    "fp": "161aq8x",
    "see": [
-    ["Look at the bar. It is cut into equal parts.", {"k": "own"}],
-    ["Count all the parts, blue and white. How many? This number goes at the bottom.", [{"k": "own", "marks": [["path", "M6 6 h200 v64 h-200 Z", "r"]], "h": 170}, {"k": "eq", "rows": ["?/?"]}]],
-    ["There are 2 equal parts. Write 2 at the bottom.", [{"k": "own", "marks": [["path", "M6 6 h200 v64 h-200 Z", "r"]], "h": 170}, {"k": "eq", "rows": ["?/2"]}]],
-    ["So count only the blue parts. Write this number at the top.", [{"k": "own", "marks": [["path", "M6 6 h100 v64 h-100 Z", "r"]], "h": 170}, {"k": "eq", "rows": ["?/2"]}]]
+    [
+     "Look at the bar. It is cut into equal parts.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Count all the parts, blue and white. How many? This number goes at the bottom.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M6 6 h200 v64 h-200 Z",
+         "r"
+        ]
+       ],
+       "h": 170
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "?/?"
+       ]
+      }
+     ]
+    ],
+    [
+     "There are 2 equal parts. Write 2 at the bottom.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M6 6 h200 v64 h-200 Z",
+         "r"
+        ]
+       ],
+       "h": 170
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "?/2"
+       ]
+      }
+     ]
+    ],
+    [
+     "So count only the blue parts. Write this number at the top.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M6 6 h100 v64 h-100 Z",
+         "r"
+        ]
+       ],
+       "h": 170
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "?/2"
+       ]
+      }
+     ]
+    ]
    ]
   },
-  "fill": ["1"]
+  "fill": [
+   "1"
+  ]
  },
  "pre-2": {
   "goal": "We find: the missing part of the bar.",
@@ -253,15 +819,233 @@
   "pic": {
    "fp": "2148za",
    "see": [
-    ["Look at the bar. The whole is 20. One part is 12. Find the ? part.", {"k": "own"}],
-    ["Take away the 12 from the whole. First take away 10. 20 − 10 = ?", [{"k": "own", "marks": [["path", "M10 54 h102 v56 h-102 Z", "r"]], "h": 160}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 20], "jumps": [[20, 10, "− 10"]], "ask": [10]}]],
-    ["20 − 10 = 10. We need to take away 2 more.", [{"k": "own", "marks": [["path", "M10 54 h102 v56 h-102 Z", "r"]], "h": 160}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 10, 20], "jumps": [[20, 10, "− 10"]]}]],
-    ["So take away 2 more. Write the number for the ? part.", [{"k": "own", "marks": [["path", "M112 54 h68 v56 h-68 Z", "r"]], "h": 160}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 10, 20], "jumps": [[20, 10, "− 10"], [10, 8, "− 2"]], "ask": [8]}]]
+    [
+     "Look at the bar. The whole is 20. One part is 12. Find the ? part.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Take away the 12 from the whole. First take away 10. 20 − 10 = ?",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M10 54 h102 v56 h-102 Z",
+         "r"
+        ]
+       ],
+       "h": 160
+      },
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 20,
+       "step": 1,
+       "lab": [
+        0,
+        20
+       ],
+       "jumps": [
+        [
+         20,
+         10,
+         "− 10"
+        ]
+       ],
+       "ask": [
+        10
+       ]
+      }
+     ]
+    ],
+    [
+     "20 − 10 = 10. We need to take away 2 more.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M10 54 h102 v56 h-102 Z",
+         "r"
+        ]
+       ],
+       "h": 160
+      },
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 20,
+       "step": 1,
+       "lab": [
+        0,
+        10,
+        20
+       ],
+       "jumps": [
+        [
+         20,
+         10,
+         "− 10"
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "So take away 2 more. Write the number for the ? part.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "path",
+         "M112 54 h68 v56 h-68 Z",
+         "r"
+        ]
+       ],
+       "h": 160
+      },
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 20,
+       "step": 1,
+       "lab": [
+        0,
+        10,
+        20
+       ],
+       "jumps": [
+        [
+         20,
+         10,
+         "− 10"
+        ],
+        [
+         10,
+         8,
+         "− 2"
+        ]
+       ],
+       "ask": [
+        8
+       ]
+      }
+     ]
+    ]
    ],
    "write": [
-    {"k": "own"},
-    [{"k": "own", "marks": [["path", "M10 54 h102 v56 h-102 Z", "r"]], "h": 160}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 20], "jumps": [[20, 10, "− 10"]], "ask": [10]}],
-    [{"k": "own", "marks": [["fill", 114, 56, 64, 52, "w"], ["fill", 114, 56, 64, 52, "o"], ["fill", 114, 56, 64, 52, "o"], ["t", 146, 81, "8", "b", 36]], "h": 160}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 8, 10, 20], "jumps": [[20, 10, "− 10"], [10, 8, "− 2"]], "pts": [[8, "", "b"]]}]
+    {
+     "k": "own"
+    },
+    [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M10 54 h102 v56 h-102 Z",
+        "r"
+       ]
+      ],
+      "h": 160
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 20,
+      "step": 1,
+      "lab": [
+       0,
+       20
+      ],
+      "jumps": [
+       [
+        20,
+        10,
+        "− 10"
+       ]
+      ],
+      "ask": [
+       10
+      ]
+     }
+    ],
+    [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        114,
+        56,
+        64,
+        52,
+        "w"
+       ],
+       [
+        "fill",
+        114,
+        56,
+        64,
+        52,
+        "o"
+       ],
+       [
+        "fill",
+        114,
+        56,
+        64,
+        52,
+        "o"
+       ],
+       [
+        "t",
+        146,
+        81,
+        "8",
+        "b",
+        36
+       ]
+      ],
+      "h": 160
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 20,
+      "step": 1,
+      "lab": [
+       0,
+       8,
+       10,
+       20
+      ],
+      "jumps": [
+       [
+        20,
+        10,
+        "− 10"
+       ],
+       [
+        10,
+        8,
+        "− 2"
+       ]
+      ],
+      "pts": [
+       [
+        8,
+        "",
+        "b"
+       ]
+      ]
+     }
+    ]
    ]
   }
  },
@@ -283,24 +1067,673 @@
   "pic": {
    "fp": "jjof9c",
    "make": [
-    ["Put out 18 red counters. Add 3 blue counters. How many students in all?", {"k": "gk", "p": [["cu", [[18, "r"], [3, "b"]], {"per": 14}]]}],
-    ["There are 21 students.", {"k": "gk", "p": [["cu", [[18, "r"], [3, "b"]], {"per": 14, "lab": "21 students"}]]}],
-    ["Put 3 counters in the first car. Take away 3 from the row.", {"k": "gk", "p": [["grp", 1, 3, {"k": "box", "lab": ["car 1"]}], ["cu", [[15, "r"], [3, "b"]], {"per": 14}]]}],
-    ["Fill one more car. Go on until all the counters are used. How many cars?", {"k": "gk", "p": [["grp", 2, 3, {"k": "box", "lab": ["car 1", "car 2"]}], ["cu", [[12, "r"], [3, "b"]], {"per": 14}], ["eq", "[?] cars", 32]]}]
+    [
+     "Put out 18 red counters. Add 3 blue counters. How many students in all?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          18,
+          "r"
+         ],
+         [
+          3,
+          "b"
+         ]
+        ],
+        {
+         "per": 14
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "There are 21 students.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          18,
+          "r"
+         ],
+         [
+          3,
+          "b"
+         ]
+        ],
+        {
+         "per": 14,
+         "lab": "21 students"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Put 3 counters in the first car. Take away 3 from the row.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "grp",
+        1,
+        3,
+        {
+         "k": "box",
+         "lab": [
+          "car 1"
+         ]
+        }
+       ],
+       [
+        "cu",
+        [
+         [
+          15,
+          "r"
+         ],
+         [
+          3,
+          "b"
+         ]
+        ],
+        {
+         "per": 14
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Fill one more car. Go on until all the counters are used. How many cars?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "grp",
+        2,
+        3,
+        {
+         "k": "box",
+         "lab": [
+          "car 1",
+          "car 2"
+         ]
+        }
+       ],
+       [
+        "cu",
+        [
+         [
+          12,
+          "r"
+         ],
+         [
+          3,
+          "b"
+         ]
+        ],
+        {
+         "per": 14
+        }
+       ],
+       [
+        "eq",
+        "[?] cars",
+        32
+       ]
+      ]
+     }
+    ]
    ],
    "see": [
-    ["Read the story two times. Circle 18, 3 and 3. The bar shows all the students.", {"k": "own", "marks": [["fill", 44.06, 51, 203.14, 66, "w"], ["path", "M43.26 54 H240 V114 H43.26 Z", "n"], ["t", 141.43, 84, "?", "r", 26]]}],
-    ["First put all the students together. 18 + 3 = ?", [{"k": "own", "marks": [["fill", 44.06, 51, 203.14, 66, "w"], ["path", "M43.26 54 H240 V114 H43.26 Z", "n"], ["t", 141.43, 84, "?", "r", 26]], "h": 150}, {"k": "bar", "rows": [{"parts": [[18, "18", "b"], [3, "3", "o"]], "top": "?"}]}]],
-    ["18 + 3 = 21. There are 21 students.", [{"k": "own", "marks": [["fill", 44.06, 51, 203.14, 66, "w"], ["path", "M43.26 54 H240 V114 H43.26 Z", "n"], ["t", 141.43, 84, "?", "r", 26]], "h": 150}, {"k": "bar", "rows": [{"parts": [[18, "18", "b"], [3, "3", "o"]], "top": "21"}]}]],
-    ["Each car has 3. How many students are in 2 cars?", [{"k": "own", "marks": [["fill", 76.92, 51, 170.28, 66, "w"], ["path", "M76.12 54 H240 V114 H76.12 Z", "n"], ["t", 157.86, 84, "?", "r", 26]], "h": 150}, {"k": "line", "lo": 0, "hi": 21, "step": 1, "lab": [0, 3, 21], "jumps": [[0, 3, "3"], [3, 6, "3"]], "ask": [6]}]],
-    ["2 cars have 6 students. Go on until you get to 21.", [{"k": "own", "marks": [["fill", 76.92, 51, 170.28, 66, "w"], ["path", "M76.12 54 H240 V114 H76.12 Z", "n"], ["t", 157.86, 84, "?", "r", 26]], "h": 150}, {"k": "line", "lo": 0, "hi": 21, "step": 1, "lab": [0, 3, 6, 21], "jumps": [[0, 3, "3"], [3, 6, "3"]]}]],
-    ["So count the jumps of 3 from 0 to 21. Write how many cars.", [{"k": "own", "marks": [["fill", 76.92, 51, 170.28, 66, "w"], ["path", "M76.12 54 H240 V114 H76.12 Z", "n"], ["t", 157.86, 84, "?", "r", 26]], "h": 150}, {"k": "line", "lo": 0, "hi": 21, "step": 1, "lab": [0, 3, 6, 9, 21], "jumps": [[0, 3, "3"], [3, 6, "3"], [6, 9, "3"]]}]]
+    [
+     "Read the story two times. Circle 18, 3 and 3. The bar shows all the students.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        44.06,
+        51,
+        203.14,
+        66,
+        "w"
+       ],
+       [
+        "path",
+        "M43.26 54 H240 V114 H43.26 Z",
+        "n"
+       ],
+       [
+        "t",
+        141.43,
+        84,
+        "?",
+        "r",
+        26
+       ]
+      ]
+     }
+    ],
+    [
+     "First put all the students together. 18 + 3 = ?",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         44.06,
+         51,
+         203.14,
+         66,
+         "w"
+        ],
+        [
+         "path",
+         "M43.26 54 H240 V114 H43.26 Z",
+         "n"
+        ],
+        [
+         "t",
+         141.43,
+         84,
+         "?",
+         "r",
+         26
+        ]
+       ],
+       "h": 150
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           18,
+           "18",
+           "b"
+          ],
+          [
+           3,
+           "3",
+           "o"
+          ]
+         ],
+         "top": "?"
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "18 + 3 = 21. There are 21 students.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         44.06,
+         51,
+         203.14,
+         66,
+         "w"
+        ],
+        [
+         "path",
+         "M43.26 54 H240 V114 H43.26 Z",
+         "n"
+        ],
+        [
+         "t",
+         141.43,
+         84,
+         "?",
+         "r",
+         26
+        ]
+       ],
+       "h": 150
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           18,
+           "18",
+           "b"
+          ],
+          [
+           3,
+           "3",
+           "o"
+          ]
+         ],
+         "top": "21"
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "Each car has 3. How many students are in 2 cars?",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         76.92,
+         51,
+         170.28,
+         66,
+         "w"
+        ],
+        [
+         "path",
+         "M76.12 54 H240 V114 H76.12 Z",
+         "n"
+        ],
+        [
+         "t",
+         157.86,
+         84,
+         "?",
+         "r",
+         26
+        ]
+       ],
+       "h": 150
+      },
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 21,
+       "step": 1,
+       "lab": [
+        0,
+        3,
+        21
+       ],
+       "jumps": [
+        [
+         0,
+         3,
+         "3"
+        ],
+        [
+         3,
+         6,
+         "3"
+        ]
+       ],
+       "ask": [
+        6
+       ]
+      }
+     ]
+    ],
+    [
+     "2 cars have 6 students. Go on until you get to 21.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         76.92,
+         51,
+         170.28,
+         66,
+         "w"
+        ],
+        [
+         "path",
+         "M76.12 54 H240 V114 H76.12 Z",
+         "n"
+        ],
+        [
+         "t",
+         157.86,
+         84,
+         "?",
+         "r",
+         26
+        ]
+       ],
+       "h": 150
+      },
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 21,
+       "step": 1,
+       "lab": [
+        0,
+        3,
+        6,
+        21
+       ],
+       "jumps": [
+        [
+         0,
+         3,
+         "3"
+        ],
+        [
+         3,
+         6,
+         "3"
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "So count the jumps of 3 from 0 to 21. Write how many cars.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         76.92,
+         51,
+         170.28,
+         66,
+         "w"
+        ],
+        [
+         "path",
+         "M76.12 54 H240 V114 H76.12 Z",
+         "n"
+        ],
+        [
+         "t",
+         157.86,
+         84,
+         "?",
+         "r",
+         26
+        ]
+       ],
+       "h": 150
+      },
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 21,
+       "step": 1,
+       "lab": [
+        0,
+        3,
+        6,
+        9,
+        21
+       ],
+       "jumps": [
+        [
+         0,
+         3,
+         "3"
+        ],
+        [
+         3,
+         6,
+         "3"
+        ],
+        [
+         6,
+         9,
+         "3"
+        ]
+       ]
+      }
+     ]
+    ]
    ],
    "write": [
-    [{"k": "own", "marks": [["fill", 44.06, 51, 203.14, 66, "w"], ["path", "M43.26 54 H240 V114 H43.26 Z", "n"], ["t", 141.43, 84, "?", "r", 26]], "h": 150}, {"k": "bar", "rows": [{"parts": [[18, "18", "b"], [3, "3", "o"]], "top": "?"}]}],
-    [{"k": "own", "marks": [["fill", 44.06, 51, 203.14, 66, "w"], ["path", "M43.26 54 H240 V114 H43.26 Z", "n"], ["t", 141.43, 84, "?", "r", 26]], "h": 150}, {"k": "bar", "rows": [{"parts": [[18, "18", "b"], [3, "3", "o"]], "top": "21"}]}],
-    [{"k": "own", "marks": [["fill", 76.92, 51, 170.28, 66, "w"], ["path", "M76.12 54 H240 V114 H76.12 Z", "n"], ["t", 157.86, 84, "?", "r", 26]], "h": 150}, {"k": "line", "lo": 0, "hi": 21, "step": 1, "lab": [0, 3, 21], "jumps": [[0, 3, "3"], [3, 6, "3"]], "ask": [6]}],
-    [{"k": "bar", "rows": [{"top": "21 students", "n": [7, 3, "3", "o"], "under": [[0, 6, "7 cars"]]}]}, {"k": "line", "lo": 0, "hi": 21, "step": 1, "lab": [0, 3, 6, 9, 12, 15, 18, 21], "jumps": [[0, 3, "1"], [3, 6, "2"], [6, 9, "3"], [9, 12, "4"], [12, 15, "5"], [15, 18, "6"], [18, 21, "7"]]}]
+    [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        44.06,
+        51,
+        203.14,
+        66,
+        "w"
+       ],
+       [
+        "path",
+        "M43.26 54 H240 V114 H43.26 Z",
+        "n"
+       ],
+       [
+        "t",
+        141.43,
+        84,
+        "?",
+        "r",
+        26
+       ]
+      ],
+      "h": 150
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          18,
+          "18",
+          "b"
+         ],
+         [
+          3,
+          "3",
+          "o"
+         ]
+        ],
+        "top": "?"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        44.06,
+        51,
+        203.14,
+        66,
+        "w"
+       ],
+       [
+        "path",
+        "M43.26 54 H240 V114 H43.26 Z",
+        "n"
+       ],
+       [
+        "t",
+        141.43,
+        84,
+        "?",
+        "r",
+        26
+       ]
+      ],
+      "h": 150
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          18,
+          "18",
+          "b"
+         ],
+         [
+          3,
+          "3",
+          "o"
+         ]
+        ],
+        "top": "21"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        76.92,
+        51,
+        170.28,
+        66,
+        "w"
+       ],
+       [
+        "path",
+        "M76.12 54 H240 V114 H76.12 Z",
+        "n"
+       ],
+       [
+        "t",
+        157.86,
+        84,
+        "?",
+        "r",
+        26
+       ]
+      ],
+      "h": 150
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 21,
+      "step": 1,
+      "lab": [
+       0,
+       3,
+       21
+      ],
+      "jumps": [
+       [
+        0,
+        3,
+        "3"
+       ],
+       [
+        3,
+        6,
+        "3"
+       ]
+      ],
+      "ask": [
+       6
+      ]
+     }
+    ],
+    [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "21 students",
+        "n": [
+         7,
+         3,
+         "3",
+         "o"
+        ],
+        "under": [
+         [
+          0,
+          6,
+          "7 cars"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 21,
+      "step": 1,
+      "lab": [
+       0,
+       3,
+       6,
+       9,
+       12,
+       15,
+       18,
+       21
+      ],
+      "jumps": [
+       [
+        0,
+        3,
+        "1"
+       ],
+       [
+        3,
+        6,
+        "2"
+       ],
+       [
+        6,
+        9,
+        "3"
+       ],
+       [
+        9,
+        12,
+        "4"
+       ],
+       [
+        12,
+        15,
+        "5"
+       ],
+       [
+        15,
+        18,
+        "6"
+       ],
+       [
+        18,
+        21,
+        "7"
+       ]
+      ]
+     }
+    ]
    ]
   }
  },
@@ -322,24 +1755,673 @@
   "pic": {
    "fp": "1j2h821",
    "make": [
-    ["Put out 16 red counters for the boys and 12 blue counters for the girls. How many children?", {"k": "gk", "p": [["cu", [[16, "r"], [12, "b"]], {"per": 14}]]}],
-    ["There are 28 children.", {"k": "gk", "p": [["cu", [[16, "r"], [12, "b"]], {"per": 14, "lab": "28 children"}]]}],
-    ["Put 4 counters in the first team. Take away 4 from the row.", {"k": "gk", "p": [["grp", 1, 4, {"k": "box", "lab": ["team 1"]}], ["cu", [[12, "r"], [12, "b"]], {"per": 14}]]}],
-    ["Fill one more team. Go on until all the counters are used. How many teams?", {"k": "gk", "p": [["grp", 2, 4, {"k": "box", "lab": ["team 1", "team 2"]}], ["cu", [[8, "r"], [12, "b"]], {"per": 14}], ["eq", "[?] teams", 32]]}]
+    [
+     "Put out 16 red counters for the boys and 12 blue counters for the girls. How many children?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          16,
+          "r"
+         ],
+         [
+          12,
+          "b"
+         ]
+        ],
+        {
+         "per": 14
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "There are 28 children.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          16,
+          "r"
+         ],
+         [
+          12,
+          "b"
+         ]
+        ],
+        {
+         "per": 14,
+         "lab": "28 children"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Put 4 counters in the first team. Take away 4 from the row.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "grp",
+        1,
+        4,
+        {
+         "k": "box",
+         "lab": [
+          "team 1"
+         ]
+        }
+       ],
+       [
+        "cu",
+        [
+         [
+          12,
+          "r"
+         ],
+         [
+          12,
+          "b"
+         ]
+        ],
+        {
+         "per": 14
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Fill one more team. Go on until all the counters are used. How many teams?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "grp",
+        2,
+        4,
+        {
+         "k": "box",
+         "lab": [
+          "team 1",
+          "team 2"
+         ]
+        }
+       ],
+       [
+        "cu",
+        [
+         [
+          8,
+          "r"
+         ],
+         [
+          12,
+          "b"
+         ]
+        ],
+        {
+         "per": 14
+        }
+       ],
+       [
+        "eq",
+        "[?] teams",
+        32
+       ]
+      ]
+     }
+    ]
    ],
    "see": [
-    ["Read the story two times. Circle 16, 12 and 4. The bar shows all the children.", {"k": "own", "marks": [["fill", 44.06, 51, 203.14, 66, "w"], ["path", "M43.26 54 H240 V114 H43.26 Z", "n"], ["t", 141.43, 84, "?", "r", 26]]}],
-    ["First put all the children together. 16 + 12 = ?", [{"k": "own", "marks": [["fill", 44.06, 51, 203.14, 66, "w"], ["path", "M43.26 54 H240 V114 H43.26 Z", "n"], ["t", 141.43, 84, "?", "r", 26]], "h": 150}, {"k": "bar", "rows": [{"parts": [[16, "16", "b"], [12, "12", "o"]], "top": "?"}]}]],
-    ["16 + 12 = 28. There are 28 children.", [{"k": "own", "marks": [["fill", 44.06, 51, 203.14, 66, "w"], ["path", "M43.26 54 H240 V114 H43.26 Z", "n"], ["t", 141.43, 84, "?", "r", 26]], "h": 150}, {"k": "bar", "rows": [{"parts": [[16, "16", "b"], [12, "12", "o"]], "top": "28"}]}]],
-    ["Each team has 4. How many children are in 2 teams?", [{"k": "own", "marks": [["fill", 76.92, 51, 170.28, 66, "w"], ["path", "M76.12 54 H240 V114 H76.12 Z", "n"], ["t", 157.86, 84, "?", "r", 26]], "h": 150}, {"k": "line", "lo": 0, "hi": 28, "step": 1, "lab": [0, 4, 28], "jumps": [[0, 4, "4"], [4, 8, "4"]], "ask": [8]}]],
-    ["2 teams have 8 children. Go on until you get to 28.", [{"k": "own", "marks": [["fill", 76.92, 51, 170.28, 66, "w"], ["path", "M76.12 54 H240 V114 H76.12 Z", "n"], ["t", 157.86, 84, "?", "r", 26]], "h": 150}, {"k": "line", "lo": 0, "hi": 28, "step": 1, "lab": [0, 4, 8, 28], "jumps": [[0, 4, "4"], [4, 8, "4"]]}]],
-    ["So count the jumps of 4 from 0 to 28. Write how many teams.", [{"k": "own", "marks": [["fill", 76.92, 51, 170.28, 66, "w"], ["path", "M76.12 54 H240 V114 H76.12 Z", "n"], ["t", 157.86, 84, "?", "r", 26]], "h": 150}, {"k": "line", "lo": 0, "hi": 28, "step": 1, "lab": [0, 4, 8, 12, 28], "jumps": [[0, 4, "4"], [4, 8, "4"], [8, 12, "4"]]}]]
+    [
+     "Read the story two times. Circle 16, 12 and 4. The bar shows all the children.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        44.06,
+        51,
+        203.14,
+        66,
+        "w"
+       ],
+       [
+        "path",
+        "M43.26 54 H240 V114 H43.26 Z",
+        "n"
+       ],
+       [
+        "t",
+        141.43,
+        84,
+        "?",
+        "r",
+        26
+       ]
+      ]
+     }
+    ],
+    [
+     "First put all the children together. 16 + 12 = ?",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         44.06,
+         51,
+         203.14,
+         66,
+         "w"
+        ],
+        [
+         "path",
+         "M43.26 54 H240 V114 H43.26 Z",
+         "n"
+        ],
+        [
+         "t",
+         141.43,
+         84,
+         "?",
+         "r",
+         26
+        ]
+       ],
+       "h": 150
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           16,
+           "16",
+           "b"
+          ],
+          [
+           12,
+           "12",
+           "o"
+          ]
+         ],
+         "top": "?"
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "16 + 12 = 28. There are 28 children.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         44.06,
+         51,
+         203.14,
+         66,
+         "w"
+        ],
+        [
+         "path",
+         "M43.26 54 H240 V114 H43.26 Z",
+         "n"
+        ],
+        [
+         "t",
+         141.43,
+         84,
+         "?",
+         "r",
+         26
+        ]
+       ],
+       "h": 150
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           16,
+           "16",
+           "b"
+          ],
+          [
+           12,
+           "12",
+           "o"
+          ]
+         ],
+         "top": "28"
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "Each team has 4. How many children are in 2 teams?",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         76.92,
+         51,
+         170.28,
+         66,
+         "w"
+        ],
+        [
+         "path",
+         "M76.12 54 H240 V114 H76.12 Z",
+         "n"
+        ],
+        [
+         "t",
+         157.86,
+         84,
+         "?",
+         "r",
+         26
+        ]
+       ],
+       "h": 150
+      },
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 28,
+       "step": 1,
+       "lab": [
+        0,
+        4,
+        28
+       ],
+       "jumps": [
+        [
+         0,
+         4,
+         "4"
+        ],
+        [
+         4,
+         8,
+         "4"
+        ]
+       ],
+       "ask": [
+        8
+       ]
+      }
+     ]
+    ],
+    [
+     "2 teams have 8 children. Go on until you get to 28.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         76.92,
+         51,
+         170.28,
+         66,
+         "w"
+        ],
+        [
+         "path",
+         "M76.12 54 H240 V114 H76.12 Z",
+         "n"
+        ],
+        [
+         "t",
+         157.86,
+         84,
+         "?",
+         "r",
+         26
+        ]
+       ],
+       "h": 150
+      },
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 28,
+       "step": 1,
+       "lab": [
+        0,
+        4,
+        8,
+        28
+       ],
+       "jumps": [
+        [
+         0,
+         4,
+         "4"
+        ],
+        [
+         4,
+         8,
+         "4"
+        ]
+       ]
+      }
+     ]
+    ],
+    [
+     "So count the jumps of 4 from 0 to 28. Write how many teams.",
+     [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "fill",
+         76.92,
+         51,
+         170.28,
+         66,
+         "w"
+        ],
+        [
+         "path",
+         "M76.12 54 H240 V114 H76.12 Z",
+         "n"
+        ],
+        [
+         "t",
+         157.86,
+         84,
+         "?",
+         "r",
+         26
+        ]
+       ],
+       "h": 150
+      },
+      {
+       "k": "line",
+       "lo": 0,
+       "hi": 28,
+       "step": 1,
+       "lab": [
+        0,
+        4,
+        8,
+        12,
+        28
+       ],
+       "jumps": [
+        [
+         0,
+         4,
+         "4"
+        ],
+        [
+         4,
+         8,
+         "4"
+        ],
+        [
+         8,
+         12,
+         "4"
+        ]
+       ]
+      }
+     ]
+    ]
    ],
    "write": [
-    [{"k": "own", "marks": [["fill", 44.06, 51, 203.14, 66, "w"], ["path", "M43.26 54 H240 V114 H43.26 Z", "n"], ["t", 141.43, 84, "?", "r", 26]], "h": 150}, {"k": "bar", "rows": [{"parts": [[16, "16", "b"], [12, "12", "o"]], "top": "?"}]}],
-    [{"k": "own", "marks": [["fill", 44.06, 51, 203.14, 66, "w"], ["path", "M43.26 54 H240 V114 H43.26 Z", "n"], ["t", 141.43, 84, "?", "r", 26]], "h": 150}, {"k": "bar", "rows": [{"parts": [[16, "16", "b"], [12, "12", "o"]], "top": "28"}]}],
-    [{"k": "own", "marks": [["fill", 76.92, 51, 170.28, 66, "w"], ["path", "M76.12 54 H240 V114 H76.12 Z", "n"], ["t", 157.86, 84, "?", "r", 26]], "h": 150}, {"k": "line", "lo": 0, "hi": 28, "step": 1, "lab": [0, 4, 28], "jumps": [[0, 4, "4"], [4, 8, "4"]], "ask": [8]}],
-    [{"k": "bar", "rows": [{"top": "28 children", "n": [7, 4, "4", "o"], "under": [[0, 6, "7 teams"]]}]}, {"k": "line", "lo": 0, "hi": 28, "step": 1, "lab": [0, 4, 8, 12, 16, 20, 24, 28], "jumps": [[0, 4, "1"], [4, 8, "2"], [8, 12, "3"], [12, 16, "4"], [16, 20, "5"], [20, 24, "6"], [24, 28, "7"]]}]
+    [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        44.06,
+        51,
+        203.14,
+        66,
+        "w"
+       ],
+       [
+        "path",
+        "M43.26 54 H240 V114 H43.26 Z",
+        "n"
+       ],
+       [
+        "t",
+        141.43,
+        84,
+        "?",
+        "r",
+        26
+       ]
+      ],
+      "h": 150
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          16,
+          "16",
+          "b"
+         ],
+         [
+          12,
+          "12",
+          "o"
+         ]
+        ],
+        "top": "?"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        44.06,
+        51,
+        203.14,
+        66,
+        "w"
+       ],
+       [
+        "path",
+        "M43.26 54 H240 V114 H43.26 Z",
+        "n"
+       ],
+       [
+        "t",
+        141.43,
+        84,
+        "?",
+        "r",
+        26
+       ]
+      ],
+      "h": 150
+     },
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "parts": [
+         [
+          16,
+          "16",
+          "b"
+         ],
+         [
+          12,
+          "12",
+          "o"
+         ]
+        ],
+        "top": "28"
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "k": "own",
+      "marks": [
+       [
+        "fill",
+        76.92,
+        51,
+        170.28,
+        66,
+        "w"
+       ],
+       [
+        "path",
+        "M76.12 54 H240 V114 H76.12 Z",
+        "n"
+       ],
+       [
+        "t",
+        157.86,
+        84,
+        "?",
+        "r",
+        26
+       ]
+      ],
+      "h": 150
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 28,
+      "step": 1,
+      "lab": [
+       0,
+       4,
+       28
+      ],
+      "jumps": [
+       [
+        0,
+        4,
+        "4"
+       ],
+       [
+        4,
+        8,
+        "4"
+       ]
+      ],
+      "ask": [
+       8
+      ]
+     }
+    ],
+    [
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "28 children",
+        "n": [
+         7,
+         4,
+         "4",
+         "o"
+        ],
+        "under": [
+         [
+          0,
+          6,
+          "7 teams"
+         ]
+        ]
+       }
+      ]
+     },
+     {
+      "k": "line",
+      "lo": 0,
+      "hi": 28,
+      "step": 1,
+      "lab": [
+       0,
+       4,
+       8,
+       12,
+       16,
+       20,
+       24,
+       28
+      ],
+      "jumps": [
+       [
+        0,
+        4,
+        "1"
+       ],
+       [
+        4,
+        8,
+        "2"
+       ],
+       [
+        8,
+        12,
+        "3"
+       ],
+       [
+        12,
+        16,
+        "4"
+       ],
+       [
+        16,
+        20,
+        "5"
+       ],
+       [
+        20,
+        24,
+        "6"
+       ],
+       [
+        24,
+        28,
+        "7"
+       ]
+      ]
+     }
+    ]
    ]
   }
  },
@@ -361,21 +2443,217 @@
   "pic": {
    "fp": "1lne6dx",
    "make": [
-    ["Make 3 rows of 6 cubes. Each row is 1 pack of stickers.", {"k": "arr", "r": 3, "c": 6, "as": "cube"}],
-    ["How many cubes are in the 3 rows?", {"k": "arr", "r": 3, "c": 6, "as": "cube", "top": "6", "side": "3 packs"}],
-    ["There are 18 cubes. Now put out 5 more cubes.", [{"k": "arr", "r": 3, "c": 6, "as": "cube", "top": "18"}, {"k": "arr", "r": 1, "c": 5, "as": "cube", "top": "5 more"}]],
-    ["Count on 5 from 18. How many cubes in all?", [{"k": "arr", "r": 1, "c": 5, "as": "cube", "top": "5 more cubes"}, {"k": "line", "lo": 16, "hi": 26, "step": 1, "lab": [18, 19, 20], "jumps": [[18, 19, ""], [19, 20, ""]]}]]
+    [
+     "Make 3 rows of 6 cubes. Each row is 1 pack of stickers.",
+     {
+      "k": "arr",
+      "r": 3,
+      "c": 6,
+      "as": "cube"
+     }
+    ],
+    [
+     "How many cubes are in the 3 rows?",
+     {
+      "k": "arr",
+      "r": 3,
+      "c": 6,
+      "as": "cube",
+      "top": "6",
+      "side": "3 packs"
+     }
+    ],
+    [
+     "There are 18 cubes. Now put out 5 more cubes.",
+     [
+      {
+       "k": "arr",
+       "r": 3,
+       "c": 6,
+       "as": "cube",
+       "top": "18"
+      },
+      {
+       "k": "arr",
+       "r": 1,
+       "c": 5,
+       "as": "cube",
+       "top": "5 more"
+      }
+     ]
+    ],
+    [
+     "Count on 5 from 18. How many cubes in all?",
+     [
+      {
+       "k": "arr",
+       "r": 1,
+       "c": 5,
+       "as": "cube",
+       "top": "5 more cubes"
+      },
+      {
+       "k": "line",
+       "lo": 16,
+       "hi": 26,
+       "step": 1,
+       "lab": [
+        18,
+        19,
+        20
+       ],
+       "jumps": [
+        [
+         18,
+         19,
+         ""
+        ],
+        [
+         19,
+         20,
+         ""
+        ]
+       ]
+      }
+     ]
+    ]
    ],
    "see": [
-    ["Read the story two times. Circle 3, 6 and 5. Look at bars A and B.", {"k": "own"}],
-    ["Fatima has 3 packs of 6. How many 6s must the bar have?", [{"k": "own", "h": 220}, {"k": "grp", "n": 3, "each": 6, "as": "star", "names": "6"}]],
-    ["It must have three 6s and one 5. Count the 6s in bar A and in bar B.", {"k": "own", "marks": [["path", "M10 54 h180 v56 h-180 Z", "r"], ["path", "M70 216 h60 v56 h-60 Z", "r"], ["t", 222, 142, "?", "r", 26], ["t", 222, 245, "?", "r", 26]]}],
-    ["Now solve. First find the 3 packs. 3 × 6 = ?", [{"k": "own", "h": 170}, {"k": "grp", "n": 3, "each": 6, "as": "star", "names": "6"}]],
-    ["3 × 6 = 18. The packs have 18 stickers.", [{"k": "own", "h": 230}, {"k": "bar", "rows": [{"parts": [[18, "18", "b"], [5, "5", "g"]], "top": "?"}]}]],
-    ["So circle the bar that matches. Then add the 5 more. Write n.", [{"k": "own", "h": 230}, {"k": "bar", "rows": [{"parts": [[18, "18", "b"], [5, "5", "g"]], "top": "?"}]}]]
+    [
+     "Read the story two times. Circle 3, 6 and 5. Look at bars A and B.",
+     {
+      "k": "own"
+     }
+    ],
+    [
+     "Fatima has 3 packs of 6. How many 6s must the bar have?",
+     [
+      {
+       "k": "own",
+       "h": 220
+      },
+      {
+       "k": "grp",
+       "n": 3,
+       "each": 6,
+       "as": "star",
+       "names": "6"
+      }
+     ]
+    ],
+    [
+     "It must have three 6s and one 5. Count the 6s in bar A and in bar B.",
+     {
+      "k": "own",
+      "marks": [
+       [
+        "path",
+        "M10 54 h180 v56 h-180 Z",
+        "r"
+       ],
+       [
+        "path",
+        "M70 216 h60 v56 h-60 Z",
+        "r"
+       ],
+       [
+        "t",
+        222,
+        142,
+        "?",
+        "r",
+        26
+       ],
+       [
+        "t",
+        222,
+        245,
+        "?",
+        "r",
+        26
+       ]
+      ]
+     }
+    ],
+    [
+     "Now solve. First find the 3 packs. 3 × 6 = ?",
+     [
+      {
+       "k": "own",
+       "h": 170
+      },
+      {
+       "k": "grp",
+       "n": 3,
+       "each": 6,
+       "as": "star",
+       "names": "6"
+      }
+     ]
+    ],
+    [
+     "3 × 6 = 18. The packs have 18 stickers.",
+     [
+      {
+       "k": "own",
+       "h": 230
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           18,
+           "18",
+           "b"
+          ],
+          [
+           5,
+           "5",
+           "g"
+          ]
+         ],
+         "top": "?"
+        }
+       ]
+      }
+     ]
+    ],
+    [
+     "So circle the bar that matches. Then add the 5 more. Write n.",
+     [
+      {
+       "k": "own",
+       "h": 230
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           18,
+           "18",
+           "b"
+          ],
+          [
+           5,
+           "5",
+           "g"
+          ]
+         ],
+         "top": "?"
+        }
+       ]
+      }
+     ]
+    ]
    ]
   },
-  "fill": ["23"]
+  "fill": [
+   "23"
+  ]
  },
  "exit-0": {
   "goal": "We find: how many dates are left.",
@@ -393,6 +2671,774 @@
    "21 − 4 = 17."
   ],
   "answer": "17 dates are left.",
-  "keep": [{"k": "story", "nums": ["3 plates", "7 dates each", "4 eaten"], "q": "How many dates are left?"}, {"k": "bar", "rows": [{"n": [3, 7, "7", "o"], "top": "?"}]}, [{"k": "bar", "rows": [{"n": [3, 7, "7", "o"], "top": "21"}]}, {"k": "eq", "rows": ["3 × 7 = 21"]}], {"k": "bar", "rows": [{"parts": [[17, "?", "w"], [4, "4 eaten", "o", "x"]], "top": "21"}]}, [{"k": "bar", "rows": [{"parts": [[17, "17", "b"], [4, "4 eaten", "o", "x"]], "top": "21"}]}, {"k": "eq", "rows": ["21 − 4 = 17"]}]]
+  "keep": [
+   {
+    "k": "story",
+    "nums": [
+     "3 plates",
+     "7 dates each",
+     "4 eaten"
+    ],
+    "q": "How many dates are left?"
+   },
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "n": [
+       3,
+       7,
+       "7",
+       "o"
+      ],
+      "top": "?"
+     }
+    ]
+   },
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "n": [
+        3,
+        7,
+        "7",
+        "o"
+       ],
+       "top": "21"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "3 × 7 = 21"
+     ]
+    }
+   ],
+   {
+    "k": "bar",
+    "rows": [
+     {
+      "parts": [
+       [
+        17,
+        "?",
+        "w"
+       ],
+       [
+        4,
+        "4 eaten",
+        "o",
+        "x"
+       ]
+      ],
+      "top": "21"
+     }
+    ]
+   },
+   [
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "parts": [
+        [
+         17,
+         "17",
+         "b"
+        ],
+        [
+         4,
+         "4 eaten",
+         "o",
+         "x"
+        ]
+       ],
+       "top": "21"
+      }
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "21 − 4 = 17"
+     ]
+    }
+   ]
+  ],
+  "pic": {
+   "fp": "hbf2e1",
+   "make": [
+    [
+     "Make 3 plates. Put 7 counters on each for the dates.",
+     {
+      "k": "arr",
+      "r": 3,
+      "c": 7,
+      "rcuts": [
+       1,
+       2
+      ],
+      "top": "7 dates on each plate"
+     }
+    ],
+    [
+     "How many dates are there in all?",
+     [
+      {
+       "k": "arr",
+       "r": 3,
+       "c": 7,
+       "rcuts": [
+        1,
+        2
+       ],
+       "top": "7 dates on each plate"
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "3 × 7 = ?"
+       ]
+      }
+     ]
+    ],
+    [
+     "There are 21 dates. 4 are eaten. Take 4 away.",
+     [
+      {
+       "k": "arr",
+       "r": 3,
+       "c": 7,
+       "rcuts": [
+        1,
+        2
+       ],
+       "top": "7 dates on each plate",
+       "xo": 4
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "3 × 7 = 21"
+       ]
+      }
+     ]
+    ],
+    [
+     "Count the dates that are left.",
+     [
+      {
+       "k": "arr",
+       "r": 3,
+       "c": 7,
+       "rcuts": [
+        1,
+        2
+       ],
+       "top": "7 dates on each plate",
+       "xo": 4
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "21 − 4 = ?"
+       ]
+      }
+     ]
+    ]
+   ],
+   "see": [
+    [
+     "Read the story. Find the numbers. What do we want to find?",
+     {
+      "k": "story",
+      "nums": [
+       "3 plates",
+       "7 dates each",
+       "4 eaten"
+      ],
+      "q": "How many dates are left?"
+     }
+    ],
+    [
+     "Draw 3 equal parts of 7. How many dates in all?",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "n": [
+          3,
+          7,
+          "7",
+          "o"
+         ],
+         "top": "?"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "3 × 7 = ?"
+       ]
+      }
+     ]
+    ],
+    [
+     "There are 21 dates in all. That is step 1.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "n": [
+          3,
+          7,
+          "7",
+          "o"
+         ],
+         "top": "21"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "3 × 7 = 21"
+       ]
+      }
+     ]
+    ],
+    [
+     "Draw a bar for 21. Cross out the 4 dates that are eaten.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "n": [
+         3,
+         7,
+         "7",
+         "o"
+        ],
+        "top": "21"
+       },
+       {
+        "parts": [
+         [
+          17,
+          "?",
+          "w"
+         ],
+         [
+          4,
+          "4 eaten",
+          "r",
+          "x"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So take 4 from 21. Write how many dates are left.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           17,
+           "?",
+           "w"
+          ],
+          [
+           4,
+           "4 eaten",
+           "r",
+           "x"
+          ]
+         ],
+         "top": "21"
+        }
+       ]
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "21 − 4 = ?"
+       ]
+      }
+     ]
+    ]
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: 2 × QR 25, then what is left of QR 80.",
+  "steps": [
+   "Draw a bar model. The whole is QR 80, Maryam's money.",
+   "Find the money spent: 2 × QR 25 = QR 50.",
+   "Count up from QR 50 to QR 80 in jumps of QR 10. Count the jumps.",
+   "So 3 jumps of QR 10 make QR 30. n = 80 − 50 = 30."
+  ],
+  "why": "First we find the money spent. Then we count up to the money at the start.",
+  "say": [
+   "2 caps cost QR 50.",
+   "Count up to QR 80.",
+   "QR 30 is left."
+  ],
+  "answer": "2 × 25 = 50. n = QR 30.",
+  "keep": [
+   0,
+   {
+    "k": "open",
+    "stops": [
+     "0",
+     "QR 25",
+     "?"
+    ],
+    "jumps": [
+     [
+      0,
+      1,
+      "QR 25"
+     ],
+     [
+      1,
+      2,
+      "QR 25"
+     ]
+    ]
+   },
+   {
+    "k": "open",
+    "stops": [
+     "QR 50",
+     "QR 60",
+     "QR 70",
+     "QR 80"
+    ],
+    "jumps": [
+     [
+      0,
+      1,
+      "QR 10"
+     ],
+     [
+      1,
+      2,
+      "QR 10"
+     ],
+     [
+      2,
+      3,
+      "QR 10"
+     ]
+    ]
+   },
+   {
+    "k": "open",
+    "stops": [
+     "QR 50",
+     "QR 60",
+     "QR 70",
+     "QR 80"
+    ],
+    "jumps": [
+     [
+      0,
+      1,
+      "QR 10"
+     ],
+     [
+      1,
+      2,
+      "QR 10"
+     ],
+     [
+      2,
+      3,
+      "QR 10"
+     ],
+     [
+      0,
+      3,
+      "QR 30",
+      "b"
+     ]
+    ]
+   }
+  ],
+  "seePics": [
+   -1,
+   {
+    "k": "open",
+    "stops": [
+     "0",
+     "QR 25",
+     "?"
+    ],
+    "jumps": [
+     [
+      0,
+      1,
+      "QR 25"
+     ],
+     [
+      1,
+      2,
+      "QR 25"
+     ]
+    ]
+   },
+   -1
+  ],
+  "makePics": [
+   -1,
+   {
+    "k": "gk",
+    "p": [
+     [
+      "mon",
+      [
+       "n10",
+       "n10",
+       "n5"
+      ],
+      {}
+     ],
+     [
+      "mon",
+      [
+       "n10",
+       "n10",
+       "n5"
+      ],
+      {}
+     ]
+    ]
+   },
+   -1,
+   {
+    "k": "open",
+    "stops": [
+     "QR 50",
+     "QR 80"
+    ],
+    "jumps": []
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "mon",
+      [
+       "n10",
+       "n10",
+       "n10"
+      ],
+      {}
+     ],
+     [
+      "t",
+      "QR 50 → QR 80",
+      "b",
+      30
+     ]
+    ]
+   },
+   {
+    "k": "gk",
+    "p": [
+     [
+      "mon",
+      [
+       "n10",
+       "n10",
+       "n10"
+      ],
+      {}
+     ],
+     [
+      "t",
+      "?",
+      "r",
+      40
+     ]
+    ]
+   }
+  ]
+ },
+ "youdo-6": {
+  "goal": "We decide: does Huda's answer of 38 eggs left make sense?",
+  "steps": [
+   "Find all the eggs first: 6 trays of 5.",
+   "6 × 5 = 30 eggs in all.",
+   "38 is more than 30. Left must be less than the start.",
+   "Check: 30 − 8 = 22 are left.",
+   "So it does not make sense. 22 eggs are left, not 38."
+  ],
+  "why": "There were only 30 eggs, so fewer than 30 are left.",
+  "say": [
+   "30 − 8 = 22.",
+   "38 does not make sense."
+  ],
+  "answer": "Does not make sense. 22 eggs are left.",
+  "ask": "6 trays have 5 eggs each. 8 eggs break. Huda says, “38 eggs are left.” // Does it make sense? {makes sense|*does not make sense} // 6 × 5 = [30]. 38 is more than that.",
+  "pic": {
+   "fp": "pvc1su",
+   "first": true,
+   "make": [
+    [
+     "Make 6 groups of 5 counters. These are the eggs.",
+     {
+      "k": "grp",
+      "n": 6,
+      "each": 5
+     }
+    ],
+    [
+     "Put the counters in rows of 10. Count all the eggs.",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          30,
+          "o"
+         ]
+        ],
+        {
+         "per": 10
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "Take away 8. These eggs break. Are there more eggs now, or fewer?",
+     {
+      "k": "gk",
+      "p": [
+       [
+        "cu",
+        [
+         [
+          30,
+          "o"
+         ]
+        ],
+        {
+         "per": 10,
+         "x": 8
+        }
+       ]
+      ]
+     }
+    ]
+   ],
+   "see": [
+    [
+     "Look at the bar. There are 6 trays. Each tray has 5 eggs.",
+     {
+      "k": "own",
+      "marks": []
+     }
+    ],
+    [
+     "Find all the eggs at the start: 6 × 5 = ?",
+     "="
+    ],
+    [
+     "8 eggs break. Take them away. The ? is the eggs left.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "top": "30 eggs",
+        "parts": [
+         [
+          22,
+          "?",
+          "w"
+         ],
+         [
+          8,
+          "8 break",
+          "r"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "Huda says 38 are left. Compare 38 with the 30 eggs at the start.",
+     {
+      "k": "bar",
+      "rows": [
+       {
+        "lab": "start",
+        "parts": [
+         [
+          30,
+          "30 eggs",
+          "o"
+         ]
+        ]
+       },
+       {
+        "lab": "Huda",
+        "parts": [
+         [
+          38,
+          "38 eggs left",
+          "p"
+         ]
+        ]
+       }
+      ]
+     }
+    ],
+    [
+     "So can 38 eggs be left? Circle one.",
+     [
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "lab": "start",
+         "parts": [
+          [
+           30,
+           "30 eggs",
+           "o"
+          ]
+         ]
+        },
+        {
+         "lab": "Huda",
+         "parts": [
+          [
+           38,
+           "38 eggs left",
+           "p"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "cards",
+       "items": [
+        "makes sense",
+        "does not make sense"
+       ]
+      }
+     ]
+    ]
+   ],
+   "write": [
+    {
+     "k": "own",
+     "marks": []
+    },
+    {
+     "k": "own",
+     "marks": [
+      [
+       "fill",
+       112,
+       8,
+       26,
+       27,
+       "w"
+      ],
+      [
+       "t",
+       125,
+       22,
+       "30",
+       "b",
+       26
+      ]
+     ]
+    },
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "lab": "start",
+       "parts": [
+        [
+         30,
+         "30 eggs",
+         "o"
+        ]
+       ]
+      },
+      {
+       "lab": "Huda",
+       "parts": [
+        [
+         38,
+         "38 eggs left",
+         "p"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "top": "30 eggs",
+       "parts": [
+        [
+         22,
+         "22",
+         "b"
+        ],
+        [
+         8,
+         "8 break",
+         "r"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "k": "bar",
+     "rows": [
+      {
+       "top": "30 eggs",
+       "parts": [
+        [
+         22,
+         "22 eggs left",
+         "b"
+        ],
+        [
+         8,
+         "8 break",
+         "r"
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  }
  }
 }

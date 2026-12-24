@@ -1,18 +1,461 @@
 {
  "warm-1": {
-  "goal": "We find: the rectangle. We circle it.",
+  "goal": "We find: the rectangle.",
   "steps": [
    "Look at the 3 shapes.",
-   "Count the sides of each shape.",
-   "Find 4 sides: 2 long and 2 short.",
+   "Trace the sides of each shape.",
+   "Count the sides. Find 2 long, 2 short.",
    "So the rectangle is in the middle. Circle it."
   ],
-  "why": "It has 4 straight sides, 2 long and 2 short, so it is a rectangle.",
+  "why": "A rectangle has 4 sides: 2 long and 2 short.",
   "say": [
    "A rectangle has 4 sides.",
-   "2 long, 2 short.",
-   "I circle the rectangle."
+   "2 long and 2 short."
   ],
-  "answer": "I circle the rectangle in the middle."
+  "answer": "The rectangle is in the middle (B).",
+  "pic": {
+   "fp": "11bjow6",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -8, 586, 130]},
+    {"k": "own", "crop": [-6, -8, 586, 130], "marks": [["path", "M253.5 24.6h115.2v64.8h-115.2Z", "o"], ["path", "M510 22L549 93L470 93Z", "o"]]},
+    {"k": "own", "crop": [-6, -8, 586, 130], "marks": [["path", "M253.5 24.6h115.2v64.8h-115.2Z", "o"], ["path", "M510 22L549 93L470 93Z", "o"], ["t", 311, 38, "1", "k", 22], ["t", 354, 57, "2", "k", 22], ["t", 311, 77, "3", "k", 22], ["t", 268, 57, "4", "k", 22], ["t", 495, 68, "1", "k", 20], ["t", 525, 68, "2", "k", 20], ["t", 510, 85, "3", "k", 20]]},
+    {"k": "own", "crop": [-6, -8, 586, 130], "marks": [["path", "M247 4h128a14 14 0 0 1 14 14v78a14 14 0 0 1 -14 14h-128a14 14 0 0 1 -14 -14v-78a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-0": {
+  "goal": "We find: how many fingers.",
+  "steps": [
+   "Look at the hand.",
+   "Touch each finger. How many?",
+   "So there are 5 fingers."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch each finger.",
+   "1, 2, 3, 4, 5.",
+   "5 fingers."
+  ],
+  "answer": "There are 5 fingers.",
+  "pic": {
+   "fp": "zsmdry",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["t", 14, 40, "1", "k", 26], ["t", 34, 26, "2", "k", 26], ["t", 56, 20, "3", "k", 26], ["t", 78, 30, "4", "k", 26], ["t", 92, 66, "?", "k", 24]]},
+    {"k": "own", "marks": [["t", 14, 40, "1", "k", 26], ["t", 34, 26, "2", "k", 26], ["t", 56, 20, "3", "k", 26], ["t", 78, 30, "4", "k", 26], ["t", 92, 66, "5", "b", 34]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: how many cubes.",
+  "steps": [
+   "Look at the cubes.",
+   "Touch each cube. How many?",
+   "So there are 5 cubes."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch each cube.",
+   "1, 2, 3, 4, 5.",
+   "5 cubes."
+  ],
+  "answer": "There are 5 cubes.",
+  "pic": {
+   "fp": "w9myt3",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 392, 112]},
+    {"k": "own", "crop": [-4, -4, 392, 112], "marks": [["t", 36, 88, "1", "k", 30], ["t", 114, 88, "2", "k", 30], ["t", 192, 88, "3", "k", 30], ["t", 270, 88, "4", "k", 30], ["t", 348, 88, "?", "k", 30]]},
+    {"k": "own", "crop": [-4, -4, 392, 112], "marks": [["t", 36, 88, "1", "k", 30], ["t", 114, 88, "2", "k", 30], ["t", 192, 88, "3", "k", 30], ["t", 270, 88, "4", "k", 30], ["t", 348, 88, "5", "b", 38]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: what comes next.",
+  "steps": [
+   "Say: star, ball, star, ball.",
+   "Ring the part that repeats.",
+   "Ball was last. What comes next?",
+   "So a star comes next. Circle it."
+  ],
+  "why": "Star, ball repeats. After ball comes star.",
+  "say": [
+   "Star, ball, star, ball.",
+   "Star comes next."
+  ],
+  "answer": "A star comes next (B).",
+  "pic": {
+   "fp": "irpe5i",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -10, 470, 202.3]},
+    {"k": "own", "crop": [-6, -10, 470, 202.3], "marks": [["ring", 44, -4, 142, 78]]},
+    {"k": "own", "crop": [-6, -10, 470, 202.3], "marks": [["ring", 44, -4, 142, 78], ["ring", 340, -4, 76, 78]]},
+    {"k": "own", "crop": [-6, -10, 470, 202.3], "marks": [["ring", 44, -4, 142, 78], ["fill", 343, 0, 70, 70, "w"], ["paint", "M378.0 9.0L384.7 26.8L403.7 27.7L388.8 39.5L393.9 57.8L378.0 47.3L362.1 57.8L367.2 39.5L352.3 27.7L371.3 26.8Z", "y", 1], ["path", "M217 89h70a14 14 0 0 1 14 14v70a14 14 0 0 1 -14 14h-70a14 14 0 0 1 -14 -14v-70a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: how many strawberries.",
+  "steps": [
+   "Look at the strawberries.",
+   "Touch each one. How many?",
+   "So there are 5 strawberries."
+  ],
+  "why": "One touch, one number. The last number tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3, 4, 5.",
+   "5 strawberries."
+  ],
+  "answer": "There are 5 strawberries.",
+  "pic": {
+   "fp": "xdck5g",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 430, 114]},
+    {"k": "own", "crop": [-4, -4, 430, 114], "marks": [["t", 36.0, 94, "1", "k", 30], ["t", 120.5, 94, "2", "k", 30], ["t", 205.0, 94, "3", "k", 30], ["t", 289.5, 94, "4", "k", 30], ["t", 374.0, 94, "?", "k", 30]]},
+    {"k": "own", "crop": [-4, -4, 430, 114], "marks": [["t", 36.0, 94, "1", "k", 30], ["t", 120.5, 94, "2", "k", 30], ["t", 205.0, 94, "3", "k", 30], ["t", 289.5, 94, "4", "k", 30], ["t", 374.0, 94, "5", "b", 38]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the plate with none.",
+  "steps": [
+   "Look at the 2 plates.",
+   "Look on each plate. What is there?",
+   "So plate B has none. Circle it."
+  ],
+  "why": "None means nothing is there.",
+  "say": [
+   "None means nothing there.",
+   "Plate B has none."
+  ],
+  "answer": "The plate on the right (B) has none.",
+  "pic": {
+   "fp": "1rz4xgu",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -8, 616, 162]},
+    {"k": "own", "crop": [-6, -8, 616, 162], "marks": [["oval", 118, 38, 106, 70], ["oval", 428, 38, 124, 70]]},
+    {"k": "own", "crop": [-6, -8, 616, 162], "marks": [["path", "M388 -3h204a14 14 0 0 1 14 14v124a14 14 0 0 1 -14 14h-204a14 14 0 0 1 -14 -14v-124a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: the bowl with zero fish.",
+  "steps": [
+   "Look at the 2 bowls.",
+   "Count the fish here. How many?",
+   "There are 3. Now look here. How many?",
+   "So this bowl has 0 fish."
+  ],
+  "why": "Zero means none. There are no fish to count.",
+  "say": [
+   "3 fish here.",
+   "No fish here.",
+   "That is zero fish."
+  ],
+  "answer": "The empty bowl has zero fish. The other bowl has 3.",
+  "pic": {
+   "fp": "mlcx5i",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 472, 222]},
+    {"k": "own", "crop": [-6, -6, 472, 222], "marks": [["t", 72, 96, "1", "k", 26], ["t", 124, 82, "2", "k", 26], ["t", 128, 133, "?", "k", 24]]},
+    {"k": "own", "crop": [-6, -6, 472, 222], "marks": [["t", 72, 96, "1", "k", 26], ["t", 124, 82, "2", "k", 26], ["t", 128, 133, "3", "k", 26], ["oval", 262, 8, 196, 196]]},
+    {"k": "own", "crop": [-6, -6, 472, 222], "marks": [["t", 72, 96, "1", "k", 26], ["t", 124, 82, "2", "k", 26], ["t", 128, 133, "3", "k", 26], ["t", 360, 115, "0", "b", 60], ["oval", 258, 4, 204, 204, "b"]]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: the tree with zero apples.",
+  "steps": [
+   "Look at the 2 trees.",
+   "Count the apples here. How many?",
+   "There are 4. Now look here. How many?",
+   "So this tree has 0 apples."
+  ],
+  "why": "Zero means none. There are no apples to count.",
+  "say": [
+   "4 apples here.",
+   "No apples here.",
+   "That is zero apples."
+  ],
+  "answer": "The empty tree has zero apples. The other tree has 4.",
+  "pic": {
+   "fp": "ob9o7n",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 472, 212]},
+    {"k": "own", "crop": [-6, -6, 472, 212], "marks": [["t", 70, 62, "1", "k", 26], ["t", 124, 52, "2", "k", 26], ["t", 100, 98, "3", "k", 26], ["t", 60, 102, "?", "k", 24]]},
+    {"k": "own", "crop": [-6, -6, 472, 212], "marks": [["t", 70, 62, "1", "k", 26], ["t", 124, 52, "2", "k", 26], ["t", 100, 98, "3", "k", 26], ["t", 60, 102, "4", "k", 26], ["oval", 286, 2, 148, 196]]},
+    {"k": "own", "crop": [-6, -6, 472, 212], "marks": [["t", 70, 62, "1", "k", 26], ["t", 124, 52, "2", "k", 26], ["t", 100, 98, "3", "k", 26], ["t", 60, 102, "4", "k", 26], ["t", 360, 78, "0", "b", 60], ["oval", 282, -2, 156, 204, "b"]]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: how many fish are in the second bowl.",
+  "steps": [
+   "Look. This bowl has 2 fish.",
+   "Look in this bowl. How many fish?",
+   "So there are 0 fish. Circle the bowl."
+  ],
+  "why": "Zero means none. The bowl is empty.",
+  "say": [
+   "2 fish here.",
+   "No fish here.",
+   "That is 0 fish."
+  ],
+  "answer": "The empty bowl has 0 fish.",
+  "pic": {
+   "fp": "mlcx5i",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 472, 270], "marks": [["oval", 2, 8, 196, 196]]},
+    {"k": "own", "crop": [-6, -6, 472, 270], "marks": [["oval", 262, 8, 196, 196]]},
+    {"k": "own", "crop": [-6, -6, 472, 270], "marks": [["fill", 303, 216, 30, 40, "w"], ["t", 317, 236, "0", "b", 48], ["oval", 258, 4, 204, 204, "b"]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: how many counters are left when we count back.",
+  "steps": [
+   "Start with 3 counters.",
+   "Take 1 away. Then 1 more.",
+   "Take the last 1 away. How many?",
+   "So 0 counters are left."
+  ],
+  "why": "When the last one goes, none are left. That is zero.",
+  "say": [
+   "3, 2, 1, 0.",
+   "None are left.",
+   "That is zero."
+  ],
+  "answer": "3, 2, 1, 0. There are 0 counters left.",
+  "pic": {
+   "fp": "lksj4p",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 392, 360], "marks": [["fill", 320, 278, 52, 62, "w"], ["t", 346, 309, "?", "k", 30], ["ring", -2, 4, 384, 74]]},
+    {"k": "own", "crop": [-6, -6, 392, 360], "marks": [["fill", 320, 278, 52, 62, "w"], ["t", 346, 309, "?", "k", 30], ["x", 130, 25, 28, 28], ["x", 74, 115, 28, 28], ["ring", -2, 94, 384, 74], ["ring", -2, 184, 384, 74]]},
+    {"k": "own", "crop": [-6, -6, 392, 360], "marks": [["fill", 320, 278, 52, 62, "w"], ["t", 346, 309, "?", "k", 30], ["x", 130, 25, 28, 28], ["x", 74, 115, 28, 28], ["x", 18, 205, 28, 28], ["ring", -2, 274, 384, 74]]},
+    {"k": "own", "crop": [-6, -6, 392, 360], "marks": [["fill", 320, 278, 52, 62, "w"], ["t", 346, 309, "0", "b", 44], ["x", 130, 25, 28, 28], ["x", 74, 115, 28, 28], ["x", 18, 205, 28, 28], ["ring", -2, 274, 384, 74, "b"]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the plate with zero dates.",
+  "steps": [
+   "Look at the 2 plates.",
+   "Count the dates here. How many?",
+   "There are 3. Now look here. How many?",
+   "So this plate has 0 dates."
+  ],
+  "why": "Zero means none. There are no dates to count.",
+  "say": [
+   "3 dates here.",
+   "No dates here.",
+   "That is zero dates."
+  ],
+  "answer": "The empty plate has zero dates. The other plate has 3.",
+  "pic": {
+   "fp": "1x082ax",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -13.3, 572, 176.6]},
+    {"k": "own", "crop": [-6, -13.3, 572, 176.6], "marks": [["t", 61, 78, "1", "k", 26], ["t", 128, 78, "2", "k", 26], ["t", 194, 78, "?", "k", 24]]},
+    {"k": "own", "crop": [-6, -13.3, 572, 176.6], "marks": [["t", 61, 78, "1", "k", 26], ["t", 128, 78, "2", "k", 26], ["t", 194, 78, "3", "k", 26], ["oval", 300, -4, 256, 158]]},
+    {"k": "own", "crop": [-6, -13.3, 572, 176.6], "marks": [["t", 61, 78, "1", "k", 26], ["t", 128, 78, "2", "k", 26], ["t", 194, 78, "3", "k", 26], ["t", 428, 75, "0", "b", 60], ["oval", 296, -8, 264, 166, "b"]]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: which pictures show zero.",
+  "steps": [
+   "Look at the 4 pictures.",
+   "Look in the frame and on the plate.",
+   "Now count the dots and the fish.",
+   "So the frame and the plate show 0."
+  ],
+  "why": "Zero means there are none of the things.",
+  "say": [
+   "Nothing in the frame.",
+   "Nothing on the plate.",
+   "Those are zero."
+  ],
+  "answer": "Zero: the empty five frame and the empty plate. Not zero: the 3 dots and the 2 fish.",
+  "pic": {
+   "fp": "gj0m10",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [0, 0, 620, 380]},
+    {"k": "own", "crop": [0, 0, 620, 380], "marks": [["ring", 2, 22, 156, 56], ["ring", 318, 4, 136, 92]]},
+    {"k": "own", "crop": [0, 0, 620, 380], "marks": [["ring", 187, 4, 92, 92], ["ring", 487, 0, 104, 100], ["t", 233, 116, "3", "k", 30], ["t", 539, 116, "2", "k", 30]]},
+    {"k": "own", "crop": [0, 0, 620, 380], "marks": [["t", 233, 116, "3", "k", 30], ["t", 539, 116, "2", "k", 30], ["line", 80, 74, 80, 262, "b"], ["line", 376, 96, 224, 262, "b"], ["oval", 10, 220, 280, 152, "b"]]}]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the bowl with zero fish.",
+  "steps": [
+   "Look at bowl A and bowl B.",
+   "Count the fish in each bowl.",
+   "So bowl B has 0 fish. Circle it."
+  ],
+  "why": "Zero means none. There are no fish there.",
+  "say": [
+   "2 fish in one.",
+   "No fish in bowl B.",
+   "That is zero."
+  ],
+  "answer": "Bowl B has zero fish.",
+  "pic": {
+   "fp": "plg2o5",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -8, 528, 202]},
+    {"k": "own", "crop": [-6, -8, 528, 202], "marks": [["t", 127, 85, "1", "k", 24], ["t", 168, 112, "2", "k", 24], ["t", 428, 110, "?", "k", 30]]},
+    {"k": "own", "crop": [-6, -8, 528, 202], "marks": [["t", 127, 85, "1", "k", 24], ["t", 168, 112, "2", "k", 24], ["t", 428, 110, "0", "b", 50], ["path", "M351 -3h154a14 14 0 0 1 14 14v164a14 14 0 0 1 -14 14h-154a14 14 0 0 1 -14 -14v-164a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: the plate with zero dates.",
+  "steps": [
+   "Look at plate A and plate B.",
+   "Count the dates in each plate.",
+   "So plate A has 0 dates. Circle it."
+  ],
+  "why": "Zero means none. There are no dates there.",
+  "say": [
+   "4 dates in one.",
+   "No dates in plate A.",
+   "That is zero."
+  ],
+  "answer": "Plate A has zero dates.",
+  "pic": {
+   "fp": "p4dumy",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -8, 728, 182]},
+    {"k": "own", "crop": [-6, -8, 728, 182], "marks": [["t", 503, 85, "1", "k", 24], ["t", 555, 85, "2", "k", 24], ["t", 607, 85, "3", "k", 24], ["t", 657, 85, "4", "k", 24], ["t", 195, 83, "?", "k", 30]]},
+    {"k": "own", "crop": [-6, -8, 728, 182], "marks": [["t", 503, 85, "1", "k", 24], ["t", 555, 85, "2", "k", 24], ["t", 607, 85, "3", "k", 24], ["t", 657, 85, "4", "k", 24], ["t", 195, 83, "0", "b", 50], ["path", "M73 -3h244a14 14 0 0 1 14 14v144a14 14 0 0 1 -14 14h-244a14 14 0 0 1 -14 -14v-144a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the tree with zero apples.",
+  "steps": [
+   "Look at tree A and tree B.",
+   "Count the apples in each tree.",
+   "So tree A has 0 apples. Circle it."
+  ],
+  "why": "Zero means none. There are no apples there.",
+  "say": [
+   "3 apples in one.",
+   "No apples in tree A.",
+   "That is zero."
+  ],
+  "answer": "Tree A has zero apples.",
+  "pic": {
+   "fp": "1vfkuuu",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -8, 528, 192]},
+    {"k": "own", "crop": [-6, -8, 528, 192], "marks": [["t", 406, 60, "1", "k", 24], ["t", 446, 52, "2", "k", 24], ["t", 428, 87, "3", "k", 24], ["t", 150, 70, "?", "k", 30]]},
+    {"k": "own", "crop": [-6, -8, 528, 192], "marks": [["t", 406, 60, "1", "k", 24], ["t", 446, 52, "2", "k", 24], ["t", 428, 87, "3", "k", 24], ["t", 150, 70, "0", "b", 50], ["path", "M73 -3h154a14 14 0 0 1 14 14v154a14 14 0 0 1 -14 14h-154a14 14 0 0 1 -14 -14v-154a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the plate with zero dates.",
+  "steps": [
+   "Look at plate A and plate B.",
+   "Count the dates in each plate.",
+   "So plate B has 0 dates. Circle it."
+  ],
+  "why": "Zero means none. There are no dates there.",
+  "say": [
+   "3 dates in one.",
+   "No dates in plate B.",
+   "That is zero."
+  ],
+  "answer": "Plate B has zero dates.",
+  "pic": {
+   "fp": "ipbxvm",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -8, 668, 172]},
+    {"k": "own", "crop": [-6, -8, 668, 172], "marks": [["t", 128, 78, "1", "k", 24], ["t", 181, 78, "2", "k", 24], ["t", 233, 78, "3", "k", 24], ["t", 533, 78, "?", "k", 30]]},
+    {"k": "own", "crop": [-6, -8, 668, 172], "marks": [["t", 128, 78, "1", "k", 24], ["t", 181, 78, "2", "k", 24], ["t", 233, 78, "3", "k", 24], ["t", 533, 78, "0", "b", 50], ["path", "M421 -3h224a14 14 0 0 1 14 14v134a14 14 0 0 1 -14 14h-224a14 14 0 0 1 -14 -14v-134a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the card that says 0.",
+  "steps": [
+   "Look at the 3 number cards.",
+   "Point to each card. Say its number.",
+   "So this card is 0. Circle it."
+  ],
+  "why": "Zero is the number for none.",
+  "say": [
+   "3, 0, 5.",
+   "This card says zero."
+  ],
+  "answer": "The card in the middle says 0.",
+  "pic": {
+   "fp": "1j1u4gz",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 360, 124]},
+    {"k": "own", "crop": [-8, -8, 360, 124], "marks": [["ring", -5, -5, 98, 118], ["ring", 123, -5, 98, 118], ["ring", 251, -5, 98, 118]]},
+    {"k": "own", "crop": [-8, -8, 360, 124], "marks": [["path", "M139 -3h66a14 14 0 0 1 14 14v86a14 14 0 0 1 -14 14h-66a14 14 0 0 1 -14 -14v-86a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: the pictures that show zero.",
+  "steps": [
+   "Look at A, B and C.",
+   "Look at each one. How many?",
+   "So A and C show 0. Circle them."
+  ],
+  "why": "Zero means none: no dots and no fingers up.",
+  "say": [
+   "A has no dots.",
+   "C has no fingers up.",
+   "Both show zero."
+  ],
+  "answer": "A (the empty five frame) and C (the closed hand) show zero.",
+  "pic": {
+   "fp": "1my5zew",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -8, 734, 162]},
+    {"k": "own", "crop": [-6, -8, 734, 162], "marks": [["t", 166, 73, "?", "k", 30], ["t", 440, 72, "1", "k", 22], ["t", 472, 66, "2", "k", 22], ["t", 690, 40, "?", "k", 30]]},
+    {"k": "own", "crop": [-6, -8, 734, 162], "marks": [["t", 166, 73, "0", "b", 44], ["t", 440, 72, "1", "k", 22], ["t", 472, 66, "2", "k", 22], ["t", 690, 40, "0", "b", 40], ["path", "M57 31h232a14 14 0 0 1 14 14v56a14 14 0 0 1 -14 14h-232a14 14 0 0 1 -14 -14v-56a14 14 0 0 1 14 -14Z", "b"], ["path", "M623 2h87a14 14 0 0 1 14 14v114a14 14 0 0 1 -14 14h-87a14 14 0 0 1 -14 -14v-114a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
  }
 }

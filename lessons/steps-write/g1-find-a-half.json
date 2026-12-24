@@ -1,21 +1,21 @@
 {
  "exit-0": {
-  "goal": "We find: half of 16.",
+  "goal": "We find: half of 14.",
   "steps": [
-   "Count out 16 counters.",
+   "Count out 14 counters.",
    "Share them into 2 equal groups, 1 at a time.",
-   "All 16 are shared. The groups are equal. Count 1 group.",
-   "So half of 16 is 8."
+   "All 14 are shared. The groups are equal. Count 1 group.",
+   "So half of 14 is 7."
   ],
-  "why": "16 shared into 2 equal groups gives 8 in each group.",
+  "why": "14 shared into 2 equal groups gives 7 in each group.",
   "say": [
    "I share into 2 equal groups.",
-   "8 and 8.",
-   "Half of 16 is 8."
+   "7 and 7.",
+   "Half of 14 is 7."
   ],
-  "answer": "Half of 16 is 8.",
+  "answer": "Half of 14 is 7.",
   "note": "Answer key is empty; answer taken from the guide.",
-  "keep": [{"k": "gk", "p": [["cu", [[16, "r"]], {"lab": "16 counters"}]]}, {"k": "gk", "p": [["grp", 2, 1, {"k": "ring", "lab": ["1", "1"]}], ["cu", [[14, "r"]], {"lab": "14 left to share"}]]}, {"k": "gk", "p": [["grp", 2, 8, {"k": "ring", "lab": ["?", "?"]}]]}, [{"k": "gk", "p": [["grp", 2, 8, {"k": "ring", "lab": ["8", "8"]}]]}, {"k": "gk", "p": [["eq", "1/2 of 16 = {b:8}", 44]]}]]
+  "keep": [{"k": "gk", "p": [["cu", [[14, "r"]], {"lab": "14 counters"}]]}, {"k": "gk", "p": [["grp", 2, 1, {"k": "ring", "lab": ["1", "1"]}], ["cu", [[14, "r"]], {"lab": "14 left to share"}]]}, {"k": "gk", "p": [["grp", 2, 7, {"k": "ring", "lab": ["?", "?"]}]]}, [{"k": "gk", "p": [["grp", 2, 7, {"k": "ring", "lab": ["7", "7"]}]]}, {"k": "gk", "p": [["eq", "1/2 of 14 = {b:7}", 44]]}]]
  },
  "exit-1": {
   "goal": "We find: the number when half of it is 6.",
@@ -400,13 +400,14 @@
    "The ones stay the same.",
    "34 + 20 = 54."
   ],
-  "answer": "34 + 20 = 54."
+  "answer": "34 + 20 = 54.",
+  "keep": [{"k": "gk", "p": [["b10", 0, 3, 4, {"a": [0, 2, 0]}], ["eq", "3 tens + 2 tens = 5 tens", 30]]}, {"k": "gk", "p": [["b10", 0, 3, 4, {"a": [0, 2, 0]}], ["eq", "5 tens and {r:4} ones", 30]]}, {"k": "gk", "p": [["nl", 30, 60, 1, {"j": [[34, 44, "+10", 0], [44, 54, "+10", 0]], "m": {"34": "r", "54": "b"}, "l": [30, 40, 50, 60]}], ["eq", "34 + 20 = {b:54}", 38]]}]
  },
  "warm-1": {
   "goal": "We find: how many sides the shape has.",
   "steps": [
    "Start at 1 side. Mark it.",
-   "Go round the shape. Count each side 1 time.",
+   "Go around the shape. Count each side 1 time.",
    "So the shape has 6 sides."
   ],
   "why": "A side is 1 straight line of the shape. We count each side 1 time.",
@@ -420,7 +421,7 @@
    "fp": "36zl0v",
    "see": [
     ["Look at the shape. Put a finger on 1 side.", {"k": "own", "marks": [["line", 34, 4.2, 94, 4.2, "r"], ["t", 64, 20, "1", "r", 30]], "crop": [-4, -4, 136, 120.4], "h": 300}],
-    ["Go round. Count each side: 1, 2, 3 ...", {"k": "own", "marks": [["line", 34, 4.2, 94, 4.2, "r"], ["t", 64, 20, "1", "r", 30], ["line", 94, 4.2, 124, 56.2, "r"], ["t", 94, 37, "2", "r", 30], ["line", 124, 56.2, 94, 108.2, "r"], ["t", 94, 76, "3", "r", 30]], "crop": [-4, -4, 136, 120.4], "h": 300}],
+    ["Go around. Count each side: 1, 2, 3 ...", {"k": "own", "marks": [["line", 34, 4.2, 94, 4.2, "r"], ["t", 64, 20, "1", "r", 30], ["line", 94, 4.2, 124, 56.2, "r"], ["t", 94, 37, "2", "r", 30], ["line", 124, 56.2, 94, 108.2, "r"], ["t", 94, 76, "3", "r", 30]], "crop": [-4, -4, 136, 120.4], "h": 300}],
     ["So go on to the end. Write how many sides.", {"k": "own", "marks": [["line", 34, 4.2, 94, 4.2, "r"], ["t", 64, 20, "1", "r", 30], ["line", 94, 4.2, 124, 56.2, "r"], ["t", 94, 37, "2", "r", 30], ["line", 124, 56.2, 94, 108.2, "r"], ["t", 94, 76, "3", "r", 30], ["t", 34, 76, "?", "b", 30]], "crop": [-4, -4, 136, 120.4], "h": 300}]
    ],
    "write": [
@@ -453,5 +454,21 @@
     ["So circle: are the groups equal?", [{"k": "own", "h": 150}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: how to color half of the circle.",
+  "steps": [
+   "Count the equal parts of the circle: 2.",
+   "One half is 1 of the 2 equal parts.",
+   "Color 1 part.",
+   "So 1 of the 2 equal parts is colored: one half."
+  ],
+  "why": "The circle has 2 equal parts, so 1 part is one half.",
+  "say": [
+   "Half is 1 of",
+   "2 equal parts.",
+   "I color 1 part."
+  ],
+  "answer": "Color 1 of the 2 equal parts."
  }
 }

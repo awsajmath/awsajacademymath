@@ -43,18 +43,18 @@
   {
    "id": "G2_Add_and_subtract_mass-exit-2",
    "n": 2,
-   "prompt": "Find the difference between 200 g and 500 g.",
+   "prompt": "Find the difference between 300 g and 700 g.",
    "kind": "number",
    "answer_line": "___ g",
-   "read_aloud": "Say: \"Find the difference between 200 g and 500 g.\"",
+   "read_aloud": "Say: \"Find the difference between 300 g and 700 g.\"",
    "ccss": "3.MD.A.2",
    "source_lesson": {
     "title": "Add and subtract mass",
     "url": "lessons/g2-add-and-subtract-mass/",
     "problem": "Exit 2"
    },
-   "answer": "300 g",
-   "answer_full": "300 g",
+   "answer": "400 g",
+   "answer_full": "400 g",
    "work": "<p class=\"frame\"><span class=\"box\"></span> g</p>",
    "boxes": 3,
    "teacher": {

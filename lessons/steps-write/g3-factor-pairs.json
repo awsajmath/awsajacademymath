@@ -137,7 +137,8 @@
    "2 and a half is not whole.",
    "So the answer is No."
   ],
-  "answer": "No. 2 and a half is not a whole number, so it is not a factor."
+  "answer": "No. 2 and a half is not a whole number, so it is not a factor.",
+  "keep": [0, 1, [{"k": "line", "lo": 0, "hi": 5, "step": 1, "lab": 1, "pts": [[2.5, "2 1/2", "r"]]}, {"k": "gk", "p": [["opt", ["Yes", "No"], {}]]}]]
  },
  "youdo-0": {
   "goal": "We find: a factor pair of 12 from the array.",
@@ -239,7 +240,8 @@
    "14 has 2. 21 has 2.",
    "16 has 3. It has the most."
   ],
-  "answer": "16 has the most factor pairs."
+  "answer": "16 has the most factor pairs.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["tbl", [["Number", "Factor pairs", "How many"], ["14", "1 × 14, 2 × 7", "2"], ["16", "1 × 16, 2 × 8, 4 × 4", "3"], ["21", "1 × 21, 3 × 7", "2"]], {"hl": []}]]}, {"k": "gk", "p": [["tbl", [["Number", "Factor pairs", "How many"], ["14", "1 × 14, 2 × 7", "2"], ["16", "1 × 16, 2 × 8, 4 × 4", "3"], ["21", "1 × 21, 3 × 7", "2"]], {"hl": [[2, 0], [2, 1], [2, 2]]}], ["eq", "{b:16} has the most: 3 pairs", 32]]}]
  },
  "youdo-6": {
   "goal": "We find: 3 ways for 36 children to stand in equal rows.",
@@ -257,7 +259,8 @@
    "3 rows of 12.",
    "4 rows of 9."
   ],
-  "answer": "36 children can stand in 2 rows of 18, 3 rows of 12 or 4 rows of 9."
+  "answer": "36 children can stand in 2 rows of 18, 3 rows of 12 or 4 rows of 9.",
+  "keep": [4, {"k": "gk", "p": [["arr", 2, 18], ["eq", "2 × {b:18} = 36", 36]]}, {"k": "gk", "p": [["arr", 3, 12], ["eq", "3 × {b:12} = 36", 36]]}, {"k": "gk", "p": [["arr", 4, 9], ["eq", "4 × {b:9} = 36", 36]]}, {"k": "gk", "p": [["row", ["arr", 2, 18], ["eq", "2 × {b:18}", 40], {"gap": 40}], ["row", ["arr", 3, 12], ["eq", "3 × {b:12}", 40], {"gap": 40}], ["row", ["arr", 4, 9], ["eq", "4 × {b:9}", 40], {"gap": 40}]]}]
  },
  "exit-0": {
   "goal": "We find: the missing numbers in 5 × ☐ = 35 and ☐ ÷ 4 = 8.",
@@ -310,7 +313,8 @@
    "always have more pairs.",
    "6 has 2 pairs. 7 has 1."
   ],
-  "answer": "Ali is wrong: 6 has 2 factor pairs, 7 has only 1."
+  "answer": "Ali is wrong: 6 has 2 factor pairs, 7 has only 1.",
+  "keep": [0, 1, {"k": "gk", "p": [["cu", [[7, "b"]]], ["cu", [[6, "r"]]], ["eq", "7 > 6", 36]]}, {"k": "gk", "p": [["tbl", [["Number", "Factor pairs", "How many"], ["6", "1 × 6, 2 × 3", "2"], ["7", "1 × 7", "1"]], {"hl": [[1, 2], [2, 2]]}], ["eq", "7 > 6, but {b:1 pair} < {b:2 pairs}", 30]]}]
  },
  "warm-1": {
   "goal": "We decide: is 2 fifths, 3 fifths or 2 thirds shaded?",

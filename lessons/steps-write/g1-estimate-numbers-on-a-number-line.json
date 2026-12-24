@@ -485,13 +485,13 @@
  "warm-2": {
   "goal": "We decide: which time the clock shows.",
   "steps": [
-   "The long hand points to 6. It has gone half way round: half past.",
+   "The long hand points to 6. It has gone half way around: half past.",
    "The short hand is halfway between 7 and 8. It has gone past 7.",
    "Half past 7: yes.",
    "Half past 6: no. The short hand is between 7 and 8, not 6 and 7.",
    "So circle half past 7."
   ],
-  "why": "Half way round is 30 minutes, so it is 30 minutes past 7.",
+  "why": "Half way around is 30 minutes, so it is 30 minutes past 7.",
   "say": [
    "The long hand is on 6.",
    "That means half past.",
@@ -520,5 +520,76 @@
     ["So find the shorter way. Circle the number that is closer.", [{"k": "own", "marks": [["ring", 370.8, 40, 32, 30], ["path", "M386.8 6Q406.4 -28 426.0 6", "r"], ["path", "M34.0 6Q53.6 -28 73.2 6", "b"], ["path", "M73.2 6Q92.80000000000001 -28 112.4 6", "b"], ["path", "M112.4 6Q132.0 -28 151.60000000000002 6", "b"], ["path", "M151.60000000000002 6Q171.20000000000002 -28 190.8 6", "b"], ["path", "M190.8 6Q210.4 -28 230.0 6", "b"], ["path", "M230.0 6Q249.60000000000002 -28 269.20000000000005 6", "b"], ["path", "M269.20000000000005 6Q288.80000000000007 -28 308.40000000000003 6", "b"], ["path", "M308.40000000000003 6Q328.0 -28 347.6 6", "b"], ["path", "M347.6 6Q367.20000000000005 -28 386.8 6", "b"]], "crop": [0, -30, 460, 108]}, {"k": "cards", "items": ["0", "10"]}]]
    ]
   }
+ },
+ "youdo-10": {
+  "goal": "We decide: does the arrow show 85?",
+  "steps": [
+   "85 is between 80 and 90.",
+   "The arrow is between 70 and 80.",
+   "The arrow is halfway between 70 and 80.",
+   "So the arrow is not on 85. Circle False. It is about 75."
+  ],
+  "why": "85 is between 80 and 90, but the arrow is between 70 and 80.",
+  "say": [
+   "Find the two 10s.",
+   "The arrow is halfway.",
+   "It is about 75."
+  ],
+  "answer": "Circle False. It is about 75.",
+  "pic": {"fp": "iff7qf", "make": [["Make a paper number line from 0 to 100. Put a peg on 85.", {"k": "line", "lo": 0, "hi": 100, "step": 10, "lab": 1, "pts": [[85, "85", "g"]]}], ["Put your peg on 85 on the card too. Is the arrow in the same place?", {"k": "own", "marks": [["dot", 571.2, 88, "g"], ["t", 571.2, 58, "85", "g", 22]]}], ["Make a paper strip from 70 to 80. Fold it in half.", {"k": "line", "lo": 70, "hi": 80, "step": 1, "lab": [70, 80], "half": 75, "pts": [[75, "?", "r"]]}]], "see": [["Read what Khalid says. Find the arrow.", {"k": "own", "marks": [["ring", 490.0, 8, 36, 74]]}], ["The arrow is between 70 and 80.", {"k": "own", "marks": [["ring", 455.4, 107, 42, 34], ["ring", 518.6, 107, 42, 34]]}], ["85 is between 80 and 90. Is the arrow there?", {"k": "own", "marks": [["ring", 518.6, 107, 42, 34], ["ring", 581.8, 107, 42, 34], ["line", 571.2, 58, 571.2, 98, "g"], ["t", 571.2, 44, "85", "g", 22]]}], ["Look closer. The arrow is halfway between 70 and 80.", {"k": "own", "marks": [["path", "M476.4 98H508.0", "r"], ["path", "M508.0 98H539.6", "b"]], "crop": [436, 0, 144, 142], "h": 300}], ["So circle True or False. Then write the number halfway.", [{"k": "own", "marks": [["path", "M476.4 98H508.0", "r"], ["path", "M508.0 98H539.6", "b"]], "crop": [436, 0, 144, 142], "h": 170}, {"k": "gk", "p": [["opt", ["True", "False"]], ["eq", "It is about [?]", 36]]}]]]},
+  "fill": [
+   "75"
+  ]
+ },
+ "youdo-11": {
+  "goal": "We find: about what number the arrow points to.",
+  "steps": [
+   "The arrow is between 80 and 90.",
+   "The arrow is right on halfway.",
+   "Half of 10 is 5.",
+   "So it is about 85."
+  ],
+  "why": "80 + 5 = 85, the number halfway between 80 and 90.",
+  "say": [
+   "It is between 80 and 90.",
+   "It is right on halfway.",
+   "It is about 85."
+  ],
+  "answer": "It is about 85."
+ },
+ "youdo-12": {
+  "goal": "We decide: where 82, 59 and 71 go on the number line.",
+  "steps": [
+   "82 is between 80 and 90, before halfway.",
+   "59 is between 50 and 60, after halfway.",
+   "71 is between 70 and 80, before halfway.",
+   "So draw 82 near 80, 59 near 60, 71 near 70."
+  ],
+  "why": "Find the 2 marks each number is between. Then use halfway.",
+  "say": [
+   "Find the 2 marks.",
+   "Before or after halfway?",
+   "Draw the arrows."
+  ],
+  "answer": "Draw 82 near 80, 59 near 60, 71 near 70.",
+  "pic": {"fp": "1b3k2r5", "first": true, "make": [["Use a number line from 0 to 100. Each jump is 10.", {"k": "own", "crop": [0, -20, 700, 148]}], ["Put a finger on 80 and on 90. 82 is between them.", {"k": "own", "marks": [["ring", 517.6, 90, 44, 32], ["ring", 580.8000000000001, 90, 44, 32]], "crop": [0, -20, 700, 148]}], ["Look close at 80 to 90. Put a counter on 82.", [{"k": "own", "marks": [["fill", 539.6, 60, 63.2, 24, "y"]], "crop": [0, -20, 700, 148]}, {"k": "line", "lo": 80, "hi": 90, "step": 1, "lab": [80, 90], "half": 85, "pts": [[82, "82", "r"]]}]], ["Now find the 2 marks for 59 and the 2 marks for 71.", {"k": "own", "marks": [["ring", 328.0, 90, 44, 32], ["ring", 391.20000000000005, 90, 44, 32], ["ring", 454.40000000000003, 90, 44, 32], ["ring", 517.6, 90, 44, 32]], "crop": [0, -20, 700, 148]}]], "see": [["Read the numbers. Seventy-one is 71.", [{"k": "own", "crop": [0, -20, 700, 148]}, {"k": "cards", "items": ["82", "59", "71"]}]], ["82 is between 80 and 90. Is it before or after halfway?", [{"k": "own", "marks": [["fill", 539.6, 60, 63.2, 24, "y"]], "crop": [0, -20, 700, 148]}, {"k": "line", "lo": 80, "hi": 90, "step": 1, "lab": [80, 90], "half": 85}]], ["59 is between 50 and 60. Is it before or after halfway?", [{"k": "own", "marks": [["fill", 350.0, 60, 63.2, 24, "y"]], "crop": [0, -20, 700, 148]}, {"k": "line", "lo": 50, "hi": 60, "step": 1, "lab": [50, 60], "half": 55}]], ["71 is between 70 and 80. Is it before or after halfway?", [{"k": "own", "marks": [["fill", 476.40000000000003, 60, 63.2, 24, "y"]], "crop": [0, -20, 700, 148]}, {"k": "line", "lo": 70, "hi": 80, "step": 1, "lab": [70, 80], "half": 75}]], ["So draw 1 arrow for each number.", [{"k": "own", "crop": [0, -20, 700, 148]}, {"k": "cards", "items": ["82", "59", "71"]}]]], "write": [[{"k": "own", "marks": [["arrow", 552.24, 12, 552.24, 58, "r"], ["t", 552.24, 0, "82", "r", 28]], "crop": [0, -20, 700, 148]}, {"k": "line", "lo": 80, "hi": 90, "step": 1, "lab": [80, 90], "half": 85, "pts": [[82, "82", "r"]]}], [{"k": "own", "marks": [["arrow", 552.24, 12, 552.24, 58, "r"], ["t", 552.24, 0, "82", "r", 28], ["arrow", 406.88, 12, 406.88, 58, "r"], ["t", 406.88, 0, "59", "r", 28]], "crop": [0, -20, 700, 148]}, {"k": "line", "lo": 50, "hi": 60, "step": 1, "lab": [50, 60], "half": 55, "pts": [[59, "59", "r"]]}], [{"k": "own", "marks": [["arrow", 552.24, 12, 552.24, 58, "r"], ["t", 552.24, 0, "82", "r", 28], ["arrow", 406.88, 12, 406.88, 58, "r"], ["t", 406.88, 0, "59", "r", 28], ["arrow", 482.72, 12, 482.72, 58, "r"], ["t", 482.72, 0, "71", "r", 28]], "crop": [0, -20, 700, 148]}, {"k": "line", "lo": 70, "hi": 80, "step": 1, "lab": [70, 80], "half": 75, "pts": [[71, "71", "r"]]}], {"k": "own", "marks": [["arrow", 552.24, 12, 552.24, 58, "b"], ["t", 552.24, 0, "82", "b", 28], ["arrow", 406.88, 12, 406.88, 58, "b"], ["t", 406.88, 0, "59", "b", 28], ["arrow", 482.72, 12, 482.72, 58, "b"], ["t", 482.72, 0, "71", "b", 28]], "crop": [0, -20, 700, 148]}]}
+ },
+ "youdo-13": {
+  "goal": "We decide: who is right, Ali or Sara?",
+  "steps": [
+   "The arrow is between 10 and 20.",
+   "Halfway is 15.",
+   "The arrow is before halfway.",
+   "So circle Sara. The arrow is closer to 10."
+  ],
+  "why": "Before halfway means closer to the 10 before it, so 12 fits.",
+  "say": [
+   "Halfway is 15.",
+   "The arrow is before halfway.",
+   "Sara is right."
+  ],
+  "answer": "Sara is right. The arrow is closer to 10.",
+  "pic": {"fp": "kpd6v9", "make": [["Make a paper strip from 10 to 20.", {"k": "line", "lo": 10, "hi": 20, "step": 1, "lab": [10, 20]}], ["Fold it in half. The fold is 15.", {"k": "line", "lo": 10, "hi": 20, "step": 1, "lab": [10, 20], "half": 15, "pts": [[15, "15", "r"]]}], ["Put a peg on 12 and a peg on 18.", {"k": "line", "lo": 10, "hi": 20, "step": 1, "lab": [10, 20], "half": 15, "pts": [[12, "Sara 12", "g"], [18, "Ali 18", "b"]]}], ["Look at the card's arrow. Which peg is like it?", [{"k": "own", "crop": [57, 0, 144, 142], "h": 170}, {"k": "line", "lo": 10, "hi": 20, "step": 1, "lab": [10, 20], "half": 15, "pts": [[12, "Sara 12", "g"], [18, "Ali 18", "b"]]}]]], "see": [["Read what Ali and Sara say. Find the arrow.", {"k": "own", "marks": [["ring", 91.8, 8, 36, 74]]}], ["The arrow is between 10 and 20.", {"k": "own", "marks": [["ring", 76.2, 107, 42, 34], ["ring", 139.4, 107, 42, 34]]}], ["Halfway between 10 and 20 is 15. Mark it.", {"k": "own", "marks": [["line", 128.8, 66, 128.8, 104, "r"], ["t", 128.8, 122, "15", "r", 32]], "crop": [57, 0, 144, 142], "h": 300}], ["Is the arrow before 15 or past 15?", "="], ["So circle the name. Write the 10 that is closer.", [{"k": "own", "marks": [["line", 128.8, 66, 128.8, 104, "r"], ["t", 128.8, 122, "15", "r", 26]], "crop": [57, 0, 144, 142], "h": 235}, {"k": "gk", "p": [["opt", ["Ali", "Sara"]], ["eq", "closer to [?]", 34]]}]]], "first": true, "write": [{"k": "own", "marks": [["ring", 76.2, 107, 42, 34], ["ring", 139.4, 107, 42, 34]]}, {"k": "own", "marks": [["line", 128.8, 66, 128.8, 104, "r"], ["t", 128.8, 122, "15", "r", 32]], "crop": [57, 0, 144, 142], "h": 300}, {"k": "own", "marks": [["line", 128.8, 66, 128.8, 104, "r"], ["t", 128.8, 122, "15", "r", 32]], "crop": [57, 0, 144, 142], "h": 300}, [{"k": "own", "marks": [["line", 128.8, 66, 128.8, 104, "r"], ["t", 128.8, 122, "15", "r", 26]], "crop": [57, 0, 144, 142], "h": 235}, {"k": "gk", "p": [["opt", ["Ali", "Sara"]], ["eq", "closer to {b:10}", 34]]}]]},
+  "ask": "Ali says: “The arrow is on 18.” Sara says: “The arrow is on 12.” // Who is right? Circle the name. {Ali|*Sara} The arrow is closer to [10]."
  }
 }

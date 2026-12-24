@@ -280,16 +280,17 @@
  "warm-2": {
   "goal": "We find: 47 rounded to the nearest 10.",
   "steps": [
-   "47 is between 40 and 50.",
-   "Mark halfway: 45.",
-   "47 is after halfway.",
-   "47 is nearer 50 than 40.",
+   "Circle the tens digit: 4.",
+   "Underline its neighbor: 7. The neighbor decides.",
+   "Look at 7. Is it 4 or less, or 5 or more? || 7 is 5 or more. Up the score.",
+   "4 tens and 1 more is how many? || 5 tens.",
+   "The digit to the right of the tens becomes 0.",
    "So 47 rounds to 50."
   ],
   "why": "47 is after halfway, 45, so it is nearer 50.",
   "say": [
-   "47 is between 40 and 50.",
-   "It is after halfway.",
+   "7 is 5 or more.",
+   "Up the score.",
    "47 rounds to 50."
   ],
   "answer": "47 rounds to 50."
@@ -371,7 +372,8 @@
    "The hundreds decide.",
    "6, 7, 8 or 9."
   ],
-  "answer": "The digit can be 6, 7, 8 or 9 (4,638, 4,738, 4,838 or 4,938)."
+  "answer": "The digit can be 6, 7, 8 or 9 (4,638, 4,738, 4,838 or 4,938).",
+  "keep": [0, 3, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["4", "6", "3", "2"], ["4", "6", "3", "8"]], {"names": ["", ""], "hl": 3}], ["eq", "4,638 > 4,632  Yes", 30]]}, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["4", "6", "3", "2"], ["4", "5", "3", "8"]], {"names": ["", ""], "hl": 1}], ["eq", "4,538 < 4,632  No", 30]]}, {"k": "gk", "p": [["row", ["col", ["eq", "4,632 < {b:4,638}", 36], ["eq", "4,632 < {b:4,838}", 36]], ["col", ["eq", "4,632 < {b:4,738}", 36], ["eq", "4,632 < {b:4,938}", 36]], {"gap": 50}]]}]
  },
  "youdo-7": {
   "goal": "We find: the greatest number with the cards 1, 4, 5 and 7.",
@@ -420,7 +422,8 @@
    "4 tens is more.",
    "145 > 129."
   ],
-  "answer": "145 > 129: 145 is greater than 129."
+  "answer": "145 > 129: 145 is greater than 129.",
+  "keep": [-1, -1, -1, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["1", "4", "5"], ["1", "2", "9"]], {"names": ["", ""], "hl": 1}], ["eq", "145 {b:>} 129", 44]]}]
  },
  "warm-0": {
   "goal": "We find: 46 + 37 = .",

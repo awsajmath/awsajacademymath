@@ -1,0 +1,499 @@
+{
+ "id": "K_Patterns_with_2D_and_3D_shapes",
+ "module": "k_patterns_with_2d_and_3d_shapes",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Draw a pattern: triangle, circle, rectangle. Then it repeats.\", svg=prow([], blanks=6, s=52, gap=10), a=\"triangle, circle, rectangle, triangle, circle, rectangle\", notes=\"Partner A draws the first 3 shapes. Partner B draws the next 3: the same shapes in the same order.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;patternmaker&quot;, &quot;pattern&quot;: &quot;ABC&quot;, &quot;items&quot;: &quot;shapes&quot;, &quot;blanks&quot;: 2}, {&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;triangle&quot;, &quot;circle&quot;, &quot;rectangle&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we draw a pattern.</p><h4>Teaching point</h4><p>triangle, circle, rectangle is the unit; we draw it 2 times.</p><h4>How to do it</h4><ol><li>Draw triangle, circle, rectangle.</li><li>Draw them again in the same order.</li></ol><h4>ELL access</h4><p>Students say: “Triangle, circle, rectangle / *repeats*. | Triangle, circle, rectangle, / [triangle], [circle], [rectangle].” Partners say each shape as they draw.</p><h4>Tier 2-3 access</h4><p>Smaller: draw triangle, circle, triangle, circle first. Then the 3-shape pattern.</p><h4>Watch for</h4><p>Changing the order. Response: “Say the pattern. What comes first?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;patternmaker&quot;, &quot;pattern&quot;: &quot;ABC&quot;, &quot;items&quot;: &quot;shapes&quot;, &quot;blanks&quot;: 3}, {&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;triangle&quot;, &quot;circle&quot;, &quot;rectangle&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Lay a triangle, a circle and a rectangle card.</li><li>Lay the same 3 cards again in the same order.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;triangle&quot;, &quot;circle&quot;, &quot;rectangle&quot;]}]\"></div><h5>Visual</h5><ol><li>Draw the 3 shapes.</li><li>Draw them again in the same order.</li></ol><h5>Teacher words</h5><p>“A pattern repeats the same shapes in the same order.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;patternmaker&quot;, &quot;pattern&quot;: &quot;ABC&quot;, &quot;items&quot;: &quot;shapes&quot;, &quot;blanks&quot;: 3}, {&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;triangle&quot;, &quot;circle&quot;, &quot;rectangle&quot;]}, {&quot;k&quot;: &quot;patternmaker&quot;, &quot;pattern&quot;: &quot;ABC&quot;, &quot;items&quot;: &quot;colors&quot;, &quot;blanks&quot;: 3}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;build&quot;, &quot;prompt&quot;: &quot;Use shape blocks to make the pattern triangle, circle, rectangle, then repeat it.&quot;, &quot;correct_when&quot;: &quot;Builds it: triangle, circle, rectangle, triangle, circle, rectangle&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;patternmaker&quot;, &quot;pattern&quot;: &quot;ABC&quot;, &quot;items&quot;: &quot;shapes&quot;, &quot;blanks&quot;: 3}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: a pattern that repeats triangle, circle, rectangle.",
+    "steps": [
+     "Draw triangle, circle, rectangle.",
+     "Start again with the first shape. Keep the order.",
+     "So draw triangle, circle, rectangle, triangle, circle, rectangle."
+    ],
+    "why": "The same part comes again in the same order.",
+    "say": [
+     "Triangle, circle, rectangle.",
+     "Say it again.",
+     "The order stays the same."
+    ],
+    "answer": "The pattern is triangle, circle, rectangle, triangle, circle, rectangle.",
+    "pic": {
+     "make": [
+      [
+       "Take 3 shape cards: triangle, circle, rectangle.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "row",
+          [
+           "sh",
+           "triangle",
+           {
+            "c": "g",
+            "z": 90
+           }
+          ],
+          [
+           "sh",
+           "circle",
+           {
+            "c": "b",
+            "z": 90
+           }
+          ],
+          [
+           "sh",
+           "rectangle",
+           {
+            "c": "p",
+            "z": 90
+           }
+          ],
+          {
+           "gap": 30
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "Lay them in the first 3 boxes. Keep the order.",
+       {
+        "k": "own",
+        "crop": [
+         -6,
+         -6,
+         434,
+         74
+        ],
+        "marks": [
+         [
+          "path",
+          "M31,11 L51,47 L11,47 Z",
+          "g"
+         ],
+         [
+          "path",
+          "M85,31 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 Z",
+          "b"
+         ],
+         [
+          "path",
+          "M153,19 h44 v24 h-44 Z",
+          "p"
+         ]
+        ]
+       }
+      ],
+      [
+       "Take the same 3 cards again. Which one goes first?",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -6,
+          -6,
+          434,
+          74
+         ],
+         "marks": [
+          [
+           "path",
+           "M31,11 L51,47 L11,47 Z",
+           "g"
+          ],
+          [
+           "path",
+           "M85,31 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 Z",
+           "b"
+          ],
+          [
+           "path",
+           "M153,19 h44 v24 h-44 Z",
+           "p"
+          ],
+          [
+           "t",
+           247,
+           31,
+           "?",
+           "r",
+           34
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "sh",
+            "circle",
+            {
+             "c": "b",
+             "z": 90
+            }
+           ],
+           [
+            "sh",
+            "triangle",
+            {
+             "c": "g",
+             "z": 90
+            }
+           ],
+           [
+            "sh",
+            "rectangle",
+            {
+             "c": "p",
+             "z": 90
+            }
+           ],
+           {
+            "gap": 30
+           }
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "The part is triangle, circle, rectangle. There are 6 boxes.",
+       [
+        {
+         "k": "gk",
+         "p": [
+          [
+           "row",
+           [
+            "sh",
+            "triangle",
+            {
+             "c": "g",
+             "z": 90
+            }
+           ],
+           [
+            "sh",
+            "circle",
+            {
+             "c": "b",
+             "z": 90
+            }
+           ],
+           [
+            "sh",
+            "rectangle",
+            {
+             "c": "p",
+             "z": 90
+            }
+           ],
+           {
+            "gap": 30
+           }
+          ]
+         ]
+        },
+        {
+         "k": "own",
+         "crop": [
+          -6,
+          -6,
+          434,
+          74
+         ]
+        }
+       ]
+      ],
+      [
+       "Draw the part in the first 3 boxes: triangle, circle, rectangle.",
+       {
+        "k": "own",
+        "crop": [
+         -6,
+         -6,
+         434,
+         74
+        ],
+        "marks": [
+         [
+          "path",
+          "M31,11 L51,47 L11,47 Z",
+          "g"
+         ],
+         [
+          "path",
+          "M85,31 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 Z",
+          "b"
+         ],
+         [
+          "path",
+          "M153,19 h44 v24 h-44 Z",
+          "p"
+         ]
+        ]
+       }
+      ],
+      [
+       "Put a ring around the part. Now it starts again.",
+       {
+        "k": "own",
+        "crop": [
+         -6,
+         -6,
+         434,
+         74
+        ],
+        "marks": [
+         [
+          "path",
+          "M31,11 L51,47 L11,47 Z",
+          "g"
+         ],
+         [
+          "path",
+          "M85,31 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 Z",
+          "b"
+         ],
+         [
+          "path",
+          "M153,19 h44 v24 h-44 Z",
+          "p"
+         ],
+         [
+          "path",
+          "M-2,-3 h210 v68 h-210 Z",
+          "g"
+         ]
+        ]
+       }
+      ],
+      [
+       "Point to box 4. Which shape starts the part?",
+       {
+        "k": "own",
+        "crop": [
+         -6,
+         -6,
+         434,
+         74
+        ],
+        "marks": [
+         [
+          "path",
+          "M31,11 L51,47 L11,47 Z",
+          "g"
+         ],
+         [
+          "path",
+          "M85,31 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 Z",
+          "b"
+         ],
+         [
+          "path",
+          "M153,19 h44 v24 h-44 Z",
+          "p"
+         ],
+         [
+          "path",
+          "M-2,-3 h210 v68 h-210 Z",
+          "g"
+         ],
+         [
+          "t",
+          247,
+          31,
+          "?",
+          "r",
+          34
+         ]
+        ]
+       }
+      ],
+      [
+       "So draw the same part again in the last 3 boxes.",
+       {
+        "k": "own",
+        "crop": [
+         -6,
+         -6,
+         434,
+         74
+        ],
+        "marks": [
+         [
+          "path",
+          "M31,11 L51,47 L11,47 Z",
+          "g"
+         ],
+         [
+          "path",
+          "M85,31 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 Z",
+          "b"
+         ],
+         [
+          "path",
+          "M153,19 h44 v24 h-44 Z",
+          "p"
+         ],
+         [
+          "path",
+          "M-2,-3 h210 v68 h-210 Z",
+          "g"
+         ],
+         [
+          "t",
+          247,
+          31,
+          "?",
+          "r",
+          34
+         ],
+         [
+          "t",
+          319,
+          31,
+          "?",
+          "r",
+          34
+         ],
+         [
+          "t",
+          391,
+          31,
+          "?",
+          "r",
+          34
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "crop": [
+        -6,
+        -6,
+        434,
+        74
+       ],
+       "marks": [
+        [
+         "path",
+         "M31,11 L51,47 L11,47 Z",
+         "g"
+        ],
+        [
+         "path",
+         "M85,31 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 Z",
+         "b"
+        ],
+        [
+         "path",
+         "M153,19 h44 v24 h-44 Z",
+         "p"
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -6,
+        -6,
+        434,
+        74
+       ],
+       "marks": [
+        [
+         "path",
+         "M31,11 L51,47 L11,47 Z",
+         "g"
+        ],
+        [
+         "path",
+         "M85,31 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 Z",
+         "b"
+        ],
+        [
+         "path",
+         "M153,19 h44 v24 h-44 Z",
+         "p"
+        ],
+        [
+         "path",
+         "M-2,-3 h210 v68 h-210 Z",
+         "g"
+        ]
+       ]
+      },
+      {
+       "k": "own",
+       "crop": [
+        -6,
+        -6,
+        434,
+        74
+       ],
+       "marks": [
+        [
+         "path",
+         "M31,11 L51,47 L11,47 Z",
+         "g"
+        ],
+        [
+         "path",
+         "M85,31 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 Z",
+         "b"
+        ],
+        [
+         "path",
+         "M153,19 h44 v24 h-44 Z",
+         "p"
+        ],
+        [
+         "path",
+         "M-2,-3 h210 v68 h-210 Z",
+         "g"
+        ],
+        [
+         "path",
+         "M247,11 L267,47 L227,47 Z",
+         "g"
+        ],
+        [
+         "path",
+         "M301,31 a18,18 0 1,0 36,0 a18,18 0 1,0 -36,0 Z",
+         "b"
+        ],
+        [
+         "path",
+         "M369,19 h44 v24 h-44 Z",
+         "p"
+        ]
+       ]
+      }
+     ],
+     "fp": "169oma3"
+    }
+   },
+   "g3": {
+    "say": "Now try this one on your own.",
+    "ask": "Can you draw a pattern: triangle, circle, rectangle?",
+    "right": "triangle, circle, rectangle, triangle, circle, rectangle",
+    "mistake": "Guesses without looking at the picture."
+   },
+   "materials": "6 shape cards (2 triangles, 2 circles, 2 rectangles)"
+  }
+ ]
+}

@@ -332,7 +332,7 @@ _add_support(L, {
         _S(["Build cube towers of 4.", "Count them in 4s: 4, 8, 12, 16."], ["Number line 0 to 20: jump 4 each time.", "After 12 comes 16."], "“Add 4 each time.”", [NL4(4)]),
         _S(["Put 6 counters in one ten frame and 6 in another.", "Move 4 to fill the first frame: 10 and 2. 12."], ["Draw 6 dots and 6 more dots. Count all: 12."], "“Double means the same again.”",
            [{"k": "tenframe", "count": 6, "count2": 6, "frames": 2}]),
-        _S(["Put 4 counters on each of 3 plates.", "Touch each plate: 1, 2, 3 groups."], ["Draw a ring round each group.", "Count the rings: 3."], "“Count the groups, not the counters.”",
+        _S(["Put 4 counters on each of 3 plates.", "Touch each plate: 1, 2, 3 groups."], ["Draw a ring around each group.", "Count the rings: 3."], "“Count the groups, not the counters.”",
            [{"k": "equalgroups", "groups": 3, "each": 4}]),
     ],
     "ido": [_groups(8), _dd(7)],
@@ -370,7 +370,7 @@ L["warm4_guides"] = [
     _gd(intro="Box 3: we count dirhams.", steps=["50.", "60.", "61, 62, 63."], point="Start with the coin worth the most, then count on.", ell="Frame: “There are ___ dirhams.”",
         tier2="Use play coins.", watch="Writing 5 (coins). Response: “What is each coin worth?”", tools=[{"k": "coins", "coins": [50, 10, 1, 1, 1]}],
         support=_S(["Lay out play coins 50, 10, 1, 1, 1.", "Count on: 50, 60, 61, 62, 63."], ["Write the count under each coin."], "“Start with the biggest coin.”", [{"k": "coins", "coins": [50, 10, 1, 1, 1]}])),
-    _gd(intro="Box 4: we count the sides.", steps=["Put a dot on one side.", "Count round: 8.", "8 sides."], point="Marking the first side stops us counting a side twice.", ell="Frame: “The shape has ___ sides.”",
+    _gd(intro="Box 4: we count the sides.", steps=["Put a dot on one side.", "Count around: 8.", "8 sides."], point="Marking the first side stops us counting a side twice.", ell="Frame: “The shape has ___ sides.”",
         tier2="Trace each side with a finger.", watch="Writing 7 or 9. Response: “Start at the dot.”", tools=[{"k": "shapes2d", "shape": "octagon", "show": ["sides"]}],
         support=_S(["Make the shape with 8 straws.", "Count the straws: 8."], ["Draw the shape. Number each side 1 to 8."], "“Each straw is one side.”", [{"k": "shapes2d", "shape": "octagon", "show": ["sides"]}])),
 ]

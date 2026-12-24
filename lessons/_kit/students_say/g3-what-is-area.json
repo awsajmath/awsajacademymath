@@ -28,6 +28,8 @@
   "5c875bcfb3": "I count the *squares* / in A and B. | A = [10], B = [9]. / [A] has the greater area.",
   "c98d52bd6b": "5 rows of 4 / and 4 rows of [5] / are the *same array*. | 5 × 4 = 4 × [5]. / Both are [20].",
   "af6e210e59": "I count *row by row*. / 3 rows of 5. | 5, 10, [15]. / The area is / [15] square units.",
-  "21d869f375": "I count only / the *shaded* squares, / row by row. | 2 + 4 + 7 = [13]. / 6 + 4 + 3 = [13]. / [13] + [13] = [26] square units."
+  "21d869f375": "I count only / the *shaded* squares, / row by row. | 2 + 4 + 7 = [13]. / 6 + 4 + 3 = [13]. / [13] + [13] = [26] square units.",
+  "c3570ef89c": "I count the *squares* / in each shape. | Shape [c] has an area / of 7 square units.",
+  "800eefc959": "I count the *squares* / in A, then B. | A = [12], B = [10]. / A [>] B."
  }
 }

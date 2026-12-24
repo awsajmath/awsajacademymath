@@ -1,0 +1,90 @@
+{
+ "id": "G5_Endofyear_investigation_projects",
+ "module": "g5_endofyear_investigation_projects",
+ "answers3": {
+  "ask": "What fraction is 4 out of 24?",
+  "mistake": "Writes 1/4: uses the 4 students as the denominator."
+ },
+ "new": {
+  "youdo-6": {
+   "item": "dict(stars=3, prompt=\"24 students chose a fruit. 4 chose apples. What fraction chose apples?\", work=fr(\"{B}\"), a=\"1/6\")",
+   "num": {
+    "20": "24",
+    "5": "4",
+    "4": "6",
+    "15": "20"
+   },
+   "text": [
+    [
+     "a fourth",
+     "a sixth"
+    ],
+    [
+     "1 fourth",
+     "1 sixth"
+    ],
+    [
+     "one fourth",
+     "one sixth"
+    ],
+    [
+     "four times",
+     "six times"
+    ],
+    [
+     "fives",
+     "fours"
+    ],
+    [
+     "chose a color",
+     "chose a fruit"
+    ],
+    [
+     "chose red",
+     "chose apples"
+    ],
+    [
+     "5 red out of 20 students",
+     "4 apples out of 24 students"
+    ],
+    [
+     "a red group",
+     "an apple group"
+    ],
+    [
+     "1 fourth of 20",
+     "1 sixth of 24"
+    ]
+   ],
+   "fix": [
+    [
+     "[\"r\", \"b\", \"b\", \"b\"]",
+     "[\"r\", \"b\", \"b\", \"b\", \"b\", \"b\"]"
+    ],
+    [
+     "[&quot;r&quot;, &quot;b&quot;, &quot;b&quot;, &quot;b&quot;]",
+     "[&quot;r&quot;, &quot;b&quot;, &quot;b&quot;, &quot;b&quot;, &quot;b&quot;, &quot;b&quot;]"
+    ],
+    [
+     "Note it.",
+     "Response: “How many groups of 4 are in 24?”"
+    ]
+   ],
+   "like": "exit-1",
+   "materials": "24 counters",
+   "sections": {
+    "Tier 2-3 access": "Smaller: 4 out of 8 first (1 half). Then 4 out of 24.",
+    "This shows": [
+     "If stuck",
+     "Reteach the prerequisite: put 24 counters in groups of 4. Count the groups: 6 equal parts."
+    ]
+   },
+   "g3": {
+    "say": "In this problem we find a fraction of a total.",
+    "ask": "How many groups of 4 are in 24?",
+    "right": "1/6",
+    "mistake": "Writes 1/4: uses the 4 children as the denominator."
+   }
+  }
+ }
+}

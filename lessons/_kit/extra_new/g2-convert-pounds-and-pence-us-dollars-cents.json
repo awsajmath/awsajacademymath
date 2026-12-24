@@ -1,0 +1,410 @@
+{
+ "id": "G2_Convert_pounds_and_pence",
+ "module": "g2_convert_pounds_and_pence",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Yousef says: “QR 6 and 2 dh = 62 dh.” True or false? Explain.\", work=TF + fr(\"QR 6 and 2 dh = {B} dh\") + fr(\"I know because ___.\") + lines(1),\n a=\"False. QR 6 is 600 dh, so it is 602 dh.\", notes=\"QR 6 is 600 dh, not 60. 600 + 2 = 602 dh. False.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 602, &quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we check Yousef.</p><h4>Teaching point</h4><p>QR 6 is 600 dh, so QR 6 and 2 dh is 602 dh: false.</p><h4>How to do it</h4><ol><li>QR 6 = 600 dh.</li><li>600 + 2 = 602.</li><li>False.</li></ol><h4>ELL access</h4><p>Students say: “QR 6 is *600 dh*. | QR 6 and 2 dh / is [602] dh, not 62. / It is [false].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: QR 6 is how many dirhams? Then ask, true or false, 62 dh?</p><h4>Watch for</h4><p>Saying true. Response: “How many dirhams is QR 6?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 602, &quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;coins&quot;, &quot;bills&quot;: [1, 1, 1, 1, 1, 1], &quot;coins&quot;: [], &quot;grade&quot;: &quot;Grade 2&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put 1 hundreds counter on an H T O chart for each riyal.</li><li>Put 2 ones counters for 2 dh.</li><li>Read the chart.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}]\"></div><h5>Visual</h5><ol><li>Draw a part-whole model.</li><li>Write QR 6 in dh in one part.</li><li>Write 2 dh in the other part.</li><li>Add the parts for the whole.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [&quot;?&quot;, 2], &quot;answers&quot;: [602, 600]}]\"></div><h5>Teacher words</h5><p>“QR 1 is 100 dh, so QR 6 is 600 dh. Then we add the 2 dh.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;bills&quot;: [1, 1, 1, 1, 1, 1], &quot;coins&quot;: [], &quot;grade&quot;: &quot;Grade 2&quot;}, {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 602, &quot;cols&quot;: [&quot;H&quot;, &quot;T&quot;, &quot;O&quot;]}, {&quot;k&quot;: &quot;doublenumberline&quot;, &quot;top&quot;: {&quot;from&quot;: 0, &quot;to&quot;: 7, &quot;step&quot;: 1, &quot;label&quot;: &quot;QR&quot;}, &quot;bottom&quot;: {&quot;from&quot;: 0, &quot;to&quot;: 700, &quot;step&quot;: 100, &quot;label&quot;: &quot;dh&quot;}, &quot;pairs&quot;: [[6, 600]]}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Show true or false.&quot;, &quot;choices&quot;: [&quot;true&quot;, &quot;false&quot;], &quot;answer&quot;: &quot;false&quot;, &quot;correct_when&quot;: &quot;Shows false: False. QR 6 is 600 dh, so it is 602 dh.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;coins&quot;, &quot;bills&quot;: [1, 1, 1, 1, 1, 1], &quot;coins&quot;: [], &quot;grade&quot;: &quot;Grade 2&quot;}, &quot;pics&quot;: {&quot;true&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M18 52 L42 76 L84 26\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;false&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M24 24 L76 76 M76 24 L24 76\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is QR 6 and 2 dh equal to 62 dh?",
+    "steps": [
+     "QR 1 is 100 dh, so QR 6 is 600 dh.",
+     "600 + 2 = 602.",
+     "QR 6 and 2 dh = 602 dh, not 62 dh.",
+     "So circle False. QR 6 and 2 dh = 602 dh."
+    ],
+    "why": "QR 6 is 600 dh, not 60 dh.",
+    "say": [
+     "QR 6 is 600 dh.",
+     "Add 2: 602.",
+     "It is false."
+    ],
+    "answer": "False. QR 6 and 2 dh = 602 dh.",
+    "ask": "Yousef says: “QR 6 and 2 dh = 62 dh.” {True|*False} // QR 6 and 2 dh = [602] dh   I know because [QR 6 is 600 dh].",
+    "pic": {
+     "fp": "kd9yh2",
+     "first": true,
+     "make": [
+      [
+       "Take 6 notes of QR 1 and 2 coins of 1 dh.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "mon",
+          [
+           "n1",
+           "n1",
+           "n1"
+          ],
+          {}
+         ],
+         [
+          "mon",
+          [
+           "n1",
+           "n1",
+           "n1",
+           "c1",
+           "c1"
+          ],
+          {}
+         ]
+        ]
+       }
+      ],
+      [
+       "Exchange each QR 1 for 100 dh. How many dh are there?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "bar",
+          [
+           [
+            "QR 6",
+            [
+             [
+              1,
+              "100",
+              "g"
+             ],
+             [
+              1,
+              "100",
+              "g"
+             ],
+             [
+              1,
+              "100",
+              "g"
+             ],
+             [
+              1,
+              "100",
+              "g"
+             ],
+             [
+              1,
+              "100",
+              "g"
+             ],
+             [
+              1,
+              "100",
+              "g"
+             ]
+            ]
+           ]
+          ]
+         ],
+         [
+          "eq",
+          "QR 6 = [?] dh",
+          36
+         ]
+        ]
+       }
+      ],
+      [
+       "Now add the 2 dh. How many dh in all?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "bar",
+          [
+           [
+            "QR 6",
+            [
+             [
+              1,
+              "100",
+              "g"
+             ],
+             [
+              1,
+              "100",
+              "g"
+             ],
+             [
+              1,
+              "100",
+              "g"
+             ],
+             [
+              1,
+              "100",
+              "g"
+             ],
+             [
+              1,
+              "100",
+              "g"
+             ],
+             [
+              1,
+              "100",
+              "g"
+             ]
+            ]
+           ]
+          ]
+         ],
+         [
+          "mon",
+          [
+           "c1",
+           "c1"
+          ],
+          {}
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "The parts are QR 6 and 2 dh. We want the whole in dh.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "pw",
+          "?",
+          [
+           "QR 6",
+           "2 dh"
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "QR 1 is 100 dh. Change QR 6 to dh.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "bar",
+          [
+           [
+            "QR 6",
+            [
+             [
+              1,
+              "100",
+              "g"
+             ],
+             [
+              1,
+              "100",
+              "g"
+             ],
+             [
+              1,
+              "100",
+              "g"
+             ],
+             [
+              1,
+              "100",
+              "g"
+             ],
+             [
+              1,
+              "100",
+              "g"
+             ],
+             [
+              1,
+              "100",
+              "g"
+             ]
+            ]
+           ]
+          ]
+         ],
+         [
+          "eq",
+          "6 × 100 dh",
+          36
+         ]
+        ]
+       }
+      ],
+      [
+       "QR 6 is 600 dh. Now both parts are in dh.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "pw",
+          "?",
+          [
+           "600",
+           "2"
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "So add the 2 parts. Is it 62? Circle True or False.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "pw",
+          "?",
+          [
+           "600",
+           "2"
+          ]
+         ],
+         [
+          "opt",
+          [
+           "True",
+           "False"
+          ],
+          {}
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "gk",
+       "p": [
+        [
+         "bar",
+         [
+          [
+           "QR 6",
+           [
+            [
+             1,
+             "100",
+             "g"
+            ],
+            [
+             1,
+             "100",
+             "g"
+            ],
+            [
+             1,
+             "100",
+             "g"
+            ],
+            [
+             1,
+             "100",
+             "g"
+            ],
+            [
+             1,
+             "100",
+             "g"
+            ],
+            [
+             1,
+             "100",
+             "g"
+            ]
+           ]
+          ]
+         ]
+        ],
+        [
+         "eq",
+         "QR 6 = 600 dh",
+         36
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "pw",
+         "602",
+         [
+          "600",
+          "2"
+         ]
+        ],
+        [
+         "eq",
+         "600 + 2 = 602",
+         36
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "pv",
+         [
+          "Hundreds",
+          "Tens",
+          "Ones"
+         ],
+         [
+          [
+           "6",
+           "0",
+           "2"
+          ],
+          [
+           "",
+           "6",
+           "2"
+          ]
+         ],
+         {
+          "names": [
+           "602",
+           "62"
+          ],
+          "hl": 0
+         }
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "pw",
+         "602",
+         [
+          "600",
+          "2"
+         ]
+        ],
+        [
+         "eq",
+         "QR 6 and 2 dh = 602 dh",
+         32
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Yousef writes QR 6 and 2 dh as 62 dh.",
+    "ask": "Is Yousef right?",
+    "right": "False. QR 6 is 600 dh, so it is 602 dh.",
+    "mistake": "Says true: thinks QR 6 is 60 dh, not 600 dh."
+   },
+   "materials": "8 place value counters, 1 place value chart"
+  }
+ ]
+}

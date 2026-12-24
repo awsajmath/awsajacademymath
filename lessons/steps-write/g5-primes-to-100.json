@@ -401,22 +401,22 @@
   "fill": ["29", "29", "29", "29"]
  },
  "exit-0": {
-  "goal": "We decide: is 2 prime?",
+  "goal": "We decide: is 31 prime?",
   "steps": [
    "A prime has exactly 2 factors.",
-   "The factors of 2: 1 × 2 = 2.",
-   "2 has 2 factors: 1 and 2.",
-   "So circle Yes. 2 is prime."
+   "Test 31: ÷ 2 no, ÷ 3 no, ÷ 5 no. || 7 × 7 = 49 is past 31, so we stop.",
+   "31 has 2 factors: 1 and 31.",
+   "So circle Yes. 31 is prime."
   ],
-  "why": "2 has exactly 2 factors: 1 and 2.",
+  "why": "31 has exactly 2 factors: 1 and 31.",
   "say": [
    "A prime has exactly 2 factors.",
-   "2 has 1 and 2.",
-   "2 is prime."
+   "31 has 1 and 31.",
+   "31 is prime."
   ],
-  "answer": "Yes. 2 has factors 1 and 2, so 2 is prime.",
+  "answer": "Yes. 31 has factors 1 and 31, so 31 is prime.",
   "note": "Exit key is empty in the lesson data; the answer follows the guide.",
-  "keep": [{"k": "eq", "rows": ["prime: exactly 2 factors"]}, [{"k": "arr", "r": 1, "c": 2, "as": "dot", "side": "1"}, {"k": "eq", "rows": ["1 × 2 = 2"]}], [{"k": "arr", "r": 1, "c": 2, "as": "dot", "side": "1"}, {"k": "eq", "rows": ["factors of 2: 1 and 2"]}], [{"k": "cards", "items": ["Yes", "No"], "now": [0]}, {"k": "gk", "p": [["eq", "2 has 2 factors: 2 is {b:prime}", 36]]}]]
+  "keep": [{"k": "eq", "rows": ["prime: exactly 2 factors"]}, {"k": "tab", "head": ["÷ 2", "÷ 3", "÷ 5"], "rows": [["15 left 1", "10 left 1", "6 left 1"]]}, {"k": "eq", "rows": ["1 × 31 = 31"]}, {"k": "cards", "items": ["Yes", "No"], "now": [0]}]
  },
  "youdo-2": {
   "goal": "We find: the factors of 13. We decide: is 13 prime?",
@@ -642,6 +642,25 @@
     ["Take out the 9s. Every 9 divides by 3. Only 5 + 1 is left to test.", {"k": "bar", "rows": [{"top": "51", "parts": [[9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [6, "5 + 1", "g"]]}]}],
     ["So add the digits. Is the sum in the 3 times table? Write yes or no.", [{"k": "bar", "rows": [{"top": "51", "parts": [[9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [6, "5 + 1", "g"]]}]}, {"k": "eq", "rows": ["5 + 1 = ?"]}]]
    ]
-  }
+  },
+  "mid": {"2": ["6"]}
+ },
+ "youdo-8": {
+  "goal": "We decide: is 69 prime? We use a divisibility rule.",
+  "steps": [
+   "Add the digits: 6 + 9 = 15.",
+   "15 is in the 3 times table. 3 is a factor of 69.",
+   "Divide to find the other factor: 69 ÷ 3.",
+   "So 69 = 3 × 23. 69 is not prime. Circle No."
+  ],
+  "why": "69 has factors 1, 3, 23 and 69: more than 2.",
+  "say": [
+   "Add the digits: 15.",
+   "15 is in the 3 times table.",
+   "69 = 3 × 23."
+  ],
+  "answer": "No. 6 + 9 = 15, and 69 = 3 × 23, so 69 is not prime.",
+  "pic": {"fp": "zic08c", "make": [["Make 69 with counters: 6 tens and 9 ones.", {"k": "pv", "cols": "T O", "cnt": [{"T": 6, "O": 9}]}], ["3 groups can share 6 tens. Put 2 tens in each of 3 equal rows.", {"k": "pv", "cols": "T O", "cnt": [{"T": 2}, {"T": 2}, {"T": 2}]}], ["Share the 9 ones into the 3 rows too. Is any counter left over?", {"k": "pv", "cols": "T O", "cnt": [{"T": 2, "O": 3}, {"T": 2, "O": 3}, {"T": 2, "O": 3}]}]], "see": [["Each ten is 9 and 1 more. Take out the 9s. 6 + 9 is left to test.", {"k": "bar", "rows": [{"top": "69", "parts": [[9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [15, "6 + 9", "g"]]}]}], ["6 + 9 = 15. 15 makes 3 equal rows, and 15 is in the 3 times table.", {"k": "arr", "r": 3, "c": 5, "side": "3"}], ["69 divides by 3 too. Draw 69 as 3 equal parts.", {"k": "bar", "rows": [{"top": "69", "n": [3, 23, "?"]}]}], ["So find 1 part. Does 69 have more than 2 factors? Decide if it is prime. Circle.", [{"k": "bar", "rows": [{"top": "69", "n": [3, 23, "?"]}]}, {"k": "eq", "rows": ["69 = 3 × ?"]}]]], "write": [{"k": "bar", "rows": [{"top": "69", "parts": [[9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [9, "9", "o"], [15, "6 + 9", "g"]]}]}, {"k": "arr", "r": 3, "c": 5, "side": "3"}, {"k": "bar", "rows": [{"top": "69", "n": [3, 23, "?"]}]}, [{"k": "bar", "rows": [{"top": "69", "n": [3, 23, "23", "o"]}]}, {"k": "eq", "rows": ["69 = 3 × 23"]}]]},
+  "ask": "Is 69 prime? Use a divisibility rule. Circle Yes or No. {Yes|*No} // 6 + 9 = [15], 69 = 3 × [23]"
  }
 }

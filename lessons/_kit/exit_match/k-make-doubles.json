@@ -1,0 +1,95 @@
+{
+ "id": "K_Make_doubles",
+ "module": "k_make_doubles",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Draw the same again in the box. Complete.\", svg=arrow_pair(ringed([5], \"star\", s=44), again_box(ringed([5], \"star\", s=44))), work=DS(5), a=\"Double 5 is 10.\")",
+   "num": {
+    "2": "5",
+    "4": "10"
+   },
+   "fix": [
+    [
+     "\"groups\": 5",
+     "\"groups\": 2"
+    ],
+    [
+     "&quot;groups&quot;: 5",
+     "&quot;groups&quot;: 2"
+    ],
+    [
+     "Writing 3 (1 more)",
+     "Writing 6 (1 more)"
+    ],
+    [
+     "write 3 add",
+     "write 6 add"
+    ],
+    [
+     "\"choices\": [3, 10, 5]",
+     "\"choices\": [6, 10, 5]"
+    ],
+    [
+     "&quot;choices&quot;: [3, 10, 5]",
+     "&quot;choices&quot;: [6, 10, 5]"
+    ],
+    [
+     "1, 5. Count on",
+     "1, 2, 3, 4, 5. Count on"
+    ]
+   ],
+   "g3": {
+    "ask": "What is double 5?",
+    "right": "Double 5 is 10.",
+    "mistake": "Writes 6: adds 1 more, not 5 more."
+   },
+   "keep": [
+    {
+     "k": "own"
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "tf",
+       5,
+       5
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "tf",
+       5,
+       5
+      ],
+      [
+       "eq",
+       "5 + 5 = [?]",
+       38
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "tf",
+       5,
+       5
+      ],
+      [
+       "eq",
+       "5 + 5 = {b:10}",
+       38
+      ]
+     ]
+    }
+   ],
+   "line": "Double 5 is 10. Shows: copies a group and counts all.",
+   "materials": "10 linking cubes"
+  }
+ }
+}

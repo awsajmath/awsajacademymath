@@ -478,5 +478,46 @@
   "answer": "The crayon is 6 cm long.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
   "keep": [[{"k": "rule", "hi": 8, "unit": "cm", "obj": [0, 6, "crayon"]}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "lab": 1, "ring": [0]}], [{"k": "rule", "hi": 8, "unit": "cm", "obj": [0, 6, "crayon"]}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"], [5, 6, "?"]]}], [{"k": "rule", "hi": 8, "unit": "cm", "obj": [0, 6, "crayon"]}, {"k": "line", "lo": 0, "hi": 8, "step": 1, "lab": 1, "jumps": [[0, 1, "1"], [1, 2, "2"], [2, 3, "3"], [3, 4, "4"], [4, 5, "5"], [5, 6, "6"]]}]]
+ },
+ "youdo-9": {
+  "goal": "We find: Dana's number from 7 tens, 2 ones and 5 hundreds.",
+  "steps": [
+   "Start with the biggest place: 5 hundreds.",
+   "Hundreds: 5. Tens: 7. Ones: 2.",
+   "Read the digits from the left. Check: 500 + 70 + 2.",
+   "So Dana's number is 572."
+  ],
+  "why": "Each count goes in its own column, in any order: 5 hundreds, 7 tens, 2 ones is 572.",
+  "say": [
+   "Biggest place first.",
+   "5 hundreds, 7 tens, 2 ones.",
+   "Dana's number is 572."
+  ],
+  "answer": "Dana's number is 572."
+ },
+ "youdo-10": {
+  "goal": "We find: a number Ali can make with 8 counters.",
+  "steps": [
+   "5 hundreds is 500.",
+   "8 − 5 = 3. There are 3 more counters.",
+   "Put each one in the tens or the ones.",
+   "So with 3 tens it is 530. Ali can also make 521, 512 or 503."
+  ],
+  "why": "Any way to put 3 counters in the tens and ones works. An empty column gets a 0.",
+  "say": [
+   "5 hundreds is 500.",
+   "3 counters are left.",
+   "530 is one answer."
+  ],
+  "answer": "Ali can make 530, 521, 512 or 503.",
+  "pic": {"fp": "17hjoy3", "make": [["Take 8 counters. 5 of them are hundreds. Put 5 in the hundreds column.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5}]}], ["How many other counters are there? 8 − 5 = ?", {"k": "gk", "p": [["cu", [[5, "b"]], {"per": 11}], ["eq", "8 − 5 = [?]", 40]]}], ["8 − 5 = 3. You have 3 more counters.", {"k": "gk", "p": [["cu", [[5, "b"], [3, "e"]], {"per": 11}], ["eq", "8 − 5 = 3", 40]]}], ["Put each of the 3 counters in the tens or in the ones. You choose.", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 5}]}, {"k": "gk", "p": [["cu", [[3, "e"]], {"per": 10}]]}]]], "see": [["Read the story two times. Ali has 8 counters. Look at the 5 hundreds.", {"k": "own"}], ["There are 8 counters in all. 5 are hundreds. How many more?", [{"k": "own", "h": 120, "crop": [0, 0, 454, 74]}, {"k": "bar", "rows": [{"parts": [[1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [1, "", "o"], [3, "?", "w"]], "top": "8 counters", "under": [[0, 4, "5 hundreds"], [5, 5, "tens or ones"]]}]}]], ["Draw 3 more. Each new counter is 1 ten or 1 one.", [{"k": "own", "h": 120, "marks": [["path", "M286,35 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z", "n"], ["t", 308, 35, "?", "r", 24], ["path", "M342,28 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z", "n"], ["t", 364, 28, "?", "r", 24], ["path", "M398,35 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z", "n"], ["t", 420, 35, "?", "r", 24]], "crop": [0, 0, 454, 74]}, {"k": "bar", "rows": [{"n": [8, 1, ""], "shade": 5, "top": "8 counters", "under": [[0, 4, "5 hundreds"], [5, 7, "tens or ones"]]}]}]], ["Write 5 in the hundreds column. The tens digit and the ones digit must make 3.", [{"k": "own", "h": 120, "marks": [["path", "M286,35 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z", "n"], ["t", 308, 35, "?", "r", 24], ["path", "M342,28 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z", "n"], ["t", 364, 28, "?", "r", 24], ["path", "M398,35 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z", "n"], ["t", 420, 35, "?", "r", 24]], "crop": [0, 0, 454, 74]}, {"k": "pv", "cols": "H T O", "rows": ["5??"]}]], ["So choose how many tens and how many ones. Write your number.", [{"k": "own", "h": 120, "marks": [["path", "M286,35 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z", "n"], ["t", 308, 35, "?", "r", 24], ["path", "M342,28 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z", "n"], ["t", 364, 28, "?", "r", 24], ["path", "M398,35 a22,22 0 1 0 44,0 a22,22 0 1 0 -44,0 Z", "n"], ["t", 420, 35, "?", "r", 24]], "crop": [0, 0, 454, 74]}, {"k": "pv", "cols": "H T O", "rows": ["5??"]}]]]},
+  "note": "Many answers: 530, 521, 512 or 503.",
+  "fill": [
+   "10",
+   "10",
+   "10",
+   "0",
+   "3"
+  ]
  }
 }

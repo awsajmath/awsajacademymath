@@ -294,16 +294,17 @@
  "warm-3": {
   "goal": "We find: 846 rounded to the nearest 10.",
   "steps": [
-   "846 is between 840 and 850.",
-   "Mark halfway: 845.",
-   "846 is after halfway.",
-   "846 is nearer 850 than 840.",
+   "Circle the tens digit: 4.",
+   "Underline its neighbor: 6. The neighbor decides.",
+   "Look at 6. Is it 4 or less, or 5 or more? || 6 is 5 or more. Up the score.",
+   "4 tens and 1 more is how many? || 5 tens.",
+   "The digit to the right of the tens becomes 0.",
    "So 846 rounds to 850."
   ],
   "why": "846 is after halfway, 845, so it is nearer 850.",
   "say": [
-   "846 is between 840 and 850.",
-   "It is after halfway.",
+   "6 is 5 or more.",
+   "Up the score.",
    "846 rounds to 850."
   ],
   "answer": "846 rounds to 850."
@@ -322,7 +323,8 @@
    "4 × 5 = 20 cm.",
    "The square is greater."
   ],
-  "answer": "The octagon is 16 cm and the square is 20 cm. The square is greater."
+  "answer": "The octagon is 16 cm and the square is 20 cm. The square is greater.",
+  "keep": [{"k": "gk", "p": [["sh", "octagon", {"c": "r", "z": 130, "lab": "sides 2 cm"}], ["eq", "8 × 2 = {b:16} cm", 36]]}, {"k": "gk", "p": [["sh", "square", {"c": "b", "z": 130, "lab": "sides 5 cm"}], ["eq", "4 × 5 = {b:20} cm", 36]]}, {"k": "gk", "p": [["bar", [["Octagon", [[2, "2", "r"], [2, "2", "r"], [2, "2", "r"], [2, "2", "r"], [2, "2", "r"], [2, "2", "r"], [2, "2", "r"], [2, "2", "r"]]], ["Square", [[5, "5", "b"], [5, "5", "b"], [5, "5", "b"], [5, "5", "b"]]]], {}], ["eq", "20 cm > 16 cm", 36]]}, {"k": "gk", "p": [["bar", [["Octagon", [[2, "2", "r"], [2, "2", "r"], [2, "2", "r"], [2, "2", "r"], [2, "2", "r"], [2, "2", "r"], [2, "2", "r"], [2, "2", "r"]]], ["Square", [[5, "5", "b"], [5, "5", "b"], [5, "5", "b"], [5, "5", "b"]]]], {}], ["eq", "Octagon: 16 cm", 30], ["eq", "Square: {b:20 cm}, greater", 30]]}]
  },
  "pre-1": {
   "goal": "We find: how many sides the hexagon has.",
@@ -342,7 +344,7 @@
    "see": [
     ["Look at the hexagon. The red line is one side. A side is straight.", {"k": "own", "marks": [["line", 57, 12, 147, 12, "r"]]}],
     ["Put a dot on this side. Say 1.", {"k": "own", "marks": [["dot", 102.0, 12.0, "r"], ["t", 102.0, 36.0, "1", "r", 26]]}],
-    ["Go round the shape. Put one dot on each side. Count on.", {"k": "own", "marks": [["dot", 102.0, 12.0, "r"], ["t", 102.0, 36.0, "1", "r", 26], ["dot", 169.5, 50.95, "r"], ["t", 148.7, 63.0, "2", "r", 26], ["dot", 169.5, 128.9, "r"], ["t", 148.7, 116.9, "3", "r", 26], ["t", 102.0, 143.9, "?", "r", 20]]}],
+    ["Go around the shape. Put one dot on each side. Count on.", {"k": "own", "marks": [["dot", 102.0, 12.0, "r"], ["t", 102.0, 36.0, "1", "r", 26], ["dot", 169.5, 50.95, "r"], ["t", 148.7, 63.0, "2", "r", 26], ["dot", 169.5, 128.9, "r"], ["t", 148.7, 116.9, "3", "r", 26], ["t", 102.0, 143.9, "?", "r", 20]]}],
     ["So keep going to the start. Write how many sides.", {"k": "own", "marks": [["dot", 102.0, 12.0, "r"], ["t", 102.0, 36.0, "1", "r", 26], ["dot", 169.5, 50.95, "r"], ["t", 148.7, 63.0, "2", "r", 26], ["dot", 169.5, 128.9, "r"], ["t", 148.7, 116.9, "3", "r", 26], ["dot", 102.0, 167.9, "r"], ["t", 102.0, 143.9, "4", "r", 26], ["t", 55.3, 116.9, "?", "r", 20]]}]
    ],
    "write": [
@@ -417,5 +419,22 @@
     ["So ask: is it regular? Circle True or False.", [{"k": "own", "marks": [["path", "M28.8 74.9 A28 28 0 0 0 40.0 52.5", "p"], ["path", "M154.0 52.5 A28 28 0 0 0 198.8 74.9", "p"]], "crop": [-8, 0, 310, 212], "h": 170}, {"k": "cards", "items": ["True", "False"]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We decide: is Noor right?",
+  "steps": [
+   "A regular polygon needs equal sides and equal angles.",
+   "The sides are all 7 cm. They are equal.",
+   "2 angles are small and 2 angles are big. They are not equal.",
+   "So the shape is not regular. Circle False."
+  ],
+  "why": "Equal sides are not enough. The angles must be equal too.",
+  "say": [
+   "The 4 sides are equal.",
+   "The angles are not equal.",
+   "It is not regular."
+  ],
+  "answer": "False. The sides are equal but the angles are not.",
+  "pic": {"fp": "tlv19g", "make": [["Take 4 straws of 7 cm. Make a square.", {"k": "shape", "shapes": [{"p": [[0, 5], [5, 5], [5, 0], [0, 0]], "sides": ["7 cm", "7 cm", "7 cm", "7 cm"]}]}], ["Push the top to one side. The straws are still 7 cm.", {"k": "shape", "shapes": [{"p": [[0, 3], [5, 3], [9, 0], [4, 0]], "sides": ["7 cm", "7 cm", "7 cm", "7 cm"]}]}], ["Fold a paper corner. Put it in a corner of the shape. Does it fit?", {"k": "own", "marks": [["path", "M278 52.5 L318 52.5 L318 92.5 L278 92.5 Z", "g"], ["t", 268, 110, "?", "r", 24]], "crop": [-8, 0, 346, 178]}], ["The paper corner is too big here. Try the corner next to it.", {"k": "own", "marks": [["path", "M278 52.5 L318 52.5 L318 92.5 L278 92.5 Z", "g"], ["path", "M148 52.5 L188 52.5 L188 92.5 L148 92.5 Z", "g"], ["t", 202, 108, "?", "r", 24]], "crop": [-8, 0, 346, 178]}]], "see": [["Look at the shape. The small lines mean that the 4 sides are equal.", {"k": "own", "crop": [-8, 0, 346, 178]}], ["Regular needs 2 things: equal sides and equal angles. Now check the angles.", {"k": "own", "marks": [["path", "M290 52.5 A28 28 0 0 0 295.6 69.3", "p"], ["path", "M176 52.5 A28 28 0 0 1 125.6 69.3", "p"], ["t", 272, 72, "?", "r", 24], ["t", 152, 98, "?", "r", 24]], "crop": [-8, 0, 346, 178]}], ["Compare these 2 angles. One is small. One is big.", {"k": "own", "marks": [["path", "M290 52.5 A28 28 0 0 0 295.6 69.3", "p"], ["path", "M176 52.5 A28 28 0 0 1 125.6 69.3", "p"], ["t", 246, 74, "small", "p", 26], ["t", 150, 100, "big", "p", 26]], "crop": [-8, 0, 346, 178]}], ["So ask: is it regular? Circle True or False.", [{"k": "own", "marks": [["path", "M290 52.5 A28 28 0 0 0 295.6 69.3", "p"], ["path", "M176 52.5 A28 28 0 0 1 125.6 69.3", "p"]], "crop": [-8, 0, 346, 178], "h": 170}, {"k": "cards", "items": ["True", "False"]}]]]}
  }
 }

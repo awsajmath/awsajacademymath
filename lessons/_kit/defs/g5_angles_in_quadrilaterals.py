@@ -203,7 +203,7 @@ def _S(concrete, visual, say, tools, ideas=None):
 
 def _miss(known, ans, x="x"):
     tot = sum(known); ks = " + ".join(str(k) for k in known)
-    return _S([f"Draw the quadrilateral on paper. Tear off the 4 corners.", "Fit the corners round a dot: they make a full turn, 360°.",
+    return _S([f"Draw the quadrilateral on paper. Tear off the 4 corners.", "Fit the corners around a dot: they make a full turn, 360°.",
                f"The known corners {ks} make {tot}°. The gap left is {x}."],
               [f"Draw a bar for 360°. Split it into {ks} and ?.", f"{tot} + ? = 360, so ? = {ans}°."],
               "“The 4 angles fill a full turn, so they sum to 360°.”", [BAR(list(known), ans), AN(ans)])
@@ -231,7 +231,7 @@ SUP = {
     ],
     "wedo": [
         _miss([87, 113, 91], 69, "y"),
-        _S(["Cut out a paper parallelogram. Cut it on the line from corner to corner.", "Turn one triangle round: it fits on the other.", "So opposite angles match: x = 80°."],
+        _S(["Cut out a paper parallelogram. Cut it on the line from corner to corner.", "Turn one triangle around: it fits on the other.", "So opposite angles match: x = 80°."],
            ["Draw the parallelogram. Color 80° and x the same color.", "Check: 80 + 100 + 80 + 100 = 360."], "“Opposite angles of a parallelogram are equal.”",
            [AN(80), {"k": "shapes2d", "shape": "parallelogram", "show": ["angles"]}]),
         _S(["Make 3 right angles with paper corners. Fit them round a dot.", "The gap left is a quarter turn: 90°.", "So the 4th angle is a right angle too."],

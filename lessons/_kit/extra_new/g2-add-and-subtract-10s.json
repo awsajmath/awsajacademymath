@@ -1,0 +1,36 @@
+{
+ "id": "G2_Add_and_subtract_10s",
+ "module": "g2_add_and_subtract_10s",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 5,
+   "item": "dict(wide=True, prompt=\"Use the place value chart. Complete.\", svg=roomy(pvs(8, 6, 3)),\n work=frs(\"863 + 30 = {B}\", \"863 − 40 = {B}\"), a=\"893 · 823\",\n notes=\"Partners: A moves the 10 counters, B writes. ASK each time: “How many tens are you adding or subtracting?” Point: both answers start with 8 and end with 3.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 863, &quot;show&quot;: &quot;hidden&quot;}]\"></div><h4>Introduce</h4><p>In this problem we add and subtract 10s from 863.</p><h4>Teaching point</h4><p>Only the tens digit changes; the hundreds and ones stay 8 and 3.</p><h4>How to do it</h4><ol><li>863 + 30: add 3 ten counters. 893.</li><li>863 − 40: take 4 ten counters. 823.</li><li>Check: both answers start with 8 and end with 3.</li></ol><h4>Teacher words</h4><p>“How many tens are you adding or subtracting?”</p><h4>Students say</h4><p>“Only the tens digit changes. The 8 and the 3 stay. 863 + 30 = 893. 863 − 40 = 823.”</p><h4>ELL access</h4><p>Students say: “Only the *tens digit* changes. / The 8 and the 3 stay. | 863 + 30 = [893]. / 863 − 40 = [823].”</p><h4>Tier 2-3 access</h4><p>Fewer: do 863 + 30 only. Give the fact: 6 + 3 = 9.</p><h4>Watch for</h4><p>Changing the 8 or the 3. Response: “Only the tens change. Point to the tens.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 863}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 863: 8 flats, 6 rods, 3 cubes.</li><li>Add 3 rods.</li><li>Build 863 again.</li><li>Take away 4 rods.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 863, &quot;b&quot;: 30, &quot;op&quot;: &quot;+&quot;}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 863, &quot;b&quot;: 40, &quot;op&quot;: &quot;-&quot;}]\"></div><h5>Visual</h5><ol><li>Point to the 6 ten counters.</li><li>Count on 3 tens.</li><li>Point to the 6 ten counters again.</li><li>Count back 4 tens.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 863}]\"></div><h5>Teacher words</h5><p>“Only the tens digit changes.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 863, &quot;show&quot;: &quot;hidden&quot;}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 863, &quot;op&quot;: &quot;show&quot;}, {&quot;k&quot;: &quot;arrowcards&quot;, &quot;n&quot;: 863, &quot;split&quot;: true}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;number&quot;, &quot;prompt&quot;: &quot;Show the answer to 863 + 30 with your number cards.&quot;, &quot;choices&quot;: [892, 893, 894], &quot;answer&quot;: 893, &quot;correct_when&quot;: &quot;Shows 893 (number cards, arrow cards or base ten): 893 \\u00b7 823&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;pvchart&quot;, &quot;digits&quot;: 863, &quot;show&quot;: &quot;hidden&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: 863 + 30 and 863 − 40.",
+    "steps": [
+     "863 + 30: 30 is 3 tens. Add 3 ten counters.",
+     "6 tens + 3 tens = 9 tens.",
+     "863 − 40: 40 is 4 tens. Take 4 ten counters.",
+     "6 tens − 4 tens = 2 tens.",
+     "So 863 + 30 = 893 and 863 − 40 = 823."
+    ],
+    "why": "Only the tens digit changes. The 8 hundreds and 3 ones stay.",
+    "say": [
+     "Only the tens digit changes.",
+     "863 + 30 = 893.",
+     "863 − 40 = 823."
+    ],
+    "answer": "863 + 30 = 893 and 863 − 40 = 823."
+   },
+   "g3": {
+    "say": "Change only the tens digit each time.",
+    "ask": "What is 863 + 30?",
+    "right": "893 · 823",
+    "mistake": "Writes 1,163 for 863 + 30: adds 3 hundreds, not 3 tens."
+   },
+   "materials": "8 base 10 flats, 9 base 10 rods, 3 base 10 unit cubes"
+  }
+ ]
+}

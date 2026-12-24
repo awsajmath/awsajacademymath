@@ -322,11 +322,11 @@
   "goal": "We decide: which is the same as 7 × 8? Circle a, b or c.",
   "steps": [
    "a) 7 + 8? No. That is adding: 15.",
-   "b) 8 × 7? Yes. Turn the array round.",
+   "b) 8 × 7? Yes. Turn the array around.",
    "c) 7 × 4? No. That is only half of 7 × 8.",
    "So 8 × 7 is the same as 7 × 8. Circle b) 8 × 7."
   ],
-  "why": "7 rows of 8 turned round is 8 rows of 7. Both are 56.",
+  "why": "7 rows of 8 turned around is 8 rows of 7. Both are 56.",
   "say": [
    "Multiply in any order.",
    "7 × 8 = 8 × 7.",
@@ -356,8 +356,8 @@
    "Sara buys 3 boxes. Each box has 8 pens.",
    "First find all the pens: 3 × 8.",
    "Count in 8s, 3 times: 8, 16, 24.",
-   "She gives away 5: 24 − 5 = 19.",
-   "So 19 pens are left."
+   "Sara gives away 5. Take 5 from 24.",
+   "So 24 − 5 = 19. 19 pens are left."
   ],
   "why": "3 × 8 = 24 pens, and 24 − 5 = 19.",
   "say": [
@@ -366,7 +366,8 @@
    "Then take away.",
    "24 − 5 = 19."
   ],
-  "answer": "19 pens are left."
+  "answer": "19 pens are left.",
+  "keep": [{"k": "gk", "p": [["bar", [["", [[8, "8", "r"], [8, "8", "r"], [8, "8", "r"]]]], {"top": "? pens"}]]}, {"k": "gk", "p": [["bar", [["", [[8, "8", "r"], [8, "8", "r"], [8, "8", "r"]]]], {"top": "? pens"}], ["eq", "3 × 8 = [?]", 38]]}, {"k": "gk", "p": [["nl", 0, 24, 8, {"j": [[0, 8, "+8"], [8, 16, "+8"], [16, 24, "+8"]], "m": {"24": "b"}, "l": 8}], ["eq", "3 × 8 = {b:24}", 38]]}, {"k": "gk", "p": [["bar", [["", [[19, "?", "e"], [5, "gives 5", "o"]]]], {"top": "24 pens"}], ["eq", "24 − 5 = [?]", 38]]}, {"k": "gk", "p": [["bar", [["", [[19, "19", "b"], [5, "gives 5", "o"]]]], {"top": "24 pens"}], ["eq", "24 − 5 = {b:19}", 38]]}]
  },
  "exit-0": {
   "goal": "We find: 7 bags, 8 dates in each bag. How many dates?",

@@ -3,7 +3,7 @@
  "scripts": {
   "01a4d93175": "Not enough ones? / I *exchange* 1 ten / for 10 ones. | 11 − 6 = [5]. / 7 − 4 = [3]. / 81 − 46 = [35].",
   "657a14a3a0": "3 rows of 6 means / 3 equal *groups* of 6. | 3 × 6 = [18].",
-  "3e853f14c2": "I count each *side* / once, all the way round. | A pentagon has [5] sides.",
+  "95e7a5abae": "I count each *side* / once, all the way around. | A pentagon has [5] sides.",
   "d743b900b2": "Notes are *riyals*. / Coins are *dirhams*. | QR [5] and [25] dh.",
   "8635c2a1eb": "1 whole is / *all the equal parts*. | [5] equal parts. / [5] fifths make 1 whole.",
   "b9149ac00e": "Same *denominator*: eighths. / I subtract the numerators. | 8 eighths − 2 eighths / = [6] eighths.",
@@ -26,6 +26,8 @@
   "7ba8cf708d": "I cut *one pie* / into 8 eighths. | 1 − 5 eighths = [3] eighths. / [3] pies stay. / Aisha has [3 and 3 eighths] pies.",
   "02811c78dc": "I *count back* from 4 / to 3 and 3 eighths. | [5] jumps back. / The missing fraction / is [5 eighths].",
   "e0c2d18e60": "I *count back* from 3 / to 2 and 3 tenths. | [7] jumps back. / The missing fraction / is [7 tenths].",
-  "5202ddeb9c": "I *count back* from 3 / to 2 and 3 tenths. | [7] jumps back. / The missing fraction / is [7 tenths]."
+  "5202ddeb9c": "I *count back* from 3 / to 2 and 3 tenths. | [7] jumps back. / The missing fraction / is [7 tenths].",
+  "08e167d5a5": "3 wholes is *18 sixths*. | 18 − 2 = [16] sixths. / = [2 and 4 sixths]. / Noor is [not right].",
+  "334cb778f7": "I *count back* / from 3 in sevenths. | [4] jumps back / to 2 and 3 sevenths. / The missing fraction is [4 sevenths]."
  }
 }

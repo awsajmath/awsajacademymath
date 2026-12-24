@@ -63,20 +63,20 @@
  "exit-0": {
   "goal": "We decide: what turn is it.",
   "steps": [
-   "Look at the start: right. Look at the end: left.",
-   "Turn your pencil from the start to the end. Count: 1, 2.",
-   "2 quarter turns make a half turn.",
-   "So circle b) half turn."
+   "Look at the start: left. Look at the end: up.",
+   "Turn your pencil from the start to the end. Count: 1.",
+   "1 quarter of the way around is a quarter turn.",
+   "So circle a) quarter turn."
   ],
-  "why": "Right to left faces the other way, and that is halfway round.",
+  "why": "Left to up is 1 of the 4 quarters of a full turn.",
   "say": [
-   "Right to left.",
-   "That is 2 quarters.",
-   "It is a half turn."
+   "Left to up.",
+   "That is 1 quarter.",
+   "It is a quarter turn."
   ],
-  "answer": "b) half turn.",
+  "answer": "a) quarter turn.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "own", "marks": [["ring", -6, -6, 128, 164], ["ring", 180, -6, 128, 164]], "crop": [-12, -12, 326, 176]}, [{"k": "own", "marks": [], "h": 170}, {"k": "gk", "p": [["row", ["turn", 90, 90, "1"], ["turn", 180, 90, "2"], {"gap": 40}]]}], {"k": "gk", "p": [["turn", 90, 180, "2 quarter turns"]]}, [{"k": "own", "marks": [], "h": 210}, {"k": "gk", "p": [["opt", ["a) quarter turn", ["b) half turn", "now"], "c) full turn"], {"per": 3}]]}]]
+  "keep": [{"k": "own"}, {"k": "gk", "p": [["turn", 270, 90, "1"]]}, {"k": "gk", "p": [["turn", 270, 90, "1 quarter turn"]]}, {"k": "gk", "p": [["opt", [["a) quarter turn", "now"], "b) half turn", "c) full turn"], {"per": 3}]]}]
  },
  "exit-1": {
   "goal": "We decide: is it a quarter turn or a half turn.",
@@ -86,7 +86,7 @@
    "1 quarter is a quarter turn.",
    "So this is a quarter turn."
   ],
-  "why": "Left to up goes 1 quarter of the way round.",
+  "why": "Left to up goes 1 quarter of the way around.",
   "say": [
    "Left to up.",
    "That is 1 quarter.",
@@ -102,7 +102,7 @@
    "1 quarter is a small turn: a quarter turn.",
    "So circle quarter turn."
   ],
-  "why": "Up to right goes 1 quarter of the way round.",
+  "why": "Up to right goes 1 quarter of the way around.",
   "say": [
    "Up to right.",
    "It is a small turn.",
@@ -115,10 +115,10 @@
   "steps": [
    "The gray arrow is the start: up. The red arrow is the end: down.",
    "Follow the blue arrow. Count the quarters: 1, 2.",
-   "It faces the other way: halfway round.",
+   "It faces the other way: halfway around.",
    "So circle half turn."
   ],
-  "why": "Up to down is 2 quarters, half of the way round.",
+  "why": "Up to down is 2 quarters, half of the way around.",
   "say": [
    "Up to down.",
    "It faces the other way.",
@@ -150,7 +150,7 @@
    "3 quarters is a three-quarter turn.",
    "So circle three-quarter turn."
   ],
-  "why": "The blue arrow goes round 3 of the 4 quarters.",
+  "why": "The blue arrow goes around 3 of the 4 quarters.",
   "say": [
    "Follow the blue arrow.",
    "Count 1, 2, 3.",
@@ -163,13 +163,13 @@
   "steps": [
    "The gray arrow is the start: up. The red arrow is the end: up.",
    "Follow the blue arrow. Count the quarters: 1, 2, 3, 4.",
-   "It ends where it started: all the way round.",
+   "It ends where it started: all the way around.",
    "So circle full turn."
   ],
-  "why": "4 quarters go all the way round, back to the start.",
+  "why": "4 quarters go all the way around, back to the start.",
   "say": [
    "Start up, end up.",
-   "All the way round.",
+   "All the way around.",
    "It is a full turn."
   ],
   "answer": "Full turn."
@@ -182,7 +182,7 @@
    "It faces the other way. 2 quarter turns make a half turn.",
    "So circle b) half turn."
   ],
-  "why": "Up to down faces the other way, and that is halfway round.",
+  "why": "Up to down faces the other way, and that is halfway around.",
   "say": [
    "Up to down.",
    "That is 2 quarters.",
@@ -211,10 +211,10 @@
   "steps": [
    "The gray arrow is the start: left. The red arrow is the end: right.",
    "Follow the blue arrow. Count the quarters: 1, 2.",
-   "It faces the other way: halfway round.",
+   "It faces the other way: halfway around.",
    "So circle half turn."
   ],
-  "why": "Left to right is 2 quarters, half of the way round.",
+  "why": "Left to right is 2 quarters, half of the way around.",
   "say": [
    "Left to right.",
    "That is 2 quarters.",
@@ -230,7 +230,7 @@
    "1 quarter is a small turn: a quarter turn.",
    "So circle quarter turn."
   ],
-  "why": "Down to left goes 1 quarter of the way round.",
+  "why": "Down to left goes 1 quarter of the way around.",
   "say": [
    "Down to left.",
    "It is a small turn.",
@@ -243,13 +243,13 @@
   "steps": [
    "The gray arrow is the start: right. The red arrow is the end: right.",
    "Follow the blue arrow. Count the quarters: 1, 2, 3, 4.",
-   "It ends where it started: all the way round.",
+   "It ends where it started: all the way around.",
    "So circle full turn."
   ],
-  "why": "4 quarters go all the way round, back to the start.",
+  "why": "4 quarters go all the way around, back to the start.",
   "say": [
    "Same start and end.",
-   "All the way round.",
+   "All the way around.",
    "It is a full turn."
   ],
   "answer": "Full turn."
@@ -262,7 +262,7 @@
    "3 quarters is a three-quarter turn.",
    "So circle c) three-quarter turn."
   ],
-  "why": "The blue arrow goes round 3 of the 4 quarters.",
+  "why": "The blue arrow goes around 3 of the 4 quarters.",
   "say": [
    "Follow the blue arrow.",
    "Count 1, 2, 3.",
@@ -278,7 +278,7 @@
    "It faces the other way. 2 quarter turns make a half turn.",
    "So circle b) half turn."
   ],
-  "why": "Left to right faces the other way, and that is halfway round.",
+  "why": "Left to right faces the other way, and that is halfway around.",
   "say": [
    "Left to right.",
    "That is 2 quarters.",
@@ -294,7 +294,7 @@
    "Turn the pencil 2 quarter turns: 1, 2.",
    "So draw the end arrow pointing down."
   ],
-  "why": "A half turn goes halfway round, so the arrow faces the other way.",
+  "why": "A half turn goes halfway around, so the arrow faces the other way.",
   "say": [
    "A half turn is 2 quarters.",
    "Up turns to down.",
@@ -354,7 +354,7 @@
    "Now the arrow points down, the other way.",
    "So 2 quarter turns make a half turn. Circle True."
   ],
-  "why": "A quarter turn and a quarter turn go half of the way round.",
+  "why": "A quarter turn and a quarter turn go half of the way around.",
   "say": [
    "1 quarter turn.",
    "1 more quarter turn.",
@@ -406,5 +406,21 @@
     ["So circle Yes or No.", [{"k": "own", "h": 230}, {"k": "cards", "items": ["Yes", "No"]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: where the arrow points after a quarter turn clockwise.",
+  "steps": [
+   "Lay your pencil on the arrow. It points right.",
+   "Clockwise is the way clock hands go.",
+   "Turn the pencil 1 quarter turn clockwise.",
+   "So draw the end arrow pointing down."
+  ],
+  "why": "Clock hands go from 3 to 6 in a quarter turn, so right turns to down.",
+  "say": [
+   "Clockwise is the clock way.",
+   "1 quarter turn.",
+   "Right turns to down."
+  ],
+  "answer": "An arrow pointing down."
  }
 }

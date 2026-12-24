@@ -34,7 +34,9 @@
   const cache = {};
   function boxes(i) {               // one entry per problem box on slide i (a warm-up slide has 4)
     if (cache[i]) return cache[i];
-    const raw = (L.guideSlides || [])[i] || '';
+    // an assessment question's slide holds the plain test note until its Show me is pressed (lessons/paper/paper.js): read its own card
+    const gp = L.paper && L.paper.help && slides[i] && (L.guideProblems || {})[slides[i].dataset.q];
+    const raw = (gp && gp.html) || (L.guideSlides || [])[i] || '';
     const d = document.createElement('div'); d.innerHTML = raw;
     const gq = [...d.querySelectorAll(':scope > .gq')];
     const parts = gq.length ? gq : (d.querySelector('h4') ? [d] : []);
@@ -66,6 +68,7 @@
     if (sec === 'Exit') return 'pill';
     if (sec === 'Learn' || sec === 'I Do' || (sec === 'We Do' && i === firstWeDo())) return 'full';
     if (sec === 'We Do' || sec === 'You Do') return 'line';
+    if (sec === 'Question' && L.paper && L.paper.help) return 'full';   // an assessment question with help on (lessons/paper/paper.js)
     return '';
   }
   // K: See it is pointing at the picture on the slide, not drawing it (Tim, 13 Dec)
@@ -139,28 +142,33 @@
     const c = ON ? forProblem(el) : null; if (!c || c.mode === 'pill') {   // an exit ticket: Write it only. One with its own pictures (first, steps-write) keeps them beside the written steps
       const G = window.AwsajGaps, kp = G && G.data && (G.data(el) || {}).keep;
       if (kp) { const t = window.AwsajCPATypes ? window.AwsajCPATypes.forProblem(el, {}) : null, f = s => x => ({ stage: s, text: x.text, pic: x.pic, fall: x.fall, write: x.write, always: x.always }), see = t ? t.see.map(f('see')) : [];
-        if (!see.some(x => x.pic)) see.push({ stage: 'see', text: '', pic: () => '' }); keepList(el, t ? t.make.map(f('make')) : [], see); return { lines: [], fold: [], hold: see, mode: 'pill', type: t && t.type }; }
+        if (!see.some(x => x.pic)) see.push({ stage: 'see', text: '', pic: () => '' }); keepList(el, t ? t.make.map(f('make')) : [], see, t && t.type); return { lines: [], fold: [], hold: see, mode: 'pill', type: t && t.type }; }
       if (!(window.AwsajGaps && AwsajGaps.first && AwsajGaps.first(el))) return null; const ty = window.AwsajCPATypes && window.AwsajCPATypes.forProblem(el, {});
       return ty ? { lines: [], fold: [], hold: ty.see.map(x => ({ stage: 'see', text: x.text, pic: x.pic, write: x.write, always: x.always })), mode: 'pill', type: ty.type } : null; }
     // a problem type's own Make it and See it steps and pictures (cpa_types.js), else the card's lines
     const ty = window.AwsajCPATypes ? window.AwsajCPATypes.forProblem(el, { mode: c.mode, grade: c.grade, card: { tp: c.tp, make: c.make, see: c.see } }) : null;
     const make = (ty ? ty.make : c.make.map(text => ({ text }))).map(x => ({ stage: 'make', text: x.text, pic: x.pic, fall: x.fall })),
       see = (ty ? ty.see : c.see.map(text => ({ text }))).map(x => ({ stage: 'see', text: x.text, pic: x.pic, fall: x.fall, write: x.write, always: x.always }));
-    if (ty) keepList(el, make, see);
+    // a problem with a picture for each written step only (an exit ticket of a lesson, asked on an assessment): the written steps with those pictures
+    if (ty && !make.length && !see.length) { const hold = [{ stage: 'see', text: '', pic: () => '' }]; keepList(el, make, hold, ty.type); return { lines: [], fold: [], hold, mode: 'pill', type: ty.type }; }
+    if (ty) keepList(el, make, see, ty.type);
     if (c.mode === 'quick') return { lines: see, fold: [], mode: c.mode, type: ty && ty.type };
     if (c.mode === 'line' && !(ty && ty.full)) return { lines: see, fold: make, mode: c.mode, type: ty && ty.type };   // after the first We Do: "Make it if you need to" (a type can ask for full mode: number-line-position K-G3)
     return { lines: make.concat(see), fold: [], mode: c.mode, type: ty && ty.type };
   }
   // keep (steps-write, 23 Dec): a typed problem whose Write it picture is not what the written step says names the picture of each written step:
   // a See it picture (its place, from 0), a Make it picture ("m0") or its own picture spec; -1 leaves the type's own. A type that draws its written steps itself wins
-  function keepList(el, make, see) {
-    const G = window.AwsajGaps, d = G && G.data ? G.data(el) : null, K = d && d.keep; if (!d || see.some(x => x.always === 'all')) return;
+  const ownAsk = el => { const A = ((window.LESSON || {}).paper || {}).asks, q = el && el.awsajQ; return !!(A && A[q] && A[q].own); };
+  function keepList(el, make, see, type) {
+    const G = window.AwsajGaps, d = G && G.data ? G.data(el) : null, K = d && d.keep; if (!d) return;
+    // the problem's own pictures (type gaps-g4-g5) have none for the written steps, or an assessment question with its own numbers has its own: these win
+    const win = K && K.length === (d.steps || []).length && (type === 'gaps-g4-g5' ? !(d.pic && (d.pic.write || d.pic.w)) : ownAsk(el) && K.some(k => k && typeof k === 'object')); if (!win && see.some(x => x.always === 'all')) return;
     const own = k => { const f = G.steps([['', k]])[0].pic; return () => { if (G.card) G.card(el); return f(); }; };
     [[make, d.makePics], [see, d.seePics]].forEach(([L, P]) => { if (P && P.length === L.length) L.forEach((x, i) => { if (P[i] !== -1) x.pic = own(P[i]); }); });   // its own pictures for the Make it / See it steps (one spec per step, -1: the type's own)
     if (!K) return;
     const last = see.filter(x => x.pic).pop(); if (!last) return;
     const P = K.map(k => { try { const x = k === -1 ? null : typeof k === 'number' ? see[k] : typeof k === 'string' ? make[+k.slice(1)] : { pic: own(k) }; return x && (x.pic || x.fall) ? (x.pic || x.fall)() : ''; } catch (e) { console.warn('cpa keep', e); return ''; } });
-    last.always = 'all'; last.write = (said, now, o) => o.all.length === P.length ? P[o.k] : '';
+    const w0 = last.always === 'all' ? last.write : null; last.always = 'all'; last.write = (said, now, o) => (o.all.length === P.length ? P[o.k] : '') || (w0 ? w0(said, now, o) : '');
   }
   function foldBtn(st, show) {
     const box = st.box; box.querySelectorAll('.cpa-fold').forEach(x => x.remove());
@@ -174,6 +182,28 @@
   function cardPicShown(box) {   // the Steps box already shows the slide's picture (multi-part look): no second copy
     const c = box.querySelector('.ps-cardpic'); if (!c || !c.querySelector('svg, img')) return false;
     const r = c.getBoundingClientRect(); return r.width > 60 && r.height > 60;
+  }
+  // the slide's picture keeps the slide's own zoom: made smaller when it runs past the step's picture side (a cube cut at the bottom)
+  function fitOwn(host) {
+    const v = host.querySelector('.cpa-pic > .pvis'); if (!v || !v.style.zoom) return;
+    const H = host.getBoundingClientRect(), D = [v, ...v.querySelectorAll('svg, img')].map(e => e.getBoundingClientRect()), h = Math.max(...D.map(r => r.bottom)) - Math.min(...D.map(r => r.top));
+    if (H.height > 40 && h > H.height) v.style.zoom = v.style.zoom * H.height / h * 0.97;
+  }
+  // a step's own picture grows its edge round a word that would be cut there ("counterclockwise", a jump's number at the top).
+  // Not for gaps-g4-g5: its pictures are cropped on purpose, and a word cut off there belongs to the part left out
+  function fitWords(host, type) {
+    if (type === 'gaps-g4-g5') return;
+    host.querySelectorAll('.cpa-own > svg').forEach(v => {
+      const b = v.viewBox && v.viewBox.baseVal, m = v.getScreenCTM(); if (!b || !b.width || !m) return;
+      const inv = m.inverse(); let x0 = b.x, y0 = b.y, x1 = b.x + b.width, y1 = b.y + b.height;
+      v.querySelectorAll('text').forEach(t => {
+        if (!t.textContent.trim() || t.closest('defs, clipPath, mask') || t.ownerSVGElement !== v) return;
+        const r = t.getBoundingClientRect(); if (!r.width) return;
+        const p = new DOMPoint(r.left, r.top).matrixTransform(inv), q = new DOMPoint(r.right, r.bottom).matrixTransform(inv);
+        x0 = Math.min(x0, p.x); y0 = Math.min(y0, p.y); x1 = Math.max(x1, q.x); y1 = Math.max(y1, q.y);
+      });
+      if (x0 < b.x || y0 < b.y || x1 > b.x + b.width || y1 > b.y + b.height) v.setAttribute('viewBox', [x0, y0, x1 - x0, y1 - y0].map(n => +n.toFixed(1)).join(' '));
+    });
   }
   function slidePic(st, old) {   // old: the last step's picture, still in the Steps box, counts too
     // the problem's own picture: its .pvis, else its biggest drawing (never a button's icon); none: no picture
@@ -242,13 +272,15 @@
     let pic = ''; const like = !x.pic && /\bdo the same\b/i.test(x.text) ? L2.slice(0, i).filter(y => y.pic && y.stage === x.stage).pop() : null;   // "Do the same for ..." with no picture of its own: the one to copy stays
     if (like) try { pic = `<div class="cpa-pic cpa-own">${like.pic()}</div>`; } catch (e) { /* no picture */ }
     try { if (x.pic) pic = `<div class="cpa-pic cpa-own">${x.pic()}</div>`; } catch (e) { console.warn('cpa pic', e); }
+    // a step with no picture after steps that had one: what its words name, else the picture of the step before stays (the small question picture came back and the work was gone)
+    if (!pic && !x.pic) { const kept = L2.slice(0, i).filter(y => y.pic && y.stage === x.stage).pop(); if (kept) try { const h = (x.fall && x.fall()) || kept.pic(); if (h) pic = `<div class="cpa-pic cpa-own">${h}</div>`; } catch (e) { /* the slide's picture */ } }
     box.classList.toggle('cpa-ownpic', !!pic);   // the step has its own picture: the slide's picture steps aside until Write it (it sat under the step card, and did not show what the words say)
     const card = !pic && cardPicShown(box);   // multi-part look: the card's picture stays when the step has none of its own
     pic = card ? '' : pic || slidePic(st) || (x.fall && x.fall() ? `<div class="cpa-pic cpa-own">${x.fall()}</div>` : '') || (i && L2[i - 1].stage === x.stage ? slidePic(st, true) : '');   // no card picture: the one its words name (cpa_types.js fillGaps), last the picture of the step before
     markQ(box, x.stage === 'see' ? x.text : '');
     const host = box.querySelector('.ps-parts'), Mo = window.AwsajMotion, fwd = st.moAt == null || i > st.moAt || i === 0 || (wasAsk && i === st.moAt), was = Mo && fwd ? Mo.shot(host) : null, fresh = !(wasAsk && i === st.moAt) && (i === 0 || L2[i - 1].stage !== x.stage);   // tk/motion.js
     if (Mo && !fwd && host._mo) host._mo.stop();
-    host.innerHTML = pic;
+    host.innerHTML = pic; fitOwn(host); fitWords(host, st.pre.type);
     const before = fresh ? [] : st.picTx; if (ask) try { if (!SS._askMask(host, ask, before) && ask.only) ask = st.ask = null; } catch (e) { /* the picture stays as drawn */ }
     if (!ask && SS._picTexts) st.picTx = SS._picTexts(host);
     box.classList.toggle('cpa-nopic', !pic && !card);   // no picture: the step takes the whole width (no empty half)
@@ -268,9 +300,9 @@
     foldBtn(st, show); stageRow(st, show, x.stage);
     // the picture moves from the step before to this one (tk/motion.js): going forward only
     const nav = box.querySelector('.ps-stepnav'), ag = nav && nav.querySelector('.mo-again'); if (ag) ag.hidden = true;
-    fitNext(box); st.moAt = i; st.moWas = 'pre';
+    fitNext(box); requestAnimationFrame(() => { if (st.pi === i && host.isConnected) fitOwn(host); }); st.moAt = i; st.moWas = 'pre';
     if (Mo && fwd) requestAnimationFrame(() => { if (st.pi === i && host.isConnected && !card) st.mo = Mo.play(host, was, { text: ask ? ask.text.replace(/\?.*$/, '') : x.text, fresh, still: !x.pic, again: nav }); });
-    window.dispatchEvent(new CustomEvent('probsteps:step', { detail: { problem: st.it.q, part: 1, step: i + 1, total: N, stage: x.stage, guide: {} } }));
+    window.dispatchEvent(new CustomEvent('probsteps:step', { detail: { problem: st.it.q, part: 1, step: i + 1, total: N, stage: x.stage, at: i + 1, of: N, stAt: i - L2.findIndex(y => y.stage === x.stage) + 1, stOf: L2.filter(y => y.stage === x.stage).length, text: x.text, ask: ask ? ask.text : '', guide: {} } }));
   }
   // Write it with no picture of its own (a choice list, a Warm-up box): the type's last See it picture stays, so the numbers are
   // written beside the model and not beside an empty half; on the last step its gold ? turns into the answer
@@ -284,7 +316,7 @@
     const said = own.write ? ((st.data.src || {}).steps || []).slice(0, k + 1).map(s => s.text || '').join(' ') : '';
     let h = ''; try { h = own.write ? own.write(said, String((((st.data.src || {}).steps || [])[k] || {}).text || ''), { k, last: k === st.data.plan.M - 1, all: ((st.data.src || {}).steps || []).map(s => String(s.text || '')) }) : own.pic(); } catch (e) { return; } if (!h) return;
     if (all) st.box.classList.add('cpa-ownpic');
-    host.innerHTML = `<div class="cpa-pic cpa-own">${h}</div>`;
+    host.innerHTML = `<div class="cpa-pic cpa-own">${h}</div>`; fitWords(host, st.pre.type);
     const at = txt(String((st.data.src || {}).answer || '')).replace(/^Answer:\s*/, '').replace(/^[a-d]\)\s*/, ''), a = /^(?:[\d\s+−-]+=\s*)?(\d[\d,]*)(?![\d\/.]*\d)(?!\s*[+−×÷])/.exec(at), last = k === st.data.plan.M - 1, qs = [...host.querySelectorAll('svg text')].filter(t => t.textContent.trim() === '?');   // "18", "b) 19", "4 + 2 = 6", "16 (7 + 3 = 10 ...)"
     const one = st.pre.type !== 'gaps-g4-g5' || (at.match(/\d[\d,.\/]*/g) || []).length === 1;   // its ? is one place of the picture: filled only when the answer is one number
     if (a && one && qs.length === 1 && last && !fillOf(st) && !window.AWSAJ_FILL_OFF) putQ(qs[0], a[1]);
@@ -301,7 +333,7 @@
   }
   function putQ(q, v) { q.textContent = v; q.setAttribute('fill', '#1565C0'); q.setAttribute('font-weight', '800'); try { roomQ(q); window.AwsajSteps._fitQ(q); } catch (e) { /* as it is */ } }
   // on the last step the picture is finished too: a ? inside a whole number sentence gets its number, in blue (every other place is written by hand: <q>.fill)
-  function fillAll(host, said) {
+  function fillAll(host, said, mid) {
     const S = txt(said).replace(/-/g, '−'), sq = S.replace(/([,;.])\s+/g, '$1;').replace(/\s+/g, ''), box = e => { const r = e.getBoundingClientRect(); return { e, s: e.textContent.trim(), x: r.left + r.width / 2, y: r.top + r.height / 2, l: r.left, r: r.right, w: r.width, h: r.height }; };
     if (/\bfalse\b|\bnot (?:true|right|equal|correct)\b|\bmistake\b/i.test(S)) return 0;   // a sum that is wrong is never finished
     const NUM = '\\d{1,3}(?:,\\d{3})+(?:\\.\\d+)?|\\d+(?:\\.\\d+)?', fmt = v => { const p = String(v).split('.'); return p[0].replace(/\B(?=(\d{3})+$)/g, p[0].length > 3 ? ',' : '') + (p[1] ? '.' + p[1] : ''); };
@@ -312,7 +344,7 @@
     const calc = s => { if (!/^[\d,.+−×÷]+$/.test(s)) return NaN; const t = s.replace(/,/g, '').match(/\d+(?:\.\d+)?|[+−×÷]/g) || []; if (t.length % 2 === 0) return NaN; const v = [+t[0]], o = []; for (let i = 1; i < t.length; i += 2) { const b = +t[i + 1]; if (isNaN(b)) return NaN; if (t[i] === '×') v.push(v.pop() * b); else if (t[i] === '÷') v.push(v.pop() / b); else { o.push(t[i]); v.push(b); } } return v.slice(1).reduce((p, b, i) => o[i] === '+' ? p + b : p - b, v[0]); };
     const neat = v => isFinite(v) && v >= 0 && Math.abs(v * 1000 - Math.round(v * 1000)) < 1e-6 ? String(Math.round(v * 1000) / 1000) : '';
     const solve = eq => { if ((eq.match(/=/g) || []).length !== 1) return '';
-      const m = new RegExp('(?<![\\d.,/⁄×÷+−])' + eq.split('¿').map(esc).join('(' + NUM + ')') + '(?!\\d|[.,]\\d|[/⁄×÷+−])').exec(sq); if (m) return m[1];
+      const m = new RegExp('(?<![\\d.,/⁄×÷+−])' + eq.split('¿').map(esc).join('(' + NUM + ')') + '(?!\\d|[.,]\\d|[/⁄×÷+−])').exec(sq); if (m) return m[1]; if (mid) return '';
       const [L, R] = eq.split('='), side = L.includes('¿') ? L : R, o = calc(L.includes('¿') ? R : L); if (isNaN(o)) return ''; let v = NaN, k;
       if (side === '¿') v = o; else if ((k = /^¿([+−×÷])([\d,.]+)$/.exec(side))) { const b = calc(k[2]); v = { '+': o - b, '−': o + b, '×': o / b, '÷': o * b }[k[1]]; } else if ((k = /^([\d,.]+)([+−×÷])¿$/.exec(side))) { const a = calc(k[1]); v = { '+': o - a, '−': a - o, '×': o / a, '÷': a / o }[k[2]]; }
       const z = neat(v); return z ? fmt(z) : ''; };
@@ -326,6 +358,7 @@
     // several ? in one sentence: "? + ? = 70", "? < ? < ?"
     step((q, row) => { const me = row.find(o => o.e === q.e), run = me ? runOf(row, me, me.h * 2.6) : [], Q = run.filter(o => o.s === '?'), s = run.map(o => o.s === '?' ? '¿' : o.s).join('').replace(/\s+/g, '').replace(/-/g, '−'); if (Q.length < 2 || !/[=<>]/.test(s) || !/¿[+−×÷=<>]/.test(s)) return;
       const M = [...sq.matchAll(new RegExp('(?<![\\d.,/⁄×÷+−])' + s.split('¿').map(esc).join('((?:' + NUM + ')(?:[a-z]{1,2}(?![a-z]))?)') + '(?!\\d|[.,]\\d|[/⁄×÷+−])', 'g'))]; if (M.length === 1) Q.forEach((o, i) => put(o, M[0][i + 1].replace(/(\d)([a-z])/, '$1 $2'), 'many')); });
+    if (mid) return n;   // a step on the way: only the sum it says itself
     // 2 a sign between two things: "QR 3 ? QR 5"
     step((q, row) => { const i = row.findIndex(o => o.e === q.e), a = row[i - 1], b = row[i + 1]; if (!a || !b || a.s === '?' || b.s === '?') return; const m = new RegExp(esc(a.s.replace(/\s+/g, '')) + '([<>=])' + esc(b.s.replace(/\s+/g, ''))).exec(S.replace(/\s+/g, '')); if (m) put(q, m[1], 'sign'); });
     return n;
@@ -336,9 +369,9 @@
     const nrm = s => s.replace(/\s+/g, ' ').trim().toLowerCase(), T = [...host.querySelectorAll('svg text')].filter(e => e.getBoundingClientRect().width), boxes = [...host.querySelectorAll('svg rect')].map(e => ({ e, r: e.getBoundingClientRect() })).filter(o => o.r.width > 16 && o.r.height > 16);
     const boxOf = e => { const r = e.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2; return boxes.filter(o => o.r.left <= x && o.r.right >= x && o.r.top <= y && o.r.bottom >= y && T.filter(t => { const q = t.getBoundingClientRect(), a = q.left + q.width / 2, b = q.top + q.height / 2; return a > o.r.left && a < o.r.right && b > o.r.top && b < o.r.bottom; }).length === 1).sort((a, b) => a.r.width - b.r.width)[0]; };
     const C = T.map(e => ({ s: nrm(e.textContent), b: boxOf(e) })).filter(o => o.b && !/\?/.test(o.s)), alike = o => C.some(p => p !== o && Math.abs(p.b.r.height - o.b.r.height) < 3 && (Math.abs(p.b.r.top - o.b.r.top) < 3 || Math.abs(p.b.r.left - o.b.r.left) < 3) && p.b.e.getAttribute('stroke') === o.b.e.getAttribute('stroke'));
-    const pick = w => { const L = C.filter(o => o.s === w || (/^[a-f]\)$/.test(w) && o.s.startsWith(w))); return L.length === 1 && alike(L[0]) ? L[0].b.e : null; };
+    const pick = w => { const L = C.filter(o => o.s.replace(/\.$/, '') === w || (/^[a-f]\)$/.test(w) && o.s.startsWith(w))); return L.length === 1 && alike(L[0]) ? L[0].b.e : null; };
     const all = nrm(m[1]).replace(/^answer /, ''), one = pick(all), E = one ? [one] : /, | and /.test(all) ? all.split(/, and |, | and /).map(pick) : []; if (!E.length || E.some(e => !e)) return;   // "circle A, B and C": all of them or none
-    const ringed = e => { const r = e.getBoundingClientRect(); return [...host.querySelectorAll('svg rect, svg ellipse, svg circle')].some(o => { if (o === e || o.getAttribute('fill') !== 'none' || !o.getAttribute('stroke')) return false; const q = o.getBoundingClientRect(); return q.left <= r.left + 1 && q.right >= r.right - 1 && q.top <= r.top + 1 && q.bottom >= r.bottom - 1 && q.width < r.width + 40 && q.height < r.height + 40; }); };
+    const ringed = e => { const r = e.getBoundingClientRect(); return [...host.querySelectorAll('svg rect, svg ellipse, svg circle, svg path')].some(o => { if (o === e || o.getAttribute('fill') !== 'none' || !o.getAttribute('stroke')) return false; const q = o.getBoundingClientRect(); return q.left <= r.left + 1 && q.right >= r.right - 1 && q.top <= r.top + 1 && q.bottom >= r.bottom - 1 && q.width < r.width + 40 && q.height < r.height + 40; }); };
     E.filter(e => !ringed(e)).forEach(e => { const g = e.cloneNode(false), v = a => +e.getAttribute(a) || 0; g.removeAttribute('class'); [['x', v('x') - 3], ['y', v('y') - 3], ['width', v('width') + 6], ['height', v('height') + 6], ['rx', Math.max(8, v('rx') + 3)], ['fill', 'none'], ['stroke', '#1565C0'], ['stroke-width', 5], ['data-ring', 1]].forEach(a => g.setAttribute(...a)); g.removeAttribute('stroke-dasharray'); e.after(g); });
   }
   // the empty answer boxes of a picture (white, rounded, a dark line round them, nothing in them), in drawing order
@@ -353,19 +386,34 @@
     const fs = Math.min(h * .62, 44, (w - 8) / Math.max(1, v.length * .56)); [['x', n('x') + w / 2], ['y', n('y') + h / 2 + fs * .35], ['text-anchor', 'middle'], ['font-size', fs.toFixed(1)], ['font-weight', 800], ['fill', '#1565C0']].forEach(a => t.setAttribute(...a)); if (e.getAttribute('transform')) t.setAttribute('transform', e.getAttribute('transform')); e.after(t);
   }
   const lastOf = st => { const G = window.AwsajGaps; return G && G.data ? G.data((st.data.it || {}).el) || {} : {}; }, fillOf = st => lastOf(st).fill || null;   // <q>.fill: what goes in each ? of the last picture, in order (null: that ? stays; "=...": the whole text)
+  const qMarks = host => [...host.querySelectorAll('svg text')].filter(e => /\?/.test(e.textContent)), putAll = (Q, V) => Q.forEach((e, i) => { const v = V[i], s = e.textContent.trim(); if (v != null) putQ(e, v[0] === '=' && v.length > 1 ? v.slice(1) : s === '?' ? v : s.replace('?', v)); });
   function fillLast(st) {   // on the last step, once the answer shows
-    const k = st.k, host = st.box.querySelector('.ps-parts'), src = st.data.src || {}; if (!host || st.ask || k !== st.data.plan.M - 1 || window.AWSAJ_FILL_OFF) return;
-    const said = String(((src.steps || [])[k] || {}).text || ''); try { ringPick(host, said); } catch (e) { console.warn('cpa ring', e); }
+    const k = st.k, host = st.box.querySelector('.ps-parts'), src = st.data.src || {}; if (!host || st.ask || window.AWSAJ_FILL_OFF) return;
+    const said = String(((src.steps || [])[k] || {}).text || '');
+    if (k !== st.data.plan.M - 1) { const m = (lastOf(st).mid || {})[k + 1], Q = m ? qMarks(host) : []; if (m && Q.length === m.length) putAll(Q, m); else try { fillAll(host, said, true); } catch (e) { console.warn('cpa fill', e); } return; }   // <q>.mid: { written step (from 1): what goes in each ? }
+    try { ringPick(host, said); } catch (e) { console.warn('cpa ring', e); }
     const bx = lastOf(st).box; if (bx) try { const B = blankBoxes(host); if (B.length === bx.length) B.forEach((e, i) => { if (bx[i] != null && bx[i] !== '') putBox(e, bx[i]); }); else console.warn('cpa box', B.length, bx.length); } catch (e) { console.warn('cpa box', e); }   // <q>.box: what goes in each empty answer box of the last picture
-    const own = fillOf(st), Q = own ? [...host.querySelectorAll('svg text')].filter(e => /\?/.test(e.textContent)) : [];
-    if (own && Q.length === own.length) { Q.forEach((e, i) => { const v = own[i], s = e.textContent.trim(); if (v != null) putQ(e, v[0] === '=' && v.length > 1 ? v.slice(1) : s === '?' ? v : s.replace('?', v)); }); return; }
+    const own = fillOf(st), Q = own ? qMarks(host) : [];
+    if (own && Q.length === own.length) { putAll(Q, own); return; }
     try { fillAll(host, said); } catch (e) { console.warn('cpa fill', e); }
+    try { fillOne(host, st); } catch (e) { console.warn('cpa fill', e); }
+  }
+  // one or two ? left (a part-whole circle, the total of a tally chart drawn twice) and one number as the answer: that number goes in. Assessments only: every one was looked at
+  function fillOne(host, st) {
+    if (!((window.LESSON || {}).paper || {}).help) return; const Q = [...host.querySelectorAll('svg text')].filter(e => e.textContent.trim() === '?'), all = qMarks(host); if (!Q.length || Q.length > 2 || all.length !== Q.length) return;
+    const A = txt(String((st.data.src || {}).answer || '')), N = [...new Set(A.match(/\d[\d,]*(?:\.\d+)?(?![\d\/])/g) || [])], m = /=\s*(\d[\d,]*(?:\.\d+)?)\b[^=]*$/.exec(A); if (/\d\s*\/\s*\d/.test(A)) return;
+    const v = N.length === 1 ? N[0] : m && N.indexOf(m[1]) >= 0 ? m[1] : null; if (!v) return;
+    // a ? that stands for one digit of a chart ("4 ? 5 6") never gets the whole number
+    const T = [...host.querySelectorAll('svg text')], cell = e => { const r = e.getBoundingClientRect(), row = T.filter(t => { const q = t.getBoundingClientRect(); return t !== e && Math.abs(q.top + q.height / 2 - r.top - r.height / 2) < r.height * .4; }).map(t => t.textContent.trim()); return row.filter(s => /^\d$/.test(s)).length > 1 && !row.some(s => /^[+−×÷]$/.test(s)); };
+    if (v.length > 1 && Q.some(cell)) return; Q.forEach(e => putQ(e, v));
   }
   function paintWrite(st, show) {
     const box = st.box, P0 = st.pre.lines.length, M = st.data.plan.M, k = st.k, N = P0 + M + 1;   // + 1: Know it
     st.kn = false; box.classList.add('cpa-on'); box.dataset.stage = 'write'; box.classList.remove('cpa-know'); box.classList.toggle('cpa-gaps', st.pre.type === 'gaps-g4-g5');   // its own pictures for the whole problem: no Part 1 / Part 2 tabs
     box.classList.remove('cpa-nopic', 'cpa-ownpic'); markQ(box, '');
-    if (!P0 && !st.pre.fold.length) { if (st.pre.hold) keepPic(st); fillLast(st); return; }
+    if (!P0 && !st.pre.fold.length) { if (st.pre.hold) { keepPic(st);
+        const wn = k === M - 1 && !st.ask && st.view !== 'all' && box.querySelector('.ps-big .ps-note .ps-w'); if (wn && !wn.querySelector('.cpa-why')) wn.insertAdjacentHTML('beforeend', whyH(st)); }   // no Know it here (exit tickets): the reason comes with the answer
+      fillLast(st); return; }
     keepPic(st); fillLast(st);
     stageRow(st, show, 'write');
     const w = box.querySelector('.ps-big .ps-note .ps-w'); if (w && !w.querySelector('.cpa-tag')) w.insertAdjacentHTML('afterbegin', tagH('write') + ' ');
@@ -407,7 +455,9 @@
       const m = /(\d[\d,.]*\s*[×÷+−\-]\s*\d[\d,.]*(\s*[×÷+−\-]\s*\d[\d,.]*)*\s*=\s*\d[\d,.]*)/.exec(last);
       say = m ? echo(m[1].replace(/\.$/, '')) : [];
     }
-    return { say: say.map(x => String(x).trim()).filter(Boolean), ans: String(ans).trim() };
+    say = say.map(x => String(x).trim()).filter(Boolean); ans = String(ans).trim();
+    const bare = x => String(x || '').replace(/[\s.!]+/g, '').toLowerCase(); if (say.length && bare(say[say.length - 1]) === bare(ans)) ans = '';   // the class says the answer already: not twice
+    return { say, ans };
   }
   function fitKnow(box, lines) {   // 3 or more lines: smaller words; then shrink until the card is inside the Steps
     const note = box.querySelector('.ps-big .ps-note.cpa-know'); if (!note) return;
@@ -415,16 +465,21 @@
     let n = 0; const room = () => { const r = note.getBoundingClientRect(), b = box.getBoundingClientRect(); return r.bottom <= b.bottom - 8; };
     (function step() { if (!note.isConnected || n++ > 8 || room()) return; note.style.fontSize = (parseFloat(getComputedStyle(note).fontSize) * .9) + 'px'; requestAnimationFrame(step); })();
   }
+  // the reason (steps-write "why"), the last line of the walk: students see it, one short line (it was only in the Guide)
+  const frs = h => h.replace(/(^|[^\d\/.,])(\d{1,3})\/(\d{1,4})(?![\d\/])/g, '$1<span class="ps-fr"><span class="ps-fn">$2</span><span class="ps-fd">$3</span></span>');
+  function whyH(st) { let w = txt(String((st.data.src || {}).why || '')).replace(/^Why\?\s*/, '').trim(); if (!w) return ''; if (w.length > 100) w = w.split(/(?<=[.!?])\s+(?=[A-Z0-9])/)[0];
+    return `<span class="cpa-why"><b>Why?</b> ${frs(esc(w))}</span>`; }
   function paintKnow(st, show) {
     const box = st.box; if (!box.classList.contains('ps-new')) { st.kn = false; return; }
     const P0 = st.pre.lines.length, M = st.data.plan.M, N = P0 + M + 1, { say, ans } = sayOf(st);
     { const h = box.querySelector('.ps-parts'), ag = box.querySelector('.mo-again'); if (h && h._mo) h._mo.stop(); if (ag) ag.hidden = true; }   // tk/motion.js
     const drawn = box.dataset.stage === 'write' && box.classList.contains('cpa-ownpic');   // Write it drew over the slide's picture: Know it keeps that
     box.classList.remove('ps-all', 'ps-atend', 'cpa-nopic', 'cpa-ownpic'); box.classList.add('cpa-on', 'cpa-know'); if (drawn) box.classList.add('cpa-ownpic'); box.dataset.stage = 'know';
+    const same = (a, b) => { const z = x => String(x || '').replace(/[\s\u00a0.,;:]+/g, '').toLowerCase(); return z(a) === z(b); };   // the last echo line already says the answer: it is not printed twice
     const big = box.querySelector('.ps-big');
     big.innerHTML = `<div class="ps-note ps-now cpa-know"><span class="ps-n${N > 9 ? ' cpa-n2' : ''}">${N}</span><span class="ps-w">${tagH('know')}`
-      + (say.length ? `<span class="cpa-echo-h">Class echo</span>${say.map(x => `<span class="cpa-echo">${esc(x)}</span>`).join('')}` : '')
-      + (ans ? `<span class="cpa-ans">${esc(ans)}</span>` : '') + `</span></div>`;
+      + (say.length ? `<span class="cpa-echo-h">Class echo</span>${say.map(x => `<span class="cpa-echo">${frs(esc(x))}</span>`).join('')}` : '')
+      + (ans && !same(say[say.length - 1], ans) ? `<span class="cpa-ans">${frs(esc(ans))}</span>` : '') + whyH(st) + `</span></div>`;
     const prev = box.querySelector('.ps-prev'), steps = (st.data.src.steps || []).map(x => txt(String(x.text || ''))), from = Math.max(0, M - 3);
     if (prev) prev.innerHTML = steps.slice(from, M).map((y, j) => `<li><span class="ps-pn">${P0 + from + j + 1}</span> ${esc(y)}</li>`).join('');
     const prog = box.querySelector('.ps-prog'); if (prog) prog.innerHTML = progH(N - 1, N);
@@ -437,14 +492,15 @@
     const ab = box.querySelector('.ps-allbtn'); if (ab) ab.hidden = true;
     box.dataset.step = String(N);
     stageRow(st, show, 'know');
-    fitKnow(box, say.length + (ans ? 1 : 0));
-    window.dispatchEvent(new CustomEvent('probsteps:step', { detail: { problem: st.it.q, part: 1, step: N, total: N, stage: 'know', guide: {} } }));
+    fitKnow(box, say.length + (ans ? 1 : 0) + (whyH(st) ? 1 : 0));
+    window.dispatchEvent(new CustomEvent('probsteps:step', { detail: { problem: st.it.q, part: 1, step: N, total: N, stage: 'know', at: N, of: N, stAt: 1, stOf: 1, text: '', ask: '', why: String(st.data.src.why || '').replace(/^Why\?\s*/, ''), guide: {} } }));
   }
 
   // the shared motion kit (tk/motion.js)
   if (!window.AwsajMotion && document.currentScript) { try { const here = document.currentScript.src, sc = document.createElement('script'); sc.src = here.slice(0, here.lastIndexOf('/') + 1) + 'tk/motion.js'; document.head.appendChild(sc); } catch (e) { } }
   // the problem types' Make it and See it (cpa_types.js), loaded beside this file; not on an MW4K sheet, which has its own steps (it is 5 MB)
-  if (!window.AwsajCPATypes && !(window.LESSON || {}).mwSheet && document.currentScript) { try { const here = document.currentScript.src, sc = document.createElement('script'); sc.src = here.slice(0, here.lastIndexOf('/') + 1) + 'cpa_types.js'; document.head.appendChild(sc); } catch (e) { } }
+  // AwsajTypesReady: the Steps wait for it (probsteps.js resolve), so a problem opened at once still gets its type's own steps and pictures
+  if (!window.AwsajCPATypes && !(window.LESSON || {}).mwSheet && document.currentScript) { try { const here = document.currentScript.src, sc = document.createElement('script'); sc.src = here.slice(0, here.lastIndexOf('/') + 1) + 'cpa_types.js'; window.AwsajTypesReady = new Promise(ok => { sc.onload = sc.onerror = ok; }); document.head.appendChild(sc); } catch (e) { } }
   window.AwsajCPA = { get, forProblem, mode: i => mode(i), boxes: i => boxes(i), STAGES, on: ON, pre: el => ON || /^PK/.test(GRADE) && !window.AWSAJ_CPA_OFF ? pre(el) : null /* PK: only a problem with its own keep pictures */, paintPre, paintWrite, paintKnow, sayOf, pic: null };
 
   let tries = 0;

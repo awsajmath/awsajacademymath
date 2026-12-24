@@ -156,20 +156,20 @@
  "exit-0": {
   "goal": "We find: the 2 missing numbers.",
   "steps": [
-   "7 ÷ 10: write 7 in a place value chart. It is 7 ones.",
-   "÷ 10: the 7 moves 1 place to the right. Write 0 in the ones.",
-   "? ÷ 10 = 0.8. Use the inverse: 0.8 × 10.",
-   "× 10: the 8 moves 1 place to the left. 8 tenths become 8 ones.",
-   "So 7 ÷ 10 = 0.7 and 8 ÷ 10 = 0.8."
+   "9 ÷ 10: write 9 in a place value chart. It is 9 ones.",
+   "÷ 10: the 9 moves 1 place to the right. Write 0 in the ones.",
+   "? ÷ 10 = 0.4. Use the inverse: 0.4 × 10.",
+   "× 10: the 4 moves 1 place to the left. 4 tenths become 4 ones.",
+   "So 9 ÷ 10 = 0.9 and 4 ÷ 10 = 0.4."
   ],
-  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 0.7 × 10 = 7.",
+  "why": "Every digit moves 1 place right, so the number is 10 times smaller. Check: 0.9 × 10 = 9.",
   "say": [
    "÷ 10: 1 place to the right.",
-   "7 ÷ 10 = 0.7.",
-   "8 ÷ 10 = 0.8."
+   "9 ÷ 10 = 0.9.",
+   "4 ÷ 10 = 0.4."
   ],
-  "answer": "7 ÷ 10 = 0.7 and 8 ÷ 10 = 0.8.",
-  "keep": [{"k": "pv", "cols": "O . t", "rows": [["start", "7"], ["÷ 10", ""]], "same": true}, [{"k": "pv", "cols": "O . t", "rows": [["start", "7"], ["÷ 10", "0.7"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "7 ÷ 10 = [?]", 36]]}], [{"k": "pv", "cols": "O . t", "rows": [["start", "0.8"], ["× 10", ""]], "same": true}, {"k": "gk", "p": [["eq", "[?] ÷ 10 = 0.8", 36], ["eq", "0.8 × 10 = [?]", 36]]}], [{"k": "pv", "cols": "O . t", "rows": [["start", "0.8"], ["× 10", "8"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "0.8 × 10 = [?]", 36]]}], {"k": "gk", "p": [["eq", "7 ÷ 10 = {b:0.7}", 48], ["eq", "{b:8} ÷ 10 = 0.8", 48]]}]
+  "answer": "9 ÷ 10 = 0.9 and 4 ÷ 10 = 0.4.",
+  "keep": [{"k": "pv", "cols": "O . t", "rows": [["start", "9"], ["÷ 10", ""]], "same": true}, [{"k": "pv", "cols": "O . t", "rows": [["start", "9"], ["÷ 10", "0.9"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "9 ÷ 10 = [?]", 36]]}], [{"k": "pv", "cols": "O . t", "rows": [["start", "0.4"], ["× 10", ""]], "same": true}, {"k": "gk", "p": [["eq", "[?] ÷ 10 = 0.4", 36], ["eq", "0.4 × 10 = [?]", 36]]}], [{"k": "pv", "cols": "O . t", "rows": [["start", "0.4"], ["× 10", "4"]], "same": true, "move": [0, 1]}, {"k": "gk", "p": [["eq", "0.4 × 10 = [?]", 36]]}], {"k": "gk", "p": [["eq", "9 ÷ 10 = {b:0.9}", 48], ["eq", "{b:4} ÷ 10 = 0.4", 48]]}]
  },
  "exit-1": {
   "goal": "We find: 6 ÷ 10.",
@@ -304,7 +304,8 @@
    "5 ÷ 10 is 0.5.",
    "Two of them match."
   ],
-  "answer": "Circle 5 ÷ 10 and 5 tenths."
+  "answer": "Circle 5 ÷ 10 and 5 tenths.",
+  "keep": [{"k": "gk", "p": [["opt", [["5 ÷ 10", "now"], "50 ÷ 10", "5 tenths", "0.05"], {}], ["pv", ["Tens", "Ones", "Tenths", "Hundredths"], [["", "5", "", ""], ["", "0", "5", ""]], {"pt": 1, "names": ["5", "÷ 10"]}]]}, {"k": "gk", "p": [["opt", ["5 ÷ 10", ["50 ÷ 10", "now"], "5 tenths", "0.05"], {}], ["pv", ["Tens", "Ones", "Tenths", "Hundredths"], [["5", "0", "", ""], ["", "5", "", ""]], {"pt": 1, "names": ["50", "÷ 10"]}]]}, {"k": "gk", "p": [["opt", ["5 ÷ 10", "50 ÷ 10", ["5 tenths", "now"], "0.05"], {}], ["pv", ["Tens", "Ones", "Tenths", "Hundredths"], [["", "0", "5", ""]], {"pt": 1, "names": ["5 tenths"]}]]}, {"k": "gk", "p": [["opt", ["5 ÷ 10", "50 ÷ 10", "5 tenths", ["0.05", "now"]], {}], ["pv", ["Tens", "Ones", "Tenths", "Hundredths"], [["", "0", "0", "5"]], {"pt": 1, "names": ["0.05"]}]]}, {"k": "gk", "p": [["opt", ["5 ÷ 10", "50 ÷ 10", "5 tenths", "0.05"], {}], ["pv", ["Tens", "Ones", "Tenths", "Hundredths"], [["", "0", "5", ""], ["", "0", "5", ""]], {"pt": 1, "names": ["5 ÷ 10", "5 tenths"]}], ["eq", "5 ÷ 10 = 5 tenths = {b:0.5}", 28]]}]
  },
  "youdo-4": {
   "goal": "We decide: true or false for each one.",
@@ -337,7 +338,8 @@
    "0.7 is more.",
    "0.4 is the same."
   ],
-  "answer": "> (0.7 > 0.3) and = (0.4 = 0.4)."
+  "answer": "> (0.7 > 0.3) and = (0.4 = 0.4).",
+  "keep": [{"k": "gk", "p": [["fr", [[7, 10, "7 ÷ 10"], [3, 10, "3 ÷ 10", "g"]]], ["row", ["eq", "7 ÷ 10 = 0.7", 28], ["eq", "3 ÷ 10 = 0.3", 28], {"gap": 40}]]}, {"k": "gk", "p": [["fr", [[7, 10, "7 ÷ 10"], [3, 10, "3 ÷ 10", "g"]]], ["eq", "0.7 {b:>} 0.3", 36]]}, {"k": "gk", "p": [["fr", [[4, 10, "4 ÷ 10"], [4, 10, "0.4", "g"]]], ["eq", "0.4 {b:=} 0.4", 36]]}, {"k": "gk", "p": [["eq", "7 ÷ 10  {b:>}  3 ÷ 10", 40], ["t", "0.7 is more than 0.3", "k", 24], ["eq", "4 ÷ 10  {b:=}  0.4", 40], ["t", "0.4 is the same as 0.4", "k", 24]]}]
  },
  "youdo-7": {
   "goal": "We find: how much rice is in each bag.",

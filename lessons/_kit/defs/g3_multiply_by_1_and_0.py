@@ -273,7 +273,7 @@ _TOOLS = {
 }
 S = lambda concrete, visual, say, ideas, tools: dict(concrete=concrete, visual=visual, say=say, ideas=ideas, tools=tools)
 G1 = lambda n, what="cube": S([f"Put out {n} paper plates.", f"Put 1 {what} on each plate.", f"Count all the {what}s: {n}."], [f"Draw {n} circles.", "Draw 1 dot in each.", "Count the dots."],
-                              f"“{n} lots of 1 = {n}. When a factor is 1, the product is the other factor.”", "Turn it round: 1 plate with " + str(n) + " cubes is the same total.", [EQG(n, 1)])
+                              f"“{n} lots of 1 = {n}. When a factor is 1, the product is the other factor.”", "Turn it around: 1 plate with " + str(n) + " cubes is the same total.", [EQG(n, 1)])
 G0 = lambda n: S([f"Put out {n} paper plates.", "Put nothing on them.", "Count the cubes: 0."], [f"Draw {n} empty circles.", "Count the dots: 0."],
                  f"“{n} lots of 0 = 0. When a factor is 0, the product is 0.”", "Put 1 cube on each plate first, then take them all away.", [EQG(n, 0)])
 _SUP = {

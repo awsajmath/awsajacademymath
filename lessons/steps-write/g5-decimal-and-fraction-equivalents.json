@@ -318,7 +318,16 @@
   ],
   "answer": "137/500 = 274/1,000 = 0.274.",
   "note": "Empty Exit key; the answer is worked out from the guide.",
-  "keep": [{"k": "eq", "rows": ["500 × 2 = 1,000", "137/500 = ?/1,000"]}, {"k": "eq", "rows": ["137 × 2 = 274", "137/500 = 274/1,000"]}, [{"k": "pv", "cols": "O . t h th", "rows": ["0.???"], "hl": ["t", "h", "th"]}, {"k": "eq", "rows": ["274 thousandths"]}], [{"k": "pv", "cols": "O . t h th", "rows": ["0.274"]}, {"k": "eq", "rows": ["137/500 = 274/1,000 = 0.274"]}]]
+  "keep": [{"k": "eq", "rows": ["500 × 2 = 1,000", "137/500 = ?/1,000"]}, {"k": "eq", "rows": ["137 × 2 = 274", "137/500 = 274/1,000"]}, [{"k": "pv", "cols": "O . t h th", "rows": ["0.???"], "hl": ["t", "h", "th"]}, {"k": "eq", "rows": ["274 thousandths"]}], [{"k": "pv", "cols": "O . t h th", "rows": ["0.274"]}, {"k": "eq", "rows": ["137/500 = 274/1,000 = 0.274"]}]],
+  "pic": {"fp": "xwv6sm", "make": [
+    ["Take a strip of 500 tiny parts. Color 137 parts.", {"k": "bar", "rows": [{"parts": [[137, "137", "o"], [363, "", "w"]], "top": "500 parts"}]}],
+    ["Cut every part into 2. How many parts now? How many are colored?", {"k": "bar", "rows": [{"parts": [[137, "137", "o"], [363, "", "w"]], "top": "500 parts"}, {"parts": [[137, "?", "o"], [363, "", "w"]], "top": "? parts"}]}],
+    ["274 of 1,000 parts. Now put 274 thousandths on the chart.", [{"k": "bar", "rows": [{"parts": [[137, "274", "o"], [363, "", "w"]], "top": "1,000 parts"}]}, {"k": "pv", "cols": "O . t h th", "rows": ["0.???"], "hl": ["t", "h", "th"]}]]], "see": [
+    ["Look at 137/500. A denominator of 1,000 makes it easy to write a decimal.", {"k": "eq", "rows": ["137/500 = ?/1,000"]}],
+    ["Draw 500 and 1,000. 500 times what is 1,000?", [{"k": "bar", "rows": [{"parts": [[500, "500", "o"]]}, {"parts": [[500, "500", "o"], [500, "500", "o"]], "top": "1,000"}]}, {"k": "eq", "rows": ["500 × ? = 1,000"]}]],
+    ["500 × 2 = 1,000. Multiply the top by 2 too.", [{"k": "bar", "rows": [{"parts": [[137, "137", "g"]]}, {"parts": [[137, "137", "g"], [137, "137", "g"]], "top": "?"}]}, {"k": "eq", "rows": ["137 × 2 = ?"]}]],
+    ["137 × 2 = 274. 274 thousandths: the last digit goes in thousandths.", [{"k": "eq", "rows": ["137/500 = 274/1,000"]}, {"k": "pv", "cols": "O . t h th", "rows": ["0.??4"], "hl": ["th"]}]],
+    ["So write the other digits. Then write the decimal.", [{"k": "eq", "rows": ["137/500 = 274/1,000 = ?"]}, {"k": "pv", "cols": "O . t h th", "rows": ["0.??4"], "hl": ["t", "h"]}]]]}
  },
  "youdo-2": {
   "goal": "We find: 0.7 and 0.07 as fractions.",
@@ -446,16 +455,17 @@
  "warm-3": {
   "goal": "We find: 47,362 rounded to the nearest thousand.",
   "steps": [
-   "47,362 is between 47,000 and 48,000.",
-   "Mark halfway: 47,500.",
-   "47,362 is before halfway.",
-   "47,362 is nearer 47,000 than 48,000.",
+   "Circle the thousands digit: 7.",
+   "Underline its neighbor: 3. The neighbor decides.",
+   "Look at 3. Is it 4 or less, or 5 or more? || 3 is 4 or less. Let it rest.",
+   "The thousands digit stays the same: 7.",
+   "Every digit to the right of the thousands becomes 0.",
    "So 47,362 rounds to 47,000."
   ],
   "why": "47,362 is before halfway, 47,500, so it is nearer 47,000.",
   "say": [
-   "47,362 is between 47,000 and 48,000.",
-   "It is before halfway.",
+   "3 is 4 or less.",
+   "Let it rest.",
    "47,362 rounds to 47,000."
   ],
   "answer": "47,362 rounds to 47,000."

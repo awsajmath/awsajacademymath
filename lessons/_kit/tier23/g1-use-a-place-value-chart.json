@@ -27,6 +27,9 @@
   "2d64c51901": "Choice of 2: show only 18 and 81. Ask, which has 8 in Tens?",
   "1f712cf2c4": "Fewer: do the first sentence only. Point to the 6 in 64 and say its place.",
   "a7ddce8b7d": "Pair it: 6 tens and 1 one (61), then 6 tens and 0 ones (60). Ask, what goes in Ones?",
-  "24bddfca49": "Prerequisite first: write 6 in Tens and 3 in Ones. Then read it and say if Saad is correct."
+  "24bddfca49": "Prerequisite first: write 6 in Tens and 3 in Ones. Then read it and say if Saad is correct.",
+  "e721591618": "Choice of 2: 8 or 80 in the Tens column? Say 8 tens. Then read 84.",
+  "231150a06d": "Give the split: 54 is 5 tens and 4 ones is written. Student draws them.",
+  "e9a86fe764": "Point: point to the Tens digit, say 5 tens. Point to Ones, say 8 ones. Then read 58."
  }
 }

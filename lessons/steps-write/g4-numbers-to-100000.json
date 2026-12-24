@@ -281,6 +281,37 @@
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-1": {
+  "goal": "We find: the value of the 3 in 83,145.",
+  "steps": [
+   "Write 83,145 in a place value chart.",
+   "The 3 is in the thousands place.",
+   "So the 3 is worth 3 thousands, 3,000. Circle c)."
+  ],
+  "why": "The 3 is in the thousands place, and it is worth 3 thousands.",
+  "say": [
+   "Find the 3.",
+   "It is in the thousands.",
+   "It is worth 3,000."
+  ],
+  "answer": "The 3 in 83,145 is worth 3,000.",
+  "pic": {"fp": "1xtiiwh", "make": [["Build 83,145 with counters.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"O": 5, "T": 4, "H": 1, "Th": 3, "TTh": 8}]}], ["Keep only the 3 counters for the digit 3. Take the others off.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"Th": 3}]}], ["Each counter is worth 1,000. Count them: 1,000, 2,000, ...", {"k": "grp", "n": 3, "each": 1, "as": "txt", "t": "1,000"}]], "see": [["Write 83,145 in the chart. Find the 3.", {"k": "pv", "cols": "TTh Th H T O", "rows": ["83,145"], "ring": [[0, "Th"]]}], ["Read the name over the 3: Th, thousands.", {"+": 1, "hl": ["Th"]}], ["Write what each digit is worth. The 8 is worth 80,000. The 1 is worth 100.", {"k": "tab", "head": ["8", "3", "1", "4", "5"], "rows": [["80,000", "?", "100", "40", "5"]], "hc": [1]}], ["So circle what 3 thousands are worth.", {"k": "cards", "items": ["a) 3", "b) 300", "c) 3,000", "d) 30,000"], "w": 4}]]}
+ },
+ "youdo-2": {
+  "goal": "We find: the missing part of 52,306.",
+  "steps": [
+   "Write 52,306 in a place value chart. The given parts are gray.",
+   "The 3 has no part given. It is in the hundreds place.",
+   "So the missing part is 300: 52,306 = 50,000 + 2,000 + 300 + 6."
+  ],
+  "why": "Each digit is worth its place: 3 hundreds.",
+  "say": [
+   "Find each digit.",
+   "Say its place.",
+   "Write what it is worth."
+  ],
+  "answer": "The missing part is 300."
+ },
+ "youdo-3": {
   "goal": "We find: the number shown in the chart.",
   "steps": [
    "Ten thousands: 3. Thousands: 1.",
@@ -296,7 +327,7 @@
   "answer": "31,205",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
- "youdo-2": {
+ "youdo-4": {
   "goal": "We find: the number shown in the chart.",
   "steps": [
    "Ten thousands: 4. Thousands: 2.",
@@ -311,50 +342,6 @@
   ],
   "answer": "42,163",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
- },
- "youdo-3": {
-  "goal": "We find: the value of the 3 in 83,145.",
-  "steps": [
-   "Write 83,145 in a place value chart.",
-   "The 3 is in the thousands place.",
-   "So the 3 is worth 3 thousands, 3,000. Circle c)."
-  ],
-  "why": "The 3 is in the thousands place, and it is worth 3 thousands.",
-  "say": [
-   "Find the 3.",
-   "It is in the thousands.",
-   "It is worth 3,000."
-  ],
-  "answer": "The 3 in 83,145 is worth 3,000.",
-  "pic": {
-   "fp": "1xtiiwh",
-   "make": [
-    ["Build 83,145 with counters.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"O": 5, "T": 4, "H": 1, "Th": 3, "TTh": 8}]}],
-    ["Keep only the 3 counters for the digit 3. Take the others off.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"Th": 3}]}],
-    ["Each counter is worth 1,000. Count them: 1,000, 2,000, ...", {"k": "grp", "n": 3, "each": 1, "as": "txt", "t": "1,000"}]
-   ],
-   "see": [
-    ["Write 83,145 in the chart. Find the 3.", {"k": "pv", "cols": "TTh Th H T O", "rows": ["83,145"], "ring": [[0, "Th"]]}],
-    ["Read the name over the 3: Th, thousands.", {"+": 1, "hl": ["Th"]}],
-    ["Write what each digit is worth. The 8 is worth 80,000. The 1 is worth 100.", {"k": "tab", "head": ["8", "3", "1", "4", "5"], "rows": [["80,000", "?", "100", "40", "5"]], "hc": [1]}],
-    ["So circle what 3 thousands are worth.", {"k": "cards", "items": ["a) 3", "b) 300", "c) 3,000", "d) 30,000"], "w": 4}]
-   ]
-  }
- },
- "youdo-4": {
-  "goal": "We find: the missing part of 52,306.",
-  "steps": [
-   "Write 52,306 in a place value chart. The given parts are gray.",
-   "The 3 has no part given. It is in the hundreds place.",
-   "So the missing part is 300: 52,306 = 50,000 + 2,000 + 300 + 6."
-  ],
-  "why": "Each digit is worth its place: 3 hundreds.",
-  "say": [
-   "Find each digit.",
-   "Say its place.",
-   "Write what it is worth."
-  ],
-  "answer": "The missing part is 300."
  },
  "youdo-5": {
   "goal": "We decide: which numbers have a 7 in the ten thousands place?",
@@ -549,5 +536,42 @@
     ["So circle the unit for the mass of a light thing.", [{"k": "bal", "l": ["apple"], "r": ["1 kg"], "tilt": "r"}, {"k": "cards", "items": ["a) g", "b) kg", "c) L", "d) m"], "dim": [2, 3]}]]
    ]
   }
+ },
+ "youdo-10": {
+  "goal": "We find: the number the arrow points to.",
+  "steps": [
+   "From 70,000 to 75,000 is 5,000. There are 5 intervals.",
+   "5,000 ÷ 5 = 1,000. Each interval is 1,000.",
+   "The arrow is 3 intervals after 70,000.",
+   "3 intervals of 1,000 is 3,000.",
+   "So the arrow points to 70,000 + 3,000 = 73,000."
+  ],
+  "why": "3 intervals of 1,000 after 70,000 is 73,000.",
+  "say": [
+   "Each interval is 1,000.",
+   "Count on 3 intervals.",
+   "The arrow points to 73,000."
+  ],
+  "answer": "The arrow points to 73,000."
+ },
+ "youdo-11": {
+  "goal": "We decide: is 30,060 the same as 3,060?",
+  "steps": [
+   "In 30,060 the 3 is in the ten thousands. The 6 is in the tens.",
+   "In 3,060 the 3 is in the thousands.",
+   "The 3 is not in the same place. The numbers are not the same.",
+   "So 30,060 = 30,000 + 60. Circle False."
+  ],
+  "why": "The 0s hold the thousands and hundreds places. They keep the 3 in the ten thousands.",
+  "say": [
+   "3 ten thousands and 6 tens.",
+   "The 0s hold empty places.",
+   "The numbers are not the same."
+  ],
+  "answer": "False. 30,060 = 30,000 + 60: the 0s hold the thousands and hundreds places.",
+  "pic": {"fp": "1lp0gsl", "make": [["Build 30,060. Put 3 ten thousands and 6 tens.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"T": 6, "TTh": 3}]}], ["Build 3,060 in the next row. Put 3 thousands and 6 tens.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"T": 6, "TTh": 3}, {"T": 6, "Th": 3}]}], ["Look at the 3 counters in each row. Are they in the same column?", {"+": 1, "hl": ["TTh", "Th"]}]], "see": [["Write both numbers in the chart. Ring each 3.", {"k": "pv", "cols": "TTh Th H T O", "rows": ["30,060", "3,060"], "ring": [[0, "TTh"], [1, "Th"]]}], ["Mark 3,060 on a line. It is a little after 3,000.", {"k": "line", "lo": 0, "hi": 50000, "step": 5000, "lab": 10000, "pts": [[3060, "3,060"]]}], ["Mark 30,060 on the same line. Are the 2 dots in the same place?", {"+": 1, "pts": [[3060, "3,060"], [30060, "30,060", "g"]]}], ["So write the missing part of 30,060. Then circle True or False.", [{"k": "eq", "rows": ["30,060 = ? + 60"]}, {"k": "cards", "items": ["True", "False"]}]]]},
+  "fill": [
+   "30,000"
+  ]
  }
 }

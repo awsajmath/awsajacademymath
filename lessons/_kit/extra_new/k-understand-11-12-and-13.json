@@ -1,0 +1,365 @@
+{
+ "id": "K_Understand_11_12_and_13",
+ "module": "k_understand_11_12_and_13",
+ "items": [
+  {
+   "for": "wedo-4",
+   "k": 8,
+   "item": "dict(prompt=\"Sara says: “1 ten and 2 ones is 102.” Circle True or False.\", svg=teen(12, cell=50),\n             work=TF + fr(\"It is {B}.\"), a=\"False. It is 12.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;frames&quot;: 2, &quot;count2&quot;: 2}]\"></div><h4>Introduce</h4><p>In this problem we check Sara's idea.</p><h4>Teaching point</h4><p>1 ten and 2 ones is written 12; 102 is a much bigger number.</p><h4>How to do it</h4><ol><li>Say 1 ten and 2 ones.</li><li>Write 1, then 2.</li><li>Circle False.</li></ol><h4>Teacher words</h4><p>“Is it 12 or 102? Which digit is the ten?”</p><h4>ELL access</h4><p>Students say: “1 for the *ten*, / 2 for the ones. | Sara is [not right]. / It is [12].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: 12 or 102? Lay card 2 over the 0 of 10 first.</p><h4>Watch for</h4><p>Circling True. Response: “The ten is the 1.”</p><h4>If stuck</h4><p>Reteach the prerequisite: write 10 to 13. Lay number card 10, put card 2 over the 0: 12, not 102.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;frames&quot;: 2, &quot;count2&quot;: 2}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 1, &quot;ones&quot;: 2}, {&quot;k&quot;: &quot;numcards&quot;, &quot;from&quot;: 10, &quot;to&quot;: 13}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Fill 1 ten frame with 10 cubes: that is 1 ten.</li><li>Put 2 cubes in a second frame: 2 ones.</li><li>Say 10 and count on the cubes in the second frame.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;frames&quot;: 2}]\"></div><h5>Visual</h5><ol><li>Point to the full red ten frame on the slide.</li><li>Say 10 and count on the yellow counters.</li><li>Write the ten first, then the ones.</li><li>Circle True or False.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;frames&quot;: 2}]\"></div><h5>Teacher words</h5><p>“1 ten and 2 ones is 12, not 102. Sara is wrong.”</p><h5>More ideas</h5><p>Lay number card 10, then put card 2 over the 0: it makes 12.</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;frames&quot;: 2, &quot;count2&quot;: 2}, {&quot;k&quot;: &quot;arrowcards&quot;, &quot;n&quot;: 12, &quot;split&quot;: true}, {&quot;k&quot;: &quot;bundles&quot;, &quot;tens&quot;: 1, &quot;ones&quot;: 2}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is Sara right?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;no&quot;, &quot;correct_when&quot;: &quot;Shows no (card or thumb down): False. It is 12.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;tenframe&quot;, &quot;count&quot;: 10, &quot;frames&quot;: 2, &quot;count2&quot;: 2}, &quot;key&quot;: &quot;wedo-4&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is 1 ten and 2 ones 102?",
+    "steps": [
+     "Look: 1 ten and 2 ones.",
+     "102 is 1 hundred and 2 ones. It is too big.",
+     "Write 1 for the ten.",
+     "So write 2 next to the 1. It is 12. Circle False."
+    ],
+    "why": "1 ten is written as 1 in the tens place, not as 10.",
+    "say": [
+     "1 ten and 2 ones.",
+     "Write 1, then 2.",
+     "It is 12."
+    ],
+    "answer": "False. It is 12.",
+    "pic": {
+     "fp": "1af38tw",
+     "make": [
+      [
+       "Fill 1 ten frame. This is 1 ten.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "tf",
+          10,
+          0
+         ]
+        ]
+       }
+      ],
+      [
+       "Put 2 counters in the next frame. These are 2 ones.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "tf",
+          10,
+          2
+         ]
+        ]
+       }
+      ],
+      [
+       "The full frame is 10. Count on: 11 ...",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "tf",
+          10,
+          2
+         ],
+         [
+          "trk",
+          [
+           "10",
+           "11",
+           "?"
+          ],
+          {
+           "j": "+1"
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Point to 1 ten. Point to 2 ones.",
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         -4,
+         558,
+         116
+        ],
+        "marks": [
+         [
+          "path",
+          "M1,1 h256 v106 h-256 Z",
+          "b"
+         ],
+         [
+          "path",
+          "M293,1 h106 v52 h-106 Z",
+          "g"
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at 102 below. Is it the same as the top?",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -4,
+          -4,
+          558,
+          116
+         ],
+         "h": 130
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "b10",
+           1,
+           0,
+           2,
+           {
+            "lab": "102"
+           }
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Now count the top. Start at 10. Count on: 11 ...",
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         -4,
+         558,
+         160
+        ],
+        "marks": [
+         [
+          "path",
+          "M1,1 h256 v106 h-256 Z",
+          "b"
+         ],
+         [
+          "t",
+          129,
+          130,
+          "10",
+          "b",
+          36
+         ],
+         [
+          "t",
+          321,
+          29,
+          "11",
+          "k",
+          22
+         ],
+         [
+          "t",
+          371,
+          29,
+          "?",
+          "k",
+          22
+         ]
+        ]
+       }
+      ],
+      [
+       "Write 1 for the ten. What goes next to it?",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -4,
+          -4,
+          558,
+          116
+         ],
+         "h": 130
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "pv",
+           [
+            "Tens",
+            "Ones"
+           ],
+           [
+            [
+             "1",
+             "?"
+            ]
+           ]
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So circle True or False. Write the number.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -4,
+          -4,
+          558,
+          116
+         ],
+         "h": 130
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "opt",
+           [
+            "True",
+            "False"
+           ]
+          ],
+          [
+           "eq",
+           "It is [?].",
+           36
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "first": true,
+     "write": [
+      {
+       "k": "own",
+       "crop": [
+        -4,
+        -4,
+        558,
+        116
+       ],
+       "marks": [
+        [
+         "path",
+         "M1,1 h256 v106 h-256 Z",
+         "b"
+        ],
+        [
+         "path",
+         "M293,1 h106 v52 h-106 Z",
+         "g"
+        ]
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         -4,
+         558,
+         116
+        ],
+        "h": 130
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "b10",
+          1,
+          0,
+          2,
+          {
+           "lab": "102"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         -4,
+         558,
+         116
+        ],
+        "h": 130
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "pv",
+          [
+           "Tens",
+           "Ones"
+          ],
+          [
+           [
+            "1",
+            "?"
+           ]
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         -4,
+         558,
+         116
+        ],
+        "h": 130
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           "True",
+           [
+            "False",
+            "now"
+           ]
+          ]
+         ],
+         [
+          "eq",
+          "It is {b:12}.",
+          36
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Let's check Sara's idea.",
+    "ask": "Is Sara right?",
+    "right": "False. It is 12.",
+    "mistake": "Circles True: writes 10, then 2."
+   },
+   "materials": "12 linking cubes, 2 ten frames"
+  }
+ ]
+}

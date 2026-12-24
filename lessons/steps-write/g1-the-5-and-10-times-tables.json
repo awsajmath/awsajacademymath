@@ -183,18 +183,19 @@
   "answer": "3 × 10 = 6 × 5."
  },
  "youdo-0": {
-  "goal": "We find: how much money in 4 coins of 10 dirhams.",
+  "goal": "We find: the missing numbers. ? × 10 = 2 × 5 and 5 × 10 = ? × 5.",
   "steps": [
-   "Each coin is 10 dh. There are 4 coins.",
-   "Count in 10s, 4 times: 10, 20, 30, 40.",
-   "So 4 × 10 = 40. There are 40 dirhams."
+   "2 × 5 = 10. 1 ten is 10, so 1 × 10 = 10.",
+   "5 × 10 = 50.",
+   "How many 5s make 50? Each ten is 2 fives, so 10 fives.",
+   "So 1 × 10 = 2 × 5 and 5 × 10 = 10 × 5."
   ],
-  "why": "4 groups of 10 make 40.",
+  "why": "2 fives make 1 ten, and 10 fives make 5 tens.",
   "say": [
-   "10, 20, 30, 40.",
-   "4 × 10 = 40 dirhams."
+   "1 × 10 = 2 × 5.",
+   "5 × 10 = 10 × 5."
   ],
-  "answer": "4 × 10 = 40 dirhams."
+  "answer": "1 × 10 = 2 × 5 and 5 × 10 = 10 × 5."
  },
  "youdo-1": {
   "goal": "We find: 5 × 5 and 5 × 10.",
@@ -211,19 +212,18 @@
   "answer": "5 × 5 = 25 and 5 × 10 = 50."
  },
  "youdo-4": {
-  "goal": "We find: the missing numbers. ? × 10 = 2 × 5 and 5 × 10 = ? × 5.",
+  "goal": "We find: how much money in 4 coins of 10 dirhams.",
   "steps": [
-   "2 × 5 = 10. 1 ten is 10, so 1 × 10 = 10.",
-   "5 × 10 = 50.",
-   "How many 5s make 50? Each ten is 2 fives, so 10 fives.",
-   "So 1 × 10 = 2 × 5 and 5 × 10 = 10 × 5."
+   "Each coin is 10 dh. There are 4 coins.",
+   "Count in 10s, 4 times: 10, 20, 30, 40.",
+   "So 4 × 10 = 40. There are 40 dirhams."
   ],
-  "why": "2 fives make 1 ten, and 10 fives make 5 tens.",
+  "why": "4 groups of 10 make 40.",
   "say": [
-   "1 × 10 = 2 × 5.",
-   "5 × 10 = 10 × 5."
+   "10, 20, 30, 40.",
+   "4 × 10 = 40 dirhams."
   ],
-  "answer": "1 × 10 = 2 × 5 and 5 × 10 = 10 × 5."
+  "answer": "4 × 10 = 40 dirhams."
  },
  "youdo-7": {
   "goal": "We decide: true or false for each one.",
@@ -270,7 +270,8 @@
    "Multiples of 10 end in 0.",
    "20, 40 and 60."
   ],
-  "answer": "The multiples of 10 are 20, 40 and 60."
+  "answer": "The multiples of 10 are 20, 40 and 60.",
+  "keep": [{"k": "gk", "p": [["nl", 0, 60, 5, {"j": [[0, 10, ""], [10, 20, ""], [20, 30, ""], [30, 40, ""], [40, 50, ""], [50, 60, ""]], "m": {}, "l": 10}]]}, {"k": "gk", "p": [["nl", 0, 60, 5, {"j": [[0, 10, ""], [10, 20, ""], [20, 30, ""], [30, 40, ""], [40, 50, ""], [50, 60, ""]], "m": {"15": "r", "35": "r", "55": "r"}, "l": 10}]]}, {"k": "gk", "p": [["nl", 0, 60, 5, {"j": [[0, 10, ""], [10, 20, ""], [20, 30, ""], [30, 40, ""], [40, 50, ""], [50, 60, ""]], "m": {"20": "b", "40": "b", "60": "b"}, "l": 10}]]}, {"k": "gk", "p": [["nl", 0, 60, 5, {"j": [[0, 10, ""], [10, 20, ""], [20, 30, ""], [30, 40, ""], [40, 50, ""], [50, 60, ""]], "m": {}, "l": 10}], ["opt", ["15", "20", "35", "40", "55", "60"], {}]]}]
  },
  "youdo-3": {
   "goal": "We find: which numbers are multiples of 5.",
@@ -286,7 +287,8 @@
    "They end in 0 or 5.",
    "25, 30, 45 and 50."
   ],
-  "answer": "The multiples of 5 are 25, 30, 45 and 50."
+  "answer": "The multiples of 5 are 25, 30, 45 and 50.",
+  "keep": [{"k": "gk", "p": [["nl", 0, 50, 5, {"j": [[0, 5, ""], [5, 10, ""], [10, 15, ""], [15, 20, ""], [20, 25, ""], [25, 30, ""], [30, 35, ""], [35, 40, ""], [40, 45, ""], [45, 50, ""]], "m": {}, "l": 10}]]}, {"k": "gk", "p": [["nl", 0, 50, 5, {"j": [[0, 5, ""], [5, 10, ""], [10, 15, ""], [15, 20, ""], [20, 25, ""], [25, 30, ""], [30, 35, ""], [35, 40, ""], [40, 45, ""], [45, 50, ""]], "m": {"12": "r", "41": "r"}, "l": 10}]]}, {"k": "gk", "p": [["nl", 0, 50, 5, {"j": [[0, 5, ""], [5, 10, ""], [10, 15, ""], [15, 20, ""], [20, 25, ""], [25, 30, ""], [30, 35, ""], [35, 40, ""], [40, 45, ""], [45, 50, ""]], "m": {"25": "b", "30": "b", "45": "b", "50": "b"}, "l": 10}]]}, {"k": "gk", "p": [["nl", 0, 50, 5, {"j": [[0, 5, ""], [5, 10, ""], [10, 15, ""], [15, 20, ""], [20, 25, ""], [25, 30, ""], [30, 35, ""], [35, 40, ""], [40, 45, ""], [45, 50, ""]], "m": {}, "l": 5}], ["opt", ["12", "25", "30", "41", "45", "50"], {}]]}]
  },
  "youdo-5": {
   "goal": "We find: the number in the 5 and the 10 times tables.",

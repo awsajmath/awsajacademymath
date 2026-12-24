@@ -210,13 +210,16 @@
       : Q.kind === 'double' ? doubleSteps(Q, S0) : Q.kind === 'one' ? oneSteps(Q, S0) : countSteps(Q, S0);
     if (!steps || steps.length < 2 || steps.length > 6) return null;
     // the end (Tim, 11 Dec): why the answer is right, and a Class echo with a rhyme to remember
+    // across the ten the reason is the ten itself: that is what the frame is for
+    const tenWhy = e => { const { a, b, r } = Q; if (Q.kind !== 'sum' || !/^Check/.test(e[0])) return e;
+      return Q.op === '+' && a < 10 && b < 10 && r > 10 ? [`We made a full 10 first. 10 and ${r - 10} is easy to see: ${r}.`, e[1], e[2]] : Q.op !== '+' && a > 10 && a < 20 && r < 10 ? [`We stopped at 10 on the way. Taking away from 10 is easy.`, e[1], e[2]] : e; };
     const B = TK.EQ.b, endOf = () => {
       if (Q.kind === 'part') return [`The parts make the whole: ${Q.p} + ${Q.o} = ${Q.w}.`, `${Q.p} and ${B(Q.o)} make ${Q.w}.`, ''];
       if (Q.end) return Q.end;       // count, double, 1 more / 1 less: their steps set the Why and the Class echo
       const { a, b, r } = Q, ans = x => Q.role === 'b' ? (x === b ? B(x) : x) : (x === r ? B(x) : x);
       if (Q.op === '+') return [`Check: ${r} − ${b} = ${a}.`, `${ans(a)} and ${ans(b)} make ${ans(r)}.`, a < 10 && r > 10 ? '' : ''];
       return [`Check: ${r} + ${b} = ${a}.`, `${ans(a)} take away ${ans(b)} is ${ans(r)}.`, a > 10 && r < 10 ? '' : ''];
-    }, en = Q.J && (Q.kind === 'sum' || Q.kind === 'part') ? C.end(Q.J) : endOf(), last = steps[steps.length - 1];
+    }, en = tenWhy(Q.J && (Q.kind === 'sum' || Q.kind === 'part') ? C.end(Q.J) : endOf()), last = steps[steps.length - 1];
     steps[steps.length - 1] = Object.assign({}, last, { say: last.say + TK.EQ.end(en[0], en[1], en[2]) });
     steps.forEach((x, i) => { if (i) x.anim = anim; });
     if (Q.J) return { own: 1, eq: C.eq(Q.J), steps, hint: Q.kind === 'count' ? 'Touch each counter once. Count.' : Q.kind === 'sum' ? 'Now you try. Tap the boxes.' : 'Now you try it.', job: Q.J };

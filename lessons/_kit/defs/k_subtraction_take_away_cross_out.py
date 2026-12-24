@@ -1,4 +1,4 @@
-"""Kindergarten · Subtraction - take away cross out (How many left ).
+"""Kindergarten · Subtraction - take away cross out (How many left).
 Sources: WRM Y1 Autumn Block 2 Step 14 teaching slides, worksheet, TA pre-teach and TA worksheet, true or false,
 answers and its Guide D teaching guide (Curriculum Hub). Pictures are our own: rows of things with the ones taken
 away crossed out, ten frames with counters crossed out. No − sign yet (WRM: the next step). Year build yb01."""
@@ -22,7 +22,7 @@ L = dict(
     id="K_Subtraction_take_away_cross_out", warm_h=30, check_h=48,
     tools=["counters", "tenframe", "objects", "partwhole"],
     grade="Kindergarten",
-    title="Subtraction - take away cross out (How many left )",
+    title="Subtraction - take away cross out (How many left)",
     ican="I can take away by crossing out and count how many are left.",
     ccss="K.OA.A.1",
     wrm="WRM Year 1 · Autumn Block 2 · Step 14",
@@ -195,7 +195,7 @@ for p, g in zip(L["youdo"], [
     _gd(intro="In this problem 5 frogs. 1 jumps away.", point="Take away 1: the frogs left are 1 fewer.",
         steps=["Count all the frogs: 5.", "1 is crossed out.", "Count the frogs left: 4.", "Count how many are left."],
         tools=[OB("frog", 5), CT(5)], tell="“Count only the frogs that are not crossed out.”",
-        ell="Hop your hand for “jumps away”. Frame: “Now there are ___.”", tier2="Put counters on the frogs; take 1 off.",
+        ell="Jump your hand for “jumps away”. Frame: “Now there are ___.”", tier2="Put counters on the frogs; take 1 off.",
         watch="Writing 5. Response: “1 jumped away. Is it still here?”"),
     _gd(intro="In this problem 6 balls. 3 are taken away.", point="Cross-outs are gone: half of the balls are left.",
         steps=["Count all the balls: 6.", "Count the crossed out: 3.", "Count the balls left: 3.", "Count how many are left."],

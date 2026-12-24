@@ -36,13 +36,13 @@
  "warm-2": {
   "goal": "We find: the minutes in 1 hour.",
   "steps": [
-   "The long hand goes round once in 1 hour.",
-   "Count in 5s round the clock: 5, 10, 15 ... 60.",
+   "The long hand goes around once in 1 hour.",
+   "Count in 5s around the clock: 5, 10, 15 ... 60.",
    "So 1 hour = 60 minutes."
   ],
-  "why": "12 jumps of 5 minutes take the long hand all the way round: 60.",
+  "why": "12 jumps of 5 minutes take the long hand all the way around: 60.",
   "say": [
-   "The long hand goes round once.",
+   "The long hand goes around once.",
    "Count in 5s.",
    "1 hour is 60 minutes."
   ],
@@ -98,23 +98,23 @@
   "keep": [{"k": "tab", "head": ["", "kg", "g"], "rows": [["Book", "2", "300"], ["Bag", "1", "500"], ["Total", "", ""]], "first": true}, {"k": "tab", "head": ["", "kg", "g"], "rows": [["Book", "2", "300"], ["Bag", "1", "500"], ["Total", "", "800"]], "first": true, "hc": [2]}, {"k": "tab", "head": ["", "kg", "g"], "rows": [["Book", "2", "300"], ["Bag", "1", "500"], ["Total", "?", "800"]], "first": true, "hc": [1]}, {"k": "tab", "head": ["", "kg", "g"], "rows": [["Book", "2", "300"], ["Bag", "1", "500"], ["Total", "3", "800"]], "first": true}]
  },
  "exit-1": {
-  "goal": "We find: the difference between 200 g and 500 g.",
+  "goal": "We find: the difference between 300 g and 700 g.",
   "steps": [
-   "Draw 2 bars from the same start: 500 g and 200 g.",
+   "Draw 2 bars from the same start: 700 g and 300 g.",
    "The extra part of the longer bar is the difference.",
-   "Think in hundreds: 5 − 2 = 3.",
-   "3 hundreds is 300.",
-   "So the difference is 300 g."
+   "Think in hundreds: 7 − 3 = 4.",
+   "4 hundreds is 400.",
+   "So the difference is 400 g."
   ],
-  "why": "The difference is the gap between the 2 bars: 5 hundreds − 2 hundreds = 3 hundreds.",
+  "why": "The difference is the gap between the 2 bars: 7 hundreds − 3 hundreds = 4 hundreds.",
   "say": [
    "The difference is the gap.",
-   "5 − 2 = 3.",
-   "500 − 200 = 300 g."
+   "7 − 3 = 4.",
+   "700 − 300 = 400 g."
   ],
-  "answer": "300 g.",
+  "answer": "400 g.",
   "note": "The Exit key is empty in the lesson data; the answer is worked out from the guide.",
-  "keep": [{"k": "bar", "rows": [{"lab": "500 g", "parts": [[500, "500 g", "r"]]}, {"lab": "200 g", "parts": [[200, "200 g", "b"]]}]}, {"k": "bar", "rows": [{"lab": "500 g", "parts": [[500, "500 g", "r"]]}, {"lab": "200 g", "parts": [[200, "200 g", "b"], [300, "?", "d"]]}]}, [{"k": "bar", "rows": [{"lab": "500 g", "parts": [[500, "500 g", "r"]]}, {"lab": "200 g", "parts": [[200, "200 g", "b"], [300, "?", "d"]]}]}, {"k": "gk", "p": [["eq", "5 hundreds − 2 hundreds = 3 hundreds", 30]]}], [{"k": "bar", "rows": [{"lab": "500 g", "parts": [[500, "500 g", "r"]]}, {"lab": "200 g", "parts": [[200, "200 g", "b"], [300, "?", "d"]]}]}, {"k": "gk", "p": [["eq", "3 hundreds = 300", 34]]}], [{"k": "bar", "rows": [{"lab": "500 g", "parts": [[500, "500 g", "r"]]}, {"lab": "200 g", "parts": [[200, "200 g", "b"], [300, "300 g", "g"]]}]}, {"k": "gk", "p": [["eq", "500 − 200 = {b:300} g", 38]]}]]
+  "keep": [{"k": "bar", "rows": [{"lab": "700 g", "parts": [[700, "700 g", "r"]]}, {"lab": "300 g", "parts": [[300, "300 g", "b"]]}]}, {"k": "bar", "rows": [{"lab": "700 g", "parts": [[700, "700 g", "r"]]}, {"lab": "300 g", "parts": [[300, "300 g", "b"], [400, "?", "d"]]}]}, [{"k": "bar", "rows": [{"lab": "700 g", "parts": [[700, "700 g", "r"]]}, {"lab": "300 g", "parts": [[300, "300 g", "b"], [400, "?", "d"]]}]}, {"k": "gk", "p": [["eq", "7 hundreds − 3 hundreds = 4 hundreds", 30]]}], [{"k": "bar", "rows": [{"lab": "700 g", "parts": [[700, "700 g", "r"]]}, {"lab": "300 g", "parts": [[300, "300 g", "b"], [400, "?", "d"]]}]}, {"k": "gk", "p": [["eq", "4 hundreds = 400", 34]]}], [{"k": "bar", "rows": [{"lab": "700 g", "parts": [[700, "700 g", "r"]]}, {"lab": "300 g", "parts": [[300, "300 g", "b"], [400, "400 g", "g"]]}]}, {"k": "gk", "p": [["eq", "700 − 300 = {b:400} g", 38]]}]]
  },
  "ido-2": {
   "goal": "We find: the mass of the juice.",

@@ -24,6 +24,8 @@
   "43693bfd69": "7 + 6 is / *double 6* / and 1 more. | 6 + 6 = [12]. / 1 more: 7 + 6 = [13].",
   "11b31f29ee": "9 + 10 is / *double 9* / and 1 more. | 9 + 9 = [18]. / 1 more: 9 + 10 = [19].",
   "ca4b50ac11": "Is 10 / *double 4* / and 1 more? | 4 + 4 = [8]. / 1 more is [9], [not] 10. / It is [false].",
-  "a3c980972e": "*Double 7* / and 1 more. | 7 + 7 = [14]. / 1 more is [15]. / It is [true]."
+  "a3c980972e": "*Double 7* / and 1 more. | 7 + 7 = [14]. / 1 more is [15]. / It is [true].",
+  "0a8290f0f3": "A *near double* has / 2 numbers 1 apart. | 5 and 6 are 1 apart. / I circle [5 + 6].",
+  "f72404d4e5": "8 + 9 is / *double 8* / and 1 more. | Double 8 is 16. / 8 + 9 = [17], not 16. / It is [false]."
  }
 }

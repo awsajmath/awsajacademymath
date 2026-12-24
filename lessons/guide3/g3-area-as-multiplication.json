@@ -20,10 +20,10 @@
   {"n": 18, "say": "Work on your own, then check with a partner.", "ask": "What do you do first?", "look_for": {"right": "A (3 × 4 = 12) and B (2 × 6 = 12). C is 15.", "mistake": "Chooses C (looks bigger)."}},
   {"n": 19, "say": "Let's check your answers.", "ask": "What is 2 × 5?", "look_for": {"right": "1: 2 rows of 5. 2 × 5 = 10 square units. · 2: 3 × 4 = 12 square cm · 3: 2 × 7 = 14 square cm · 4: A (3 × 4 = 12) and B (2 × 6 = 12). C is 15.", "mistake": "Writes 7."}},
   {"n": 20, "say": "Do the exit ticket on your own.", "ask": "What is 9 × 8?", "look_for": {"right": "1: 30 square units · 2: 9 × 8 = 72 square feet", "mistake": "Writes 17 for the rug: adds 9 + 8."}},
-  {"n": 21, "say": "Bilal says the area is 9.", "ask": "What do you do first?", "look_for": {"right": "No. Bilal added 3 + 6. 3 × 6 = 18 square units.", "mistake": "Agrees with Bilal."}},
+  {"n": 21, "say": "Khalid says the area is 11.", "ask": "How many rows of 7 squares are there?", "look_for": {"right": "No. Khalid added 4 + 7. 4 × 7 = 28 square units.", "mistake": "Agrees with Khalid: adds the sides, 4 + 7 = 11."}},
   {"n": 22, "say": "Count the rows of the square.", "ask": "How many squares are in each row?", "look_for": {"right": "4 rows of 4. 4 × 4 = 16 square units.", "mistake": "Writes 8: adds 4 + 4."}},
   {"n": 23, "say": "A garden is 5 m wide and 7 m long.", "ask": "What is 5 × 7?", "look_for": {"right": "5 × 7 = 35 square m", "mistake": "Writes 24: finds the distance around."}},
   {"n": 24, "say": "The area is 24 square cm and one side is 3 cm.", "ask": "3 times what is 24?", "look_for": {"right": "The side is 8 cm.", "mistake": "Writes 21: takes 3 from 24."}},
   {"n": 25, "say": "Square meter tiles cover a 9 m by 6 m floor.", "ask": "How many tiles cover the floor?", "look_for": {"right": "6 × 9 = 54 tiles", "mistake": "Writes 30: adds the sides around the floor."}},
-  {"n": 26, "say": "A rug is 4 m wide and 5 m long.", "ask": "What is the area of the rug?", "look_for": {"right": "4 × 5 = 20 square m", "mistake": "Writes 18: finds the distance around, not the area."}}
+  {"n": 26, "say": "A mat is 4 m wide and 8 m long.", "ask": "What is the area of the mat?", "look_for": {"right": "4 × 8 = 32 square m", "mistake": "Writes 24: finds the distance around, not the area."}}
  ]}

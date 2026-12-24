@@ -432,7 +432,8 @@
    "That makes 33.",
    "33 is greater than 30."
   ],
-  "answer": "False. 2 tens and 13 ones is 33, and 33 > 30."
+  "answer": "False. 2 tens and 13 ones is 33, and 33 > 30.",
+  "keep": [0, {"k": "gk", "p": [["b10", 0, 2, 3, {"a": [0, 1, 0], "lab": "33"}]]}, {"k": "gk", "p": [["row", ["b10", 0, 2, 3, {"a": [0, 1, 0], "lab": "33"}], ["b10", 0, 3, 0, {"a": [0, 0, 0], "lab": "30"}], {"gap": 70}]]}, {"k": "gk", "p": [["row", ["b10", 0, 2, 3, {"a": [0, 1, 0], "lab": "33"}], ["b10", 0, 3, 0, {"a": [0, 0, 0], "lab": "30"}], {"gap": 70}], ["eq", "33 {b:>} 30", 38], ["opt", ["True", "False"], {}]]}]
  },
  "exit-1": {
   "goal": "We find: the greater amount, 9 tens or 9 ones.",
@@ -491,5 +492,77 @@
     ["So circle the closer ten.", [{"k": "own", "marks": [["ring", 264, 41, 39, 31], ["path", "M283.6 6Q314.8 -26 346 6", "b"], ["path", "M283.6 6Q158.8 -34 34 6", "r"]], "crop": [0, -46, 380, 128]}, {"k": "cards", "items": ["30", "40"]}]]
    ]
   }
+ },
+ "youdo-10": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "Work out each number first.",
+   "30 + 8 = 38. 38 and 78: 3 tens is less than 7 tens.",
+   "6 tens 2 ones is 62. 4 tens 9 ones is 49.",
+   "62 and 49: 6 tens is more than 4 tens.",
+   "So 38 < 78 and 62 > 49."
+  ],
+  "why": "After working out each number, the tens decide each pair.",
+  "say": [
+   "Work out each number.",
+   "Then compare the tens."
+  ],
+  "answer": "38 < 78 and 62 > 49.",
+  "pic": {"fp": "7thum", "first": true, "write": [{"k": "gk", "p": [["cmp", "30 + 8", "78", 34], ["cmp", "6 tens 2 ones", "4 tens 9 ones", 30]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "8"], ["7", "8"]], {"names": ["38", "78"], "hl": 0}]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["6", "2"], ["4", "9"]], {"names": ["62", "49"]}]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["6", "2"], ["4", "9"]], {"names": ["62", "49"], "hl": 0}]]}, {"k": "gk", "p": [["eq", "38 {b:<} 78", 44], ["eq", "62 {b:>} 49", 44]]}], "see": [["Read the 2 pairs.", {"k": "gk", "p": [["cmp", "30 + 8", "78", 34], ["cmp", "6 tens 2 ones", "4 tens 9 ones", 30]]}], ["Write 30 + 8 and 78 in a chart. Compare the tens: 3 and 7.", {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["3", "8"], ["7", "8"]], {"names": ["30 + 8", "78"], "hl": 0}]]}], ["Write the next pair. Compare the tens: 6 and 4.", {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["6", "2"], ["4", "9"]], {"names": ["6 tens 2 ones", "4 tens 9 ones"], "hl": 0}]]}], ["So write <, > or =. The open side faces the greater number.", {"k": "gk", "p": [["cmp", "30 + 8", "78", 34], ["cmp", "6 tens 2 ones", "4 tens 9 ones", 30]]}]], "make": [["Make 30 + 8: 3 rods and 8 cubes.", {"k": "gk", "p": [["row", ["b10", 0, 3, 8, {"lab": "30 + 8"}], {"gap": 50}]]}], ["Make 78. Which has more rods?", {"k": "gk", "p": [["row", ["b10", 0, 3, 8, {"lab": "30 + 8"}], ["b10", 0, 7, 8, {"lab": "78"}], {"gap": 50}]]}], ["Make 6 tens 2 ones and 4 tens 9 ones. Which has more rods?", {"k": "gk", "p": [["row", ["b10", 0, 6, 2, {"lab": "6 tens 2 ones"}], ["b10", 0, 4, 9, {"lab": "4 tens 9 ones"}], {"gap": 50}]]}]]},
+  "ask": "Write <, > or =. // 30 + 8 [<] 78 // 6 tens 2 ones [>] 4 tens 9 ones"
+ },
+ "youdo-11": {
+  "goal": "We find: <, > or = for 83 and 87.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "The tens are the same.",
+   "Compare the ones: 3 and 7.",
+   "3 is less than 7.",
+   "So write <: 83 < 87."
+  ],
+  "why": "The first different column decides: 7 ones is more than 3 ones.",
+  "say": [
+   "Start at the left.",
+   "First different column: the ones.",
+   "83 is less than 87."
+  ],
+  "answer": "83 < 87.",
+  "ask": "Write <, > or =. // 83 [<] 87"
+ },
+ "youdo-12": {
+  "goal": "We find: <, > or = for each pair.",
+  "steps": [
+   "Line up the digits. Start at the left.",
+   "64 and 82: the tens are 6 and 8. 64 is less.",
+   "64 and 58: the tens are 6 and 5. 64 is greater.",
+   "64 and 69: same tens. Ones: 4 and 9. 64 is less.",
+   "So 64 < 82, 64 > 58 and 64 < 69."
+  ],
+  "why": "In each pair, the first different column decides.",
+  "say": [
+   "Line up the digits.",
+   "Start at the left.",
+   "Find the first different column."
+  ],
+  "answer": "64 < 82, 64 > 58 and 64 < 69.",
+  "ask": "Write <, > or =. // 64 [<] 82  64 [>] 58  64 [<] 69"
+ },
+ "youdo-13": {
+  "goal": "We find: is 62 less than, greater than or equal to 57?",
+  "steps": [
+   "Find 57 on the number line.",
+   "Find 62. It is further right.",
+   "Further along the line is greater.",
+   "So 62 is greater than 57."
+  ],
+  "why": "62 comes after 57 on the line, so 62 > 57.",
+  "say": [
+   "Further along is greater.",
+   "62 is after 57.",
+   "62 is greater than 57."
+  ],
+  "answer": "62 is greater than 57: 62 > 57.",
+  "pic": {"fp": "9ti9qw", "make": [["Build 62: 6 rods and 2 cubes.", {"k": "gk", "p": [["row", ["b10", 0, 6, 2, {"lab": "62"}], {"gap": 60}]]}], ["Build 57: 5 rods and 7 cubes.", {"k": "gk", "p": [["row", ["b10", 0, 6, 2, {"lab": "62"}], ["b10", 0, 5, 7, {"lab": "57"}], {"gap": 60}]]}], ["Count the rods first. Which number has more rods?", "="]], "see": [["Find 57 on the number line.", {"k": "own", "marks": [["ring", 103.4, 42, 42, 34]], "crop": [0, -10, 520, 94]}], ["Find 62 on the number line.", {"k": "own", "marks": [["ring", 103.4, 42, 42, 34], ["ring", 329.4, 42, 42, 34]], "crop": [0, -10, 520, 94]}], ["Go right on the line. The numbers get greater.", {"k": "own", "marks": [["ring", 103.4, 42, 42, 34], ["ring", 329.4, 42, 42, 34], ["arrow", 60, -14, 460, -14, "b"]], "crop": [0, -28, 520, 112]}], ["So look at 62. Circle the right words.", [{"k": "own", "marks": [["ring", 103.4, 42, 42, 34], ["ring", 329.4, 42, 42, 34], ["arrow", 60, -14, 460, -14, "b"]], "crop": [0, -28, 520, 112]}, {"k": "gk", "p": [["opt", ["less than", "greater than", "equal to"]]]}]]], "first": true, "write": [{"k": "own", "marks": [["ring", 103.4, 42, 42, 34]], "crop": [0, -10, 520, 94]}, {"k": "own", "marks": [["ring", 103.4, 42, 42, 34], ["ring", 329.4, 42, 42, 34]], "crop": [0, -10, 520, 94]}, {"k": "own", "marks": [["ring", 103.4, 42, 42, 34], ["ring", 329.4, 42, 42, 34], ["arrow", 60, -14, 460, -14, "b"]], "crop": [0, -28, 520, 112]}, [{"k": "own", "marks": [["ring", 103.4, 42, 42, 34], ["ring", 329.4, 42, 42, 34], ["arrow", 60, -14, 460, -14, "b"]], "crop": [0, -28, 520, 112]}, {"k": "gk", "p": [["opt", ["less than", ["greater than", "now"], "equal to"]]]}]]},
+  "ask": "Find 62 and 57 on the number line. Compare them. // 62 is {less than|*greater than|equal to} 57."
  }
 }

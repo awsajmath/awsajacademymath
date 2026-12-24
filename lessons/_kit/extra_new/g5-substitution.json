@@ -1,0 +1,562 @@
+{
+ "id": "G5_Substitution",
+ "module": "g5_substitution",
+ "fresh": true,
+ "items": [
+  {
+   "for": "wedo-0",
+   "k": 0,
+   "item": "dict(stars=1, prompt=\"c = 7. Find the value of 5c − 8.\", work=frs(\"5 × 7 = {B}\", \"5c − 8 = {B}\"), a=\"35; 27\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;ruletable&quot;, &quot;rule&quot;: &quot;\\u00d7 5 \\u2212 8&quot;, &quot;inputs&quot;: [7]}]\"></div><h4>Introduce</h4><p>In this problem we multiply, then take away.</p><h4>Teaching point</h4><p>5c means 5 × c. c = 7, so 5 × 7 = 35. Then 35 − 8 = 27.</p><h4>How to do it</h4><ol><li>Write 5 × 7.</li><li>5 × 7 = 35.</li><li>35 − 8 = 27.</li></ol><h4>ELL access</h4><p>Students say: “I *substitute* 7 for c. / I multiply first. | 5 × 7 = [35]. / [35] − 8 = [27].”</p><h4>Tier 2-3 access</h4><p>Give the first step: 5 × 7 = 35 is written. Student takes away 8.</p><h4>Watch for</h4><p>Writing 49 (57 − 8). Response: “5c means 5 × c. Write the × sign.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 5, &quot;each&quot;: 7, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 35}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 5 cubes. Each cube is c.</li><li>Exchange each cube for 7 counters: 35.</li><li>Take away 8 counters: 27.</li></ol><h5>Visual</h5><ol><li>Draw 5 bars of 7. Cross out 8.</li></ol><h5>Teacher words</h5><p>“5 groups of 7. Then take away 8.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;ruletable&quot;, &quot;rule&quot;: &quot;\\u00d7 5 \\u2212 8&quot;, &quot;inputs&quot;: [7]}, {&quot;k&quot;: &quot;functionmachine&quot;, &quot;input&quot;: 7, &quot;rules&quot;: [&quot;\\u00d7 5&quot;, &quot;\\u2212 8&quot;], &quot;output&quot;: &quot;?&quot;, &quot;answer&quot;: 27}, {&quot;k&quot;: &quot;expression&quot;, &quot;expr&quot;: &quot;5 \\u00d7 7 \\u2212 8&quot;, &quot;steps&quot;: true}]\"></div>",
+   "steps": {
+    "goal": "We find: the value of 5c − 8 when c = 7.",
+    "steps": [
+     "5c means 5 × c.",
+     "c is 7. 5c − 8 becomes 5 × 7 − 8.",
+     "× first: 5 × 7 = 35.",
+     "Then take away 8 from 35.",
+     "So 35 − 8 = 27. 5c − 8 = 27."
+    ],
+    "why": "A number next to a letter means multiply. × comes before −.",
+    "say": [
+     "5c means 5 × c.",
+     "5 × 7 = 35.",
+     "35 − 8 = 27."
+    ],
+    "answer": "5 × 7 = 35. 5c − 8 = 27.",
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Take 5 cards with the letter c. This is 5c.",
+       {
+        "k": "cards",
+        "items": [
+         "c",
+         "c",
+         "c",
+         "c",
+         "c"
+        ],
+        "w": 5
+       }
+      ],
+      [
+       "c is 7. Exchange each card for 7 cubes. How many cubes?",
+       {
+        "k": "grp",
+        "n": 5,
+        "each": 7,
+        "as": "cube",
+        "names": [
+         "c",
+         "c",
+         "c",
+         "c",
+         "c"
+        ]
+       }
+      ],
+      [
+       "Take away 8 cubes. How many are left?",
+       [
+        {
+         "k": "arr",
+         "r": 5,
+         "c": 7,
+         "as": "cube"
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "35 − 8 = ?"
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "5c means 5 × c. c is 7. Draw a bar with 5 parts of 7.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "n": [
+           5,
+           7,
+           "7",
+           "o"
+          ],
+          "top": "5 × 7 = ?"
+         }
+        ]
+       }
+      ],
+      [
+       "5 × 7 = 35. Write 35 over the bar.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "n": [
+           5,
+           7,
+           "7",
+           "o"
+          ],
+          "top": "35"
+         }
+        ]
+       }
+      ],
+      [
+       "So take away 8. Cross out 8. Write what is left.",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "parts": [
+            [
+             27,
+             "?",
+             "g"
+            ],
+            [
+             8,
+             "8",
+             "w",
+             "x"
+            ]
+           ],
+           "top": "35"
+          }
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "35 − 8 = ?"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "cards",
+       "items": [
+        "c",
+        "c",
+        "c",
+        "c",
+        "c"
+       ],
+       "w": 5
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "5c − 8",
+        "5 × 7 − 8"
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "n": [
+          5,
+          7,
+          "7",
+          "o"
+         ],
+         "top": "35"
+        }
+       ]
+      },
+      [
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            27,
+            "?",
+            "g"
+           ],
+           [
+            8,
+            "8",
+            "w",
+            "x"
+           ]
+          ],
+          "top": "35"
+         }
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "35 − 8 = ?"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            27,
+            "?",
+            "g"
+           ],
+           [
+            8,
+            "8",
+            "w",
+            "x"
+           ]
+          ],
+          "top": "35"
+         }
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "35 − 8 = ?"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "c is 7. Find the value of 5c − 8.",
+    "ask": "What does 5c mean?",
+    "right": "35; 27",
+    "mistake": "Writes 49: puts 5 and 7 side by side as 57."
+   },
+   "materials": "35 counters, 5 linking cubes"
+  },
+  {
+   "for": "wedo-0",
+   "k": 1,
+   "item": "dict(stars=2, prompt=\"x = 3 and y = 9. Find the value of 4x + 2y.\", work=frs(\"4 × 3 = {B}\", \"2 × 9 = {B}\", \"4x + 2y = {B}\"), a=\"12; 18; 30\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 2, &quot;upTo&quot;: 12}]\"></div><h4>Introduce</h4><p>In this problem we substitute 2 letters.</p><h4>Teaching point</h4><p>Replace x with 3 and y with 9: 4 × 3 + 2 × 9. Multiply both first: 12 + 18 = 30.</p><h4>How to do it</h4><ol><li>Write 4 × 3 = 12.</li><li>Write 2 × 9 = 18.</li><li>12 + 18 = 30.</li></ol><h4>ELL access</h4><p>Students say: “I *substitute* both letters. / I multiply first, / then add. | 4 × 3 = [12]. / 2 × 9 = [18]. / [12] + [18] = [30].”</p><h4>Tier 2-3 access</h4><p>Give the first step: 4 × 3 = 12 is written. Student does 2 × 9 and adds.</p><h4>Watch for</h4><p>Swapping the values (4 × 9 + 2 × 3 = 42). Response: “Which number goes with x?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 4, &quot;each&quot;: 3, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 12}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;equal&quot;, &quot;groups&quot;: 2, &quot;each&quot;: 9, &quot;total&quot;: &quot;?&quot;, &quot;answer&quot;: 18}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 4 blue cubes (x) and 2 red cubes (y).</li><li>Exchange each blue cube for 3 counters and each red cube for 9 counters.</li><li>12 + 18 = 30.</li></ol><h5>Visual</h5><ol><li>Draw 4 bars of 3 and 2 bars of 9.</li></ol><h5>Teacher words</h5><p>“Each letter has its own value.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 2, &quot;upTo&quot;: 12}, {&quot;k&quot;: &quot;expression&quot;, &quot;expr&quot;: &quot;4 \\u00d7 3 + 2 \\u00d7 9&quot;, &quot;steps&quot;: true}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [12, 18], &quot;answer&quot;: 30}]\"></div>",
+   "steps": {
+    "goal": "We find: the value of 4x + 2y when x = 3 and y = 9.",
+    "steps": [
+     "Put in x = 3: 4 × 3 = 12.",
+     "Put in y = 9: 2 × 9 = 18.",
+     "Add: 12 + 18 = 30.",
+     "So 4 × 3 = 12, 2 × 9 = 18 and 4x + 2y = 30."
+    ],
+    "why": "Multiply both first, then add.",
+    "say": [
+     "4 × 3 = 12.",
+     "2 × 9 = 18.",
+     "12 + 18 = 30."
+    ],
+    "answer": "4 × 3 = 12; 2 × 9 = 18; 4x + 2y = 30."
+   },
+   "g3": {
+    "say": "x is 3 and y is 9. Find 4x + 2y.",
+    "ask": "Which part do we work out first?",
+    "right": "12; 18; 30",
+    "mistake": "Writes 42: swaps the values of x and y."
+   },
+   "materials": "30 counters, 6 linking cubes"
+  },
+  {
+   "for": "wedo-0",
+   "k": 2,
+   "item": "dict(stars=3, prompt=\"A taxi ride costs QR 5 to start and QR 3 for each km. The cost for k km is 3k + 5. Find the cost for 12 km.\", work=fr(\"k = 12, so 3k + 5 = QR {B}.\"), a=\"QR 41 (36 + 5)\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;ruletable&quot;, &quot;rule&quot;: &quot;\\u00d7 3 + 5&quot;, &quot;inputs&quot;: [12]}]\"></div><h4>Introduce</h4><p>In this problem a letter stands for a number of km.</p><h4>Teaching point</h4><p>k is the number of km. k = 12, so 3 × 12 + 5 = 36 + 5 = 41. The ride costs QR 41.</p><h4>How to do it</h4><ol><li>k = 12.</li><li>3 × 12 = 36.</li><li>36 + 5 = 41. Write QR 41.</li></ol><h4>ELL access</h4><p>Students say: “k is the *number of km*. / I put in 12 for k. | 3 × 12 = [36]. / [36] + 5 = [41]. / The ride costs QR [41].”</p><h4>Tier 2-3 access</h4><p>Give the first step: k = 12, so 3 × 12 = 36 is written. Student adds 5.</p><h4>Watch for</h4><p>Writing 96 (3 × 12 + 5 × 12). Response: “How many times do we pay QR 5 to start? 1 time.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [36, 5], &quot;answer&quot;: 41}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put down 12 linking cubes. 1 cube is 1 km.</li><li>Put 3 counters on each cube: 36 riyals.</li><li>Add 5 counters to start the ride: 41.</li></ol><h5>Visual</h5><ol><li>Draw a bar with 12 parts of 3. Add 1 part of 5.</li></ol><h5>Teacher words</h5><p>“QR 3 for every km. QR 5 only 1 time.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;ruletable&quot;, &quot;rule&quot;: &quot;\\u00d7 3 + 5&quot;, &quot;inputs&quot;: [12]}, {&quot;k&quot;: &quot;functionmachine&quot;, &quot;input&quot;: 12, &quot;rules&quot;: [&quot;\\u00d7 3&quot;, &quot;+ 5&quot;], &quot;output&quot;: &quot;?&quot;, &quot;answer&quot;: 41}, {&quot;k&quot;: &quot;expression&quot;, &quot;expr&quot;: &quot;3 \\u00d7 12 + 5&quot;, &quot;steps&quot;: true}]\"></div>",
+   "steps": {
+    "goal": "We find: the cost of a taxi ride of 12 km.",
+    "steps": [
+     "k is the number of km, so k = 12.",
+     "3k + 5 becomes 3 × 12 + 5.",
+     "× first: 3 × 12 = 36.",
+     "Then add the QR 5 to start.",
+     "So 36 + 5 = 41. The ride costs QR 41."
+    ],
+    "why": "QR 3 is for each km. QR 5 is only 1 time.",
+    "say": [
+     "k is 12.",
+     "3 × 12 = 36.",
+     "36 + 5 = 41."
+    ],
+    "answer": "The ride costs QR 41 (36 + 5).",
+    "pic": {
+     "first": true,
+     "make": [
+      [
+       "Make 12 columns. Each column is 1 km. Put 3 cubes in each column: QR 3 for each km.",
+       {
+        "k": "arr",
+        "r": 3,
+        "c": 12,
+        "as": "cube",
+        "top": "12 km"
+       }
+      ],
+      [
+       "Add 5 cubes: QR 5 to start. We pay this only 1 time.",
+       [
+        {
+         "k": "arr",
+         "r": 3,
+         "c": 12,
+         "as": "cube",
+         "top": "12 km"
+        },
+        {
+         "k": "arr",
+         "r": 1,
+         "c": 5,
+         "as": "cube",
+         "c1": "r",
+         "top": "start"
+        }
+       ]
+      ],
+      [
+       "Count all the cubes.",
+       {
+        "k": "eq",
+        "rows": [
+         "36 + 5 = ?"
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read the story two times. Circle QR 5, QR 3 for each km and 12 km.",
+       {
+        "k": "story",
+        "nums": [
+         "QR 5 to start",
+         "QR 3 for each km",
+         "12 km"
+        ],
+        "q": "Find the cost for 12 km."
+       }
+      ],
+      [
+       "k is the number of km. k is 12. Write 12 in place of k.",
+       {
+        "k": "eq",
+        "rows": [
+         "3k + 5",
+         "3 × 12 + 5"
+        ]
+       }
+      ],
+      [
+       "Draw a bar with 12 parts of 3. 3 × 12 = 36.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "n": [
+           12,
+           3,
+           "3",
+           "o"
+          ],
+          "top": "36",
+          "under": [
+           [
+            0,
+            11,
+            "12 km"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "So add the QR 5 to start. Write the cost.",
+       [
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "parts": [
+            [
+             36,
+             "36",
+             "o"
+            ],
+            [
+             5,
+             "5",
+             "g"
+            ]
+           ],
+           "top": "QR ?",
+           "under": [
+            [
+             0,
+             0,
+             "12 km"
+            ],
+            [
+             1,
+             1,
+             "start"
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "36 + 5 = ?"
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "story",
+       "nums": [
+        "QR 5 to start",
+        "QR 3 for each km",
+        "12 km"
+       ],
+       "q": "Find the cost for 12 km."
+      },
+      {
+       "k": "eq",
+       "rows": [
+        "3k + 5",
+        "3 × 12 + 5"
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "n": [
+          12,
+          3,
+          "3",
+          "o"
+         ],
+         "top": "36",
+         "under": [
+          [
+           0,
+           11,
+           "12 km"
+          ]
+         ]
+        }
+       ]
+      },
+      [
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            36,
+            "36",
+            "o"
+           ],
+           [
+            5,
+            "5",
+            "g"
+           ]
+          ],
+          "top": "QR ?",
+          "under": [
+           [
+            0,
+            0,
+            "12 km"
+           ],
+           [
+            1,
+            1,
+            "start"
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "36 + 5 = ?"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            36,
+            "36",
+            "o"
+           ],
+           [
+            5,
+            "5",
+            "g"
+           ]
+          ],
+          "top": "QR ?",
+          "under": [
+           [
+            0,
+            0,
+            "12 km"
+           ],
+           [
+            1,
+            1,
+            "start"
+           ]
+          ]
+         }
+        ]
+       },
+       {
+        "k": "eq",
+        "rows": [
+         "36 + 5 = ?"
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "The cost for k km is 3k + 5. Find the cost for 12 km.",
+    "ask": "What does k stand for?",
+    "right": "QR 41 (36 + 5)",
+    "mistake": "Writes QR 17: adds 12 and 5 and forgets × 3."
+   },
+   "materials": "41 counters, 12 linking cubes"
+  }
+ ]
+}

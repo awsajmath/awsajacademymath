@@ -64,7 +64,7 @@
     "say": "“Read it yourself. Find halfway first.”",
     "ell": "Read the question aloud.",
     "tier2": "Read aloud.",
-    "if_stuck": "Reteach the prerequisite: closer on 0 to 10. Hop from 2 to each end: 2 hops to 0, 8 hops to 10. Fewer hops is closer."
+    "if_stuck": "Reteach the prerequisite: closer on 0 to 10. Jump from 2 to each end: 2 jumps to 0, 8 jumps to 10. Fewer jumps is closer."
    }
   }
  ]

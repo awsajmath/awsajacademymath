@@ -1,7 +1,7 @@
 """Grade 1 · Compare lengths with a string (1.MD.A.1: compare the lengths of 2 things indirectly by using a third thing).
 Custom CCSS lesson from the Intervention pathway audit (Tim's yes, 23 Dec; mockup
 /mnt/project-files/intervention-audit/mockups/6-new-lesson-g1-string.png). It goes after Order lengths and heights:
-2 things that can not be put side by side (a table and a rug) are compared with a string. Cut the string as long as 1
+2 things that cannot be put side by side (a table and a rug) are compared with a string. Cut the string as long as 1
 thing, move it to the other thing, start at the same end, compare. A string can bend, so it also works on a curved path.
 No units and no measuring with numbers. The string is always orange. Every length is a whole number of cubes, so the
 tools show the same lengths as the pictures."""
@@ -94,7 +94,7 @@ L = dict(
     tools=["unitmeasure", "cube", "compare"],
     grade="Grade 1",
     title="Compare lengths with a string",
-    ican="I can compare 2 things that I can not put side by side. I use a string to help.",
+    ican="I can compare 2 things that I cannot put side by side. I use a string to help.",
     ccss="1.MD.A.1",
     wrm="Custom CCSS lesson · compare lengths with a string",
     prereq=[
@@ -108,7 +108,7 @@ L = dict(
     intro=dict(
         vocab=[("as long as", "the same length"), ("longer", "has more length"), ("shorter", "has less length")],
         svg=learn(),
-        rule="The table and the rug can not move. Use a string.",
+        rule="The table and the rug cannot move. Use a string.",
         stem="The ___ is longer than the string. So the ___ is longer than the ___.",
     ),
     ido=[
@@ -148,24 +148,24 @@ L = dict(
         dict(wide=True, prompt="Which is shorter, the broom or the stick? Use the string.", svg=cmp([("broom", 8), ("string", 5), ("stick", 3)]), work=W2("broom", "stick"), a="stick"),
     ],
 )
-L["student_intro"] = "In this lesson we will compare 2 things that can not move. We use a string to help."
+L["student_intro"] = "In this lesson we will compare 2 things that cannot move. We use a string to help."
 finish_warm(L, WARM4, "Give a ten frame for boxes 1 and 4, a ribbon and a pencil for box 2 and a number line for box 3.")
 
 L["guide_src"] = "Awsaj custom guide (Guide D format) · 1.MD.A.1"
 L["guide_url"] = ""
 L["guide"] = guide(
-    one="To compare 2 things that can not go side by side, cut a string as long as 1 thing, move the string to the other thing, and compare: “The rug is longer than the string, so the rug is longer than the table.”",
+    one="To compare 2 things that cannot go side by side, cut a string as long as 1 thing, move the string to the other thing, and compare: “The rug is longer than the string, so the rug is longer than the table.”",
     dnm="cut the string at the end of the first thing, and start the string at the end of the second thing. A string can bend, so it can also go along a curved path.",
     model="Real string on real things in the room: the table, the rug, the door. On the page the string is always orange.",
     avoid="Comparing by look only. Measuring with numbers: today there are no units.",
     strands=["add within 20 (fluency)", "length (last week)", "compare numbers (last month)", "subtract within 10 (last term)"],
     checks=["The stick is longer.", "No: they do not start at the same place.", "Yes: the ends match."],
-    gate="if a student can not say which of 2 things side by side is longer, re-teach lining up the ends before using a string.",
+    gate="if a student cannot say which of 2 things side by side is longer, re-teach lining up the ends before using a string.",
     vocab=[("as long as", "the same length"), ("longer", "has more length"), ("shorter", "has less length")],
     words=["“Can we put the table next to the rug? No. So we use a string.”", "“Where does the string start? Where does it stop?”",
            "“Is the rug longer or shorter than the string?”"],
     routine="Put the string on thing 1. Cut it at the end. Move it to thing 2. Start at the same end. Compare. Say the sentence.",
-    route=["Two things that can not move.", "Cut a string as long as thing 1.", "Move it: is thing 2 longer or shorter than the string?",
+    route=["Two things that cannot move.", "Cut a string as long as thing 1.", "Move it: is thing 2 longer or shorter than the string?",
            "Say: “So the ___ is longer than the ___.”", "The string in the middle: 1 thing longer, 1 thing shorter.", "A curved path: lay the string on it, then pull it straight."],
     ido_watch=["<b>Compares the string and the desk, then stops:</b> “The string is as long as the shelf. So what do we know about the shelf?”",
                "<b>Picks the string as the answer:</b> “The string only helps. Which thing is longer?”"],
@@ -177,7 +177,7 @@ L["guide"] = guide(
     exits=["False: the lamp is shorter than the string, and the string is as long as the bed.", "stick: uses the string in the middle."],
     show="Show the bed and the lamp. “Sara says the lamp is longer. Who can use the string to show it is not?”",
     stems="“The ___ is as long as the string.” “The ___ is longer than the string.” “So the ___ is longer than the ___.”",
-    support="String, scissors, tape, 2 things in the room that can not move, paper strips.",
+    support="String, scissors, tape, 2 things in the room that cannot move, paper strips.",
 )
 L["learn_guide"] = gd(intro="In this part we learn how a string helps us compare.",
                       point="The string is as long as the table. The rug is longer than the string. So the rug is longer than the table.",
@@ -198,7 +198,7 @@ attach(L, {
           "Frame: “The string is as long as the box.”", "Hold a string on a real box.", "Circling no. Response: “Do both ends match?”"),
     ],
     "ido": [
-        N("In this problem the shelf and the desk can not move.", "The string is as long as the shelf. The desk is longer than the string, so it is longer than the shelf.",
+        N("In this problem the shelf and the desk cannot move.", "The string is as long as the shelf. The desk is longer than the string, so it is longer than the shelf.",
           ["The string is as long as the shelf.", "Is the desk longer than the string? Yes.", "Circle desk."], LONG.format("desk", "shelf"),
           "Use real string on a real shelf and desk.", "Circling shelf. Response: “Which one goes past the string?”", say="“The string helps us. It is as long as the shelf.”"),
         N("In this problem we find the shorter one.", "The string is as long as the bench. The mat stops before the end of the string, so the mat is shorter.",
@@ -206,7 +206,7 @@ attach(L, {
           "Point to the end of the string first, then the end of the mat.", "Circling bench (reads longer). Response: “We want the shorter one.”"),
         N("In this problem the string is in the middle.", "The window is longer than the string. The picture is shorter than the string. So the window is longer than the picture.",
           ["Compare the window and the string: longer.", "Compare the picture and the string: shorter.", "Circle window."], LONG.format("window", "picture"),
-          "Cover the picture first. Then cover the window.", "Saying we can not tell. Response: “Which one is longer than the string?”", say="“Compare each thing with the string.”"),
+          "Cover the picture first. Then cover the window.", "Saying we cannot tell. Response: “Which one is longer than the string?”", say="“Compare each thing with the string.”"),
     ],
     "wedo": [
         N("In this problem the string is in the middle.", "The ribbon is longer than the string and the crayon is shorter than the string, so the ribbon is longer.",
@@ -294,7 +294,7 @@ R_MAT = shorter(("bench", 8), ("mat", 5), 8, 0)
 R_WIN = longer(("window", 8), ("picture", 4), 6)
 R_RIB = longer(("ribbon", 8), ("crayon", 4), 6)
 R_PA = ST(("path A", 10), ("path B", 8), 10, 0, ("Longer:", "A"), "So path A is longer than path B. Circle [A].", "Path <b>A</b> is longer.", 0, "A string can bend, so it can go along a curved path.",
-          ["Path A is not straight. We can not see which path is longer.", "Lay the string on path A. Now pull the string straight.", "Move the string to path B. Path B stops before the end of the string."])
+          ["Path A is not straight. We cannot see which path is longer.", "Lay the string on path A. Now pull the string straight.", "Move the string to path B. Path B stops before the end of the string."])
 def OR(rows, down=False):
     """order 3 things: count the cubes under each one, then put them in order."""
     hue = {"rug": "blue", "rope": "blue", "shelf": "green", "belt": "green", "string": "orange"}
@@ -310,7 +310,7 @@ R_BELT = shorter(("scarf", 8), ("belt", 6), 8, 0)
 R_SAME = ST(("red ribbon", 6), ("blue ribbon", 6), 6, "both", ("The same length?", "yes"), "So the 2 ribbons are the same length. Circle [yes].", "The ribbons are the <b>same</b> length.", [0, 1], "Both ribbons start and stop with the string.")
 R_LEAF = longer(("leaf", 3), ("stick", 8), 5)
 R_PB = ST(("path A", 9), ("path B", 11), 9, 0, ("Longer:", "B"), "So path B is longer than path A. Circle [B].", "Path <b>B</b> is longer.", 1, "A string can bend, so it can go along a curved path.",
-          ["Path A is not straight. We can not see which path is longer.", "Lay the string on path A. Now pull the string straight.", "Move the string to path B. Path B goes past the end of the string."])
+          ["Path A is not straight. We cannot see which path is longer.", "Lay the string on path A. Now pull the string straight.", "Move the string to path B. Path B goes past the end of the string."])
 R_ORD2 = OR([("belt", 4), ("string", 6), ("rope", 8)], True)
 R_RUG = longer(("door", 5), ("rug", 8), 5, 0)
 R_HAM = um([("string", 5), ("table", 8)], dict(t="pick", i=1, word="longer", off=[3, 0], head="The table is", res="longer", say="Now both start at the end. The table is * than the string.", echo="Start the string at the <b>end</b>."))

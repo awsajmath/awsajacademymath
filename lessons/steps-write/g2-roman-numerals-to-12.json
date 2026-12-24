@@ -63,13 +63,13 @@
  "pre-1": {
   "goal": "We decide: which time the clock shows.",
   "steps": [
-   "The long hand points to 6. It has gone half way round: half past.",
+   "The long hand points to 6. It has gone half way around: half past.",
    "The short hand is halfway between 2 and 3. It has gone past 2.",
    "2 o’clock: no. The long hand is not on 12.",
    "Half past 2: yes.",
    "So circle half past 2."
   ],
-  "why": "Half way round is 30 minutes, so it is 30 minutes past 2.",
+  "why": "Half way around is 30 minutes, so it is 30 minutes past 2.",
   "say": [
    "The long hand is on 6.",
    "That means half past.",
@@ -95,13 +95,13 @@
  "wedo-3": {
   "goal": "We decide: which time the clock shows.",
   "steps": [
-   "The long hand points to VI (6). It has gone half way round: half past.",
+   "The long hand points to VI (6). It has gone half way around: half past.",
    "The short hand is halfway between VII (7) and VIII (8). It has gone past VII (7).",
    "7 o’clock: no. The long hand is not on 12.",
    "Half past 7: yes.",
    "So circle half past 7."
   ],
-  "why": "Half way round is 30 minutes, so it is 30 minutes past 7.",
+  "why": "Half way around is 30 minutes, so it is 30 minutes past 7.",
   "say": [
    "The long hand is on 6.",
    "That means half past.",
@@ -127,13 +127,13 @@
  "youdo-5": {
   "goal": "We decide: which time the clock shows.",
   "steps": [
-   "The long hand points to VI (6). It has gone half way round: half past.",
+   "The long hand points to VI (6). It has gone half way around: half past.",
    "The short hand is halfway between XI (11) and XII (12). It has gone past XI (11).",
    "Half past 11: yes.",
    "Half past 12: no. The short hand has gone past 11, not 12.",
    "So circle half past 11."
   ],
-  "why": "Half way round is 30 minutes, so it is 30 minutes past 11.",
+  "why": "Half way around is 30 minutes, so it is 30 minutes past 11.",
   "say": [
    "The long hand is on 6.",
    "That means half past.",
@@ -144,7 +144,7 @@
  "youdo-7": {
   "goal": "We find: where the hands go for half past 4.",
   "steps": [
-   "Half past: the long hand goes half way round from 12.",
+   "Half past: the long hand goes half way around from 12.",
    "The short hand moves half way to the next number.",
    "So draw both hands: the long hand points to VI (6), and the short hand is halfway between IV (4) and V (5)."
   ],
@@ -351,7 +351,8 @@
    "I before X takes 1 away.",
    "IX is 9."
   ],
-  "answer": "The Roman numeral for 9 is IX."
+  "answer": "The Roman numeral for 9 is IX.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["opt", ["IX", "XI"], {}], ["eq", "IX = 10 − 1 = {b:9}", 30]]}]
  },
  "youdo-6": {
   "goal": "We decide: is IIII the way to write 4?",
@@ -430,5 +431,22 @@
    ]
   },
   "fill": ["IV", "VI"]
+ },
+ "youdo-8": {
+  "goal": "We decide: which time the clock shows.",
+  "steps": [
+   "The long hand points to VI (6). It has gone half way round: half past.",
+   "The short hand is halfway between X (10) and XI (11). It has gone past X (10).",
+   "10 o’clock: no. The long hand is not on 12.",
+   "Half past 10: yes.",
+   "So circle half past 10."
+  ],
+  "why": "Half way round is 30 minutes, so it is 30 minutes past 10.",
+  "say": [
+   "The long hand is on 6.",
+   "That means half past.",
+   "It is half past 10."
+  ],
+  "answer": "The time is half past 10. Circle half past 10."
  }
 }

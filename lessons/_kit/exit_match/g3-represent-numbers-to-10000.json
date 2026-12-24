@@ -1,0 +1,50 @@
+{
+ "id": "G3_Represent_numbers_to_10000",
+ "module": "g3_represent_numbers_to_10000",
+ "answers3": {
+  "ask": "What is the 7 worth in 2,471?"
+ },
+ "new": {
+  "youdo-3": {
+   "item": "dict(stars=2, prompt=\"What is the value of the 7 in 2,471?\", work=f'<p class=\"frame\">The 7 is worth {BOX}</p>', a=\"70 (seven tens)\")",
+   "num": {
+    "4672": "2471",
+    "4,672": "2,471",
+    "600": "70",
+    "6": "7"
+   },
+   "text": [
+    [
+     "4, 6, 7, 2",
+     "2, 4, 7, 1"
+    ],
+    [
+     "hundreds",
+     "tens"
+    ]
+   ],
+   "fix": [
+    [
+     "Exit ticket: support only after the student tries alone.",
+     "Say the number too: two thousand, four hundred seventy-one."
+    ]
+   ],
+   "like": "exit-1",
+   "materials": "14 place value counters, 1 place value chart",
+   "sections": {
+    "Tier 2-3 access": "Smaller: the 7 in 71 first. Then 2,471.",
+    "Watch for": "Writing 7. Response: “Which column is the 7 in? What are 7 tens worth?”",
+    "This shows": [
+     "If stuck",
+     "Reteach the prerequisite: put 7 tens counters in the tens column and count in 10s."
+    ]
+   },
+   "g3": {
+    "say": "In this problem we find the value of the 7 in 2,471.",
+    "ask": "Which place is the 7 in?",
+    "right": "70 (seven tens)",
+    "mistake": "Writes 7: reads the digit, not its value."
+   }
+  }
+ }
+}

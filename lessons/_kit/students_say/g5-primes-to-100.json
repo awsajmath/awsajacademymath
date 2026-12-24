@@ -27,6 +27,8 @@
   "e02df5551d": "I take each prime / *from 30*. / Is the rest prime? | [7] + [23] = 30. / [11] + [19] = 30. / [13] + [17] = 30.",
   "36f17dc65b": "I split / until every end / is *prime*. | 30 = [2 × 15]. / 15 = [3 × 5]. / 30 = [2 × 3 × 5].",
   "a00a762091": "*Odd* is not always prime. | 8 + 7 = [15]. / 87 = 3 × [29]. / Nouf is [not right].",
-  "62074d4866": "A *prime* has / exactly 2 factors. | 13 = [1] × [13] only. / The factors are [1] and [13]. / 13 [is] prime."
+  "62074d4866": "A *prime* has / exactly 2 factors. | 13 = [1] × [13] only. / The factors are [1] and [13]. / 13 [is] prime.",
+  "77270bbabc": "If the *digit sum* / is in the 3s, / the number divides by 3. | 6 + 9 = 15. / 69 = 3 × [23]. / 69 is [not prime].",
+  "261e0ddd1e": "A *prime* has / exactly 2 factors. | 31 has [1] and [31]. / 31 [is] prime."
  }
 }

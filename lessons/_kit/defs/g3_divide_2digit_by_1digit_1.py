@@ -97,7 +97,7 @@ L["guide"] = {
     "Title": """<h4>Lesson in one sentence</h4><p>We divide a 2-digit number by sharing the tens, then the ones, equally into one row per group; a ten that is left over is exchanged for 10 ones: “Share the tens, share the ones. A ten is left over, so I exchange it for 10 ones.”</p>
 <div class="dnm"><b>Do not miss:</b> tens first, then ones. A leftover ten does not mean “I can't”: exchange it. One row is one group: read one row for the answer.</div>
 <h4>Key model</h4><p>Place value counters shared into a Tens | Ones chart (one row per group), next to a part-whole model with ÷ on each part.</p>
-<h4>Avoid</h4><p>Short division notation (“bus stop”). It is a later step.</p>""",
+<h4>Avoid</h4><p>Short division notation. It is a later step.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add and subtract (fluency), place value (last week), fractions (last month), money (last term).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Partition: 84 = 80 + 4.</li><li>Divide a multiple of 10: 80 ÷ 4 = 20.</li><li>1 ten = 10 ones.</li></ul>
 <div class="dnm"><b>Gate:</b> if 1 ten = 10 ones is not secure, the leftover-ten problems (52 ÷ 4, 96 ÷ 4) will stall. Run the instructional assistant pre-teach: swap 1 ten counter for 10 ones with real counters.</div>""",
@@ -105,7 +105,7 @@ L["guide"] = {
 <h4>Teacher words</h4><ul><li>“One row for each group. Share the tens equally.”</li><li>“Now share the ones. How many in one row?”</li><li>“A ten is left over. Exchange it for 10 ones.”</li></ul>
 <h4>Routine</h4><p>Read it, share it (tens, then ones), exchange if needed, read one row, check with ×.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>84 ÷ 4: no exchange. Share tens, share ones, read one row: 21.</li><li>96 ÷ 4: 1 ten left. Exchange it: 16 ones. 24.</li><li>51 ÷ 3: 2 tens left. Exchange: 21 ones. 17.</li></ol>
-<h4>Watch for</h4><ul><li><b>Dividing the tens as ones</b> (96 ÷ 3 as 9 ÷ 3 = 3): “9 tens ÷ 3 = 3 tens. That is 30.”</li><li><b>Unequal rows:</b> deal one to each row, round and round.</li></ul>""",
+<h4>Watch for</h4><ul><li><b>Dividing the tens as ones</b> (96 ÷ 3 as 9 ÷ 3 = 3): “9 tens ÷ 3 = 3 tens. That is 30.”</li><li><b>Unequal rows:</b> deal one to each row, around and around.</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A deals the tens and ones, partner B says the stem; swap.</p>
 <h4>Watch for</h4><ul><li><b>Ali (52 ÷ 4, “I can't”):</b> “Exchange the ten for 10 ones, then share.”</li><li><b>50 and 7 for ÷ 3:</b> “Which parts are in the 3 times table?”</li></ul>
 <h4>If stuck</h4><p>No-exchange first (66 ÷ 3). Forced choice: “Does the ten share equally? Yes or no?”</p>""",
@@ -153,7 +153,7 @@ for p, g in zip(L["ido"], [
         tools=[PVC(84), PW(84, [80, 4]), SH(84, 4, 21)],
         point="One row is one group, so one row is the answer. 2 tens and 1 one is 21.", say="“Share the tens. Now share the ones. How many in one row?”",
         student="“8 tens ÷ 4 = 2 tens each. 4 ones ÷ 4 = 1 one each.”",
-        ell="Point to one row as you say “one group”.", tier2="Deal real counters, one to each row, round and round.",
+        ell="Point to one row as you say “one group”.", tier2="Deal real counters, one to each row, around and around.",
         watch="Sharing the ones first. Response: “Start with the tens.”"),
     _gd(intro="In this problem we share 96 into 4 groups. A ten is left over.",
         steps=["Share the 9 tens: 2 tens in each row.", "1 ten is left. Exchange it for 10 ones.", "Now 16 ones. Share them: 4 in each row.", "Read one row: 24."],

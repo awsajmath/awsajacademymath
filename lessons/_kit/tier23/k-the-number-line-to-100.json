@@ -14,7 +14,7 @@
   "afb7247eac": "Prerequisite first: count 10, 20, 30, 40, 50 aloud. Then write one jump.",
   "56d270dd38": "Give the first step: 63 and 65 are written. Student says only the number after 67.",
   "e09c41f97e": "Fewer: do the first arrow only. Count on from 72: 73.",
-  "d300c497b3": "Say it first: count in 10s to 100 aloud. Then write 20 only.",
+  "d300c497b3": "Say it first: count in 10s to 100 aloud. Then write 10 only.",
   "65da7375b9": "Choice of 2: left or right? Say 21 is less than 50 first.",
   "1d2bd1892b": "Choice of 2: cover one wrong arrow. Ask, which is close to 100?",
   "ca364b7736": "Smaller: 0 to 5 first. Write 2, then the rest.",
@@ -27,6 +27,8 @@
   "32286d8a80": "Fewer: place 92 only, close to 100. Then 28.",
   "024baa2703": "Choice of 2: left or right? Say 59 is more than 50 first.",
   "f939624688": "Choice of 2: point to 50 first. Ask, is 39 less or more than 50?",
-  "26a5bdebbf": "Fewer: do the first arrow only. Count on from 70: 71, 72."
+  "26a5bdebbf": "Fewer: do the first arrow only. Count on from 70: 71, 72.",
+  "d5bec85bca": "Choice of 2: cover one wrong arrow. Ask, which is close to 50?",
+  "b1cff1f9ed": "Choice of 2: left or right? Say 82 is more than 50 first."
  }
 }

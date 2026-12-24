@@ -644,5 +644,37 @@
     ["So start at 5. Go to 7. Write left or right.", [{"k": "own", "marks": [["ring", 172, 46, 36, 34], ["ring", 234, 46, 36, 34]]}, {"k": "cards", "items": ["left", "right"]}]]
    ]
   }
+ },
+ "youdo-10": {
+  "goal": "We decide: where 33 goes.",
+  "steps": [
+   "Halfway is 35.",
+   "33 is less than 35.",
+   "Less goes left.",
+   "So 33 goes left of 35."
+  ],
+  "why": "Reem put 33 on the right, but 33 is less than 35.",
+  "say": [
+   "Halfway is 35.",
+   "33 is less.",
+   "Less goes left."
+  ],
+  "answer": "33 goes left of 35.",
+  "pic": {"fp": "wfrz1x", "make": [["Fold a 30 to 40 strip in half. The fold is 35.", {"k": "line", "lo": 30, "hi": 40, "step": 1, "lab": [30, 35, 40], "half": 35}], ["Build 33 and 35. Which is less?", {"k": "gk", "p": [["row", ["b10", 0, 3, 3, {"lab": "33"}], ["b10", 0, 3, 5, {"lab": "35"}], {"gap": 60}]]}], ["Stand on 35. Which way do you walk to 33?", [{"k": "line", "lo": 30, "hi": 40, "step": 1, "lab": [30, 35, 40], "half": 35, "pts": [[35]]}, {"k": "cards", "items": ["left", "right"]}]]], "see": [["Look at the arrow. Reem puts 33 here.", {"k": "own", "marks": [["ring", 384.4, 6, 44, 78]]}], ["Halfway is 35. Point to it.", {"k": "own", "marks": [["ring", 275, 106, 50, 34]]}], ["33 is less than 35.", [{"k": "own", "marks": [["ring", 275, 106, 50, 34]]}, {"k": "gk", "p": [["bar", [["33", [[33, "33", "r"]]], ["35", [[35, "35", "b"]]]]]]}]], ["Point to 40, 35, 30. Which way do numbers get smaller?", {"k": "own", "marks": [["ring", 275, 106, 50, 34], ["ring", 9.0, 106, 50, 34], ["ring", 541.0, 106, 50, 34]]}], ["So circle where 33 goes.", [{"k": "own"}, {"k": "cards", "items": ["left of 35", "right of 35"]}]]], "write": [{"k": "own", "marks": [["ring", 275, 106, 50, 34]]}, [{"k": "own", "marks": [["ring", 275, 106, 50, 34]]}, {"k": "gk", "p": [["bar", [["33", [[33, "33", "r"]]], ["35", [[35, "35", "b"]]]]]]}], {"k": "own", "marks": [["ring", 275, 106, 50, 34], ["ring", 9.0, 106, 50, 34], ["ring", 541.0, 106, 50, 34]]}, [{"k": "own", "marks": [["fill", 362.8, 0, 87, 86.3, "w"], ["fill", 154.6, 4.0, 78.0, 38.0, "w"], ["path", "M154.6,4 L232.6,4 L232.6,42 L154.6,42 Z", "b"], ["t", 193.6, 23.5, "33", "b", 28], ["arrow", 193.6, 44, 193.6, 80, "b"]]}, {"k": "cards", "items": ["left of 35", "right of 35"], "now": [0]}]], "first": true}
+ },
+ "youdo-11": {
+  "goal": "We find: a number the arrow could show.",
+  "steps": [
+   "The arrow is near 50.",
+   "It is just before 50.",
+   "So it could be 49."
+  ],
+  "why": "Just before 50 is a little less than 50.",
+  "say": [
+   "The arrow is near 50.",
+   "A little less."
+  ],
+  "answer": "It could be about 49 (48 or 49).",
+  "pic": {"fp": "18xpdp7", "make": [["Lay a 40 to 50 strip on the table.", {"k": "line", "lo": 40, "hi": 50, "step": 5, "lab": "ends"}], ["Put a counter where the arrow is.", {"k": "line", "lo": 40, "hi": 50, "step": 5, "lab": "ends", "pts": [[49, "?"]]}], ["Jump from the counter to 50. Is it near?", {"k": "line", "lo": 40, "hi": 50, "step": 5, "lab": "ends", "pts": [[49]], "jumps": [[49, 50, ""]]}]], "see": [["Point to the arrow.", {"k": "own", "marks": [["ring", 496, 6, 34, 76]]}], ["Is it near 40 or near 50?", {"k": "own", "marks": [["ring", 9.0, 106, 50, 34], ["ring", 541.0, 106, 50, 34]]}], ["It is near 50. Is it before or after 50?", {"k": "own", "marks": [["ring", 496, 6, 34, 76], ["ring", 541, 106, 50, 34]]}], ["So write a number the arrow could show.", {"k": "own"}]]}
  }
 }

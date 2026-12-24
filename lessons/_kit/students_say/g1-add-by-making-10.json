@@ -23,6 +23,9 @@
   "d35a196497": "8 needs 2 / to *make 10*. / 7 is 2 and 5. | 8 + 2 = 10. / 10 + 5 = [15]. / 8 + 7 = [15].",
   "273cfbbf5f": "9 needs 1 / to *make 10*. / 5 is 1 and 4. | 9 + 5 = [14]. / [1] ten and [4] ones.",
   "859f430d3e": "*Make 10* first. / Is it 10 + 3? | I circle [a], [b] and [d]. / 7 + 5 = [12], not 13.",
-  "12ee54b355": "9 + 6 is *the same as* / 10 + 5. | 9 + 6 = [15]. / 10 + 5 = [15]. / 10 + 5 is [easier]."
+  "12ee54b355": "9 + 6 is *the same as* / 10 + 5. | 9 + 6 = [15]. / 10 + 5 = [15]. / 10 + 5 is [easier].",
+  "560e4c8161": "7 needs 3 / to *make 10*. / 8 is 3 and 5. | 7 + 8 = 10 + [5]. / I circle [False], / then [True].",
+  "1de7e6c35b": "*Make 10* first. / Then add the rest. | 8 + [2] = 10. / 10 + [5] = [15].",
+  "de81e4378b": "9 needs 1 to *make 10*. | 9 + 6 is the same as / 10 + [5]."
  }
 }

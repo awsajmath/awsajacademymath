@@ -352,7 +352,8 @@
    "Find the hundreds column.",
    "4,562 has 5 hundreds."
   ],
-  "answer": "4,562 has 5 hundreds."
+  "answer": "4,562 has 5 hundreds.",
+  "keep": [0, {"k": "gk", "p": [["tbl", [["Thousands", "Hundreds", "Tens", "Ones"], ["4", "5", "6", "2"], ["4 thousands", "5 hundreds", "6 tens", "2 ones"]], {}]]}, {"k": "gk", "p": [["pv", ["Thousands", "Hundreds", "Tens", "Ones"], [["4", "5", "6", "2"]], {"hl": 1}], ["eq", "4,562 has {b:5} hundreds", 36]]}]
  },
  "wedo-2": {
   "goal": "We decide: is 6,293 − 190 = 6,103 true?",
@@ -470,5 +471,24 @@
    ]
   },
   "fill": ["9", "6", "2", "7"]
+ },
+ "youdo-8": {
+  "goal": "We find: how many people are children.",
+  "steps": [
+   "The whole is 4,786. One part is 4,532. The other part is missing.",
+   "Take the part from the whole: 4,786 − 4,532.",
+   "Ones: 6 − 2 = 4. Tens: 8 − 3 = 5.",
+   "Hundreds: 7 − 5 = 2. Thousands: 4 − 4 = 0.",
+   "So 4,786 − 4,532 = 254. 254 people are children."
+  ],
+  "why": "A part is missing. We take the part we know from the whole. Check: 4,532 + 254 = 4,786.",
+  "say": [
+   "A part is missing.",
+   "4,786 − 4,532 = 254.",
+   "254 people are children."
+  ],
+  "answer": "254 children.",
+  "ask": "4,786 people visit a museum. 4,532 people are adults. // How many people are children? [254] children",
+  "pic": {"fp": "1nbg33o", "first": true, "make": [["Make 4,786 with counters. These are all the people.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 7, "T": 8, "O": 6}]}], ["Take away 4,532. These are the adults.", {"k": "pv", "cols": "Th H T O", "cnt": [{"Th": 4, "H": 7, "T": 8, "O": 6}], "gone": {"Th": 4, "H": 5, "T": 3, "O": 2}}], ["Count what is left in each column. How many children?", "="]], "see": [["Look at the model. The whole is 4,786 people. One part is 4,532 adults.", {"k": "own", "marks": []}], ["Draw a bar. The small ? part is the children.", {"k": "bar", "rows": [{"top": "4,786 people", "parts": [[4532, "4,532 adults", "o"], [254, "", "w"]], "under": [[1, 1, "?"]]}]}], ["Write 4,786 − 4,532 in columns. Start with the ones.", {"k": "col", "op": "−", "rows": ["4,786", "4,532"], "ans": "?", "heads": true, "hi": [0]}], ["So take away in each column. Write how many children.", {"k": "col", "op": "−", "rows": ["4,786", "4,532"], "ans": "?", "heads": true, "hi": []}]], "write": [{"k": "own", "marks": []}, {"k": "bar", "rows": [{"top": "4,786 people", "parts": [[4532, "4,532 adults", "o"], [254, "", "w"]], "under": [[1, 1, "?"]]}]}, {"k": "col", "op": "−", "rows": ["4,786", "4,532"], "ans": "__54", "heads": true, "hi": [0, 1]}, {"k": "col", "op": "−", "rows": ["4,786", "4,532"], "ans": "_254", "heads": true, "hi": [2, 3]}, [{"k": "own", "marks": [["t", 160, 170, "254", "b", 24]], "h": 230}, {"k": "eq", "rows": ["4,786 − 4,532 = 254"]}]]}
  }
 }

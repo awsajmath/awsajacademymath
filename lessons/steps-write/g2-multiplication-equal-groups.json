@@ -99,6 +99,7 @@
   "answer": "There are 4 equal groups of 3. 3 + 3 + 3 + 3 = 12."
  },
  "youdo-0": {
+  "fill": ["4", "3"],
   "goal": "We find: how many equal groups, and how many in each.",
   "steps": [
    "Count the plates: 4.",
@@ -113,9 +114,19 @@
    "4 equal groups of 3."
   ],
   "answer": "There are 4 equal groups of 3.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {"fp": "exk0", "first": true, "make": [
+    ["Put out 1 plate for each circle in the picture.", {"k": "grp", "n": 4, "each": 3, "done": 0}],
+    ["Put 3 counters on each plate.", {"+": 1, "done": 4}],
+    ["Count the plates. Is it the same number on every plate?", {"+": 1, "names": ["1", "2", "3", "?"]}]], "see": [
+    ["Look at the picture. Are the groups equal?", {"k": "grp", "n": 4, "each": 3, "c": "o"}],
+    ["Count the groups. How many groups are there?", {"k": "grp", "n": 4, "each": 3, "c": "o", "names": ["1", "2", "3", "?"]}],
+    ["Look in 1 group. How many are there?", {"k": "grp", "n": 4, "each": 3, "c": "o", "ring": [0], "names": ["?", "", "", ""]}],
+    ["Check the other groups. Do they have the same number?", {"k": "grp", "n": 4, "each": 3, "c": "o", "ring": [1, 2, 3]}],
+    ["So write how many groups. Then write how many in each.", [{"k": "grp", "n": 4, "each": 3, "c": "o"}, {"k": "eq", "rows": ["? equal groups of ?"]}]]]}
  },
  "youdo-1": {
+  "fill": ["4", "5"],
   "goal": "We find: how many equal groups, and how many in each.",
   "steps": [
    "Count the bags: 4.",
@@ -130,7 +141,16 @@
    "4 equal groups of 5."
   ],
   "answer": "There are 4 equal groups of 5.",
-  "note": "The numbers are only in the card's picture; they are taken from the key and guide."
+  "note": "The numbers are only in the card's picture; they are taken from the key and guide.",
+  "pic": {"fp": "exk0", "first": true, "make": [
+    ["Put out 1 cup for each bag in the picture.", {"k": "grp", "n": 4, "each": 5, "done": 0, "c": "b"}],
+    ["Put 5 counters in each cup.", {"+": 1, "done": 4}],
+    ["Count the cups. Is it the same number in every cup?", {"+": 1, "names": ["1", "2", "3", "?"]}]], "see": [
+    ["Look at the picture. Are the groups equal?", {"k": "grp", "n": 4, "each": 5, "c": "r"}],
+    ["Count the groups. How many groups are there?", {"k": "grp", "n": 4, "each": 5, "c": "r", "names": ["1", "2", "3", "?"]}],
+    ["Look in 1 group. How many are there?", {"k": "grp", "n": 4, "each": 5, "c": "r", "ring": [0], "names": ["?", "", "", ""]}],
+    ["Check the other groups. Do they have the same number?", {"k": "grp", "n": 4, "each": 5, "c": "r", "ring": [1, 2, 3]}],
+    ["So write how many groups. Then write how many in each.", [{"k": "grp", "n": 4, "each": 5, "c": "r"}, {"k": "eq", "rows": ["? equal groups of ?"]}]]]}
  },
  "warm-1": {
   "goal": "We find: 57 + 36 = .",
@@ -193,7 +213,8 @@
    "4 and 4 are equal.",
    "Equal means the same."
   ],
-  "answer": "Equal means the same."
+  "answer": "Equal means the same.",
+  "keep": [0, 1, {"k": "gk", "p": [["grp", 2, 4, {"lab": "4"}], ["eq", "equal = {b:the same}", 38]]}]
  },
  "pre-0": {
   "goal": "We find: how many counters are in the group.",
@@ -554,5 +575,23 @@
   ],
   "answer": "There are 12 altogether.",
   "keep": [{"k": "grp", "n": 4, "each": 3, "as": "dot", "done": 0}, {"k": "grp", "n": 4, "each": 3, "as": "dot"}, {"k": "grp", "n": 4, "each": 3, "as": "dot", "names": ["3", "6", "9", "?"]}, [{"k": "grp", "n": 4, "each": 3, "as": "dot", "names": ["3", "6", "9", "12"]}, {"k": "gk", "p": [["eq", "4 × 3 = {b:12}", 34]]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: how to describe the bags, and how many altogether.",
+  "steps": [
+   "There are 6 bags. Each bag has 3.",
+   "That is 6 equal groups of 3.",
+   "Make 1 jump of 3 for each bag: 3, 6, 9, 12, 15, 18.",
+   "So 6 equal groups of 3. 3 + 3 + 3 + 3 + 3 + 3 = 18."
+  ],
+  "why": "Each bag is a group of 3, so we write one 3 for each bag.",
+  "say": [
+   "Each bag is a group of 3.",
+   "3, 6, 9, 12, 15, 18.",
+   "18 altogether."
+  ],
+  "answer": "There are 6 equal groups of 3. 3 + 3 + 3 + 3 + 3 + 3 = 18.",
+  "ask": "Describe the bags. Then add to find how many altogether. // There are [6] equal groups of [3]. 3 + 3 + 3 + 3 + 3 + 3 = [18]",
+  "pic": {"fp": "v2woa9", "first": true, "make": [["Put out 6 bags. Put 3 counters in each bag.", {"k": "grp", "n": 6, "each": 3}], ["Are the groups equal? Count them in 3s. How many counters altogether?", {"k": "grp", "n": 6, "each": 3}]], "see": [["Look at the bags. Count the groups.", {"k": "own", "marks": [["t", 41, 106, "1", "n", 26], ["t", 133, 106, "2", "n", 26], ["t", 225, 106, "3", "n", 26], ["t", 317, 106, "4", "n", 26], ["t", 409, 106, "5", "n", 26], ["t", 501, 106, "6", "n", 26]], "crop": [0, 0, 542, 126]}], ["Look in 1 bag. How many are in each bag?", {"k": "own", "marks": [["t", 41, 106, "1", "n", 26], ["t", 133, 106, "2", "n", 26], ["t", 225, 106, "3", "n", 26], ["t", 317, 106, "4", "n", 26], ["t", 409, 106, "5", "n", 26], ["t", 501, 106, "6", "n", 26], ["ring", 2, 2, 78, 86]], "crop": [0, 0, 542, 126]}], ["Make 1 jump of 3 for each bag. Where do you land?", [{"k": "own", "marks": [["t", 41, 106, "1", "n", 26], ["t", 133, 106, "2", "n", 26], ["t", 225, 106, "3", "n", 26], ["t", 317, 106, "4", "n", 26], ["t", 409, 106, "5", "n", 26], ["t", 501, 106, "6", "n", 26]], "crop": [0, 0, 542, 126]}, {"k": "line", "lo": 0, "hi": 18, "step": 3, "lab": 3, "jumps": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"], [9, 12, "+3"], [12, 15, "+3"], [15, 18, "+3"]], "ask": [18]}]], ["So write the groups, how many are in each, and how many altogether.", [{"k": "own", "marks": [["t", 41, 106, "1", "n", 26], ["t", 133, 106, "2", "n", 26], ["t", 225, 106, "3", "n", 26], ["t", 317, 106, "4", "n", 26], ["t", 409, 106, "5", "n", 26], ["t", 501, 106, "6", "n", 26]], "crop": [0, 0, 542, 126]}, {"k": "eq", "rows": ["3 + 3 + 3 + 3 + 3 + 3 = ?"]}]]], "write": [{"k": "own", "marks": [["t", 41, 106, "1", "n", 26], ["t", 133, 106, "2", "n", 26], ["t", 225, 106, "3", "n", 26], ["t", 317, 106, "4", "n", 26], ["t", 409, 106, "5", "n", 26], ["t", 501, 106, "6", "n", 26]], "crop": [0, 0, 542, 126]}, {"k": "own", "marks": [["t", 41, 106, "1", "n", 26], ["t", 133, 106, "2", "n", 26], ["t", 225, 106, "3", "n", 26], ["t", 317, 106, "4", "n", 26], ["t", 409, 106, "5", "n", 26], ["t", 501, 106, "6", "n", 26]], "crop": [0, 0, 542, 126]}, [{"k": "own", "marks": [["t", 41, 106, "1", "n", 26], ["t", 133, 106, "2", "n", 26], ["t", 225, 106, "3", "n", 26], ["t", 317, 106, "4", "n", 26], ["t", 409, 106, "5", "n", 26], ["t", 501, 106, "6", "n", 26]], "crop": [0, 0, 542, 126]}, {"k": "line", "lo": 0, "hi": 18, "step": 3, "lab": 3, "jumps": [[0, 3, "+3"], [3, 6, "+3"], [6, 9, "+3"], [9, 12, "+3"], [12, 15, "+3"], [15, 18, "+3"]]}], [{"k": "own", "marks": [["t", 41, 106, "1", "n", 26], ["t", 133, 106, "2", "n", 26], ["t", 225, 106, "3", "n", 26], ["t", 317, 106, "4", "n", 26], ["t", 409, 106, "5", "n", 26], ["t", 501, 106, "6", "n", 26]], "crop": [0, 0, 542, 126]}, {"k": "eq", "rows": ["3 + 3 + 3 + 3 + 3 + 3 = 18"]}]]}
  }
 }

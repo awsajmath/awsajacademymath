@@ -210,40 +210,36 @@
   "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "youdo-1": {
-  "goal": "We find: the number shown.",
+  "goal": "We find: the parts of 684.",
   "steps": [
-   "Look at the chart. Each digit sits in its column.",
-   "Hundreds: 4. Tens: 0. Ones: 6.",
-   "The tens digit is 0. The 0 holds the place.",
-   "Read the digits from the left.",
-   "So the number is 406."
+   "Write 684 in a place value chart.",
+   "Hundreds: 6. Tens: 8. Ones: 4.",
+   "Write each value: the digit, then a 0 for each place after it.",
+   "So 684 = 600 + 80 + 4."
   ],
-  "why": "Each digit sits in its column: 4 hundreds, 0 tens and 6 ones is 406.",
+  "why": "Each part is a digit's value: 6 hundreds, 8 tens and 4 ones.",
   "say": [
-   "Read each column.",
-   "The 0 holds the place.",
-   "Read the digits from the left.",
-   "The number is 406."
+   "Each digit has a column.",
+   "The column gives its value.",
+   "684 = 600 + 80 + 4."
   ],
-  "answer": "The number is 406.",
-  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+  "answer": "684 = 600 + 80 + 4."
  },
  "youdo-2": {
-  "goal": "We find: the number shown.",
+  "goal": "We find: 560 in words.",
   "steps": [
-   "Look at the chart. Each digit sits in its column.",
-   "Hundreds: 2. Tens: 7. Ones: 1.",
-   "Read the digits from the left.",
-   "So the number is 271."
+   "Write 560 in a place value chart.",
+   "Say the hundreds digit, then the word hundred.",
+   "Then say the last 2 digits as one number.",
+   "So 560 is five hundred sixty."
   ],
-  "why": "Each digit sits in its column: 2 hundreds, 7 tens and 1 one is 271.",
+  "why": "560 is 5 hundreds and 60. We say five hundred, then sixty.",
   "say": [
-   "Read each column.",
-   "Read the digits from the left.",
-   "The number is 271."
+   "Say the hundreds first.",
+   "Then the last 2 digits.",
+   "Five hundred sixty."
   ],
-  "answer": "The number is 271.",
-  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+  "answer": "Five hundred sixty."
  },
  "exit-0": {
   "goal": "We find: how many hundreds, tens and ones 325 has, and their values.",
@@ -314,20 +310,21 @@
   "answer": "The numeral is 239."
  },
  "youdo-5": {
-  "goal": "We find: 560 in words.",
+  "goal": "We find: the number shown.",
   "steps": [
-   "Write 560 in a place value chart.",
-   "Say the hundreds digit, then the word hundred.",
-   "Then say the last 2 digits as one number.",
-   "So 560 is five hundred sixty."
+   "Look at the chart. Each digit sits in its column.",
+   "Hundreds: 2. Tens: 7. Ones: 1.",
+   "Read the digits from the left.",
+   "So the number is 271."
   ],
-  "why": "560 is 5 hundreds and 60. We say five hundred, then sixty.",
+  "why": "Each digit sits in its column: 2 hundreds, 7 tens and 1 one is 271.",
   "say": [
-   "Say the hundreds first.",
-   "Then the last 2 digits.",
-   "Five hundred sixty."
+   "Read each column.",
+   "Read the digits from the left.",
+   "The number is 271."
   ],
-  "answer": "Five hundred sixty."
+  "answer": "The number is 271.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
  },
  "youdo-6": {
   "goal": "We find: 40 + 7 + 900 = ?",
@@ -379,13 +376,13 @@
  "warm-0": {
   "goal": "We decide: which time the clock shows.",
   "steps": [
-   "The long hand points to 6. It has gone half way round: half past.",
+   "The long hand points to 6. It has gone half way around: half past.",
    "The short hand is halfway between 7 and 8. It has gone past 7.",
    "7 o’clock: no. The long hand is not on 12.",
    "Half past 7: yes.",
    "So circle half past 7."
   ],
-  "why": "Half way round is 30 minutes, so it is 30 minutes past 7.",
+  "why": "Half way around is 30 minutes, so it is 30 minutes past 7.",
   "say": [
    "The long hand is on 6.",
    "That means half past.",
@@ -409,7 +406,8 @@
    "Say four hundred seventy."
   ],
   "answer": "400 + 70 and four hundred seventy.",
-  "note": "The card's number list runs together in the lesson text; read with the key and guide."
+  "note": "The card's number list runs together in the lesson text; read with the key and guide.",
+  "keep": [0, 1, 2, 3, {"k": "gk", "p": [["b10", 4, 7, 0, {"lab": "470"}], ["opt", ["400 + 70", "four hundred seven", "four hundred seventy", "4 + 7 + 0"], {}]]}]
  },
  "youdo-9": {
   "goal": "We decide: is three hundred four written 3004?",
@@ -467,5 +465,72 @@
    ]
   },
   "fill": ["25"]
+ },
+ "youdo-11": {
+  "goal": "We find: the numeral for five hundred thirty-six.",
+  "steps": [
+   "\"Five hundred\" goes over the hundreds: 5.",
+   "\"Thirty-six\" goes over the tens and ones: 3 tens, 6 ones.",
+   "Read the digits from the left.",
+   "So the numeral is 536."
+  ],
+  "why": "Each part of the name goes over its column.",
+  "say": [
+   "Each part over its column.",
+   "Read the digits from the left.",
+   "The numeral is 536."
+  ],
+  "answer": "The numeral is 536."
+ },
+ "youdo-12": {
+  "goal": "We find: the number shown.",
+  "steps": [
+   "Look at the chart. Each digit sits in its column.",
+   "Hundreds: 4. Tens: 0. Ones: 6.",
+   "The tens digit is 0. The 0 holds the place.",
+   "Read the digits from the left.",
+   "So the number is 406."
+  ],
+  "why": "Each digit sits in its column: 4 hundreds, 0 tens and 6 ones is 406.",
+  "say": [
+   "Read each column.",
+   "The 0 holds the place.",
+   "Read the digits from the left.",
+   "The number is 406."
+  ],
+  "answer": "The number is 406.",
+  "note": "The numbers are only in the card's picture; they are read from it and checked against the key."
+ },
+ "youdo-13": {
+  "goal": "We find: the numeral for eight hundred forty.",
+  "steps": [
+   "\"Eight hundred\" goes over the hundreds: 8.",
+   "\"Forty\" is 4 tens. No ones: write 0.",
+   "Read the digits from the left.",
+   "So the numeral is 840. Circle 840."
+  ],
+  "why": "Each part of the name goes over its column. A column with no part gets a 0.",
+  "say": [
+   "Each part over its column.",
+   "Read the digits from the left.",
+   "The numeral is 840."
+  ],
+  "answer": "Circle 840."
+ },
+ "youdo-14": {
+  "goal": "We find: 700 + 3 = ?",
+  "steps": [
+   "700 is 7 hundreds. 3 is 3 ones.",
+   "There are no tens. Write 0 in that column.",
+   "Read the digits from the left.",
+   "So the numeral for 700 + 3 is 703."
+  ],
+  "why": "Each part is one column's value. Together they make 703.",
+  "say": [
+   "Each part in its column.",
+   "The 0 holds the place.",
+   "700 + 3 = 703."
+  ],
+  "answer": "The numeral is 703."
  }
 }

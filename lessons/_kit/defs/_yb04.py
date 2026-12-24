@@ -233,8 +233,8 @@ def pv_rows(h, t, o, times, r=15, cw=None, gap=6):
 
 def pv_digits(rows, cols=("H", "T", "O"), cw=110, rh=70, fs=42, arrows=False, blank_rows=(), labels=None):
     """a place value chart with rows of digits (each row a dict col -> digit or None for a write-in square).
-    arrows=True: ÷ 10 shown with the hops (Tim, 4 Dec; DESIGN_RULES 4, variant 1b): the chart is drawn by
-    defs/_yb21.pvd(shift=(1, "right")), the leading digit hopping one place right. Never straight arrows."""
+    arrows=True: ÷ 10 shown with the jumps (Tim, 4 Dec; DESIGN_RULES 4, variant 1b): the chart is drawn by
+    defs/_yb21.pvd(shift=(1, "right")), the leading digit jumping one place right. Never straight arrows."""
     if arrows and len(rows) >= 2:
         from defs._yb21 import pvd
         return pvd(list(cols), rows, cw=cw, rh=rh, fs=fs, shift=(1, "right"), labels={1: "÷ 10"})

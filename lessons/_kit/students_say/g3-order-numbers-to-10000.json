@@ -25,6 +25,8 @@
   "289b1fd15c": "Same thousands, / then the *hundreds*, / then the tens decide. | [7] tens is the least. / [6,175] is the least.",
   "396bc1fa02": "I check / *each pair*. | 3,190 is [greater] / than 3,109. / It is [False].",
   "08c7711117": "*Lightest* means / the least number. / Same thousands? Hundreds. | [1,025] g, [1,250] g, / [1,520] g.",
-  "8e2f34dd10": "*0* cannot go / in the thousands. / Then the least digits. | [2] goes first, then [0, 6, 9]. / The least is [2,069]."
+  "8e2f34dd10": "*0* cannot go / in the thousands. / Then the least digits. | [2] goes first, then [0, 6, 9]. / The least is [2,069].",
+  "fea10d978a": "*Shortest* means / the least number. / Same thousands? The tens decide. | 2,347 < 2,385. / [Yousef] ran the shortest.",
+  "68cae69a5c": "The *thousands* decide first. / Same thousands? / Then the next place. | Least first: [3,420], / [3,465], [4,052], / [4,310]."
  }
 }

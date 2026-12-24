@@ -95,7 +95,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Weights and units (g, kg). “Weight” is fine to hear; we say heavy and light.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>2 boxes: big and small (last lesson), fewer (last week). Read each prompt aloud.</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Show me the bigger teddy.</li><li>Circle the heavy one: a suitcase or a feather.</li></ul>
-<div class="dnm"><b>Gate:</b> pass round a heavy bag and a balloon. Children feel heavy and light before the pictures.</div>""",
+<div class="dnm"><b>Gate:</b> pass around a heavy bag and a balloon. Children feel heavy and light before the pictures.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>heavy</b> = hard to lift</li><li><b>light</b> = easy to lift</li><li><b>balance</b> = the heavier side goes down</li></ul>
 <h4>Teacher words</h4><ul><li>“Which object is heavier? How do you know?”</li><li>“What has happened to the balance scale?”</li><li>“Are big objects always heavy?”</li></ul>
 <h4>Routine</h4><p>Hold one in each hand, feel, put on the balance, say the stem.</p>""",
@@ -117,11 +117,11 @@ L["warm_guide"] = _gd(intro="We start with big and small, and fewer.", point="Wa
 for p, g in zip(L["prereq"], [
     _gd(intro="Look at the 2 teddies. Show me the bigger one.", steps=["Look at both teddies.", "Touch the bigger one."],
         point="Bigger takes up more space. Put them side by side to see.", say="“Which one is bigger? How do you know?”", ell="Frame: “This teddy is bigger.”",
-        tier2="Use real teddies.", watch="Touching the small teddy. Response: “Stand them side by side. Which one is bigger all round?”"),
+        tier2="Use real teddies.", watch="Touching the small teddy. Response: “Stand them side by side. Which one is bigger all around?”"),
     _gd(intro="Look at the suitcase and the feather. Heavy or light?", steps=["Point to the suitcase: “heavy”.", "Point to the feather: “light”."],
         point="Heavy is hard to lift: it pulls down. Light is easy to lift.", say="“Is this heavy or light? How do you know?”", ell="Gesture: heavy (arms drop), light (hand floats up).",
         tier2="Hold a heavy bag and a feather.", watch="Saying the suitcase is light. Response: “Can you lift it easily? No, it pulls down. It is heavy.”",
-        stuck="Gate: pass round a heavy bag and a balloon first."),
+        stuck="Gate: pass around a heavy bag and a balloon first."),
 ]): p["guide"] = g
 L["learn_guide"] = _gd(intro="In this lesson we will find the heavier one and the lighter one.", point="On a balance, the heavier side goes down.",
                        ell="Pre-teach 3 words: heavy (arms drop), light (hand floats), balance (arms out, tip down).",
@@ -131,7 +131,7 @@ L["learn_guide"] = _gd(intro="In this lesson we will find the heavier one and th
 for p, g in zip(L["ido"], [
     _gd(intro="I hold the bucket and the teddy.", steps=["Hold one in each hand.", "Feel: one pulls down.", "Say: “The bucket is heavier.”"],
         tools=[{"k": "scale", "mode": "balance", "left": ["apple", "apple", "apple"], "right": ["ball"], "label": "Balance: bucket of apples and teddy"}], point="Feel heavier: the heavier one pulls your hand down more.", say="“This one pulls my hand down. So it is heavier.”", student="“The bucket is heavier than the teddy.”",
-        ell="Gesture: drop the heavy hand.", tier2="Children hold the real objects.", watch="Saying the teddy is heavier (it is big and soft). Response: “Color does not make it heavy. Which hand went down?”"),
+        ell="Gesture: drop the heavy hand.", tier2="Children hold the real objects.", watch="Saying the teddy is heavier (it is big and soft). Response: “Big does not mean heavy. Which hand went down?”"),
     _gd(intro="Now we use the balance.", steps=["Put one on each side.", "Look: this side goes down.", "Say: “The heavier side goes down.”"],
         tools=[{"k": "scale", "mode": "balance", "left": ["apple", "apple", "apple"], "right": ["ball"], "label": "Balance: bucket of apples and teddy"}], point="On a balance, the heavier side goes down because it pulls harder.", say="“What has happened to the balance? Why did that side go down?”", student="“The bucket side is down. It is heavier.”",
         ell="Frame: “The heavier object is down.”", tier2="Use a real balance scale.", watch="Pointing to the side that is up. Response: “Push down on one side with your hand: it goes down. The heavier thing pushes it down.”"),
@@ -203,7 +203,7 @@ HOLD = "Hold one in each hand. Feel which pulls your hand down."
 _add26(L, {
     "prereq": [
         ([{"k": "objects", "items": [{"kind": "teddy", "n": 1, "color": "brown", "size": "small"}, {"kind": "teddy", "n": 1, "color": "brown"}]}],
-         _S(["Stand a small and a big teddy side by side.", "Put the small one in front of the big one: the big one sticks out."], ["Draw round both teddies.", "Point to the bigger drawing."],
+         _S(["Stand a small and a big teddy side by side.", "Put the small one in front of the big one: the big one sticks out."], ["Draw around both teddies.", "Point to the bigger drawing."],
             "“The big teddy takes up more space. It is bigger.”", [{"k": "objects", "items": [{"kind": "teddy", "n": 1, "color": "brown", "size": "small"}, {"kind": "teddy", "n": 1, "color": "brown"}]}])),
         ([BAL(["car"], ["leaf"], "suitcase and feather")],
          _S(["Lift a heavy bag. Then hold a feather.", "Say “heavy” for the bag and “light” for the feather."], ["Draw a hand pulled down under the suitcase.", "Draw a hand up under the feather."],
@@ -254,8 +254,8 @@ L["warm4_guides"] = [
                      "“Same shape, same kind: it matches.”", [{"k": "objects", "items": [{"kind": "car", "n": 1, "color": "red"}, {"kind": "fish", "n": 2, "color": "orange"}, {"kind": "star", "n": 1, "color": "yellow"}], "label": "Picture counters: find the 2 the same"}])),
     _gd26(intro="In this box we find the big ball.", steps=["Look at both balls.", "Find the one that takes up more space.", "Circle it."],
           point="Big takes up more space than small.", ell="Frame: “This ball is big.” Arms wide for “big”.", tier2="Hold a big ball and a small ball.",
-          watch="Circling the small ball. Response: “Which one is bigger all round?”", tools=[{"k": "objects", "items": [{"kind": "ball", "n": 1, "color": "red"}, {"kind": "ball", "n": 1, "color": "red", "size": "small"}]}],
-          support=_S(["Hold a big ball and a small ball.", "Put them side by side."], ["Draw round both balls.", "Point to the bigger drawing."],
+          watch="Circling the small ball. Response: “Which one is bigger all around?”", tools=[{"k": "objects", "items": [{"kind": "ball", "n": 1, "color": "red"}, {"kind": "ball", "n": 1, "color": "red", "size": "small"}]}],
+          support=_S(["Hold a big ball and a small ball.", "Put them side by side."], ["Draw around both balls.", "Point to the bigger drawing."],
                      "“The big ball takes up more space.”", [{"k": "objects", "items": [{"kind": "ball", "n": 1, "color": "red"}, {"kind": "ball", "n": 1, "color": "red", "size": "small"}]}])),
     _gd26(intro="In this box we find the set with fewer.", steps=["Count each set: 4 and 2.", "Find the set with not as many.", "Circle the 2 fish."],
           point="Fewer means not as many. Match the fish one to one: the set that runs out first has fewer.", ell="Frame: “2 is fewer than 4.”", tier2="Line up counters for each set.",

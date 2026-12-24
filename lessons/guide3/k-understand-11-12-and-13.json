@@ -25,6 +25,6 @@
   {"n": 23, "say": "Let's draw 12.", "ask": "How many counters go in the second frame?", "look_for": {"right": "2 counters in the second frame. 2 ones.", "mistake": "Draws 12 counters: does not see the full ten."}},
   {"n": 24, "say": "Let's count beads.", "ask": "How many beads?", "look_for": {"right": "11", "mistake": "Writes 12: counts a bead twice."}},
   {"n": 25, "say": "Let's find 1 more.", "ask": "What is 1 more than 12?", "look_for": {"right": "13", "mistake": "Writes 11 (1 less)."}},
-  {"n": 26, "say": "Let's check Bilal's idea.", "ask": "Is Bilal right?", "look_for": {"right": "False. It is 13.", "mistake": "Circles True: writes 10, then 3."}},
+  {"n": 26, "say": "Let's check Sara's idea.", "ask": "Is Sara right?", "look_for": {"right": "False. It is 12.", "mistake": "Circles True: writes 10, then 2."}},
   {"n": 27, "say": "Let's find every picture of 13.", "ask": "Which pictures show 13?", "look_for": {"right": "A and B (C shows 12)", "mistake": "Circles only A: does not see the rod is 1 ten."}}
  ]}

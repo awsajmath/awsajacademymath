@@ -1,0 +1,451 @@
+{
+ "warm-0": {
+  "goal": "We find: how many counters there are.",
+  "steps": [
+   "Touch each counter. Count them.",
+   "Count the counters. How many?",
+   "So there are 7 counters."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3, 4, 5, 6, 7.",
+   "7 counters."
+  ],
+  "answer": "There are 7 counters.",
+  "pic": {
+   "fp": "1fxwjev",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["t", 39, 39, "1", "k", 25.2], ["t", 109, 39, "2", "k", 25.2], ["t", 179, 39, "3", "k", 25.2], ["t", 249, 39, "4", "k", 25.2], ["t", 319, 39, "5", "k", 25.2], ["t", 39, 109, "6", "k", 25.2], ["t", 109, 109, "?", "k", 25.2]]},
+    {"k": "own", "marks": [["t", 39, 39, "1", "k", 25.2], ["t", 109, 39, "2", "k", 25.2], ["t", 179, 39, "3", "k", 25.2], ["t", 249, 39, "4", "k", 25.2], ["t", 319, 39, "5", "k", 25.2], ["t", 39, 109, "6", "k", 25.2], ["t", 109, 109, "7", "b", 25.2]]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: the full glass.",
+  "steps": [
+   "Look at the 2 glasses.",
+   "Find the top of the water in each.",
+   "So circle glass B. It is full."
+  ],
+  "why": "A full glass has water right up to the top.",
+  "say": [
+   "Look at the water.",
+   "Glass B is full to the top."
+  ],
+  "answer": "Glass B is full. Circle glass B.",
+  "pic": {
+   "fp": "1v3vnz9",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -6, 458, 172]},
+    {"k": "own", "marks": [["ring", 68, 108, 114, 20], ["ring", 319, 20, 114, 20]], "crop": [-8, -6, 458, 172]},
+    {"k": "own", "marks": [["path", "M326 1h103a14 14 0 0 1 14 14v128a14 14 0 0 1 -14 14h-103a14 14 0 0 1 -14 -14v-128a14 14 0 0 1 14 -14Z", "b"]], "crop": [-8, -6, 458, 172]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: how many counters there are.",
+  "steps": [
+   "Look. One full frame and 3 more.",
+   "A full frame is 10. Count the blue ones.",
+   "So circle 13. There are 13 counters."
+  ],
+  "why": "A full ten frame is 10, so we count on from 10.",
+  "say": [
+   "A full frame is 10.",
+   "10 and 3 more.",
+   "That is 13."
+  ],
+  "answer": "There are 13 counters. Circle 13.",
+  "pic": {
+   "fp": "1tc3f5z",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-5.4, 0.0, 249.4, 303.4]},
+    {"k": "own", "marks": [["ring", 31, 86, 116, 46]], "crop": [-5.4, 0.0, 249.4, 303.4]},
+    {"k": "own", "marks": [["ring", 31, 86, 116, 46], ["path", "M14 194h64a14 14 0 0 1 14 14v76a14 14 0 0 1 -14 14h-64a14 14 0 0 1 -14 -14v-76a14 14 0 0 1 14 -14Z", "b"]], "crop": [-5.4, 0.0, 249.4, 303.4]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the number that comes after 29.",
+  "steps": [
+   "Point and say: 27, 28, 29.",
+   "What number comes after 29?",
+   "So circle 30. It comes after 29."
+  ],
+  "why": "When we count, each number is 1 more.",
+  "say": [
+   "27, 28, 29.",
+   "1 more than 29 is 30.",
+   "Circle 30."
+  ],
+  "answer": "The number after 29 is 30. Circle 30.",
+  "pic": {
+   "fp": "de1qy",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [0.0, 0.0, 288.0, 230.8]},
+    {"k": "own", "marks": [["ring", 211, 1, 76, 76]], "crop": [0.0, 0.0, 288.0, 230.8]},
+    {"k": "own", "marks": [["path", "M30 114h70a14 14 0 0 1 14 14v84a14 14 0 0 1 -14 14h-70a14 14 0 0 1 -14 -14v-84a14 14 0 0 1 14 -14Z", "b"], ["paint", "M221 11h56v56h-56Z", "w"], ["t", 249, 40, "30", "b", 88]], "crop": [0.0, 0.0, 288.0, 230.8]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: how many buns there are.",
+  "steps": [
+   "Touch each bun. Count them.",
+   "Count the buns. How many?",
+   "So circle 7. There are 7 buns."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3, 4, 5, 6, 7.",
+   "7 buns. Circle 7."
+  ],
+  "answer": "There are 7 buns. Circle 7.",
+  "pic": {
+   "fp": "1tanixo",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [0.0, 0.0, 366.0, 345.7]},
+    {"k": "own", "marks": [["t", 78, 103, "1", "k", 39.4], ["t", 148, 103, "2", "k", 39.4], ["t", 218, 103, "3", "k", 39.4], ["t", 288, 103, "4", "k", 39.4], ["t", 78, 180, "5", "k", 39.4], ["t", 148, 180, "6", "k", 39.4], ["t", 218, 180, "?", "k", 39.4]], "crop": [0.0, 0.0, 366.0, 345.7]},
+    {"k": "own", "marks": [["t", 78, 103, "1", "k", 39.4], ["t", 148, 103, "2", "k", 39.4], ["t", 218, 103, "3", "k", 39.4], ["t", 288, 103, "4", "k", 39.4], ["t", 78, 180, "5", "k", 39.4], ["t", 148, 180, "6", "k", 39.4], ["t", 218, 180, "7", "b", 39.4], ["path", "M151 236h64a14 14 0 0 1 14 14v76a14 14 0 0 1 -14 14h-64a14 14 0 0 1 -14 -14v-76a14 14 0 0 1 14 -14Z", "b"]], "crop": [0.0, 0.0, 366.0, 345.7]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: the hand with 1 finger down.",
+  "steps": [
+   "Look at the top hand. It shows 5.",
+   "Put 1 finger down. Count the fingers up.",
+   "So circle hand A. It shows 4 fingers."
+  ],
+  "why": "1 finger goes down, and that makes 1 less.",
+  "say": [
+   "5 fingers up.",
+   "Put 1 down.",
+   "Now 4 fingers are up."
+  ],
+  "answer": "Hand A shows 4 fingers. Circle hand A.",
+  "pic": {
+   "fp": "1lxvsni",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [0.0, 0.0, 456.4, 366.8]},
+    {"k": "own", "marks": [["ring", 59, 175, 148, 186], ["ring", 303, 175, 148, 186]], "crop": [0.0, 0.0, 456.4, 366.8]},
+    {"k": "own", "marks": [["path", "M73 175h120a14 14 0 0 1 14 14v158a14 14 0 0 1 -14 14h-120a14 14 0 0 1 -14 -14v-158a14 14 0 0 1 14 -14Z", "b"]], "crop": [0.0, 0.0, 456.4, 366.8]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: how many buns are left.",
+  "steps": [
+   "First there were 10 buns.",
+   "2 buns are taken away. They are crossed.",
+   "Count the buns left. How many?",
+   "So 8 buns are left."
+  ],
+  "why": "We cross out what is taken away, then count what is left.",
+  "say": [
+   "10 buns. Take away 2.",
+   "Count what is left.",
+   "8 buns are left."
+  ],
+  "answer": "8 buns are left.",
+  "pic": {
+   "fp": "pen7vv",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [0.0, 0.0, 704.0, 148.8]},
+    {"k": "own", "marks": [["ring", 223, 75, 142, 68]], "crop": [0.0, 0.0, 704.0, 148.8]},
+    {"k": "own", "marks": [["t", 35, 45, "1", "k", 45.1], ["t", 109, 45, "2", "k", 45.1], ["t", 183, 45, "3", "k", 45.1], ["t", 257, 45, "4", "k", 45.1], ["t", 331, 45, "5", "k", 45.1], ["t", 35, 119, "6", "k", 45.1], ["t", 109, 119, "7", "k", 45.1], ["t", 183, 119, "?", "k", 45.1]], "crop": [0.0, 0.0, 704.0, 148.8]},
+    {"k": "own", "marks": [["t", 35, 45, "1", "k", 45.1], ["t", 109, 45, "2", "k", 45.1], ["t", 183, 45, "3", "k", 45.1], ["t", 257, 45, "4", "k", 45.1], ["t", 331, 45, "5", "k", 45.1], ["t", 35, 119, "6", "k", 45.1], ["t", 109, 119, "7", "k", 45.1], ["t", 183, 119, "8", "b", 45.1]], "crop": [0.0, 0.0, 704.0, 148.8]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: how many buns are left.",
+  "steps": [
+   "First there were 8 buns.",
+   "3 buns are taken away. They are crossed.",
+   "Count the buns left. How many?",
+   "So 5 buns are left."
+  ],
+  "why": "We cross out what is taken away, then count what is left.",
+  "say": [
+   "8 buns. Take away 3.",
+   "Count what is left.",
+   "5 buns are left."
+  ],
+  "answer": "5 buns are left.",
+  "pic": {
+   "fp": "1yzzxgi",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [0.0, 0.0, 630.0, 148.5]},
+    {"k": "own", "marks": [["ring", 75, 75, 216, 68]], "crop": [0.0, 0.0, 630.0, 148.5]},
+    {"k": "own", "marks": [["t", 35, 45, "1", "k", 40.4], ["t", 109, 45, "2", "k", 40.4], ["t", 183, 45, "3", "k", 40.4], ["t", 257, 45, "4", "k", 40.4], ["t", 35, 119, "?", "k", 40.4]], "crop": [0.0, 0.0, 630.0, 148.5]},
+    {"k": "own", "marks": [["t", 35, 45, "1", "k", 40.4], ["t", 109, 45, "2", "k", 40.4], ["t", 183, 45, "3", "k", 40.4], ["t", 257, 45, "4", "k", 40.4], ["t", 35, 119, "5", "b", 40.4]], "crop": [0.0, 0.0, 630.0, 148.5]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: how many buns are left.",
+  "steps": [
+   "First there were 5 buns.",
+   "2 buns are taken away. They are crossed.",
+   "Count the buns left. How many?",
+   "So 3 buns are left."
+  ],
+  "why": "We cross out what is taken away, then count what is left.",
+  "say": [
+   "5 buns. Take away 2.",
+   "Count what is left.",
+   "3 buns are left."
+  ],
+  "answer": "3 buns are left.",
+  "pic": {
+   "fp": "1ak1sig",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["ring", 235, 24, 150, 72]]},
+    {"k": "own", "marks": [["t", 37, 48, "1", "k", 46.4], ["t", 115, 48, "2", "k", 46.4], ["t", 193, 48, "?", "k", 46.4]]},
+    {"k": "own", "marks": [["t", 37, 48, "1", "k", 46.4], ["t", 115, 48, "2", "k", 46.4], ["t", 193, 48, "3", "b", 46.4]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: how many buns are left.",
+  "steps": [
+   "First there were 3 buns.",
+   "1 bun is taken away. It is crossed.",
+   "Count the buns left. How many?",
+   "So 2 buns are left."
+  ],
+  "why": "We cross out what is taken away, then count what is left.",
+  "say": [
+   "3 buns. Take away 1.",
+   "Count what is left.",
+   "2 buns are left."
+  ],
+  "answer": "2 buns are left.",
+  "pic": {
+   "fp": "1xaxfhq",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["ring", 165, 23, 76, 76]]},
+    {"k": "own", "marks": [["t", 39, 47, "1", "k", 37.2], ["t", 121, 47, "?", "k", 37.2]]},
+    {"k": "own", "marks": [["t", 39, 47, "1", "k", 37.2], ["t", 121, 47, "2", "b", 37.2]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: how many counters are left.",
+  "steps": [
+   "First there were 9 counters.",
+   "4 counters are taken away. See the empty rings.",
+   "Count the counters left. How many?",
+   "So 5 counters are left."
+  ],
+  "why": "We take away 4, then count what is left.",
+  "say": [
+   "9 counters. Take away 4.",
+   "Count what is left.",
+   "5 counters are left."
+  ],
+  "answer": "5 counters are left.",
+  "pic": {
+   "fp": "1b67zw3",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4.6, 0.0, 412.6, 172.6]},
+    {"k": "own", "marks": [["ring", 0, 80, 328, 88]], "crop": [-4.6, 0.0, 412.6, 172.6]},
+    {"k": "own", "marks": [["t", 44, 44, "1", "k", 28.8], ["t", 124, 44, "2", "k", 28.8], ["t", 204, 44, "3", "k", 28.8], ["t", 284, 44, "4", "k", 28.8], ["t", 364, 44, "?", "k", 28.8]], "crop": [-4.6, 0.0, 412.6, 172.6]},
+    {"k": "own", "marks": [["t", 44, 44, "1", "k", 28.8], ["t", 124, 44, "2", "k", 28.8], ["t", 204, 44, "3", "k", 28.8], ["t", 284, 44, "4", "k", 28.8], ["t", 364, 44, "5", "b", 28.8]], "crop": [-4.6, 0.0, 412.6, 172.6]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: how many shells are left.",
+  "steps": [
+   "First there were 6 shells.",
+   "2 shells are taken. They are crossed.",
+   "Count the shells left. How many?",
+   "So 4 shells are left."
+  ],
+  "why": "We cross out what is taken, then count what is left.",
+  "say": [
+   "6 shells. 2 are taken.",
+   "Count what is left.",
+   "4 shells are left."
+  ],
+  "answer": "4 shells are left.",
+  "pic": {
+   "fp": "1jjv0pq",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["ring", 94, 94, 176, 84]]},
+    {"k": "own", "marks": [["t", 44, 52, "1", "k", 20.8], ["t", 136, 52, "2", "k", 20.8], ["t", 228, 52, "3", "k", 20.8], ["t", 44, 144, "?", "k", 20.8]]},
+    {"k": "own", "marks": [["t", 44, 52, "1", "k", 20.8], ["t", 136, 52, "2", "k", 20.8], ["t", 228, 52, "3", "k", 20.8], ["t", 44, 144, "4", "b", 20.8]]}
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: how many apples are left.",
+  "steps": [
+   "Here are 4 apples.",
+   "Draw an X on 1 apple.",
+   "Count the apples left. How many?",
+   "So 3 apples are left. Circle 3."
+  ],
+  "why": "We cross out 1, then count what is left.",
+  "say": [
+   "4 apples. Cross out 1.",
+   "Count what is left.",
+   "3 apples are left."
+  ],
+  "answer": "3 apples are left. Circle 3.",
+  "pic": {
+   "fp": "r2bnzq",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4.8, 0.0, 378.8, 228.8]},
+    {"k": "own", "marks": [["ring", 282, 10, 68, 72]], "crop": [-4.8, 0.0, 378.8, 228.8]},
+    {"k": "own", "marks": [["x", 288, 17, 56, 56], ["t", 58, 94, "1", "k", 26.4], ["t", 144, 94, "2", "k", 26.4], ["t", 230, 94, "?", "k", 26.4]], "crop": [-4.8, 0.0, 378.8, 228.8]},
+    {"k": "own", "marks": [["x", 288, 17, 56, 56], ["t", 58, 94, "1", "k", 26.4], ["t", 144, 94, "2", "k", 26.4], ["t", 230, 94, "3", "b", 26.4], ["path", "M14 112h70a14 14 0 0 1 14 14v84a14 14 0 0 1 -14 14h-70a14 14 0 0 1 -14 -14v-84a14 14 0 0 1 14 -14Z", "b"]], "crop": [-4.8, 0.0, 378.8, 228.8]}
+   ]
+  },
+  "note": "Any 1 of the 4 apples may be crossed out."
+ },
+ "youdo-2": {
+  "goal": "We find: how many buns are left.",
+  "steps": [
+   "Here are 9 buns.",
+   "Draw an X on 2 buns.",
+   "Count the buns left. How many?",
+   "So 7 buns are left. Circle 7."
+  ],
+  "why": "We cross out 2, then count what is left.",
+  "say": [
+   "9 buns. Cross out 2.",
+   "Count what is left.",
+   "7 buns are left."
+  ],
+  "answer": "7 buns are left. Circle 7.",
+  "pic": {
+   "fp": "wpbw1c",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [0.0, 0.0, 426.0, 349.7]},
+    {"k": "own", "marks": [["ring", 181, 118, 132, 60]], "crop": [0.0, 0.0, 426.0, 349.7]},
+    {"k": "own", "marks": [["x", 187, 124, 52, 48], ["x", 255, 124, 52, 48], ["t", 77, 94, "1", "k", 39.8], ["t", 145, 94, "2", "k", 39.8], ["t", 213, 94, "3", "k", 39.8], ["t", 281, 94, "4", "k", 39.8], ["t", 349, 94, "5", "k", 39.8], ["t", 77, 162, "6", "k", 39.8], ["t", 145, 162, "?", "k", 39.8]], "crop": [0.0, 0.0, 426.0, 349.7]},
+    {"k": "own", "marks": [["x", 187, 124, 52, 48], ["x", 255, 124, 52, 48], ["t", 77, 94, "1", "k", 39.8], ["t", 145, 94, "2", "k", 39.8], ["t", 213, 94, "3", "k", 39.8], ["t", 281, 94, "4", "k", 39.8], ["t", 349, 94, "5", "k", 39.8], ["t", 77, 162, "6", "k", 39.8], ["t", 145, 162, "7", "b", 39.8], ["path", "M40 232h70a14 14 0 0 1 14 14v84a14 14 0 0 1 -14 14h-70a14 14 0 0 1 -14 -14v-84a14 14 0 0 1 14 -14Z", "b"]], "crop": [0.0, 0.0, 426.0, 349.7]}
+   ]
+  },
+  "note": "Any 2 of the 9 buns may be crossed out."
+ },
+ "exit-0": {
+  "goal": "We find: how many buns are left.",
+  "steps": [
+   "First there were 7 buns.",
+   "3 buns are taken away. They are crossed.",
+   "Count the buns left. How many?",
+   "So 4 buns are left. Circle 4."
+  ],
+  "why": "We cross out what is taken away, then count what is left.",
+  "say": [
+   "7 buns. Take away 3.",
+   "Count what is left.",
+   "4 buns are left."
+  ],
+  "answer": "4 buns are left. Circle 4.",
+  "pic": {
+   "fp": "386hrh",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own"},
+    {"k": "own", "marks": [["ring", 46, 114, 228, 72]]},
+    {"k": "own", "marks": [["t", 82, 96, "1", "k", 57.2], ["t", 160, 96, "2", "k", 57.2], ["t", 238, 96, "3", "k", 57.2], ["t", 316, 96, "?", "k", 57.2]]},
+    {"k": "own", "marks": [["t", 82, 96, "1", "k", 57.2], ["t", 160, 96, "2", "k", 57.2], ["t", 238, 96, "3", "k", 57.2], ["t", 316, 96, "4", "b", 57.2], ["path", "M616 52h76a14 14 0 0 1 14 14v90a14 14 0 0 1 -14 14h-76a14 14 0 0 1 -14 -14v-90a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: how many ducks are left.",
+  "steps": [
+   "Look. There were 5 ducks.",
+   "3 ducks swim away. They are crossed.",
+   "Count the ducks left. How many?",
+   "So 2 ducks are left. Circle 2."
+  ],
+  "why": "The ducks that swim away are gone, so we count the rest.",
+  "say": [
+   "5 ducks. 3 swim away.",
+   "Count what is left.",
+   "2 ducks are left."
+  ],
+  "answer": "2 ducks are left. Circle 2.",
+  "pic": {
+   "fp": "1r44a6a",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [0.0, 0.0, 386.0, 220.9]},
+    {"k": "own", "marks": [["ring", 157, 1, 228, 72]], "crop": [0.0, 0.0, 386.0, 220.9]},
+    {"k": "own", "marks": [["t", 47, 92, "1", "k", 27.2], ["t", 125, 92, "?", "k", 27.2]], "crop": [0.0, 0.0, 386.0, 220.9]},
+    {"k": "own", "marks": [["t", 47, 92, "1", "k", 27.2], ["t", 125, 92, "2", "b", 27.2], ["path", "M158 104h70a14 14 0 0 1 14 14v84a14 14 0 0 1 -14 14h-70a14 14 0 0 1 -14 -14v-84a14 14 0 0 1 14 -14Z", "b"]], "crop": [0.0, 0.0, 386.0, 220.9]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: how many fish are left.",
+  "steps": [
+   "Here are 10 fish.",
+   "Draw an X on 4 fish.",
+   "Count the fish left. How many?",
+   "So 6 fish are left. Circle 6."
+  ],
+  "why": "We cross out 4, then count what is left.",
+  "say": [
+   "10 fish. Cross out 4.",
+   "Count what is left.",
+   "6 fish are left."
+  ],
+  "answer": "6 fish are left. Circle 6.",
+  "pic": {
+   "fp": "rfraq9",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [0.0, 0.0, 384.9, 287.2]},
+    {"k": "own", "marks": [["ring", 94, 72, 286, 62]], "crop": [0.0, 0.0, 384.9, 287.2]},
+    {"k": "own", "marks": [["x", 100, 78, 58, 50], ["x", 172, 78, 58, 50], ["x", 244, 78, 58, 50], ["x", 316, 78, 58, 50], ["t", 56.5, 30, "1", "k", 28.2], ["t", 128.5, 30, "2", "k", 28.2], ["t", 200.5, 30, "3", "k", 28.2], ["t", 272.5, 30, "4", "k", 28.2], ["t", 344.5, 30, "5", "k", 28.2], ["t", 56.5, 102, "?", "k", 28.2]], "crop": [0.0, 0.0, 384.9, 287.2]},
+    {"k": "own", "marks": [["x", 100, 78, 58, 50], ["x", 172, 78, 58, 50], ["x", 244, 78, 58, 50], ["x", 316, 78, 58, 50], ["t", 56.5, 30, "1", "k", 28.2], ["t", 128.5, 30, "2", "k", 28.2], ["t", 200.5, 30, "3", "k", 28.2], ["t", 272.5, 30, "4", "k", 28.2], ["t", 344.5, 30, "5", "k", 28.2], ["t", 56.5, 102, "6", "b", 28.2], ["path", "M152 170h70a14 14 0 0 1 14 14v84a14 14 0 0 1 -14 14h-70a14 14 0 0 1 -14 -14v-84a14 14 0 0 1 14 -14Z", "b"]], "crop": [0.0, 0.0, 384.9, 287.2]}
+   ]
+  },
+  "note": "Any 4 of the 10 fish may be crossed out."
+ }
+}

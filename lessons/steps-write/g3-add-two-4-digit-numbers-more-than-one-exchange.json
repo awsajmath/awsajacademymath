@@ -354,7 +354,7 @@
    "560 + 320: ones 0, tens 8, hundreds 8. 0 exchanges.",
    "278 + 456: ones 8 + 6 = 14. Exchange.",
    "Tens 7 + 5 + 1 = 13. Exchange again.",
-   "So 278 + 456 = 734 has 2 exchanges. Circle it."
+   "So circle 278 + 456. It is 734 and has 2 exchanges."
   ],
   "why": "In 278 + 456 the ones and the tens both make 10 or more.",
   "say": [
@@ -362,7 +362,8 @@
    "13 tens: exchange.",
    "278 + 456 has 2 exchanges."
   ],
-  "answer": "278 + 456 = 734 has 2 exchanges."
+  "answer": "278 + 456 = 734 has 2 exchanges.",
+  "keep": [{"k": "gk", "p": [["opt", [["234 + 345", "now"], "278 + 456", "105 + 204", "560 + 320"], {"per": 4}], ["pv", ["Hundreds", "Tens", "Ones"], [["2", "3", "4"], ["3", "4", "5"], ["5", "7", "9"]], {"names": ["234", "+ 345", "="]}]]}, {"k": "gk", "p": [["opt", ["234 + 345", "278 + 456", ["105 + 204", "now"], "560 + 320"], {"per": 4}], ["pv", ["Hundreds", "Tens", "Ones"], [["1", "0", "5"], ["2", "0", "4"], ["3", "0", "9"]], {"names": ["105", "+ 204", "="]}]]}, {"k": "gk", "p": [["opt", ["234 + 345", "278 + 456", "105 + 204", ["560 + 320", "now"]], {"per": 4}], ["pv", ["Hundreds", "Tens", "Ones"], [["5", "6", "0"], ["3", "2", "0"], ["8", "8", "0"]], {"names": ["560", "+ 320", "="]}]]}, {"k": "gk", "p": [["opt", ["234 + 345", ["278 + 456", "now"], "105 + 204", "560 + 320"], {"per": 4}], ["pv", ["Hundreds", "Tens", "Ones"], [["", "1", ""], ["2", "7", "8"], ["4", "5", "6"], ["?", "?", "4"]], {"names": ["exchange", "278", " + 456", "="], "hl": 2}]]}, {"k": "gk", "p": [["opt", ["234 + 345", ["278 + 456", "now"], "105 + 204", "560 + 320"], {"per": 4}], ["pv", ["Hundreds", "Tens", "Ones"], [["1", "1", ""], ["2", "7", "8"], ["4", "5", "6"], ["?", "3", "4"]], {"names": ["exchange", "278", " + 456", "="], "hl": 1}]]}, {"k": "gk", "p": [["opt", ["234 + 345", "278 + 456", "105 + 204", "560 + 320"], {"per": 4}], ["pv", ["Hundreds", "Tens", "Ones"], [["1", "1", ""], ["2", "7", "8"], ["4", "5", "6"], ["7", "3", "4"]], {"names": ["exchange", "278", " + 456", "="]}]]}]
  },
  "youdo-5": {
   "goal": "We find: is 476 + 259 = 735 true?",
@@ -455,5 +456,24 @@
    ]
   },
   "box": ["1"]
+ },
+ "youdo-8": {
+  "goal": "We find: how many animals there are altogether.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 275 and 467.",
+   "Draw a Put together bar. The parts are 275 and 467. The whole is the ? box.",
+   "Add the parts: 275 + 467.",
+   "Write 275 + 467 in columns. Start with the ones. Exchange when you need to.",
+   "So 275 + 467 = 742. There are 742 animals altogether."
+  ],
+  "why": "The whole is missing. We add the parts. Check: 742 − 467 = 275.",
+  "say": [
+   "The whole is missing.",
+   "275 + 467 = 742.",
+   "There are 742 animals altogether."
+  ],
+  "answer": "275 + 467 = 742 animals.",
+  "seePics": [{"k": "gk", "p": ["t", "Find how many animals there are altogether.", "k", 26]}, {"k": "story", "nums": ["275", "467"], "q": "Find how many animals there are altogether."}, {"k": "bar", "rows": [{"parts": [[275, "275", "r"], [467, "467", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[275, "275", "r"], [467, "467", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["275 + 467 = ?"]}], {"k": "col", "op": "+", "rows": ["275", "467"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[275, "275", "r"], [467, "467", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["275 + 467 = ?"]}]]
  }
 }

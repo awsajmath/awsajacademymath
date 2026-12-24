@@ -19,7 +19,7 @@
   {"n": 17, "say": "Use the area model and the multiples list.", "ask": "How many 24s fit in 1,000?", "look_for": {"right": "41 r 16", "mistake": "Writes 41 with no remainder: forgets the 16 left."}},
   {"n": 18, "say": "Let's check your answers.", "ask": "What were the parts on top for 3,348 ÷ 27?", "look_for": {"right": "1: 24 (20 + 4) · 2: 124 (100 + 20 + 4) · 3: 41 r 16", "mistake": "Starts with 15 × 30 = 450: more than 360."}},
   {"n": 19, "say": "Do the exit ticket on your own.", "ask": "What part did you take away first in 1,656 ÷ 36?", "look_for": {"right": "1: 46 (40 + 6) · 2: 32 (30 + 2)", "mistake": "Starts with 36 × 50 = 1,800: more than 1,656."}},
-  {"n": 20, "say": "Use the area model and the multiples list.", "ask": "How many 15s fit in 3,600?", "look_for": {"right": "240 (200 + 40)", "mistake": "Starts with 15 × 300 = 4,500: more than 3,600."}},
+  {"n": 20, "say": "Use the area model and the multiples list.", "ask": "How many 14s fit in 4,760?", "look_for": {"right": "340 (300 + 40)", "mistake": "Starts with 14 × 400 = 5,600: more than 4,760."}},
   {"n": 21, "say": "Use the area model and the multiples list.", "ask": "How many 13s fit in 468?", "look_for": {"right": "36 (30 + 6)", "mistake": "Starts with 13 × 40 = 520: more than 468."}},
   {"n": 22, "say": "Use the area model and the multiples list.", "ask": "How many 22s fit in 704?", "look_for": {"right": "32 (30 + 2)", "mistake": "Starts with 22 × 40 = 880: more than 704."}},
   {"n": 23, "say": "Use the area model and the multiples list.", "ask": "How many 54s fit in 1,296?", "look_for": {"right": "24 (20 + 4)", "mistake": "Starts with 54 × 30 = 1,620: more than 1,296."}},

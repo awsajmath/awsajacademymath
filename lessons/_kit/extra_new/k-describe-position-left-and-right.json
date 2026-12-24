@@ -1,0 +1,168 @@
+{
+ "id": "K_Describe_position_left_and_right",
+ "module": "k_describe_position_left_and_right",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"“The star is to the left of the heart.” Circle True or False.\", svg=track(4, [(1, \"star\"), (3, \"heart\")], lr=True), work=TF, a=\"True\",\n notes=\"The star is on the left side of the heart. True.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;cols&quot;: 4, &quot;rows&quot;: 1, &quot;mode&quot;: &quot;arrows&quot;, &quot;items&quot;: [[1, 0, &quot;star&quot;], [3, 0, &quot;heart&quot;]], &quot;char&quot;: &quot;none&quot;}]\"></div><h4>Introduce</h4><p>In this problem we check a sentence.</p><h4>Teaching point</h4><p>The star is on the left side of the heart, so it is true.</p><h4>How to do it</h4><ol><li>Find the heart.</li><li>Where is the star? Left.</li><li>Circle True.</li></ol><h4>ELL access</h4><p>Students say: “I look at / the *page*. | The star is / to the left. / It is [true].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: point to the heart, then the star. Ask, left or right? Then true or false.</p><h4>Watch for</h4><p>Circling False. Response: “Point to the star. Which hand?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;cols&quot;: 4, &quot;rows&quot;: 1, &quot;mode&quot;: &quot;arrows&quot;, &quot;items&quot;: [[1, 0, &quot;star&quot;], [3, 0, &quot;heart&quot;]], &quot;char&quot;: &quot;none&quot;}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Lay a paper track of 4 squares.</li><li>Put the star tile and the heart tile on it, as in the picture.</li><li>Hold up your left hand. Your thumb and finger make an L.</li><li>Find the side of the heart that the star is on.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;cols&quot;: 4, &quot;rows&quot;: 1, &quot;mode&quot;: &quot;arrows&quot;, &quot;items&quot;: [[1, 0, &quot;star&quot;], [3, 0, &quot;heart&quot;]], &quot;char&quot;: &quot;none&quot;}]\"></div><h5>Visual</h5><ol><li>Point from the heart to the star on the slide.</li><li>Look at the arrows under the track.</li><li>Say the word for the way your finger points.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;cols&quot;: 4, &quot;rows&quot;: 1, &quot;mode&quot;: &quot;arrows&quot;, &quot;items&quot;: [[1, 0, &quot;star&quot;], [3, 0, &quot;heart&quot;]], &quot;char&quot;: &quot;none&quot;}]\"></div><h5>Teacher words</h5><p>“The star is on the left side of the heart, so it is true.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;gridmap&quot;, &quot;cols&quot;: 4, &quot;rows&quot;: 1, &quot;mode&quot;: &quot;arrows&quot;, &quot;items&quot;: [[1, 0, &quot;star&quot;], [3, 0, &quot;heart&quot;]], &quot;char&quot;: &quot;none&quot;}, {&quot;k&quot;: &quot;position&quot;, &quot;obj&quot;: &quot;ball&quot;, &quot;spot&quot;: &quot;on&quot;}, {&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 1, &quot;to&quot;: 4}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is it true?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;yes&quot;, &quot;correct_when&quot;: &quot;Shows yes (card or thumb up): True&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;gridmap&quot;, &quot;cols&quot;: 4, &quot;rows&quot;: 1, &quot;mode&quot;: &quot;arrows&quot;, &quot;items&quot;: [[1, 0, &quot;star&quot;], [3, 0, &quot;heart&quot;]], &quot;char&quot;: &quot;none&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is the star to the left of the heart?",
+    "steps": [
+     "Find the heart.",
+     "Go from the heart to the star. We go left.",
+     "So the star is to the left of the heart. Circle True."
+    ],
+    "why": "To go from the heart to the star, we move left.",
+    "say": [
+     "Start at the heart.",
+     "Go left to the star.",
+     "It is true."
+    ],
+    "answer": "True. The star is to the left of the heart.",
+    "pic": {
+     "make": [
+      [
+       "Put the heart on the paper track.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "fill",
+          70,
+          14,
+          58,
+          46,
+          "w"
+         ]
+        ]
+       }
+      ],
+      [
+       "Put the star on the track.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Put your finger on the heart. Move it to the star.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "dot",
+          228,
+          36,
+          "k"
+         ],
+         [
+          "arrow",
+          222,
+          36,
+          176,
+          36,
+          "b"
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read the sentence. Look at the heart and the star.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Start at the heart.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "path",
+          "M196,4 h64 v64 h-64 Z",
+          "b"
+         ]
+        ]
+       }
+      ],
+      [
+       "Draw an arrow to the star.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "arrow",
+          202,
+          36,
+          124,
+          36,
+          "b"
+         ]
+        ]
+       }
+      ],
+      [
+       "Look at the words. Which word does the arrow point to?",
+       {
+        "k": "own",
+        "crop": [
+         -6,
+         0,
+         276,
+         108
+        ],
+        "marks": [
+         [
+          "arrow",
+          202,
+          36,
+          124,
+          36,
+          "b"
+         ],
+         [
+          "path",
+          "M-3,75 h84 v30 h-84 Z",
+          "g"
+         ],
+         [
+          "path",
+          "M170,75 h97 v30 h-97 Z",
+          "g"
+         ]
+        ]
+       }
+      ],
+      [
+       "So circle True or False.",
+       [
+        {
+         "k": "own",
+         "h": 220
+        },
+        {
+         "k": "cards",
+         "items": [
+          "True",
+          "False"
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "1maukuq"
+    }
+   },
+   "g3": {
+    "say": "Let's check a sentence.",
+    "ask": "Is it true or false?",
+    "right": "True",
+    "mistake": "Circles False: mixes up left and right."
+   },
+   "materials": "1 star tile, 1 heart tile, 1 paper track"
+  }
+ ]
+}

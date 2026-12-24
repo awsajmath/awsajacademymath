@@ -437,5 +437,20 @@
    ]
   },
   "fill": ["20"]
+ },
+ "youdo-9": {
+  "goal": "We find: 25% of 48.",
+  "steps": [
+   "Draw a bar for 48 in 4 equal parts. Each part is 25%.",
+   "Find 25%: 48 ÷ 4 = 12.",
+   "So 25% of 48 = 12."
+  ],
+  "why": "4 equal parts of 12 make 48.",
+  "say": [
+   "25% is 1 part.",
+   "48 ÷ 4 = 12.",
+   "25% of 48 is 12."
+  ],
+  "answer": "25% of 48 = 12."
  }
 }

@@ -23,5 +23,10 @@
   {"n": 21, "say": "Amal says the rule is add 6.", "ask": "What is 4 + 6?", "look_for": {"right": "No. 4 + 6 = 10, not 16. The rule is multiply by 4.", "mistake": "Circles Yes after one pair."}},
   {"n": 22, "say": "1 book costs QR 3.", "ask": "What do you do first?", "look_for": {"right": "QR 12, QR 15. The rule is multiply by 3.", "mistake": "Writes QR 9, QR 12 (counts on QR 3 from QR 6 and misses that 3 is skipped)."}},
   {"n": 23, "say": "Let's check your rules.", "ask": "Why is Amal's add 6 wrong?", "look_for": {"right": "1: add 2; 6 · 2: 11, 13 · 3: subtract 2; 5 · 4: multiply by 5; 25 · 5: divide by 2; 6 · 6: 7, 14 · 7: No, multiply by 4 · 8: QR 12, QR 15", "mistake": "Adds 6 to the outputs in box 6 instead of taking 6 away."}},
-  {"n": 24, "say": "Do the exit ticket on your own.", "ask": "Does add 9 work for every pair?", "look_for": {"right": "1: add 7; 14 · 2: multiply by 10; 40", "mistake": "Writes add 9 for box 2: checks only 1 → 10."}}
+  {"n": 24, "say": "Do the exit ticket on your own.", "ask": "Does add 9 work for every pair?", "look_for": {"right": "1: add 7; 14 · 2: multiply by 10; 40", "mistake": "Writes add 9 for box 2: checks only 1 → 10."}},
+  {"n": 25, "say": "Look at each In and Out number.", "ask": "How do we get from 2 to 5?", "look_for": {"right": "Add 3. 8", "mistake": "Writes 9: does not use the rule."}},
+  {"n": 26, "say": "The rule is subtract 4.", "ask": "What is 12 − 4?", "look_for": {"right": "8, 11", "mistake": "Writes 16: adds 4."}},
+  {"n": 27, "say": "Look at each In and Out number.", "ask": "Does + 3 work for every column?", "look_for": {"right": "Multiply by 2. 14", "mistake": "Says add 3: only checks the first column."}},
+  {"n": 28, "say": "This time we find the In numbers.", "ask": "What plus 8 makes 12?", "look_for": {"right": "4, 11", "mistake": "Writes 20: adds 8 to the Out number."}},
+  {"n": 29, "say": "1 box has 6 eggs.", "ask": "How many eggs in 2 boxes?", "look_for": {"right": "24, 30. The rule is multiply by 6.", "mistake": "Writes 18 for 4 boxes: skips 3 boxes in the table."}}
  ]}

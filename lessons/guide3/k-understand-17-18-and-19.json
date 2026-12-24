@@ -25,7 +25,7 @@
   {"n": 23, "say": "Let's read 1 ten and 7 ones.", "ask": "Which number is 1 ten and 7 ones?", "look_for": {"right": "b) 17", "mistake": "Circles 71: reads the ones first."}},
   {"n": 24, "say": "Let's check Khawla's number.", "ask": "Is Khawla right?", "look_for": {"right": "False. It shows 18.", "mistake": "Circles True: puts 10 and 8 side by side."}},
   {"n": 25, "say": "Let's write the number.", "ask": "What is the number?", "look_for": {"right": "18", "mistake": "Writes 108: writes 10, then 8."}},
-  {"n": 26, "say": "Let's check Jassim's numbers.", "ask": "What is the missing number?", "look_for": {"right": "18", "mistake": "Writes 20: says the number after 19, not the gap."}},
+  {"n": 26, "say": "Let's check Maryam's numbers.", "ask": "What is the missing number?", "look_for": {"right": "17", "mistake": "Writes 20: says the number after 19, not the gap."}},
   {"n": 27, "say": "Let's find the whole.", "ask": "What is the whole?", "look_for": {"right": "19", "mistake": "Writes 109: puts 10 and 9 side by side."}},
   {"n": 28, "say": "Let's draw 18.", "ask": "How many counters go in each frame?", "look_for": {"right": "10 counters in the first frame and 8 in the second frame", "mistake": "Draws 18 in a row: does not fill a ten first."}}
  ]}

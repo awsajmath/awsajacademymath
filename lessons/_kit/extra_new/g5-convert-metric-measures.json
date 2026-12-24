@@ -1,0 +1,180 @@
+{
+ "id": "G5_Convert_metric_measures",
+ "module": "g5_convert_metric_measures",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Yousef says: “To change liters to milliliters, I divide by 1,000.” Is Yousef right? Explain why.\", work=yes_no() + lines(1),\n             a=\"No. L to mL is big to small, so there are more mL: multiply by 1,000 (4 L = 4,000 mL).\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;l-ml&quot;}]\"></div><h4>Introduce</h4><p>In this problem we check Yousef.</p><h4>Teaching point</h4><p>L to mL is big to small: more mL, so multiply by 1,000 (4 L = 4,000 mL).</p><h4>How to do it</h4><p>1. Is mL bigger or smaller? 2. So × or ÷? 3. Write why.</p><h4>ELL access</h4><p>Students say: “L to mL is *big to small*: / multiply by 1,000. | 4 L = [4,000] mL. / Yousef is [not right].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: 4 L is 4,000 mL or 0.004 mL? Then say, multiply or divide?</p><h4>Watch for</h4><p>Agreeing with Yousef. Response: “More or fewer mL than L?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;l-ml&quot;, &quot;rows&quot;: [1, 4]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Look at a 1 L bottle. Then look at 1 mL of water in a small spoon.</li><li>1 L is 1,000 mL: 1,000 very small spoons of water.</li><li>So 4 L = 4,000 mL.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;l-ml&quot;, &quot;rows&quot;: [1, 4]}]\"></div><h5>Visual</h5><ol><li>Draw a bar for each L. Write 1,000 mL under each one.</li><li>Ladder: L down to mL is × 1,000; back up is ÷ 1,000.</li><li>4 L = 4,000 mL.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;l-ml&quot;}]\"></div><h5>Teacher words</h5><p>“The amount stays the same. Smaller units, so more of them: multiply. Bigger units, so fewer: divide.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;doublenumberline&quot;, &quot;top&quot;: {&quot;from&quot;: 0, &quot;to&quot;: 4, &quot;step&quot;: 1, &quot;label&quot;: &quot;L&quot;}, &quot;bottom&quot;: {&quot;from&quot;: 0, &quot;to&quot;: 4000, &quot;step&quot;: 1000, &quot;label&quot;: &quot;ml&quot;}, &quot;pairs&quot;: [[1, 1000], [2, 2000], [3, 3000], [4, 4000]]}, {&quot;k&quot;: &quot;convert&quot;, &quot;pair&quot;: &quot;l-ml&quot;}, {&quot;k&quot;: &quot;ratiotable&quot;, &quot;rows&quot;: [&quot;L&quot;, &quot;ml&quot;], &quot;pairs&quot;: [[1, 1000], [2, 2000], [3, 3000], [4, 4000]], &quot;moves&quot;: true}]\" data-meta=\"{&quot;ratiotable&quot;: {&quot;name&quot;: &quot;Ratio table&quot;, &quot;why&quot;: &quot;A two-row table you grow by \\u00d7 and + (1 pack = 6, 2 packs = 12, 10 packs = 60), with the moves shown.&quot;, &quot;planned&quot;: true}}\"></div>",
+   "steps": {
+    "goal": "We decide: L to mL, divide by 1,000?",
+    "steps": [
+     "1 L = 1,000 mL. A mL is the smaller unit.",
+     "4 L = 4,000 mL. The number of mL is bigger.",
+     "So circle No. Multiply by 1,000: 4 × 1,000 = 4,000, so 4 L = 4,000 mL."
+    ],
+    "why": "There are more mL than L, so the number gets bigger.",
+    "say": [
+     "mL is the smaller unit.",
+     "Big to small: multiply.",
+     "Circle No."
+    ],
+    "answer": "No. L to mL is big to small, so multiply by 1,000 (4 L = 4,000 mL).",
+    "pic": {
+     "fp": "14p33id",
+     "make": [
+      [
+       "Pour 100 mL into a bottle 10 times. You poured 1,000 mL. That is 1 L.",
+       {
+        "k": "grp",
+        "n": 10,
+        "each": 1,
+        "as": "txt",
+        "t": "100 mL"
+       }
+      ],
+      [
+       "Put 4 cards of 1 L on the table.",
+       {
+        "k": "grp",
+        "n": 4,
+        "each": 1,
+        "as": "txt",
+        "t": "1 L"
+       }
+      ],
+      [
+       "Each 1 L is 1,000 mL. Write 1,000 mL under each card. Count the mL.",
+       {
+        "+": 1,
+        "names": "1,000 mL"
+       }
+      ]
+     ],
+     "see": [
+      [
+       "1 L is as much as 1,000 mL. Draw L on top and mL under.",
+       {
+        "k": "dline",
+        "top": [
+         "L",
+         0,
+         1,
+         2,
+         3,
+         4
+        ],
+        "bot": [
+         "mL",
+         0,
+         "1,000",
+         "",
+         "",
+         ""
+        ]
+       }
+      ],
+      [
+       "Count on: 2 L is 2,000 mL, 3 L is 3,000 mL and 4 L is 4,000 mL.",
+       {
+        "+": 1,
+        "bot": [
+         "mL",
+         0,
+         "1,000",
+         "2,000",
+         "3,000",
+         "4,000"
+        ]
+       }
+      ],
+      [
+       "Try Yousef's way: 4 ÷ 1,000 = 0.004. Can 4 L be 0.004 mL?",
+       [
+        {
+         "k": "dline",
+         "top": [
+          "L",
+          0,
+          1,
+          2,
+          3,
+          4
+         ],
+         "bot": [
+          "mL",
+          0,
+          "1,000",
+          "2,000",
+          "3,000",
+          "4,000"
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "Yousef: 4 L = 0.004 mL"
+         ]
+        }
+       ]
+      ],
+      [
+       "Go from L down to mL. Is the number of mL bigger or smaller?",
+       {
+        "k": "tab",
+        "head": [
+         "L",
+         "1",
+         "2",
+         "3",
+         "4"
+        ],
+        "rows": [
+         [
+          "mL",
+          "1,000",
+          "2,000",
+          "3,000",
+          "4,000"
+         ]
+        ],
+        "first": true,
+        "hc": [
+         4
+        ]
+       }
+      ],
+      [
+       "So circle Yes or No. Write × or ÷.",
+       {
+        "k": "eq",
+        "rows": [
+         "4 ? 1,000 = 4,000",
+         "L to mL: ? by 1,000"
+        ]
+       }
+      ]
+     ],
+     "w": [
+      0,
+      3,
+      4
+     ]
+    },
+    "fill": [
+     "×",
+     "×"
+    ],
+    "ask": "Yousef says: “To change liters to milliliters, I divide by 1,000.” Is Yousef right? Explain why. {Yes|*No}"
+   },
+   "g3": {
+    "say": "Think about which unit is bigger, L or mL.",
+    "ask": "Is Yousef right?",
+    "right": "No. L to mL is big to small, so there are more mL: multiply by 1,000 (4 L = 4,000 mL).",
+    "mistake": "Says yes: thinks a smaller unit means a smaller number, so we divide."
+   },
+   "materials": "1 bottle (1 L) per group, 1 small spoon, water"
+  }
+ ]
+}

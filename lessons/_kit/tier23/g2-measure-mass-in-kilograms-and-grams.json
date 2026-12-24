@@ -2,7 +2,7 @@
  "slug": "g2-measure-mass-in-kilograms-and-grams",
  "lines": {
   "59fcfc7f9c": "Smaller: 5 × 2 = 10 first. Then count on 2 more 5s.",
-  "8c31249864": "Prerequisite first: count in 5s round the clock to the 3. Then read the hour hand.",
+  "8c31249864": "Prerequisite first: count in 5s around the clock to the 3. Then read the hour hand.",
   "e2d107d121": "Give the first step: 81 − 40 = 41 is written. Student does 41 − 7.",
   "fc28d45a26": "Pattern first: 6, 7, 8, then 60, 70, 80. Ask, what comes next? Then 600, 700, 800.",
   "4f5c4c2bd5": "Say it first: the class says kilo means 1,000 three times. Then fill the blank.",
@@ -27,6 +27,8 @@
   "48f6e89727": "Fewer: read scale A only, then scale B. Then ask, which is greater, 3 or 5?",
   "ece0ca5d61": "Give the fact: 1 kg = 1,000 g is written. Student compares 1,000 and 900.",
   "91444400b7": "Give the first step: 2 kg is written. Student counts the 1 interval past it.",
-  "c1a0427439": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
+  "c1a0427439": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
+  "646f1d06b9": "Give the fact: 1 kg = 1,000 g is written. Student compares 1,000 and 750.",
+  "cbea904b5f": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

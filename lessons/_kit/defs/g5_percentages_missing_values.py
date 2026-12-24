@@ -158,7 +158,7 @@ attach(L, {
           "Bar in 10 parts: 2 parts make 30.", "Writing 60. Response: “Find 10%, then × 10.”", tell="“Follow the arrows.”", tools=[BAR_T(150, 10)]),
         N("In this problem we find 2 wholes.", "20% is 1 of 5 parts: 60 × 5 = 300. 10% is 1 of 10 parts: 40 × 10 = 400.",
           ["How many lots of 20% in 100%? 5.", "× 5.", "10%: × 10."], "Frame: “There are ___ lots of ___% in 100%.”", "Bar strips.",
-          "60 × 20. Response: “How many 20% parts?”", tell="“Count the lots first.”", tools=[BAR_T(300, 5)]),
+          "60 × 20. Response: “How many 20% parts?”", tell="“Count the groups first.”", tools=[BAR_T(300, 5)]),
         N("In this problem we find the percent.", "100 is 1 quarter of 400: 25%. 30 is 1 tenth of 300: 10%.",
           ["How many 100s make 400? 4.", "1 of 4 parts is 25%.", "30 × 10 = 300, so 10%."], "Frame: “___ is ___% of ___.”", "Bar strips.",
           "Writing 100%. Response: “Is 100 all of 400?”", tell="“How many parts make the whole?”", tools=[BAR_T(400, 4)]),

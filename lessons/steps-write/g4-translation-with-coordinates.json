@@ -350,7 +350,7 @@
   "goal": "We decide: is a translation a slide, a flip or a turn?",
   "steps": [
    "A flip turns the shape over.",
-   "A turn spins the shape round.",
+   "A turn spins the shape around.",
    "A translation moves every corner the same way. The shape does not flip or turn.",
    "So a translation is a slide."
   ],
@@ -365,7 +365,7 @@
    "see": [
     ["Here is a translation. Every corner moves 7 squares right. The shape stays the same way up.", {"k": "grid", "x": [0, 14], "y": [0, 5], "noax": true, "polys": [{"p": [[1, 1], [3, 1], [3, 2], [2, 2], [2, 4], [1, 4]], "c": "o"}, {"p": [[8, 1], [10, 1], [10, 2], [9, 2], [9, 4], [8, 4]], "c": "g"}], "arrows": [[3, 1, 10, 1], [1, 4, 8, 4]]}],
     ["Now compare. The green L is a flip. The purple L is a turn. Both point a new way.", {"k": "shape", "shapes": [{"p": [[1, 1], [3, 1], [3, 2], [2, 2], [2, 4], [1, 4]], "c": "o", "t": "start"}, {"p": [[7, 1], [7, 4], [6, 4], [6, 2], [5, 2], [5, 1]], "c": "g", "t": "flip"}, {"p": [[9, 3], [12, 3], [12, 2], [10, 2], [10, 1], [9, 1]], "c": "p", "t": "turn"}]}],
-    ["So look at the translation again. Did it turn over, spin round, or just move along? Write its name.", {"k": "grid", "x": [0, 14], "y": [0, 5], "noax": true, "polys": [{"p": [[1, 1], [3, 1], [3, 2], [2, 2], [2, 4], [1, 4]], "c": "o"}, {"p": [[8, 1], [10, 1], [10, 2], [9, 2], [9, 4], [8, 4]], "c": "g"}], "arrows": [[3, 1, 10, 1], [1, 4, 8, 4]]}]
+    ["So look at the translation again. Did it turn over, spin around, or just move along? Write its name.", {"k": "grid", "x": [0, 14], "y": [0, 5], "noax": true, "polys": [{"p": [[1, 1], [3, 1], [3, 2], [2, 2], [2, 4], [1, 4]], "c": "o"}, {"p": [[8, 1], [10, 1], [10, 2], [9, 2], [9, 4], [8, 4]], "c": "g"}], "arrows": [[3, 1, 10, 1], [1, 4, 8, 4]]}]
    ]
   }
  },

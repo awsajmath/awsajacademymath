@@ -2,7 +2,7 @@
  "slug": "g1-find-a-half",
  "lines": {
   "23a396f00c": "Smaller: double 3 first, then double 6.",
-  "73965b79e9": "Point: student puts a finger on each side as the class counts.",
+  "01e3f0581c": "Point: student puts a finger on each side as the class counts.",
   "43b1d28626": "Prerequisite first: 3 tens + 2 tens = 5 tens. Then 34 + 20.",
   "98ef93139d": "Act it out: fold a paper strip in half, then cut one off-center. Ask, which parts are equal?",
   "437020944a": "Pair it: show 1 half shaded, then 1 of 3 parts shaded. Ask, which is 1 half?",
@@ -25,6 +25,8 @@
   "a59588aafc": "Prerequisite first: half of 2 is 1. Then 2 tens: half of 20 is 1 ten.",
   "e90343514b": "Fewer: check A and B only. Ask, 2 equal parts? 1 shaded?",
   "15ab8a0106": "Prerequisite first: 4 + 4 = 8. Then ask, is 8 the same as 9?",
-  "6dd048e6a9": "Give the first step: the other half is 6 is written. Student adds 6 + 6."
+  "6dd048e6a9": "Give the first step: the other half is 6 is written. Student adds 6 + 6.",
+  "1e86d6b92d": "Point: student points to each equal part, 1, 2. Then colors 1.",
+  "45c0d33eb4": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

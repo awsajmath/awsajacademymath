@@ -1,0 +1,650 @@
+{
+ "id": "G1_Count_sides_on_2D_shapes",
+ "module": "g1_count_sides_on_2d_shapes",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 5,
+   "item": "dict(prompt=\"Yousef says it is a rectangle. Circle Yes or No.\",\n             svg=shape([(0, 0), (3, 0), (3, 1.4), (2.6, 1.8), (0, 1.8)], 210, \"grey\"),\n             work=yes_no() + NAME, a=\"No. It has 5 sides. It is a pentagon.\",\n             notes=\"ASK: 'What do we do before we name a shape?' (count the sides). Mark and count together: 5. SAY: 'It looks like a rectangle, but it has 5 sides. It is a pentagon.' Do not name by look.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [{&quot;name&quot;: &quot;pentagon&quot;, &quot;regular&quot;: false}, &quot;rectangle&quot;], &quot;show&quot;: [&quot;sides&quot;]}]\"></div><h4>Introduce</h4><p>In this problem we check Yousef's name for a shape.</p><h4>Teaching point</h4><p>Count, do not guess by look. 5 sides makes a pentagon, even when it looks like a rectangle.</p><h4>How to do it</h4><ol><li>Mark and count the sides: 5.</li><li>A rectangle has 4 sides.</li><li>Circle No.</li><li>Write 5 and pentagon.</li></ol><h4>Teacher words</h4><p>“Do not guess from the look. Count to be sure.”</p><h4>Students say</h4><p>“I count, I do not guess. It has 5 sides. It is a pentagon. I circle No.”</p><h4>ELL access</h4><p>Students say: “I *count*, / I do not guess. | It has [5] sides. / It is a [pentagon]. / I circle [No].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: a rectangle has 4 sides. Count this shape: 5. Ask, is it a rectangle?</p><h4>Watch for</h4><p>Naming by look: “It looks like a rectangle.” Response: “Count the sides. 5 sides means pentagon.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [{&quot;name&quot;: &quot;pentagon&quot;, &quot;regular&quot;: false}], &quot;show&quot;: [&quot;sides&quot;]}, {&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;rectangle&quot;], &quot;show&quot;: [&quot;sides&quot;]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make a rectangle with 4 straws.</li><li>Make Yousef's shape with straws, one for each side.</li><li>Count the straws in each shape.</li><li>Compare the counts.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;geoboard&quot;, &quot;size&quot;: 5, &quot;shapes&quot;: [[[0, 0], [4, 0], [4, 2], [3, 3], [0, 3]]]}]\"></div><h5>Visual</h5><ol><li>Number the sides of Yousef's shape on the slide.</li><li>Draw a rectangle.</li><li>Number its sides.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [&quot;rectangle&quot;], &quot;show&quot;: [&quot;sides&quot;]}]\"></div><h5>Teacher words</h5><p>“5 sides makes a pentagon, even when it looks like a rectangle.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [{&quot;name&quot;: &quot;pentagon&quot;, &quot;regular&quot;: false}, &quot;rectangle&quot;], &quot;show&quot;: [&quot;sides&quot;]}, {&quot;k&quot;: &quot;geoboard&quot;, &quot;size&quot;: 5, &quot;shapes&quot;: [[[0, 0], [4, 0], [4, 2], [3, 3], [0, 3]], [[0, 0], [4, 0], [4, 3], [0, 3]]], &quot;show&quot;: [&quot;sides&quot;]}, {&quot;k&quot;: &quot;patternblocks&quot;, &quot;pieces&quot;: [&quot;square&quot;], &quot;outline&quot;: &quot;rectangle&quot;}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is Yousef right?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;no&quot;, &quot;correct_when&quot;: &quot;Shows no: No. It has 5 sides. It is a pentagon.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;shapes2d&quot;, &quot;shapes&quot;: [{&quot;name&quot;: &quot;pentagon&quot;, &quot;regular&quot;: false}, &quot;rectangle&quot;], &quot;show&quot;: [&quot;sides&quot;]}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is Yousef right that it is a rectangle?",
+    "steps": [
+     "Put a dot at one corner.",
+     "Count each side until you are back at the dot: 5.",
+     "A rectangle has just 4 sides.",
+     "A shape with 5 sides is a pentagon.",
+     "So circle No. It has 5 sides. It is a pentagon."
+    ],
+    "why": "It has 5 sides, so it is a pentagon, even if it looks like a rectangle.",
+    "say": [
+     "I count, I do not guess.",
+     "It has 5 sides.",
+     "It is a pentagon."
+    ],
+    "answer": "No, it is not a rectangle: it has 5 sides, so it is a pentagon.",
+    "ask": "Yousef says it is a rectangle. Circle Yes or No. {Yes|*No} // It has [5] sides. It is a [pentagon].",
+    "pic": {
+     "fp": "vofofd",
+     "first": true,
+     "make": [
+      [
+       "Make the shape with straws. Use 1 straw for each side.",
+       {
+        "k": "own",
+        "crop": [
+         -16,
+         -16,
+         278,
+         194
+        ]
+       }
+      ],
+      [
+       "Touch each straw and count.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          123,
+          0,
+          "1",
+          "b",
+          26
+         ],
+         [
+          "t",
+          246,
+          67,
+          "2",
+          "b",
+          26
+         ],
+         [
+          "t",
+          226,
+          144,
+          "?",
+          "o",
+          22
+         ],
+         [
+          "t",
+          109,
+          162,
+          "?",
+          "o",
+          22
+         ],
+         [
+          "t",
+          0,
+          81,
+          "?",
+          "o",
+          22
+         ]
+        ],
+        "crop": [
+         -16,
+         -16,
+         278,
+         194
+        ]
+       }
+      ],
+      [
+       "Now make a rectangle with straws. Count its sides.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -16,
+          -16,
+          278,
+          194
+         ],
+         "h": 170
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "sh",
+           "rectangle",
+           {
+            "n": 1,
+            "z": 150,
+            "c": "m"
+           }
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Look at the shape. One corner is cut off.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          186,
+          96,
+          56,
+          60
+         ]
+        ],
+        "crop": [
+         -16,
+         -16,
+         278,
+         194
+        ]
+       }
+      ],
+      [
+       "Put a dot at one corner. Start there.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "dot",
+          18,
+          18,
+          "g"
+         ]
+        ],
+        "crop": [
+         -16,
+         -16,
+         278,
+         194
+        ]
+       }
+      ],
+      [
+       "Go along each side and count. Stop at the dot.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "dot",
+          18,
+          18,
+          "g"
+         ],
+         [
+          "t",
+          123,
+          0,
+          "1",
+          "b",
+          26
+         ],
+         [
+          "t",
+          246,
+          67,
+          "2",
+          "b",
+          26
+         ],
+         [
+          "t",
+          226,
+          144,
+          "?",
+          "o",
+          22
+         ],
+         [
+          "t",
+          109,
+          162,
+          "?",
+          "o",
+          22
+         ],
+         [
+          "t",
+          0,
+          81,
+          "?",
+          "o",
+          22
+         ]
+        ],
+        "crop": [
+         -16,
+         -16,
+         278,
+         194
+        ]
+       }
+      ],
+      [
+       "A rectangle has 4 sides. Compare it with the shape.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "dot",
+           18,
+           18,
+           "g"
+          ],
+          [
+           "t",
+           123,
+           0,
+           "1",
+           "b",
+           26
+          ],
+          [
+           "t",
+           246,
+           67,
+           "2",
+           "b",
+           26
+          ],
+          [
+           "t",
+           226,
+           144,
+           "?",
+           "o",
+           22
+          ],
+          [
+           "t",
+           109,
+           162,
+           "?",
+           "o",
+           22
+          ],
+          [
+           "t",
+           0,
+           81,
+           "?",
+           "o",
+           22
+          ]
+         ],
+         "crop": [
+          -16,
+          -16,
+          278,
+          194
+         ],
+         "h": 170
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "sh",
+           "rectangle",
+           {
+            "n": 1,
+            "z": 150,
+            "c": "m"
+           }
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So is it a rectangle? Circle Yes or No. Write how many sides.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "dot",
+           18,
+           18,
+           "g"
+          ]
+         ],
+         "crop": [
+          -16,
+          -16,
+          278,
+          194
+         ],
+         "h": 190
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "opt",
+           [
+            "Yes",
+            "No"
+           ]
+          ],
+          [
+           "eq",
+           "It has [?] sides.",
+           30
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "write": [
+      {
+       "k": "own",
+       "marks": [
+        [
+         "dot",
+         18,
+         18,
+         "g"
+        ]
+       ],
+       "crop": [
+        -16,
+        -16,
+        278,
+        194
+       ]
+      },
+      {
+       "k": "own",
+       "marks": [
+        [
+         "dot",
+         18,
+         18,
+         "g"
+        ],
+        [
+         "t",
+         123,
+         0,
+         "1",
+         "b",
+         26
+        ],
+        [
+         "t",
+         246,
+         67,
+         "2",
+         "b",
+         26
+        ],
+        [
+         "t",
+         226,
+         144,
+         "3",
+         "b",
+         26
+        ],
+        [
+         "t",
+         109,
+         162,
+         "4",
+         "b",
+         26
+        ],
+        [
+         "t",
+         0,
+         81,
+         "5",
+         "b",
+         26
+        ]
+       ],
+       "crop": [
+        -16,
+        -16,
+        278,
+        194
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "dot",
+          18,
+          18,
+          "g"
+         ],
+         [
+          "t",
+          123,
+          0,
+          "1",
+          "b",
+          26
+         ],
+         [
+          "t",
+          246,
+          67,
+          "2",
+          "b",
+          26
+         ],
+         [
+          "t",
+          226,
+          144,
+          "3",
+          "b",
+          26
+         ],
+         [
+          "t",
+          109,
+          162,
+          "4",
+          "b",
+          26
+         ],
+         [
+          "t",
+          0,
+          81,
+          "5",
+          "b",
+          26
+         ]
+        ],
+        "crop": [
+         -16,
+         -16,
+         278,
+         194
+        ],
+        "h": 180
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "sh",
+          "rectangle",
+          {
+           "n": 1,
+           "z": 150,
+           "c": "m"
+          }
+         ]
+        ]
+       }
+      ],
+      {
+       "k": "own",
+       "marks": [
+        [
+         "dot",
+         18,
+         18,
+         "g"
+        ],
+        [
+         "t",
+         123,
+         0,
+         "1",
+         "b",
+         26
+        ],
+        [
+         "t",
+         246,
+         67,
+         "2",
+         "b",
+         26
+        ],
+        [
+         "t",
+         226,
+         144,
+         "3",
+         "b",
+         26
+        ],
+        [
+         "t",
+         109,
+         162,
+         "4",
+         "b",
+         26
+        ],
+        [
+         "t",
+         0,
+         81,
+         "5",
+         "b",
+         26
+        ],
+        [
+         "t",
+         115,
+         81,
+         "5 sides: pentagon",
+         "b",
+         30
+        ]
+       ],
+       "crop": [
+        -16,
+        -16,
+        278,
+        194
+       ]
+      },
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "dot",
+          18,
+          18,
+          "g"
+         ],
+         [
+          "t",
+          123,
+          0,
+          "1",
+          "b",
+          26
+         ],
+         [
+          "t",
+          246,
+          67,
+          "2",
+          "b",
+          26
+         ],
+         [
+          "t",
+          226,
+          144,
+          "3",
+          "b",
+          26
+         ],
+         [
+          "t",
+          109,
+          162,
+          "4",
+          "b",
+          26
+         ],
+         [
+          "t",
+          0,
+          81,
+          "5",
+          "b",
+          26
+         ]
+        ],
+        "crop": [
+         -16,
+         -16,
+         278,
+         194
+        ],
+        "h": 190
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           "Yes",
+           "No"
+          ]
+         ],
+         [
+          "eq",
+          "{b:5} sides: {b:pentagon}",
+          30
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Count the sides; do not guess from the look.",
+    "ask": "How many sides are there?",
+    "right": "No. It has 5 sides. It is a pentagon.",
+    "mistake": "Agrees with Yousef because it looks like a rectangle."
+   },
+   "materials": "9 straws"
+  }
+ ]
+}

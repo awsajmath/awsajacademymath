@@ -2,7 +2,7 @@
  "slug": "g4-regular-and-irregular-polygons",
  "scripts": {
   "00c08187fc": "8 × 9 is 8 tens / *take away 8*. | 80 − 8 = [72]. / 8 × 9 = [72].",
-  "1e71737e91": "1 hour is / [60 minutes]. / 12 jumps of 5. | 1 hour = [60] minutes.",
+  "d754650611": "1 hour is / [60 minutes]. / 12 jumps of 5. | 1 hour = [60] minutes.",
   "d58be9884a": "*Equivalent* means / the same amount. | 1 half = [2 fourths].",
   "801372f1c8": "Halfway is 4,650. / 4,672 is [past halfway]. | 4,672 rounds / to [4,700].",
   "08d03b7b61": "*Equivalent* means / the same amount. | 1 half = [2 fourths].",
@@ -26,6 +26,7 @@
   "40cbb83ab8": "*Regular* means / [all sides equal] / and [all angles equal]. | I circle [b].",
   "30bd21b4f6": "*Regular* means / equal sides / and equal angles. | The sides are equal. / The angles are [not equal]. / It is [irregular].",
   "6f33e51c42": "A regular octagon / has *8 equal sides*. | 8 × 4 = [32]. / The perimeter is [32] cm.",
-  "eda7634a50": "*Regular* means / all sides equal / and all angles equal. | 4 equal sides, / angles not 90°. / It is a [rhombus]."
+  "eda7634a50": "*Regular* means / all sides equal / and all angles equal. | 4 equal sides, / angles not 90°. / It is a [rhombus].",
+  "5ef10b7f22": "*Regular* means / all sides equal / and all angles equal. | The angles are 60° / and 150°: [not equal]. / It is [irregular]."
  }
 }

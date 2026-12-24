@@ -31,16 +31,17 @@
  "warm-2": {
   "goal": "We find: 46,382 rounded to the nearest 1,000.",
   "steps": [
-   "46,382 is between 46,000 and 47,000.",
-   "Mark halfway: 46,500.",
-   "46,382 is before halfway.",
-   "46,382 is nearer 46,000 than 47,000.",
+   "Circle the thousands digit: 6.",
+   "Underline its neighbor: 3. The neighbor decides.",
+   "Look at 3. Is it 4 or less, or 5 or more? || 3 is 4 or less. Let it rest.",
+   "The thousands digit stays the same: 6.",
+   "Every digit to the right of the thousands becomes 0.",
    "So 46,382 rounds to 46,000."
   ],
   "why": "46,382 is before halfway, 46,500, so it is nearer 46,000.",
   "say": [
-   "46,382 is between 46,000 and 47,000.",
-   "It is before halfway.",
+   "3 is 4 or less.",
+   "Let it rest.",
    "46,382 rounds to 46,000."
   ],
   "answer": "46,382 rounds to 46,000."
@@ -572,6 +573,63 @@
     ["So add the thousands. Then add the ten thousands. Read the total.", {"k": "own", "marks": [["ring", 112, 40, 52, 186], ["ring", 56, 40, 52, 186], ["t", 306, 196, "7", "b", 34], ["t", 250, 196, "4", "b", 34], ["t", 194, 196, "6", "b", 34], ["t", 138, 196, "?", "b", 34], ["t", 82, 196, "?", "b", 34]]}]
    ]
   },
-  "fill": ["8", "6"]
+  "fill": ["8", "6"],
+  "mid": {"4": ["6"]}
+ },
+ "youdo-8": {
+  "goal": "We find: 36,748 + 25,167.",
+  "steps": [
+   "Ones: 8 + 7 = 15. Write 5. Exchange 10 ones for 1 ten: a small 1 under the tens.",
+   "Tens: 4 + 6 + the exchanged 1 = 11. Write 1. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 7 + 1 + the exchanged 1 = 9. Write 9.",
+   "Thousands: 6 + 5 = 11. Write 1. Exchange 10 thousands for 1 ten thousand.",
+   "Ten thousands: 3 + 2 + the exchanged 1 = 6. Write 6.",
+   "So 36,748 + 25,167 = 61,915."
+  ],
+  "why": "10 in one column makes 1 in the next column. We exchange.",
+  "say": [
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
+   "36,748 + 25,167 = 61,915."
+  ],
+  "answer": "36,748 + 25,167 = 61,915."
+ },
+ "youdo-9": {
+  "goal": "We find: 184,250 + 63,980.",
+  "steps": [
+   "Ones: 0 + 0 = 0. Write 0.",
+   "Tens: 5 + 8 = 13. Write 3. Exchange 10 tens for 1 hundred: a small 1 under the hundreds.",
+   "Hundreds: 2 + 9 + the exchanged 1 = 12. Write 2. Exchange 10 hundreds for 1 thousand.",
+   "Thousands: 4 + 3 + the exchanged 1 = 8. Write 8.",
+   "Ten thousands: 8 + 6 = 14. Write 4. Exchange 10 ten thousands for 1 hundred thousand.",
+   "Hundred thousands: 1 + the exchanged 1 = 2. Write 2.",
+   "So 184,250 + 63,980 = 248,230."
+  ],
+  "why": "10 in one column makes 1 in the next column. We exchange.",
+  "say": [
+   "Line up the ones.",
+   "Start with the ones.",
+   "10 or more: exchange 10 for 1.",
+   "184,250 + 63,980 = 248,230."
+  ],
+  "answer": "184,250 + 63,980 = 248,230."
+ },
+ "youdo-10": {
+  "goal": "We find: how many visitors come in total.",
+  "steps": [
+   "Read the story two times.",
+   "The parts are 47,385 and 38,940. The total is the whole.",
+   "Add the parts: write 47,385 + 38,940 in columns, ones under ones.",
+   "So 47,385 + 38,940 = 86,325. 86,325 visitors come in total."
+  ],
+  "why": "We join 2 parts to find the whole, so we add.",
+  "say": [
+   "Total means add the parts.",
+   "Line up the ones.",
+   "86,325 visitors come in total."
+  ],
+  "answer": "86,325 visitors come in total.",
+  "pic": {"make": [["Build 47,385 with counters. Build 38,940 under it. Line up the ones.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 4, "Th": 7, "H": 3, "T": 8, "O": 5}, {"TTh": 3, "Th": 8, "H": 9, "T": 4, "O": 0}]}], ["Push each column together. Look for 10 or more: tens, hundreds and thousands.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 7, "Th": 15, "H": 12, "T": 12, "O": 5}]}], ["Exchange 10 tens for 1 hundred.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 7, "Th": 15, "H": 13, "T": 2, "O": 5}], "add": {"H": 1}}], ["Exchange 10 hundreds. Then exchange 10 thousands. Read the total.", {"k": "pv", "cols": "TTh Th H T O", "cnt": [{"TTh": 7, "Th": 15, "H": 13, "T": 2, "O": 5}]}]], "see": [["Read the story two times. Circle 47,385 and 38,940.", {"k": "story", "nums": ["47,385 in May", "38,940 in June"], "q": "How many visitors come in total?"}], ["Draw one bar with 2 parts: May and June. The whole is ?.", {"k": "bar", "rows": [{"parts": [[47385, "47,385", "o"], [38940, "38,940", "g"]], "top": "?", "under": [[0, 0, "May"], [1, 1, "June"]]}]}], ["Line up the ones. 5 + 0 = 5. 8 + 4 = 12: write 2 and exchange 10 tens for 1 hundred.", {"k": "col", "op": "+", "rows": ["47,385", "38,940"], "ans": "25", "carry": {"2": "1"}, "heads": true}], ["So add the hundreds, the thousands and the ten thousands. Write the total.", [{"k": "bar", "rows": [{"parts": [[47385, "47,385", "o"], [38940, "38,940", "g"]], "top": "?", "under": [[0, 0, "May"], [1, 1, "June"]]}]}, {"k": "col", "op": "+", "rows": ["47,385", "38,940"], "ans": "?"}]]], "write": [{"k": "story", "nums": ["47,385 in May", "38,940 in June"], "q": "How many visitors come in total?"}, {"k": "bar", "rows": [{"parts": [[47385, "47,385", "o"], [38940, "38,940", "g"]], "top": "?", "under": [[0, 0, "May"], [1, 1, "June"]]}]}, {"k": "col", "op": "+", "rows": ["47,385", "38,940"], "ans": "?", "heads": true}, [{"k": "bar", "rows": [{"parts": [[47385, "47,385", "o"], [38940, "38,940", "g"]], "top": "?", "under": [[0, 0, "May"], [1, 1, "June"]]}]}, {"k": "col", "op": "+", "rows": ["47,385", "38,940"], "ans": "?"}]]}
  }
 }

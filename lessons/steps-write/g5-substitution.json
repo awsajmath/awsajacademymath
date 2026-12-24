@@ -46,21 +46,21 @@
   "answer": "6 × 8 = 48."
  },
  "exit-0": {
-  "goal": "We find: the value of 3a + 1 when a = 4.",
+  "goal": "We find: the value of 5a + 2 when a = 6.",
   "steps": [
-   "3a means 3 × a. Put in a = 4: 3 × 4.",
-   "Multiply first: 3 × 4 = 12.",
-   "Then add 1 to 12.",
-   "So 3 × 4 = 12 and 3a + 1 = 13."
+   "5a means 5 × a. Put in a = 6: 5 × 6.",
+   "Multiply first: 5 × 6 = 30.",
+   "Then add 2 to 30.",
+   "So 5 × 6 = 30 and 5a + 2 = 32."
   ],
-  "why": "Multiply first, then add: 12 + 1 = 13.",
+  "why": "Multiply first, then add: 30 + 2 = 32.",
   "say": [
-   "3 × 4 = 12.",
-   "12 + 1 = 13."
+   "5 × 6 = 30.",
+   "30 + 2 = 32."
   ],
-  "answer": "3 × 4 = 12. 3a + 1 = 13.",
+  "answer": "5 × 6 = 30. 5a + 2 = 32.",
   "note": "Empty Exit answer key; the answer is from the guide.",
-  "keep": [[{"k": "bar", "rows": [{"parts": [[4, "a", "o"], [4, "a", "o"], [4, "a", "o"], [2, "1", "b"]], "top": "3a + 1"}]}, {"k": "bar", "rows": [{"parts": [[4, "4", "o"], [4, "4", "o"], [4, "4", "o"], [2, "1", "b"]]}]}], [{"k": "bar", "rows": [{"parts": [[4, "4", "o"], [4, "4", "o"], [4, "4", "o"], [2, "1", "b"]]}]}, {"k": "eq", "rows": ["3 × 4 = 12"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[12, "12", "o"], [2, "1", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["12 + 1 = ?"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[12, "12", "o"], [2, "1", "b"]], "top": "13"}]}, {"k": "gk", "p": [["eq", "3 × 4 = {b:12}", 36], ["eq", "3a + 1 = {b:13}", 36]]}]]
+  "keep": [[{"k": "bar", "rows": [{"parts": [[6, "a", "o"], [6, "a", "o"], [6, "a", "o"], [6, "a", "o"], [6, "a", "o"], [2, "2", "b"]], "top": "5a + 2"}]}, {"k": "bar", "rows": [{"parts": [[6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [2, "2", "b"]]}]}], [{"k": "bar", "rows": [{"parts": [[6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [6, "6", "o"], [2, "2", "b"]]}]}, {"k": "eq", "rows": ["5 × 6 = 30"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[30, "30", "o"], [2, "2", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["30 + 2 = ?"], "size": 36}], [{"k": "bar", "rows": [{"parts": [[30, "30", "o"], [2, "2", "b"]], "top": "32"}]}, {"k": "gk", "p": [["eq", "5 × 6 = {b:30}", 36], ["eq", "5a + 2 = {b:32}", 36]]}]]
  },
  "ido-0": {
   "goal": "We find: the value of 2a + 1 when a = 5.",
@@ -494,5 +494,57 @@
     ["So add 1 to 40. Then write the 3 values in the table.", {"k": "own", "marks": [["t", 206.1, 100, "4 + 1 = ?", "r", 16], ["t", 206.1, 164, "8 + 1 = ?", "r", 16], ["t", 206.1, 228, "40 + 1 = ?", "r", 16]]}]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We find: the value of 5c − 8 when c = 7.",
+  "steps": [
+   "5c means 5 × c.",
+   "c is 7. 5c − 8 becomes 5 × 7 − 8.",
+   "× first: 5 × 7 = 35.",
+   "Then take away 8 from 35.",
+   "So 35 − 8 = 27. 5c − 8 = 27."
+  ],
+  "why": "A number next to a letter means multiply. × comes before −.",
+  "say": [
+   "5c means 5 × c.",
+   "5 × 7 = 35.",
+   "35 − 8 = 27."
+  ],
+  "answer": "5 × 7 = 35. 5c − 8 = 27.",
+  "pic": {"first": true, "make": [["Take 5 cards with the letter c. This is 5c.", {"k": "cards", "items": ["c", "c", "c", "c", "c"], "w": 5}], ["c is 7. Exchange each card for 7 cubes. How many cubes?", {"k": "grp", "n": 5, "each": 7, "as": "cube", "names": ["c", "c", "c", "c", "c"]}], ["Take away 8 cubes. How many are left?", [{"k": "arr", "r": 5, "c": 7, "as": "cube"}, {"k": "eq", "rows": ["35 − 8 = ?"]}]]], "see": [["5c means 5 × c. c is 7. Draw a bar with 5 parts of 7.", {"k": "bar", "rows": [{"n": [5, 7, "7", "o"], "top": "5 × 7 = ?"}]}], ["5 × 7 = 35. Write 35 over the bar.", {"k": "bar", "rows": [{"n": [5, 7, "7", "o"], "top": "35"}]}], ["So take away 8. Cross out 8. Write what is left.", [{"k": "bar", "rows": [{"parts": [[27, "?", "g"], [8, "8", "w", "x"]], "top": "35"}]}, {"k": "eq", "rows": ["35 − 8 = ?"]}]]], "write": [{"k": "cards", "items": ["c", "c", "c", "c", "c"], "w": 5}, {"k": "eq", "rows": ["5c − 8", "5 × 7 − 8"]}, {"k": "bar", "rows": [{"n": [5, 7, "7", "o"], "top": "35"}]}, [{"k": "bar", "rows": [{"parts": [[27, "?", "g"], [8, "8", "w", "x"]], "top": "35"}]}, {"k": "eq", "rows": ["35 − 8 = ?"]}], [{"k": "bar", "rows": [{"parts": [[27, "?", "g"], [8, "8", "w", "x"]], "top": "35"}]}, {"k": "eq", "rows": ["35 − 8 = ?"]}]]}
+ },
+ "youdo-9": {
+  "goal": "We find: the value of 4x + 2y when x = 3 and y = 9.",
+  "steps": [
+   "Put in x = 3: 4 × 3 = 12.",
+   "Put in y = 9: 2 × 9 = 18.",
+   "Add: 12 + 18 = 30.",
+   "So 4 × 3 = 12, 2 × 9 = 18 and 4x + 2y = 30."
+  ],
+  "why": "Multiply both first, then add.",
+  "say": [
+   "4 × 3 = 12.",
+   "2 × 9 = 18.",
+   "12 + 18 = 30."
+  ],
+  "answer": "4 × 3 = 12; 2 × 9 = 18; 4x + 2y = 30."
+ },
+ "youdo-10": {
+  "goal": "We find: the cost of a taxi ride of 12 km.",
+  "steps": [
+   "k is the number of km, so k = 12.",
+   "3k + 5 becomes 3 × 12 + 5.",
+   "× first: 3 × 12 = 36.",
+   "Then add the QR 5 to start.",
+   "So 36 + 5 = 41. The ride costs QR 41."
+  ],
+  "why": "QR 3 is for each km. QR 5 is only 1 time.",
+  "say": [
+   "k is 12.",
+   "3 × 12 = 36.",
+   "36 + 5 = 41."
+  ],
+  "answer": "The ride costs QR 41 (36 + 5).",
+  "pic": {"first": true, "make": [["Make 12 columns. Each column is 1 km. Put 3 cubes in each column: QR 3 for each km.", {"k": "arr", "r": 3, "c": 12, "as": "cube", "top": "12 km"}], ["Add 5 cubes: QR 5 to start. We pay this only 1 time.", [{"k": "arr", "r": 3, "c": 12, "as": "cube", "top": "12 km"}, {"k": "arr", "r": 1, "c": 5, "as": "cube", "c1": "r", "top": "start"}]], ["Count all the cubes.", {"k": "eq", "rows": ["36 + 5 = ?"]}]], "see": [["Read the story two times. Circle QR 5, QR 3 for each km and 12 km.", {"k": "story", "nums": ["QR 5 to start", "QR 3 for each km", "12 km"], "q": "Find the cost for 12 km."}], ["k is the number of km. k is 12. Write 12 in place of k.", {"k": "eq", "rows": ["3k + 5", "3 × 12 + 5"]}], ["Draw a bar with 12 parts of 3. 3 × 12 = 36.", {"k": "bar", "rows": [{"n": [12, 3, "3", "o"], "top": "36", "under": [[0, 11, "12 km"]]}]}], ["So add the QR 5 to start. Write the cost.", [{"k": "bar", "rows": [{"parts": [[36, "36", "o"], [5, "5", "g"]], "top": "QR ?", "under": [[0, 0, "12 km"], [1, 1, "start"]]}]}, {"k": "eq", "rows": ["36 + 5 = ?"]}]]], "write": [{"k": "story", "nums": ["QR 5 to start", "QR 3 for each km", "12 km"], "q": "Find the cost for 12 km."}, {"k": "eq", "rows": ["3k + 5", "3 × 12 + 5"]}, {"k": "bar", "rows": [{"n": [12, 3, "3", "o"], "top": "36", "under": [[0, 11, "12 km"]]}]}, [{"k": "bar", "rows": [{"parts": [[36, "36", "o"], [5, "5", "g"]], "top": "QR ?", "under": [[0, 0, "12 km"], [1, 1, "start"]]}]}, {"k": "eq", "rows": ["36 + 5 = ?"]}], [{"k": "bar", "rows": [{"parts": [[36, "36", "o"], [5, "5", "g"]], "top": "QR ?", "under": [[0, 0, "12 km"], [1, 1, "start"]]}]}, {"k": "eq", "rows": ["36 + 5 = ?"]}]]}
  }
 }

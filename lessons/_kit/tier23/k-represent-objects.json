@@ -2,7 +2,7 @@
  "slug": "k-represent-objects",
  "lines": {
   "56a6fcc744": "Smaller: count 4 stars first, then 7.",
-  "de372bd9a6": "Choice of 2: a square and a circle. Ask, which has corners? Then count them.",
+  "a6b1f45c01": "Choice of 2: a square and a circle. Ask, which has corners? Then count them.",
   "b2dd817b1a": "Smaller: 4, 5, 6, what comes next? Then 14, 15, 16.",
   "b6456eaf6c": "Give the first step: say 3 for the first group. Student counts on 4, 5.",
   "bc71caef93": "Smaller: 1, 2, what comes next? Then 5, 6, 7.",
@@ -26,6 +26,7 @@
   "8e9ac3c14f": "Smaller: 5 and 2 first, then 5 and 6.",
   "f2a953b312": "Smaller: 3 counters first, then 5.",
   "2aee2aeb7e": "Prerequisite first: count a full ten frame aloud to 10. Then count the cookies.",
-  "556848a615": "Give the first step: say 5 for the top row. Student counts on 6, 7, 8."
+  "556848a615": "Give the first step: say 5 for the top row. Student counts on 6, 7, 8.",
+  "3e297e88b9": "Smaller: find the frame that shows 5 first. Then 7."
  }
 }

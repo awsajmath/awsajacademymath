@@ -45,21 +45,44 @@
    "2 × 5 = 10.",
    "50 + 10 = 60."
   ],
-  "answer": "50 + 10 = 60. 12 × 5 = 60."
+  "answer": "50 + 10 = 60. 12 × 5 = 60.",
+  "keep": [{"k": "area", "w": [10, 2], "h": [5], "cells": [["?", "?"]]}, {"k": "area", "w": [10, 2], "h": [5], "cells": [["50", "?"]], "hi": [[0, 0]]}, {"k": "area", "w": [10, 2], "h": [5], "cells": [["50", "10"]], "hi": [[0, 1]]}, [{"k": "area", "w": [10, 2], "h": [5], "cells": [["50", "10"]]}, {"k": "eq", "rows": ["50 + 10 = ?"], "size": 36}], [{"k": "area", "w": [10, 2], "h": [5], "cells": [["50", "10"]]}, {"k": "eq", "rows": ["50 + 10 = 60", "12 × 5 = 60"], "size": 34}]],
+  "pic": {
+   "fp": "b5e1y5",
+   "first": true,
+   "make": [
+    ["On squared paper, draw a rectangle 12 squares long and 5 squares tall.", {"k": "arr", "r": 5, "c": 12, "as": "sq", "top": "12", "side": "5"}],
+    ["Cut it after 10 squares. Now there are 2 parts: 10 long and 2 long.", {"k": "arr", "r": 5, "c": 12, "as": "sq", "top": "10 and 2", "side": "5", "cuts": [10]}]
+   ],
+   "see": [
+    ["Look at the 2 parts. Both parts are 5 tall.", {"k": "arr", "r": 5, "c": 12, "as": "sq", "top": "10 and 2", "side": "5", "cuts": [10]}],
+    ["Draw the area model: 10 and 2 on top, 5 at the side.", {"k": "area", "w": [10, 2], "h": [5], "cells": [["?", "?"]]}],
+    ["Multiply in each part: 10 × 5 and 2 × 5.", {"k": "area", "w": [10, 2], "h": [5], "cells": [["10 × 5", "2 × 5"]]}],
+    ["Then add the 2 parts.", [{"k": "area", "w": [10, 2], "h": [5], "cells": [["10 × 5", "2 × 5"]]}, {"k": "eq", "rows": ["? + ? = ?"], "size": 36}]]
+   ],
+   "write": [
+    {"k": "area", "w": [10, 2], "h": [5], "cells": [["?", "?"]]},
+    {"k": "area", "w": [10, 2], "h": [5], "cells": [["50", "?"]], "hi": [[0, 0]]},
+    {"k": "area", "w": [10, 2], "h": [5], "cells": [["50", "10"]], "hi": [[0, 1]]},
+    [{"k": "area", "w": [10, 2], "h": [5], "cells": [["50", "10"]]}, {"k": "eq", "rows": ["50 + 10 = ?"], "size": 36}],
+    [{"k": "area", "w": [10, 2], "h": [5], "cells": [["50", "10"]]}, {"k": "eq", "rows": ["50 + 10 = 60", "12 × 5 = 60"], "size": 34}]
+   ]
+  }
  },
  "warm-2": {
   "goal": "We find: 4,368 rounded to the nearest 100.",
   "steps": [
-   "4,368 is between 4,300 and 4,400.",
-   "Mark halfway: 4,350.",
-   "4,368 is after halfway.",
-   "4,368 is nearer 4,400 than 4,300.",
+   "Circle the hundreds digit: 3.",
+   "Underline its neighbor: 6. The neighbor decides.",
+   "Look at 6. Is it 4 or less, or 5 or more? || 6 is 5 or more. Up the score.",
+   "3 hundreds and 1 more is how many? || 4 hundreds.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 4,368 rounds to 4,400."
   ],
   "why": "4,368 is after halfway, 4,350, so it is nearer 4,400.",
   "say": [
-   "4,368 is between 4,300 and 4,400.",
-   "It is after halfway.",
+   "6 is 5 or more.",
+   "Up the score.",
    "4,368 rounds to 4,400."
   ],
   "answer": "4,368 rounds to 4,400."
@@ -492,6 +515,16 @@
    "2 boxes are missing."
   ],
   "answer": "a) 30 × 6 and 4 × 20",
-  "keep": [{"k": "area", "w": [30, 8], "h": [20, 8], "wl": ["30", "4"], "hl": ["20", "6"], "cells": [["", ""], ["", ""]]}, {"k": "area", "w": [30, 8], "h": [20, 8], "wl": ["30", "4"], "hl": ["20", "6"], "cells": [["30 × 20", ""], ["", "4 × 6"]], "hi": [[0, 0], [1, 1]]}, {"k": "area", "w": [30, 8], "h": [20, 8], "wl": ["30", "4"], "hl": ["20", "6"], "cells": [["30 × 20", "?"], ["?", "4 × 6"]], "hi": [[0, 1], [1, 0]]}, [{"k": "area", "w": [30, 8], "h": [20, 8], "wl": ["30", "4"], "hl": ["20", "6"], "cells": [["30 × 20", "4 × 20"], ["30 × 6", "4 × 6"]], "hi": [[0, 1], [1, 0]]}, {"k": "cards", "items": ["a) 30 × 6 and 4 × 20", "b) Nothing", "c) 34 + 26"], "now": [0], "dim": [1, 2], "w": 1}]]
+  "keep": [{"k": "area", "w": [30, 8], "h": [20, 8], "wl": ["30", "4"], "hl": ["20", "6"], "cells": [["", ""], ["", ""]]}, {"k": "area", "w": [30, 8], "h": [20, 8], "wl": ["30", "4"], "hl": ["20", "6"], "cells": [["30 × 20", ""], ["", "4 × 6"]], "hi": [[0, 0], [1, 1]]}, {"k": "area", "w": [30, 8], "h": [20, 8], "wl": ["30", "4"], "hl": ["20", "6"], "cells": [["30 × 20", "?"], ["?", "4 × 6"]], "hi": [[0, 1], [1, 0]]}, [{"k": "area", "w": [30, 8], "h": [20, 8], "wl": ["30", "4"], "hl": ["20", "6"], "cells": [["30 × 20", "4 × 20"], ["30 × 6", "4 × 6"]], "hi": [[0, 1], [1, 0]]}, {"k": "cards", "items": ["a) 30 × 6 and 4 × 20", "b) Nothing", "c) 34 + 26"], "now": [0], "dim": [1, 2], "w": 1}]],
+  "pic": {"fp": "1lw3lw", "make": [
+    ["Cut a paper rectangle: 34 across and 26 down.", {"k": "area", "w": [38], "h": [28], "wl": ["34"], "hl": ["26"], "cells": [["34 × 26"]]}],
+    ["Cut it into tens and ones. How many parts do you have?", {"k": "area", "w": [30, 8], "h": [20, 8], "wl": ["30", "4"], "hl": ["20", "6"], "cells": [["", ""], ["", ""]]}],
+    ["There are 4 parts. Write Fatima's 2 parts on them.", {"k": "area", "w": [30, 8], "h": [20, 8], "wl": ["30", "4"], "hl": ["20", "6"], "cells": [["30 × 20", ""], ["", "4 × 6"]], "hi": [[0, 0], [1, 1]]}],
+    ["2 parts have no numbers. How big is each one?", {"k": "area", "w": [30, 8], "h": [20, 8], "wl": ["30", "4"], "hl": ["20", "6"], "cells": [["30 × 20", "?"], ["?", "4 × 6"]], "hi": [[0, 1], [1, 0]]}]], "see": [
+    ["Look at the work. Fatima used only 2 parts.", {"k": "eq", "rows": ["34 × 26 = ?", "Fatima: 30 × 20 and 4 × 6"], "size": 36}],
+    ["Draw 34 × 26. Split 34 into 30 and 4. Split 26 into 20 and 6.", {"k": "area", "w": [30, 8], "h": [20, 8], "wl": ["30", "4"], "hl": ["20", "6"], "cells": [["", ""], ["", ""]]}],
+    ["Write 30 × 20 and 4 × 6 in their parts. Which are empty?", {"k": "area", "w": [30, 8], "h": [20, 8], "wl": ["30", "4"], "hl": ["20", "6"], "cells": [["30 × 20", ""], ["", "4 × 6"]], "hi": [[0, 0], [1, 1]]}],
+    ["2 parts are empty. Read the top and the side of each one.", {"k": "area", "w": [30, 8], "h": [20, 8], "wl": ["30", "4"], "hl": ["20", "6"], "cells": [["30 × 20", "?"], ["?", "4 × 6"]], "hi": [[0, 1], [1, 0]]}],
+    ["So circle the answer that names the 2 empty parts.", [{"k": "area", "w": [30, 8], "h": [20, 8], "wl": ["30", "4"], "hl": ["20", "6"], "cells": [["30 × 20", "?"], ["?", "4 × 6"]], "hi": [[0, 1], [1, 0]]}, {"k": "cards", "items": ["a) 30 × 6 and 4 × 20", "b) Nothing", "c) 34 + 26"], "w": 2}]]]}
  }
 }

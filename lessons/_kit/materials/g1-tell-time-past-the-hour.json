@@ -24,7 +24,7 @@
    "type": "print",
    "print_instead": null,
    "used_in": "lesson",
-   "example": "A geared demo clock with 5-minute labels, pupil clocks, a number line in 5s to 60.",
+   "example": "A geared demo clock with 5-minute labels, student clocks, a number line in 5s to 60.",
    "sources": [
     "Support line (Student sheet note)"
    ]
@@ -177,6 +177,6 @@
    "name": "Timer"
   }
  ],
- "support_line": "A geared demo clock with 5-minute labels, pupil clocks, a number line in 5s to 60.",
+ "support_line": "A geared demo clock with 5-minute labels, student clocks, a number line in 5s to 60.",
  "problems_scanned": 33
 }

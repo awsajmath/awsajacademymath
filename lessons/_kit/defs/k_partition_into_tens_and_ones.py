@@ -96,7 +96,7 @@ finish_warm(L, WARM4, "Touch each apple once; point along a number track; turn y
 L["guide_src"] = "Guide D · WRM Y1 · Spring · Block 3 · Step 5 · Partition into tens and ones"
 L["guide_url"] = "https://drive.google.com/file/d/1zMoCH2bBV6SDQMN_kqMXgyMuND8YGlds/view"
 L["guide"] = guide(
-    one="A 2-digit number splits into its tens and its ones in a part-whole model, and the whole stays the same whichever way round the parts are: “___ is the whole. ___ is a part and ___ is a part.”",
+    one="A 2-digit number splits into its tens and its ones in a part-whole model, and the whole stays the same whichever way around the parts are: “___ is the whole. ___ is a part and ___ is a part.”",
     dnm="partition by VALUE: 35 is 30 and 5, not 3 and 5. Find the whole first: it is not always at the top.",
     model="Base 10 (ten rods and cubes) moved into a part-whole model.",
     avoid="Writing an addition sentence (30 + 5 = 35): not needed yet. “The tens always go on the left.”",
@@ -105,7 +105,7 @@ L["guide"] = guide(
     gate="if a child counts a ten rod as 1 (reads 24 as “two and four”), stop. Count one rod in ones to 10, build 24 again, then go on.",
     vocab=[("partition", "split into parts"), ("tens", "the ten rods"), ("ones", "the single cubes")],
     words=["“How many tens? How many ones? What is the number?”", "“What is the whole? What are the parts?”",
-           "“Is this part 3 or 30? Count the tens in 10s.”", "“Does it matter which way round the parts are?”"],
+           "“Is this part 3 or 30? Count the tens in 10s.”", "“Does it matter which way around the parts are?”"],
     routine="Build it, split it (tens to one part, ones to the other), say the stems, write the parts.",
     route=["Build 47 with base 10 in the whole.", "Say: 4 tens, 7 ones.", "Move the tens to one part: 40. Move the ones to the other part: 7.",
            "Say: “47 is the whole. 40 is a part and 7 is a part.”", "Swap the parts: the whole is still 47. Show the whole at the bottom too.", "We Do 1, partly worked: the tens part of 26, 20, is written; students write the ones part, 6.",
@@ -119,7 +119,7 @@ L["guide"] = guide(
     indep="Check every student's first ★ problem within 2 minutes. Keep rods, cubes and a part-whole mat on the tables. Read each question aloud.",
     skip="Protect: build, partition by value, say the stems. Leave Noor and Rami and the drawing problem (★★★) until value is secure.",
     exits=["35: 30 and 5, 3 tens and 5 ones. Partitions by value.", "4 and 30: the whole is 34. Finds the whole when the parts are swapped."],
-    show="Show a part-whole model with parts 4 and 30. “What is the whole? How do you know?” (34, whichever way round.)",
+    show="Show a part-whole model with parts 4 and 30. “What is the whole? How do you know?” (34, whichever way around.)",
     stems="“There are ___ tens. There are ___ ones. The number is ___.” “___ is the whole. ___ is a part and ___ is a part.”",
     support="Ten rods and cubes, a part-whole mat, ten frames.",
 )
@@ -147,7 +147,7 @@ attach(L, {
           "Point: whole, part, part. Frame: “47 is the whole. 40 is a part and 7 is a part.”", "Build 47 on a part-whole mat and slide the pieces.",
           "Writing 4 and 7. Response: “Count the tens: 10, 20, 30, 40.”", say="“What is the whole? What are the parts?”",
           student="“There are 4 tens. There are 7 ones. 47 is the whole. 40 is a part and 7 is a part.”", tools=[BU(4, 7), PWT(47, 40, 7)]),
-        N("In this problem the parts are 1 and 30.", "The tens part is on the right this time. 30 and 1 make 31: the whole stays the same whichever way round.",
+        N("In this problem the parts are 1 and 30.", "The tens part is on the right this time. 30 and 1 make 31: the whole stays the same whichever way around.",
           ["Find the whole circle.", "Which part is the tens? 30.", "30 and 1 make 31.", "Write 31."],
           "Frame: “31 is the whole.”", "Build 30 and 1 with rods and cubes. Push them together.",
           "Writing 13. Response: “Find the tens part. 30 is 3 tens.”", tools=[BU(3, 1), PWT(31, 1, 30)]),
@@ -241,7 +241,7 @@ add_support(L, {
     "ido": [
         PART(47),
         S(["Put 3 rods in one part and 1 cube in the other.", "Push them together into the whole.", "Count 10, 20, 30, then 31."], ["Draw the model with 1 and 30 in the parts.", "Write 31 in the whole."],
-          "“30 and 1 make 31, whichever way round the parts are.”", [PWT(31, 1, 30), BU(3, 1)]),
+          "“30 and 1 make 31, whichever way around the parts are.”", [PWT(31, 1, 30), BU(3, 1)]),
     ],
     "wedo": [
         S(["Lay 1 rod and 6 cubes.", "Say: 1 ten.", "Count the cubes: 6 ones. The number is 16."], ["Draw 1 rod and 6 squares.", "Write 1 under the rod and 6 under the squares."],
@@ -277,13 +277,13 @@ L["warm4_guides"] = [
     _gd(intro="In this box we find the number after 19.", steps=["Read 17, 18, 19.", "Say the next number.", "Write 20."],
         point="After 19 comes 20: 10 ones make a new ten, so we have 2 tens.", ell="Frame: “After 19 comes 20.”", tier2="Point along a number track.",
         watch="Writing 10 or 110. Response: “Count on: 18, 19, 20.”", tools=[{"k": "numbertrack", "from": 17, "to": 20, "hide": [20]}],
-        support=S(["Lay 1 rod and 9 cubes: 19.", "Add 1 cube: 10 cubes. Snap them into a rod.", "Now 2 rods: 20."], ["Draw a track 17 to 20.", "Ring 19. Hop on 1: 20."],
+        support=S(["Lay 1 rod and 9 cubes: 19.", "Add 1 cube: 10 cubes. Snap them into a rod.", "Now 2 rods: 20."], ["Draw a track 17 to 20.", "Ring 19. Jump on 1: 20."],
                   "“19 and 1 more is 20: 2 tens.”", [BU(1, 9), {"k": "numbertrack", "from": 17, "to": 20, "marker": 19}])),
-    _gd(intro="In this box we name the turn.", steps=["Look at the start arrow.", "Look at where it ends.", "1 quarter of the way round: circle quarter turn."],
-        point="A quarter turn goes 1 quarter of the way round. A half turn faces the other way.", ell="Frame: “It is a quarter turn.”", tier2="Stand up. Turn a quarter turn, then a half turn.",
+    _gd(intro="In this box we name the turn.", steps=["Look at the start arrow.", "Look at where it ends.", "1 quarter of the way around: circle quarter turn."],
+        point="A quarter turn goes 1 quarter of the way around. A half turn faces the other way.", ell="Frame: “It is a quarter turn.”", tier2="Stand up. Turn a quarter turn, then a half turn.",
         watch="Circling half turn. Response: “Does it face the other way?”", tools=[{"k": "turns", "start": "up", "turn": "quarter", "end": True, "hide": True}],
         support=S(["Stand and face the board.", "Turn to face the side wall: a quarter turn.", "Turn again to face the back: that is a half turn."], ["Draw a circle cut into 4.", "Shade 1 quarter: a quarter turn."],
-                  "“A quarter turn is 1 of 4 turns to go all the way round.”", [{"k": "turns", "start": "up", "turn": "quarter"}])),
+                  "“A quarter turn is 1 of 4 turns to go all the way around.”", [{"k": "turns", "start": "up", "turn": "quarter"}])),
     _gd(intro="In this box we add 4 and 3.", steps=["Show 4 fingers.", "Put up 3 more.", "Count all: 7."],
         point="Adding puts 2 parts together: 4 and 3 make 7.", ell="Frame: “4 plus 3 is equal to 7.”", tier2="Count on 3 from 4 with cubes.",
         watch="Writing 1 (takes away). Response: “Plus means put together.”", tools=[{"k": "fingers", "n": 7}, PWT(7, 4, 3)],

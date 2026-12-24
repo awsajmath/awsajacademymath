@@ -152,6 +152,7 @@
      tall     { names, h, ask, lie, order, things }               line them up, look across
      tens     { nums, ask: 'which' | 'claim' | 'many' | 'more' | 'double', is, claim }   numbers as towers of ten
      line     { min, max, n, from, claim, between, names }        a train of cubes along a number line
+     gaps     { s: ['can' | 'cone' | 'sphere' | 'box'], say: [4 steps], pick, eq, why, echo }   a solid cut open and filled with cubes: round sides leave gaps
      solids   { solids: { A: [[2, 1], [1, 0]] }, ask, is, unit, own }   take a solid apart and count its cubes
      pairs    { nums, claim, who }   total { n, v }   groups { sets, ask }   gap { a, b, of }   times { rows, k }
      words    { nums, words, dbl }   part { whole, parts }   sort { row }   count { tower, c, ask }   ends { obj, n, up }
@@ -323,7 +324,7 @@
   });
 
   add('tall', w => {
-    const N = w.names, V = w.h, n = N.length, A = w.ask, C = ['b', 'r', 'g', 'o', 'p'], up = !/short|few|less|small/.test(A), hi = V.indexOf(Math.max(...V)), lo = V.indexOf(Math.min(...V)), win = up ? hi : lo, un = w.unit || 'cubes', nm = i => /^[A-F]$/.test(N[i]) ? N[i] : `the ${N[i]}`;
+    const N = w.names, V = w.h, n = N.length, A = w.ask, C = ['b', 'r', 'g', 'o', 'p'], up = !/short|few|less|small|light/.test(A), hi = V.indexOf(Math.max(...V)), lo = V.indexOf(Math.min(...V)), win = up ? hi : lo, un = w.unit || 'cubes', nm = i => /^[A-F]$/.test(N[i]) ? N[i] : `the ${N[i]}`;
     const ord = V.map((_, i) => i).sort((i, j) => V[i] - V[j]), st = [{ say: `${w.lie ? 'Put cubes under each one' : 'Make each tower with cubes'}: ${ands(V.map((v, i) => `${nm(i)} ${y(v)}`))}. ${w.lie ? 'The ends are level.' : 'The bottoms are level.'}`.replace(/: the /, ': the '), d: { c: 1 } }];
     if (w.order) { ord.forEach((i, k) => st.push({ say: `${k === 0 ? 'The shortest' : k === n - 1 ? 'The tallest' : 'The next one'} has ${o(V[i])} cube${V[i] === 1 ? '' : 's'}. Write ${a(k + 1)}.` + (k === n - 1 ? ` The numbers are ${a(V.map((_, j) => ord.indexOf(j) + 1).join(', '))}.` + end('From short to tall, each tower has more cubes.', `<b>${ands(ord.map(j => String(V[j])))}</b>: short to tall.`) : ''), d: { c: 1, k: k + 1 } })); }
     else if (w.each) { const d0 = V[0] - V[1]; st.push({ say: `Look across from the top of the short tower. ${g(d0)} ${N[0].replace(/s$/, '')} has no partner.`, d: { c: 1, l: 1, m: 1 } }, { say: `Can each ${N[0].replace(/s$/, '')} have a ${N[1].replace(/s$/, '')}? ${a('No')}. ${V[1]} is ${d0} fewer than ${V[0]}.` + end('Count both groups. Spread out does not mean more.', `<b>${V[0]} ${N[0]}</b>, only <b>${V[1]} ${N[1]}</b>.`), d: { c: 1, l: 1, m: 1, ok: 1 } }); }
@@ -370,6 +371,18 @@
       if (d.ok) out.push(ring('r', x(n), yy + 56, Math.min(84, u * .98), 74)); return out; } };
   });
 
+  // a solid cut open and filled with cubes: flat sides fill, round sides leave gaps
+  add('gaps', w => {
+    const L = w.s, n = L.length, OUT = { can: 'M-1 0A1 1 0 1 1 1 0A1 1 0 1 1 -1 0Z', sphere: 'M-1 0A1 1 0 1 1 1 0A1 1 0 1 1 -1 0Z', cone: 'M0 -1L1 1H-1Z', box: 'M-1 -.8H1V.8H-1Z' }, CL = { can: 0, sphere: 0, cone: 0, box: 1 }; if (!L.every(k => OUT[k]) || !w.say || w.say.length !== 4) return null;
+    const sq = k => { const P = []; if (k === 'cone') { const q = .3; for (let r = 0; r < 6; r++) { const c = Math.floor((2 - q * (r + 1)) / q + 1e-6); for (let i = 0; i < c; i++) P.push([(i - (c - 1) / 2) * q, 1 - q * (r + .5), q]); } } else if (k === 'box') { for (let j = 0; j < 4; j++) for (let i = 0; i < 5; i++) P.push([(i - 2) * .4, (j - 1.5) * .4, .4]); } else { const q = .36; for (let j = -3; j < 4; j++) for (let i = -3; i < 4; i++) if (Math.hypot((Math.abs(i) + .5) * q, (Math.abs(j) + .5) * q) <= 1) P.push([i * q, j * q, q]); } return P; };
+    const MU = t => t.replace(/\{([^}]*)\}/g, (_, x) => y(x)).replace(/\|([^|]*)\|/g, (_, x) => o(x)).replace(/~([^~]*)~/g, (_, x) => g(x)).replace(/\[([^\]]*)\]/g, (_, x) => a(x));
+    return { kind: 'fill with cubes', ans: w.ans || null, eq: eqW(w.eq[0], w.eq[1]), steps: w.say.map((t, i) => ({ say: MU(t) + (i === 3 ? end(w.why, w.echo.replace(/\*([^*]+)\*/g, '<b>$1</b>')) : ''), d: { k: i } })), pic(d, X, H) {
+      const out = [], R = Math.min((H - (n > 1 ? 150 : 70)) / 2, n > 1 ? 440 / n : 340), cy = n > 1 ? R + 40 : H / 2; L.forEach((k, i) => { const cx = 1000 * (i + .5) / n, P = OUT[k], G = (f, s) => `<g transform="scale(${R.toFixed(1)})"><path d="${P}" fill="${f}" stroke="${s}" stroke-width="7" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></g>`;
+        out.push({ id: 'f' + i, x: cx, y: cy, g: G(d.k ? '#fff' : '#fff3bf', INK) }); if (d.k > 1 && !CL[k]) out.push({ id: 'gp' + i, x: cx, y: cy, g: G('#8fd6a8', GREEN) });
+        if (d.k) sq(k).forEach((p, j) => out.push(cube(`c${i}_${j}`, cx + p[0] * R, cy + p[1] * R, p[2] * R * .97, 'o')));
+        if (n > 1) out.push(T('n' + i, cx, cy + R + 60, w.names ? w.names[i] : 'ABCD'[i], 60, INK)); if (d.k === 3 && w.pick != null && w.pick === i) out.push(ring('w', cx, cy, 2 * R + 40, 2 * R + 40)); });
+      return out; } };
+  });
   // a solid as heights: rows front first; its cubes back to front, bottom up
   const cells = S => { const o1 = []; for (let r = S.length - 1; r >= 0; r--) S[r].forEach((h, c) => range(h, z => o1.push([c, r, z]))); return o1; };
   const isoC = (q, c) => { const e = q * .42, s = `stroke="${INK}" stroke-width="3" stroke-linejoin="round"`, t = HEX[c] || c; return `<path d="M${-q / 2} ${-q / 2}L${-q / 2 + e} ${-q / 2 - e}H${q / 2 + e}L${q / 2} ${-q / 2}Z" fill="${t}" ${s}/><path d="M${-q / 2} ${-q / 2}L${-q / 2 + e} ${-q / 2 - e}H${q / 2 + e}L${q / 2} ${-q / 2}Z" fill="#fff" fill-opacity=".5"/><path d="M${q / 2} ${-q / 2}L${q / 2 + e} ${-q / 2 - e}V${q / 2 - e}L${q / 2} ${q / 2}Z" fill="${t}" ${s}/><path d="M${q / 2} ${-q / 2}L${q / 2 + e} ${-q / 2 - e}V${q / 2 - e}L${q / 2} ${q / 2}Z" fill="#000" fill-opacity=".18"/><rect x="${-q / 2}" y="${-q / 2}" width="${q}" height="${q}" fill="${t}" ${s}/>`; };
@@ -640,7 +653,7 @@
     if (!moves) svg.querySelectorAll('.dm-it').forEach((el, i) => { const op = +(el.getAttribute('opacity') || 1); go(el, [{ opacity: op }, { opacity: op * 0.25, offset: 0.4 }, { opacity: op }], { delay: Math.min(i, 24) * 60, duration: 420 }); });
     return mq.play();
   }
-  const frameSteps = list => { const T = tries(list); return list.map((x, i) => {
+  const frameSteps = list => { const T = tries(list), Y = window.AwsajTry; if (Y && Y.words) { const q = { steps: list }, V = Y.ptx().toLowerCase().match(/strawberry|mint|lemon|vanilla|chocolate|cat|dog|fish|bird/g), names = V ? [...new Set(V)] : null; list.forEach((x, i) => { if (T[i] || !/dm-a">[A-Za-z]/.test(x.say)) return; try { const w = Y.words(q, i, { names }); if (w && !/<span class="dm-a">/.test(w.ask)) T[i] = w; } catch (e) { /* the automatic boxes */ } }); } return list.map((x, i) => {
     const j = JSON.stringify(x.D), prev = i ? list[i - 1].D : null, t = T[i];
     return { say: x.say, run: S => { S.dm = JSON.parse(j); delete S.cm; }, anim: prev ? ctx => t && t.hand && ctx.tr && ctx.tr.done ? null : morph(ctx, prev, x.D) : null, try: t };
   }); };
@@ -1272,7 +1285,7 @@
     /* two unknowns: a + b = 30, a is 4 more than b */
     { const m = q.match(/([a-z]) \+ ([a-z]) = (\d+)\. ([a-z]) is (\d+) (more|less) than ([a-z])/); if (m && n === 2) { const t = +m[3], d = +m[5], s = (t - d) / 2, b = s + d, big = m[6] === 'more' ? m[4] : m[7], sm = big === m[4] ? m[7] : m[4]; if (top !== b || low !== s || !hit([t - d, s, b])) return null;
       const D = { T: [tower(K.C(b, 0), { b: big }), tower(K.C(s, 1), { b: sm })], line: { j: s, i0: 1, i1: 0 } }; D.ring = { ids: D.T[0].cs.slice(s).map(c => c.id), c: 'g' }; D.more = { t: `${d} more`, c: 'g', up: true }; const D1 = plan2(D, x => { x.T[0].cs = x.T[0].cs.slice(0, s); x.ring = x.more = null; x.note = { t: `${t} − ${d} = ${t - d}` }; }), D2 = plan2(D1, x => { x.note = null; x.T[1].b = `${sm} = ${s}`; });
-      return out('two', dn => `${E.g(m[1])}${E.op('+')}${E.g(m[2])}${is}${E.g(t)}${dn ? W(`${big} = ${b}, ${sm} = ${s}`) : ''}`, [{ say: `${big} and ${sm} make ${Y(t)}. ${big} has ${Y(d)} more than ${sm}.`, D }, { say: `Take the extra ${d} away: ${t} − ${d} = ${Bb(t - d)}. Now the towers are the same.`, D: D1 }, { say: `2 equal towers: ${t - d} ÷ 2 = ${A(s)}. So ${sm} = ${A(s)}.`, D: D2 }, { say: `Put the ${d} back: ${s} + ${d} = ${A(b)}. So ${big} = ${A(b)}.` + fin(`Check: ${b} + ${s} = ${t}.`, `Take off the extra. ${Bb('Halve')}. Put it back.`), D: plan2(D, x => { x.T[0].b = `${big} = ${b}`; x.T[1].b = `${sm} = ${s}`; }) }]); } }
+      return out('two', dn => `${E.g(m[1])}${E.op('+')}${E.g(m[2])}${is}${E.g(t)}${dn ? W(`${big} = ${b}, ${sm} = ${s}`) : ''}`, [{ say: `${big} and ${sm} make ${Y(t)}. ${big} has ${Y(d)} more than ${sm}.`, D }, { say: `Take the extra ${d} away: ${t} − ${d} = ${Bb(t - d)}. Now the towers are the same.`, D: D1 }, { say: `2 equal towers: ${t - d} ÷ 2 = ${A(s)}. So ${sm} = ${A(s)}.`, D: D2 }, { say: `Put the ${d} back: ${s} + ${d} = ${A(b)}. So ${big} = ${A(b)}.` + fin(`With the extra ${d} gone, the 2 towers are the same height. So we can halve.`, `Take off the extra. ${Bb('Halve')}. Put it back.`), D: plan2(D, x => { x.T[0].b = `${big} = ${b}`; x.T[1].b = `${sm} = ${s}`; }) }]); } }
 
     /* k times as long / as many, twice, double */
     { const tw = /times as (?:long|many|tall|much)|\btwice\b|is double the/.test(q); if (tw && n === 2 && low > 0 && top % low === 0 && top > low && top <= 20) { const i = h[0] > h[1] ? 0 : 1, k = top / low, asksK = /is (?:_+ )?times as|is double the/.test(q), saysNo = no && claim; if (!asksK && !hit(top) || asksK && I.exact && !/double/.test(q) && !hit(k)) return null; if (claim && !no) return null; const cN = claim ? +(q.match(/ is (\d+)/) || [])[1] : 0; if (saysNo && (!cN || cN === top)) return null;
@@ -1760,7 +1773,7 @@
           if (w === -2) return ctx.act(() => this.take(ctx, s.tw[f[0]].slice(f[1]).map(c => c.id)));
           const nw = w === s.tw.length; ctx.act(() => { if (this.moveUp(ctx, ref.id, w) === false) return false; if (nw) s.rev['t' + w] = true; }); },
         // a ring round cubes joins them into 1 tower at once (where the first of them is)
-        ring: ids => { const s = ctx.s; ctx.sel = null; if (ids.length < 2) { ctx.toast('Draw a ring round 2 or more cubes to join them'); return ctx.draw(); }
+        ring: ids => { const s = ctx.s; ctx.sel = null; if (ids.length < 2) { ctx.toast('Draw a ring around 2 or more cubes to join them'); return ctx.draw(); }
           ctx.act(() => {
             const ord = s.tw.flat().filter(c => ids.includes(c.id)), to = this.find(s, ord[0].id)[0];
             if (s.tw[to].filter(c => !ids.includes(c.id)).length + ord.length > MAXH) { ctx.toast(`Up to ${MAXH} cubes in a tower`); return false; }

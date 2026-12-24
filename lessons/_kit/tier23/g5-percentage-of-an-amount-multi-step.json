@@ -8,8 +8,8 @@
   "169897d258": "Smaller: half of 60 first, then half of 620.",
   "0477152b23": "Smaller: 10% of 60 first, then 10% of 620.",
   "00bbf8f969": "Give the fact: 10% = 50 is written. Student doubles it.",
-  "a1b48497ea": "Smaller: 20% of 500 first (2 lots of 50). Then 30%.",
-  "4d363928d6": "Give the first step: 10% = 50 is written. Student does 3 lots.",
+  "a1b48497ea": "Smaller: 20% of 500 first (2 groups of 50). Then 30%.",
+  "4d363928d6": "Give the first step: 10% = 50 is written. Student does 3 groups.",
   "9936e00a3c": "Give the first step: 10% of 80 = 8 is written. Student halves it, then adds.",
   "ec534a4c29": "Prerequisite first: 1% of 8,000 = 80. Then take 80 from 8,000.",
   "1e42997c0d": "Smaller: 75% of 40 first (10, then 30). Then 75% of 340.",
@@ -25,6 +25,7 @@
   "1a0e6605cf": "Smaller: 30% of 10 first (3). Then 30% of 90.",
   "9b79a3b7e1": "Give the first step: 50% = 500 is written. Student finds 5% and adds.",
   "4ad4473735": "Act it out: fold 1 part of a 10-part strip in half. Ask, how many halves make the part?",
-  "7a64d102c0": "Fewer: find 20% of 10 only (2 lots of 1). Then ask, what is 10% of 20?"
+  "7a64d102c0": "Fewer: find 20% of 10 only (2 groups of 1). Then ask, what is 10% of 20?",
+  "1615716392": "Fewer: check 8 × 10% and 50% + 30% only. Give 10% = 30 first."
  }
 }

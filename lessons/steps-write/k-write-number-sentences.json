@@ -495,5 +495,24 @@
     ["So look at the whole in the sentence. Circle True or False.", [{"k": "own", "crop": [-6, -42, 318, 124], "marks": [["path", "M4,46 v7 H78 v-7", "r"], ["t", 41.0, 71, "2", "r", 32], ["path", "M108,46 v7 H302 v-7", "k"], ["t", 205.0, 71, "5", "k", 32], ["path", "M4,-4 v-7 H302 v7", "p"], ["t", 153, -26, "7", "p", 32]]}, {"k": "gk", "p": [["eq", "2 + 5 = 8", 40], ["opt", ["True", "False"]]]}]]
    ]
   }
+ },
+ "youdo-5": {
+  "goal": "We find: 2 ways to make 6.",
+  "steps": [
+   "Color some red and the rest yellow.",
+   "Count: 1 red and 5 yellow.",
+   "Now color a new way: 3 red and 3 yellow.",
+   "So 1 + 5 = 6 and 3 + 3 = 6 are 2 ways."
+  ],
+  "why": "We can split 6 in many ways. The whole stays 6.",
+  "say": [
+   "The whole is 6.",
+   "The parts can change.",
+   "3 plus 3 is equal to 6."
+  ],
+  "answer": "Any 2 ways. For example, 1 + 5 = 6 and 3 + 3 = 6.",
+  "note": "Many answers are right: 0 + 6, 1 + 5, 2 + 4, 3 + 3, 4 + 2, 5 + 1, 6 + 0. The colors in the pictures are only one example.",
+  "pic": {"fp": "hmvlgq", "make": [["Take 6 two-color counters.", {"k": "own"}], ["Shake them. Drop them.", {"k": "gk", "p": [["cu", [[1, "r"], [1, "y"], [1, "r"], [1, "y"], [1, "r"], [1, "y"]], {"per": 11, "d": 44}]]}], ["Count the red. Count the yellow. Write the numbers.", {"k": "gk", "p": [["cu", [[1, "r"], [1, "y"], [1, "r"], [1, "y"], [1, "r"], [1, "y"]], {"per": 11, "d": 44}], ["eq", "[?] + [?] = 6", 44]]}], ["Drop them again. Find a new way.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["eq", "[?] + [?] = 6", 44]]}]]], "see": [["Look at the circles. The whole is 6.", {"k": "own"}], ["Color some circles red.", {"k": "gk", "p": [["cu", [[1, "r"], [5, "e"]], {"per": 11, "d": 44}]]}], ["Color the rest yellow.", {"k": "gk", "p": [["cu", [[1, "r"], [5, "y"]], {"per": 11, "d": 44}]]}], ["Count the red. Count the yellow. Write the 2 parts.", {"k": "gk", "p": [["cu", [[1, "r"], [5, "y"]], {"per": 11, "d": 44}], ["eq", "[?] + [?] = 6", 44]]}], ["So color the circles a new way. Write a new sentence.", [{"k": "own", "h": 130}, {"k": "gk", "p": [["eq", "[?] + [?] = 6", 44]]}]]], "write": [{"k": "gk", "p": [["cu", [[1, "r"], [5, "y"]], {"per": 11, "d": 44}]]}, {"k": "gk", "p": [["cu", [[1, "r"], [5, "y"]], {"per": 11, "d": 44}], ["eq", "1 + 5 = [?]", 40]]}, {"k": "gk", "p": [["cu", [[1, "r"], [5, "y"]], {"per": 11, "d": 44}], ["eq", "1 + 5 = [?]", 40], ["cu", [[3, "r"], [3, "y"]], {"per": 11, "d": 44}], ["eq", "3 + 3 = [?]", 40]]}, {"k": "gk", "p": [["cu", [[1, "r"], [5, "y"]], {"per": 11, "d": 44}], ["eq", "{b:1} + {b:5} = 6", 40], ["cu", [[3, "r"], [3, "y"]], {"per": 11, "d": 44}], ["eq", "{b:3} + {b:3} = 6", 40]]}], "first": true},
+  "ask": "Find 2 ways to make 6. // [1] + [5] = 6  [3] + [3] = 6"
  }
 }

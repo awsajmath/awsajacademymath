@@ -1,0 +1,10 @@
+{
+ "id": "G1_Subtract_across_10",
+ "module": "g1_subtract_across_10",
+ "swap": [
+  [
+   "youdo-3",
+   "youdo-4"
+  ]
+ ]
+}

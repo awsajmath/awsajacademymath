@@ -92,7 +92,7 @@ L = dict(
         dict(prompt="Circle the word.", svg=lens([("A", 6), ("B", 4)], kind="cubes", fs=34, h=40),
              work=fr("A is ___ than B.") + choices(["longer", "shorter"]),
              a="A is longer than B. (B is shorter than A.)",
-             notes="Partner A says the first sentence, partner B says it the other way round. “A is longer than B. So B is shorter than A.”"),
+             notes="Partner A says the first sentence, partner B says it the other way around. “A is longer than B. So B is shorter than A.”"),
     ],
     youdo=[
         dict(stars=1, prompt="Circle the taller flower.", svg=tall([("A", "flower", 140), ("B", "flower", 230)]),
@@ -141,7 +141,7 @@ L["guide"] = guide(
     route=["Pen and pencil on one start line: the pen is longer, the pencil is shorter (say it both ways).", "Sara and Mo on one floor: Sara is taller.", "Things that are not lined up: line them up first."],
     ido_watch=["<b>Compares without lining up:</b> “Do they start at the same place? Line them up.”",
                "<b>Says bigger:</b> “Is it lying flat or standing up? Say longer or taller.”"],
-    talk="Partner A says one sentence (A is longer than B). Partner B says it the other way round (B is shorter than A).",
+    talk="Partner A says one sentence (A is longer than B). Partner B says it the other way around (B is shorter than A).",
     wedo_watch=["<b>Trusts the end that sticks out (Tamim):</b> move the ribbon to the start line and look again.",
                 "<b>Uses longer for height:</b> “It stands up. We say taller.”"],
     stuck="Use real objects: put both on the table edge (the start line) and slide a finger to the ends.",
@@ -443,7 +443,7 @@ set_nopencil(L, {
         dict(mode='tap', card='word', prompt='Point to all the words for the elephant.', choices=['short', 'long', 'heavy', 'light', 'large', 'small'], answers=['heavy', 'large', 'long'], correct_when='Points to heavy, large, long', tool={'k': 'sorter', 'items': ['heavy', 'light', 'large', 'small', 'long', 'short'], 'groups': ['fits', 'does not fit']}),
         dict(mode='hold_up', card='word', prompt='Show the longer card or the shorter card.', choices=['longer', 'shorter'], answer='shorter', correct_when='Shows shorter: A is shorter than B. (B is longer than A.)', tool={'k': 'unitmeasure', 'mode': 'length', 'items': [{'name': 'A', 'len': 3, 'color': 'red'}, {'name': 'B', 'len': 5, 'color': 'blue'}], 'unit': 'cubes', 'units': True}),
         dict(mode='point', prompt='Point to the taller one.', correct_when='Points to the tree', tool={'k': 'unitmeasure', 'mode': 'height', 'items': [{'name': 'Ali', 'len': 4, 'color': 'red'}, {'name': 'tree', 'len': 6, 'color': 'blue'}]}),
-        dict(mode='point', prompt='Point to the is that longer.', at=1, correct_when='Points to A. B looks longer, but it starts further along. Lined up, A is longer.', tool={'k': 'unitmeasure', 'mode': 'length', 'items': [{'name': 'A', 'len': 6, 'color': 'red'}, {'name': 'B', 'len': 5, 'color': 'blue'}], 'aligned': False}),
+        dict(mode='point', prompt='Point to the longer one.', at=1, correct_when='Points to A. B looks longer, but it starts further along. Lined up, A is longer.', tool={'k': 'unitmeasure', 'mode': 'length', 'items': [{'name': 'A', 'len': 6, 'color': 'red'}, {'name': 'B', 'len': 5, 'color': 'blue'}], 'aligned': False}),
         dict(mode='build', prompt='Use cubes to show a ribbon that is longer than this ribbon.', correct_when='Builds it: Any ribbon from the start line that goes further than the first one.', tool={'k': 'unitmeasure', 'mode': 'length', 'items': [{'name': 'ribbon', 'len': 5, 'color': 'red'}, {'name': 'my ribbon', 'len': 7, 'color': 'blue'}]}),
     ],
     "exit": [

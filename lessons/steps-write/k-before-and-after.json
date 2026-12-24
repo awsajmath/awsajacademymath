@@ -649,6 +649,43 @@
    "I wake up before school."
   ],
   "answer": "wake up",
-  "keep": [{"k": "own", "marks": []}, {"k": "gk", "p": [["trk", ["?", "school"], {}], ["t", "What comes before school?", "n", 30]]}, {"k": "own", "marks": [["ring", 94, 6, 38, 38]]}, [{"k": "own", "marks": [["ring", -4, -4, 142, 164]], "h": 220, "crop": [-8, -8, 310, 174]}, {"k": "gk", "p": [["trk", ["wake up", "school"], {}]]}]]
+  "keep": [{"k": "own", "marks": []}, {"k": "gk", "p": [["trk", ["?", "school"], {}], ["t", "What comes before school?", "n", 30]]}, {"k": "own", "marks": [["ring", 94, 6, 38, 38]]}, [{"k": "own", "marks": [["ring", -6, -6, 146, 200, "b"]], "h": 210, "crop": [-14, -14, 302, 216]}, {"k": "gk", "p": [["trk", ["wake up", "school"], {"now": 0}], ["t", "First I wake up. Then school.", "n", 26]]}]]
+ },
+ "youdo-8": {
+  "goal": "We decide: do we go to bed before or after school?",
+  "steps": [
+   "Think about one day.",
+   "First we go to school.",
+   "Then, at night, we go to bed.",
+   "So I go to bed after school. Circle after."
+  ],
+  "why": "After means it happens later.",
+  "say": [
+   "First I go to school.",
+   "Then I go to bed.",
+   "I go to bed after school."
+  ],
+  "answer": "I go to bed after school.",
+  "pic": {"fp": "1e5pj5x", "make": [["Act out this card: go to bed.", {"k": "own", "crop": [0, 0, 180, 192]}], ["Act out this card: go to school.", {"k": "own", "crop": [192, 0, 180, 192]}], ["Think of one day. Put the cards in order. Which is first?", [{"k": "own"}, {"k": "gk", "p": [["trk", ["first ?", "next ?"], {}]]}]]], "see": [["Point to each card. Say its name.", {"k": "own", "marks": [["path", "M2,2 h174 v189 h-174 Z", "b"], ["path", "M194,2 h174 v189 h-174 Z", "b"]]}], ["Read the day line: before school, school, after school.", [{"k": "own", "h": 170, "marks": [["path", "M194,2 h174 v189 h-174 Z", "b"]]}, {"k": "gk", "p": [["trk", ["before", "school", "after"], {"now": 1}]]}]], ["Think of one day. Which is first: school or bed?", [{"k": "own", "marks": [["path", "M2,2 h174 v189 h-174 Z", "b"], ["path", "M194,2 h174 v189 h-174 Z", "b"]]}, {"k": "gk", "p": [["trk", ["first ?", "next ?"], {}]]}]], ["So circle the word: before or after.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["t", "I go to bed ? school.", "k", 30], ["opt", ["before", "after"]]]}]]]},
+  "fill": [
+   "after"
+  ]
+ },
+ "youdo-9": {
+  "goal": "We find: when we wake up.",
+  "steps": [
+   "Look at the picture. The sky is light.",
+   "We see the sun. A new day starts.",
+   "In the evening the sky gets dark.",
+   "So we wake up in the morning. Circle morning."
+  ],
+  "why": "The morning is the first part of the day.",
+  "say": [
+   "The sky is light.",
+   "I see the sun.",
+   "I wake up in the morning."
+  ],
+  "answer": "We wake up in the morning.",
+  "pic": {"fp": "l1xox4", "make": [["Act out: wake up.", {"k": "own"}], ["What do you see in the sky then?", {"k": "own", "marks": [["ring", 112, 8, 46, 42]]}], ["Put the picture by one of these words.", [{"k": "own"}, {"k": "gk", "p": [["trk", ["morning", "afternoon", "evening"], {}]]}]]], "see": [["Point to the picture. Say its name.", {"k": "own"}], ["Look at the sky. Is it light or dark?", {"k": "own", "marks": [["ring", 112, 8, 46, 42]]}], ["Read the 3 words. When does the day start?", [{"k": "own", "marks": [["ring", 112, 8, 46, 42]]}, {"k": "gk", "p": [["tbl", [["morning", "The sun comes up."], ["afternoon", "The sun is high."], ["evening", "The sky gets dark."]]]]}]], ["So circle the word for wake up.", [{"k": "own"}, {"k": "gk", "p": [["opt", ["morning", "afternoon", "evening"]]]}]]]}
  }
 }

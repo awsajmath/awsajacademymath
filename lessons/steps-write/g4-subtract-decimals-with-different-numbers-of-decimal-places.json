@@ -49,16 +49,17 @@
  "warm-2": {
   "goal": "We find: 367 rounded to the nearest 10.",
   "steps": [
-   "367 is between 360 and 370.",
-   "Mark halfway: 365.",
-   "367 is after halfway.",
-   "367 is nearer 370 than 360.",
+   "Circle the tens digit: 6.",
+   "Underline its neighbor: 7. The neighbor decides.",
+   "Look at 7. Is it 4 or less, or 5 or more? || 7 is 5 or more. Up the score.",
+   "6 tens and 1 more is how many? || 7 tens.",
+   "The digit to the right of the tens becomes 0.",
    "So 367 rounds to 370."
   ],
   "why": "367 is after halfway, 365, so it is nearer 370.",
   "say": [
-   "367 is between 360 and 370.",
-   "It is after halfway.",
+   "7 is 5 or more.",
+   "Up the score.",
    "367 rounds to 370."
   ],
   "answer": "367 rounds to 370."
@@ -320,7 +321,7 @@
   "pic": {
    "fp": "1mgx9o3",
    "see": [
-    ["The minute hand goes all the way round once. That is 1 hour: 60 minutes.", {"k": "clock", "times": ["8:00", "9:00"], "names": ["start", "1 hour later"]}],
+    ["The minute hand goes all the way around once. That is 1 hour: 60 minutes.", {"k": "clock", "times": ["8:00", "9:00"], "names": ["start", "1 hour later"]}],
     ["Draw a bar for 2 hours. Each hour is 60 minutes.", {"k": "bar", "rows": [{"lab": "", "top": "2 hours", "n": [2, 60, "60 min", "o"]}]}],
     ["So add the 2 parts. Write how many minutes.", {"k": "bar", "rows": [{"top": "?", "n": [2, 60, "60 min", "o"]}]}]
    ]

@@ -23,6 +23,7 @@
   "c6c583017f": "Choice of 2: show only b) 383 and a) 373. Do 378 + 2 = 380 first.",
   "5f76f8dd20": "Fewer: show only a) 45 + 7 and b) 62 + 3. Ask, do the ones make 10 or more?",
   "e3c1a4ee17": "Smaller: 45 + 9 first (45 + 5 = 50, then 4 more). Then 845 + 9. Ask, did the hundreds change?",
-  "ead9fc66e3": "Fewer: check 254 + 6 only. Give the fact: 4 + 6 = 10."
+  "ead9fc66e3": "Fewer: check 254 + 6 only. Give the fact: 4 + 6 = 10.",
+  "ceb8e14cfe": "Prerequisite first: 7 + 8 = 15, a new ten. Then 467 + 8. Ask, did the tens change?"
  }
 }

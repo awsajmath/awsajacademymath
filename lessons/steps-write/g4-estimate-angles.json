@@ -16,16 +16,17 @@
  "warm-2": {
   "goal": "We find: 682 rounded to the nearest 100.",
   "steps": [
-   "682 is between 600 and 700.",
-   "Mark halfway: 650.",
-   "682 is after halfway.",
-   "682 is nearer 700 than 600.",
+   "Circle the hundreds digit: 6.",
+   "Underline its neighbor: 8. The neighbor decides.",
+   "Look at 8. Is it 4 or less, or 5 or more? || 8 is 5 or more. Up the score.",
+   "6 hundreds and 1 more is how many? || 7 hundreds.",
+   "Every digit to the right of the hundreds becomes 0.",
    "So 682 rounds to 700."
   ],
   "why": "682 is after halfway, 650, so it is nearer 700.",
   "say": [
-   "682 is between 600 and 700.",
-   "It is after halfway.",
+   "8 is 5 or more.",
+   "Up the score.",
    "682 rounds to 700."
   ],
   "answer": "682 rounds to 700."
@@ -229,7 +230,8 @@
     {"k": "frac", "items": [[1, 2, "1/2"], [0, 6, "?/6"]]},
     [{"k": "frac", "items": [[1, 2, "1/2"], [3, 6, "3/6", "b"]]}, {"k": "cards", "items": ["2/6", "3/6", "4/6"], "now": [1]}]
    ]
-  }
+  },
+  "mid": {"2": ["3"]}
  },
  "ido-0": {
   "goal": "We find: the best estimate for the angle.",
@@ -566,6 +568,14 @@
    "About 140°."
   ],
   "answer": "140°",
-  "keep": [{"k": "own"}, [{"k": "own", "h": 140}, {"k": "angle", "parts": [[90, "90°", "g"]]}], [{"k": "own", "h": 140}, {"k": "angle", "parts": [[90, "90°", "g"], [50, "", "y"]]}], [{"k": "own", "h": 140}, {"k": "gk", "p": [["opt", ["40°", "90°", ["140°", "now"]], {"per": 3}]]}]]
+  "keep": [{"k": "own"}, [{"k": "own", "h": 140}, {"k": "angle", "parts": [[90, "90°", "g"]]}], [{"k": "own", "h": 140}, {"k": "angle", "parts": [[90, "90°", "g"], [50, "", "y"]]}], [{"k": "own", "h": 140}, {"k": "gk", "p": [["opt", ["40°", "90°", ["140°", "now"]], {"per": 3}]]}]],
+  "pic": {"fp": "oyr4rx", "make": [
+    ["Take a paper corner. It is a right angle: 90°.", {"k": "shape", "shapes": [{"p": [[0, 0], [4, 0], [4, 3], [0, 3]], "right": [0], "in": "paper corner: 90°", "c": "y"}]}],
+    ["Put the paper corner on the angle. Is the angle wider?", {"k": "own", "marks": [["fill", 136.9, 40.400000000000006, 78, 78, "y"], ["path", "M136.9 118.4h78v-78h-78Z", "y"]], "crop": [-10, -6, 330, 150]}],
+    ["Put half a corner next to it. 90° and 45° make 135°. Is it close?", {"k": "own", "marks": [["fill", 136.9, 40.400000000000006, 78, 78, "y"], ["path", "M136.9 118.4h78v-78h-78Z", "y"], ["path", "M136.9 118.4V40.400000000000006H58.900000000000006Z", "y"]], "crop": [-10, -6, 330, 150]}]], "see": [
+    ["Look at the angle. How far does it open?", {"k": "own"}],
+    ["Draw a 90° line. Does the angle open less or more than 90°?", {"k": "own", "marks": [["line", 136.9, 118.4, 136.9, 12, "b"], ["t", 162.9, 18, "90°", "b", 24]], "crop": [-10, -6, 330, 150]}],
+    ["The red line is at 40°. Does our angle stop there?", {"k": "own", "marks": [["line", 136.9, 118.4, 136.9, 12, "b"], ["t", 162.9, 18, "90°", "b", 24], ["line", 136.9, 118.4, 236.5, 34.8, "r"], ["t", 256, 28, "40°", "r", 24]], "crop": [-10, -6, 330, 150]}],
+    ["So circle the choice that fits. Our angle opens more than 90°.", [{"k": "own", "marks": [["line", 136.9, 118.4, 136.9, 12, "b"], ["t", 162.9, 18, "90°", "b", 24]], "crop": [-10, -6, 330, 150], "h": 230}, {"k": "cards", "items": ["a) 40°", "b) 90°", "c) 140°"]}]]]}
  }
 }

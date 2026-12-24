@@ -112,20 +112,27 @@
   "answer": "Yes. 5 × 4 = 20 and 10 × 4 = 40: double."
  },
  "youdo-2": {
-  "goal": "We decide: even or odd for 3 facts.",
+  "goal": "We find: the missing numbers in the 9 column.",
   "steps": [
-   "3 × 7: both factors are odd. The product is odd.",
-   "4 × 7: 4 is even. The product is even.",
-   "2 × 9: 2 is even. The product is even.",
-   "So 3 × 7 is odd, 4 × 7 is even and 2 × 9 is even."
+   "36 + 9 = 45.",
+   "45 + 9 = 54.",
+   "54 + 9 = 63.",
+   "The ones digits are 6, 5, 4, 3.",
+   "So the missing numbers are 45, 54 and 63. The ones go down by 1."
   ],
-  "why": "3 × 7 = 21, 4 × 7 = 28 and 2 × 9 = 18.",
+  "why": "Adding 9 is adding 1 ten and taking away 1 one.",
   "say": [
-   "3 × 7 is odd.",
-   "4 × 7 is even.",
-   "2 × 9 is even."
+   "Add 10, take away 1.",
+   "45, 54, 63.",
+   "The ones go down by 1."
   ],
-  "answer": "Odd, even, even."
+  "answer": "The missing numbers are 45, 54 and 63. The ones go down by 1.",
+  "pic": {"fp": "1xo3vpy", "make": [["Put down 4 cups of 9. That is 36. Add 1 more cup. How do we find the new total?", {"k": "grp", "n": 5, "as": "txt", "each": 1, "t": "9", "names": ["", "", "", "36", "?"]}], ["Make 36 with counters. 9 is 1 less than 10.", {"k": "pv", "cols": "T O", "cnt": [{"T": 3, "O": 6}]}], ["Put 1 more ten. That adds 10, not 9. It is 1 too many. What must you take away?", {"k": "pv", "cols": "T O", "cnt": [{"T": 4, "O": 6}], "add": {"T": 1}}], ["Take away 1 one. Write the new total. Then add 2 more cups of 9 the same way.", {"k": "grp", "n": 7, "as": "txt", "each": 1, "t": "9", "names": ["", "", "", "36", "?", "?", "?"]}]], "see": [["Find the 9 column. It starts at 36. 3 boxes are empty.", {"k": "own", "marks": [["ring", 264, 136, 56, 56], ["ring", 264, 200, 56, 56], ["ring", 264, 264, 56, 56]]}], ["Each row down adds 9. First add 10. 36 + 10 = ?", [{"k": "own", "marks": [["ring", 264, 136, 56, 56]], "h": 170}, {"k": "open", "stops": ["36", "?"], "jumps": [[0, 1, "+ 10"]]}]], ["36 + 10 = 46. That is 1 too many. Take 1 back.", [{"k": "own", "marks": [["ring", 264, 136, 56, 56]], "h": 170}, {"k": "open", "stops": ["36", "?", "46"], "jumps": [[0, 2, "+ 10"], [2, 1, "− 1", "b"]], "at": [0, 8, 10]}]], ["Do the same for the next 2 boxes. Add 9 each time.", [{"k": "own", "marks": [["ring", 264, 200, 56, 56], ["ring", 264, 264, 56, 56]], "h": 170}, {"k": "line", "lo": 27, "hi": 72, "step": 9, "ask": [45, 54, 63], "jumps": [[36, 45, "+ 9"], [45, 54, "+ 9"], [54, 63, "+ 9"]]}]], ["So write the 3 numbers. Look at the ones digits. Write up or down.", [{"k": "own", "marks": [["ring", 264, 136, 56, 56], ["ring", 264, 200, 56, 56], ["ring", 264, 264, 56, 56]]}, {"k": "cards", "items": ["up", "down"]}]]]},
+  "box": [
+   "45",
+   "54",
+   "63"
+  ]
  },
  "youdo-5": {
   "goal": "We decide: is 7 × 9 even or odd?",
@@ -179,7 +186,7 @@
   "steps": [
    "Add the tens: 40 + 30 = 70.",
    "Add the ones: 6 + 7 = 13.",
-   "Put them together: 70 + 13 = 83.",
+   "Put them together: 70 + 13.",
    "So 46 + 37 = 83."
   ],
   "why": "Add tens to tens and ones to ones.",
@@ -187,7 +194,8 @@
    "Add the tens.",
    "46 + 37 = 83."
   ],
-  "answer": "46 + 37 = 83."
+  "answer": "46 + 37 = 83.",
+  "keep": [{"k": "gk", "p": [["pv", ["Tens", "Ones"], [["4", "6"], ["3", "7"]], {"names": [" ", "+"], "hl": 0}], ["eq", "40 + 30 = {b:70}", 36]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["4", "6"], ["3", "7"]], {"names": [" ", "+"], "hl": 1}], ["eq", "6 + 7 = {b:13}", 36]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["4", "6"], ["3", "7"]], {"names": [" ", "+"], "hl": [0, 1]}], ["eq", "70 + 13 = [?]", 36]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["4", "6"], ["3", "7"], ["8", "3"]], {"names": [" ", "+", "="]}], ["eq", "46 + 37 = {b:83}", 36]]}]
  },
  "pre-0": {
   "goal": "We find: 4 more than 12.",
@@ -403,38 +411,20 @@
   "fill": ["0"]
  },
  "youdo-3": {
-  "goal": "We find: the missing numbers in the 9 column.",
+  "goal": "We decide: even or odd for 3 facts.",
   "steps": [
-   "36 + 9 = 45.",
-   "45 + 9 = 54.",
-   "54 + 9 = 63.",
-   "The ones digits are 6, 5, 4, 3.",
-   "So the missing numbers are 45, 54 and 63. The ones go down by 1."
+   "3 × 7: both factors are odd. The product is odd.",
+   "4 × 7: 4 is even. The product is even.",
+   "2 × 9: 2 is even. The product is even.",
+   "So 3 × 7 is odd, 4 × 7 is even and 2 × 9 is even."
   ],
-  "why": "Adding 9 is adding 1 ten and taking away 1 one.",
+  "why": "3 × 7 = 21, 4 × 7 = 28 and 2 × 9 = 18.",
   "say": [
-   "Add 10, take away 1.",
-   "45, 54, 63.",
-   "The ones go down by 1."
+   "3 × 7 is odd.",
+   "4 × 7 is even.",
+   "2 × 9 is even."
   ],
-  "answer": "The missing numbers are 45, 54 and 63. The ones go down by 1.",
-  "pic": {
-   "fp": "1xo3vpy",
-   "make": [
-    ["Put down 4 cups of 9. That is 36. Add 1 more cup. How do we find the new total?", {"k": "grp", "n": 5, "as": "txt", "each": 1, "t": "9", "names": ["", "", "", "36", "?"]}],
-    ["Make 36 with counters. 9 is 1 less than 10.", {"k": "pv", "cols": "T O", "cnt": [{"T": 3, "O": 6}]}],
-    ["Put 1 more ten. That adds 10, not 9. It is 1 too many. What must you take away?", {"k": "pv", "cols": "T O", "cnt": [{"T": 4, "O": 6}], "add": {"T": 1}}],
-    ["Take away 1 one. Write the new total. Then add 2 more cups of 9 the same way.", {"k": "grp", "n": 7, "as": "txt", "each": 1, "t": "9", "names": ["", "", "", "36", "?", "?", "?"]}]
-   ],
-   "see": [
-    ["Find the 9 column. It starts at 36. 3 boxes are empty.", {"k": "own", "marks": [["ring", 264, 136, 56, 56], ["ring", 264, 200, 56, 56], ["ring", 264, 264, 56, 56]]}],
-    ["Each row down adds 9. First add 10. 36 + 10 = ?", [{"k": "own", "marks": [["ring", 264, 136, 56, 56]], "h": 170}, {"k": "open", "stops": ["36", "?"], "jumps": [[0, 1, "+ 10"]]}]],
-    ["36 + 10 = 46. That is 1 too many. Take 1 back.", [{"k": "own", "marks": [["ring", 264, 136, 56, 56]], "h": 170}, {"k": "open", "stops": ["36", "?", "46"], "jumps": [[0, 2, "+ 10"], [2, 1, "− 1", "b"]], "at": [0, 8, 10]}]],
-    ["Do the same for the next 2 boxes. Add 9 each time.", [{"k": "own", "marks": [["ring", 264, 200, 56, 56], ["ring", 264, 264, 56, 56]], "h": 170}, {"k": "line", "lo": 27, "hi": 72, "step": 9, "ask": [45, 54, 63], "jumps": [[36, 45, "+ 9"], [45, 54, "+ 9"], [54, 63, "+ 9"]]}]],
-    ["So write the 3 numbers. Look at the ones digits. Write up or down.", [{"k": "own", "marks": [["ring", 264, 136, 56, 56], ["ring", 264, 200, 56, 56], ["ring", 264, 264, 56, 56]]}, {"k": "cards", "items": ["up", "down"]}]]
-   ]
-  },
-  "box": ["45", "54", "63"]
+  "answer": "Odd, even, even."
  },
  "youdo-6": {
   "goal": "We decide: is the 6 column double the 3 column?",
@@ -562,6 +552,15 @@
    "16 + 4 = 20."
   ],
   "answer": "The missing numbers are 16 and 20.",
-  "keep": [{"k": "own", "marks": [["ring", 136, 48, 44, 44], ["ring", 136, 92, 44, 44]]}, {"k": "own", "marks": [["ring", 136, 92, 44, 44], ["t", 158, 158, "16", "b", 50]]}, {"k": "own", "marks": [["ring", 136, 136, 44, 44], ["t", 158, 158, "16", "b", 50], ["t", 158, 202, "20", "b", 50]]}, {"k": "own", "marks": [["ring", 136, 136, 44, 88], ["t", 158, 158, "16", "b", 50], ["t", 158, 202, "20", "b", 50]]}]
+  "keep": [{"k": "own", "marks": [["ring", 136, 48, 44, 44], ["ring", 136, 92, 44, 44]]}, {"k": "own", "marks": [["ring", 136, 92, 44, 44], ["t", 158, 158, "16", "b", 50]]}, {"k": "own", "marks": [["ring", 136, 136, 44, 44], ["t", 158, 158, "16", "b", 50], ["t", 158, 202, "20", "b", 50]]}, {"k": "own", "marks": [["ring", 136, 136, 44, 88], ["t", 158, 158, "16", "b", 50], ["t", 158, 202, "20", "b", 50]]}],
+  "pic": {"fp": "1eu6lsy", "make": [
+    ["Build 3 towers of 4 cubes. 3 × 4 = 12.", [{"k": "arr", "r": 4, "c": 3, "as": "cube", "cuts": [1, 2], "top": "12"}, {"k": "eq", "rows": ["3 × 4 = 12"]}]],
+    ["Add 1 more tower of 4. How many cubes now?", [{"k": "arr", "r": 4, "c": 4, "as": "cube", "cuts": [1, 2, 3], "top": "?"}, {"k": "eq", "rows": ["12 + 4 = ?"]}]],
+    ["Add 1 more tower of 4. Count on 4 again. How many now?", [{"k": "arr", "r": 4, "c": 5, "as": "cube", "cuts": [1, 2, 3, 4], "top": "?"}, {"k": "eq", "rows": ["? + 4 = ?"]}]]], "see": [
+    ["Look down the 4 column. Two numbers are missing.", {"k": "own", "marks": [["path", "M136 4h44v220h-44Z", "r"]]}],
+    ["Read down: 8, then 12. How many more is each row?", [{"k": "own", "marks": [["ring", 136, 48, 44, 44], ["ring", 136, 92, 44, 44]], "h": 230}, {"k": "eq", "rows": ["8 + ? = 12"]}]],
+    ["Each row adds 4. Jump 4 from 12. Where do you land?", [{"k": "own", "marks": [["ring", 136, 92, 44, 44], ["t", 158, 158, "?", "r", 34]], "h": 230}, {"k": "line", "lo": 4, "hi": 24, "step": 4, "ask": [16], "hide": [20], "jumps": [[8, 12, "+ 4"], [12, 16, "+ 4"]]}]],
+    ["Jump 4 more for the next row. Where do you land?", [{"k": "own", "marks": [["ring", 136, 136, 44, 44], ["t", 158, 158, "?", "r", 34], ["t", 158, 202, "?", "r", 34]], "h": 230}, {"k": "line", "lo": 4, "hi": 24, "step": 4, "ask": [16, 20], "jumps": [[8, 12, "+ 4"], [12, 16, "+ 4"], [16, 20, "+ 4"]]}]],
+    ["So write the 2 numbers you land on.", {"k": "own", "marks": [["t", 158, 158, "?", "r", 34], ["t", 158, 202, "?", "r", 34]]}]]}
  }
 }

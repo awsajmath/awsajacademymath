@@ -11,7 +11,7 @@ const CASES = [
   // a note in brackets is not the answer (23 Dec): "7 (halfway between 6 and 8)" is 7, "about 41 (accept 41 or 42)" is 41
   ["numberline", "read", "g2-interpret-bar-charts:wedo-2", ["7"]],
   // below zero the answer keeps its sign (23 Dec)
-  ["numberline", "read", "g4-understand-negative-numbers:youdo-1", ["−3"]],
+  ["numberline", "read", "g4-understand-negative-numbers:youdo-4", ["−3"]],
   ["numberline", "read", "g4-understand-negative-numbers:wedo-0", ["−7"]],
   ["numberline", "read", "g4-count-through-zero-in-1s:youdo-3", ["−10", "−11"]],
   ["numberline", "read", "g1-interpret-pictograms-2-5-and-10:ido-0", ["8"]],
@@ -153,7 +153,7 @@ function sums(t) {
 (async () => {
   const b = await chromium.launch(), cx = await b.newContext({ viewport: { width: W, height: H } });
   await cx.addInitScript(() => { try { localStorage.clear(); sessionStorage.clear(); } catch (e) { /* */ } localStorage.setItem('awsajPlayer:layout', 'aplus'); localStorage.setItem('awsajPlayer:toolTips', '0'); });
-  const p = await cx.newPage(); const errs = []; p.on('pageerror', e => errs.push(String(e)));
+  const p = await cx.newPage(); await p.addInitScript(() => { window.AWSAJ_ASK_OFF = true; }); const errs = []; p.on('pageerror', e => errs.push(String(e)));
   await p.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.fulfill({ status: 204, body: '' }));
   for (const [tool, kind, at, want] of CASES) {
     const [lesson, prob] = at.split(':'), nm = `${tool} ${kind} ${at}`;

@@ -429,12 +429,12 @@ L["warm4_guides"] = [
         point="A triangle has 3 straight sides and 3 corners.", ell="Frame: “This is a triangle. It has 3 sides.”",
         tier2="Trace each shape with a finger. Count the sides.", watch="Circling the square. Response: “Count the sides: 3 or 4?”",
         tools=[{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "hideNames": True}],
-        support=S(["Hold a square, a triangle and a circle block.", "Run a finger round each. Count the sides."], ["Draw a triangle.", "Number its 3 sides."],
+        support=S(["Hold a square, a triangle and a circle block.", "Run a finger around each. Count the sides."], ["Draw a triangle.", "Number its 3 sides."],
                   "“3 sides, 3 corners: a triangle.”", [{"k": "shapes2d", "shapes": ["square", "triangle", "circle"], "show": ["sides"]}])),
     _gd(intro="In this box we find 1 more than 15.", steps=["Find 15 on the track.", "Step on 1 box.", "Write 16."],
         point="1 more is the next number when we count: 15, 16.", ell="Frame: “1 more than 15 is 16.”", tier2="Count on along a number track from 15.",
         watch="Writing 14. Response: “More is bigger. Step on, not back.”", tools=[{"k": "numbertrack", "from": 12, "to": 18, "marker": 15, "hide": [16]}],
-        support=S(["Fill a ten frame (10) and put 5 more counters: 15.", "Add 1 more counter.", "Count on: 16."], ["Draw a track 12 to 18.", "Ring 15. Hop on 1: 16."],
+        support=S(["Fill a ten frame (10) and put 5 more counters: 15.", "Add 1 more counter.", "Count on: 16."], ["Draw a track 12 to 18.", "Ring 15. Jump on 1: 16."],
                   "“1 more makes the next number: 16.”", [{"k": "tenframe", "count": 10, "count2": 6}, {"k": "numbertrack", "from": 12, "to": 18, "marker": 15}])),
     _gd(intro="In this box we add 4 and 2.", steps=["Show 4 fingers.", "Put up 2 more.", "Count all: 6."],
         point="Adding puts 2 parts together: 4 and 2 make 6.", ell="Frame: “4 plus 2 is equal to 6.”", tier2="Put 4 and 2 counters on a ten frame.",
@@ -448,7 +448,7 @@ L["enrichment"] = "Beyond the Kindergarten CCSS: Measuring with length units (cu
 
 # ---------- best tools (27 Nov; handoff/team/BESTTOOLS.md): each problem's 2-3 best tools, best first ----------
 # Measure with units (cubes or clips laid end to end, no gaps, from the start) first; then a real cube train of that
-# length; then the hops of one unit on a number line (each cube is one hop: the bridge to a ruler later).
+# length; then the jumps of one unit on a number line (each cube is one jump: the bridge to a ruler later).
 from lessons import set_best, set_support_tools  # noqa: E402
 UM = lambda n, name, color, unit="cubes", **k: dict({"k": "unitmeasure", "mode": "length", "unit": unit, "units": True, "items": [{"name": name, "len": n, "color": color}]}, **k)
 UM2 = lambda a, na, ca, b, nb, cb, unit="cubes": {"k": "unitmeasure", "mode": "length", "unit": unit, "units": True, "items": [{"name": na, "len": a, "color": ca}, {"name": nb, "len": b, "color": cb}]}

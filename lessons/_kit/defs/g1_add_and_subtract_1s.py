@@ -1,7 +1,7 @@
 """Grade 1 · Add and subtract 1s (G1 W03, support block).
 Sources: WRM Y2 Autumn Block 2 (Addition and subtraction) Step 5 and its Guide D teaching guide (Curriculum Hub).
 Adding or subtracting a few 1s changes only the ones digit; the tens stay the same (no crossing a ten). Models: base 10
-(add yellow ones cubes, cross ones out), number track and number line hops (+1 each hop, then one jump), a known fact
+(add yellow ones cubes, cross ones out), number track and number line jumps (+1 each jump, then one jump), a known fact
 (3 + 5 = 8, so 83 + 5 = 88). Count on from the bigger number. CCSS test types added (gaps_by_lesson): "Start at ___.
 Count on / back ___. Where do you end?" on a 0 to 20 number line (1.OA.C.5), column (vertical) + and −, multiple choice,
 True / False. Year build yb75."""
@@ -40,8 +40,8 @@ L = dict(
         stem="1 more than ___ is ___. 1 less than ___ is ___.",
     ),
     ido=[
-        dict(wide=True, prompt="Add 2 ones. Hop 1 each time.", svg=hop(30, 40, 35, 1, 2, w=640), work=fr("35 + 2 = {B}"), a="37",
-             notes="Start at 35. Hop 1: 36. Hop 1: 37. The tens stay 3. Only the ones change: 5 ones, then 7 ones."),
+        dict(wide=True, prompt="Add 2 ones. Jump 1 each time.", svg=hop(30, 40, 35, 1, 2, w=640), work=fr("35 + 2 = {B}"), a="37",
+             notes="Start at 35. Jump 1: 36. Jump 1: 37. The tens stay 3. Only the ones change: 5 ones, then 7 ones."),
         dict(prompt="Add 4 ones.", svg=b10t(65, add=4, s=20), work=fr("65 + 4 = {B}"), a="69",
              notes="6 tens and 5 ones. Add 4 yellow ones: 9 ones. Still 6 tens: 69."),
         dict(prompt="Take away 3 ones.", svg=b10t(38, take=3, s=20), work=fr("38 − 3 = {B}"), a="35",
@@ -78,22 +78,22 @@ L["guide_url"] = "https://drive.google.com/file/d/15KY9TuSuBJAPGHtsxH2lkb9JMu9K-
 L["guide"] = guide(
     one="Adding or subtracting a few 1s changes only the ones digit; the tens stay the same: “1 more than ___ is ___.” “1 less than ___ is ___.”",
     dnm="only the ones change, the tens stay (23 + 1 = 24, not 33). Count on from the bigger number (2 + 47: start at 47).",
-    model="Base 10 (add yellow ones cubes, cross ones out), then number track and number line hops, then column + and −.",
+    model="Base 10 (add yellow ones cubes, cross ones out), then number track and number line jumps, then column + and −.",
     avoid="Numbers that cross a ten (29 + 1): a later step.",
     strands=["add (fluency)", "subtract (fluency)", "shape (last term)", "counting (last week)"],
     checks=["3 tens 4 ones is 34.", "1 more than 25 is 26.", "1 less than 38 is 37."],
     gate="if children cannot name the tens digit and the ones digit, stop: build 25 in base 10, add 1 ones cube, name the column that changed.",
     vocab=[("ones", "the right digit"), ("tens", "the left digit"), ("count on", "start at the bigger number and count up")],
     words=["“Which digit is the ones? Which is the tens?”", "“Add 1 ones cube. Which column changed?”",
-           "“To add 3 ones, how many times do you hop 1?”", "“Can you count on instead of counting all?”"],
+           "“To add 3 ones, how many times do you jump 1?”", "“Can you count on instead of counting all?”"],
     routine="Build it, change the ones, say the stem, write it.",
     route=["Name tens and ones in base 10.", "Add or take 1 ones cube; say which column changed.", "Say the stem.",
-           "Show the same on a number track (hops of 1).", "Add 2, 3, 4 in one jump (count on).", "Use a known fact: 3 + 5 = 8, so 83 + 5 = 88.",
+           "Show the same on a number track (jumps of 1).", "Add 2, 3, 4 in one jump (count on).", "Use a known fact: 3 + 5 = 8, so 83 + 5 = 88.",
            "Count on and back on a 0 to 20 number line (start at ___, count ___)."],
     ido_watch=["<b>Changes the tens (35 + 2 = 55):</b> “Which column did the cubes go in?”", "<b>Counts all from 1:</b> “Start at 65. Count on.”"],
     talk="Partner A builds a number in base 10. Partner B adds or takes 1 ones cube and says the stem. Swap.",
-    wedo_watch=["<b>Counts back 13 and ends at 7:</b> “Count the hops, not the start number.”", "<b>Writes 33 for Tariq:</b> “Did we add a ten or a one?”"],
-    stuck="Give base 10 and a number track. Hop 1 at a time before the one-jump method.",
+    wedo_watch=["<b>Counts back 13 and ends at 7:</b> “Count the jumps, not the start number.”", "<b>Writes 33 for Tariq:</b> “Did we add a ten or a one?”"],
+    stuck="Give base 10 and a number track. Jump 1 at a time before the one-jump method.",
     indep="Check every student's first ★ problem within 2 minutes. Base 10 and number tracks on the tables.",
     skip="Protect: add and subtract ones with base 10 (★). Leave the Explain item until counting on is secure.",
     exits=["39 and 72. Shows: changes only the ones.", "13. Shows: counts back on a number line."],
@@ -119,9 +119,9 @@ attach(L, {
           "Take 1 ones cube away.", "Writing 39. Response: “Less: step back.”", tools=[NT_T(30, 40)]),
     ],
     "ido": [
-        N("In this problem we hop to add 2 ones.", "Each hop adds 1: 35, 36, 37. The tens stay 3.", ["Start at 35.", "Hop 1: 36.", "Hop 1: 37."],
-          "Frame: “35 + 2 = 37.”", "Hop a finger on a number track.", "Counting 35 as a hop (36). Response: “Start on 35. Count the hops.”",
-          say="“To add 2 ones, I hop 1 two times.”", tools=[NL_T(30, 40, 1)]),
+        N("In this problem we jump to add 2 ones.", "Each jump adds 1: 35, 36, 37. The tens stay 3.", ["Start at 35.", "Jump 1: 36.", "Jump 1: 37."],
+          "Frame: “35 + 2 = 37.”", "Jump a finger on a number track.", "Counting 35 as a jump (36). Response: “Start on 35. Count the jumps.”",
+          say="“To add 2 ones, I jump 1 two times.”", tools=[NL_T(30, 40, 1)]),
         N("In this problem we add ones cubes.", "5 ones and 4 more ones make 9 ones. The 6 tens stay: 69.", ["Build 65.", "Add 4 ones.", "Count the ones: 9."],
           "Frame: “65 + 4 = 69.”", "Real base 10.", "Writing 105 (adds 4 tens). Response: “The new cubes are ones.”", tools=[B10_T(69)]),
         N("In this problem we take ones away.", "8 ones, take 3: 5 ones. The 3 tens stay: 35.", ["Build 38.", "Cross out 3 ones.", "Count: 35."],
@@ -130,9 +130,9 @@ attach(L, {
     "wedo": [
         N("In this problem we use a known fact.", "3 + 5 = 8 ones, so 83 + 5 = 88 and 53 + 5 = 58: the tens stay.", ["3 + 5 = 8.", "Keep the tens.", "Write 88 and 58."],
           "Frame: “3 + 5 = 8, so 83 + 5 = 88.”", "Base 10 for 83.", "Writing 133. Response: “Add the ones only.”", tools=[B10_T(83)]),
-        N("In this problem we count back on a number line.", "Start at 19, make 13 hops back: 18, 17 ... 6. We end at 6.",
-          ["Finger on 19.", "Hop back 13 times. Count the hops.", "Write 6."], "Frame: “I start at 19. I count back 13. I end at 6.”",
-          "Count the hops with tally marks.", "Counting 19 as hop 1 (ends at 7). Response: “Count the hops, not the numbers.”", tools=[NL_T(0, 20, 1)]),
+        N("In this problem we count back on a number line.", "Start at 19, make 13 jumps back: 18, 17 ... 6. We end at 6.",
+          ["Finger on 19.", "Jump back 13 times. Count the jumps.", "Write 6."], "Frame: “I start at 19. I count back 13. I end at 6.”",
+          "Count the jumps with tally marks.", "Counting 19 as jump 1 (ends at 7). Response: “Count the jumps, not the numbers.”", tools=[NL_T(0, 20, 1)]),
         N("In this problem we add in columns.", "Ones first: 3 + 5 = 8. Tens: 4 stays. 48.", ["Add the ones: 8.", "Write the tens: 4.", "Read 48."],
           "Frame: “3 ones and 5 ones is 8 ones.”", "Base 10 on a T | O mat.", "Writing 93 (adds 5 to the tens). Response: “5 is in the ones column.”",
           tools=[COL_T("+", 43, 5)]),
@@ -148,8 +148,8 @@ attach(L, {
           "Frame: “1 more than ___ is ___.”", "Number track.", "Writing 81. Response: “1, not 10.”", tell="“Next number or number before.”", tools=[NT_T(70, 90)]),
         N("In this problem we subtract in columns.", "Ones: 9 − 4 = 5. Tens: 6. 65.", ["Ones first.", "Write the tens."], "Frame: “9 ones take 4 ones is 5 ones.”",
           "Base 10.", "Writing 29. Response: “4 is a ones number.”", tell="“Start with the ones.”", tools=[COL_T("−", 69, 4)]),
-        N("In this problem we count on.", "Start at 5, hop 7 times: 12.", ["Finger on 5.", "Hop 7 times.", "Write 12."], "Frame: “I start at 5. I count on 7. I end at 12.”",
-          "Tally the hops.", "Ending at 11 (counts 5). Response: “Count the hops.”", tell="“Count the hops.”", tools=[NL_T(0, 20, 1)]),
+        N("In this problem we count on.", "Start at 5, jump 7 times: 12.", ["Finger on 5.", "Jump 7 times.", "Write 12."], "Frame: “I start at 5. I count on 7. I end at 12.”",
+          "Tally the jumps.", "Ending at 11 (counts 5). Response: “Count the jumps.”", tell="“Count the jumps.”", tools=[NL_T(0, 20, 1)]),
         N("In this problem we choose the answer.", "4 ones and 3 ones: 7 ones. 6 tens stay: 67.", ["Add the ones.", "Circle b) 67."], "Frame: “64 + 3 = 67.”",
           "Base 10.", "Circling a) 94 (adds 3 tens). Response: “3 is ones.”", tell="“Only the ones change.”", tools=[B10_T(67)]),
         N("In this problem we check 3 facts.", "2 + 47 = 49 True. 74 − 3 = 71, False. 54 + 5 = 59 True.", ["Work out each one.", "Circle."],
@@ -162,8 +162,8 @@ attach(L, {
     "exit": [
         N("In this problem we add and subtract ones.", "39; 72.", ["Change the ones only."], "Read the question aloud.", "Read aloud; base 10 allowed.",
           "Writing 84 or 18. Note it.", reveals="Changes only the ones."),
-        N("In this problem we count back.", "18, back 5 hops: 13.", ["Count the hops."], "Read the question aloud.", "Read aloud.",
-          "Writing 14. Note it.", reveals="Counts back the right number of hops."),
+        N("In this problem we count back.", "18, back 5 hops: 13.", ["Count the jumps."], "Read the question aloud.", "Read aloud.",
+          "Writing 14. Note it.", reveals="Counts back the right number of jumps."),
     ],
 })
 
@@ -190,7 +190,7 @@ def _ones(a, op, b):
     r = a + b if op == "+" else a - b
     lo = a // 10 * 10
     return dict(concrete=[f"Build {a}: {a // 10} rods and {a % 10} cubes.", f"{'Add' if op == '+' else 'Take away'} {b} cubes. Do not touch the rods.", f"Count: {r}."],
-                visual=[f"Draw a number line {lo} to {lo + 10}.", f"Hop {b} {'on' if op == '+' else 'back'} from {a}, 1 at a time: {r}."],
+                visual=[f"Draw a number line {lo} to {lo + 10}.", f"Jump {b} {'on' if op == '+' else 'back'} from {a}, 1 at a time: {r}."],
                 say=f"“We {'add' if op == '+' else 'take away'} ones. The {a // 10} tens stay the same.”",
                 tools=[B10_T(a), NL_T(lo, lo + 10, 1, jumps=[[a + i * (1 if op == '+' else -1), a + (i + 1) * (1 if op == '+' else -1), ("+1" if op == "+" else "−1")] for i in range(b)])])
 
@@ -198,8 +198,8 @@ def _ones(a, op, b):
 def _hops(start, d, n):
     end = start + d * n
     return dict(concrete=[f"Put a counter on {start} on a 0 to 20 number track.", f"Move it {n} times {'on' if d > 0 else 'back'}. Count each move.", f"Read where it stops: {end}."],
-                visual=[f"Draw {n} hops {'forwards' if d > 0 else 'back'} from {start}.", "Tick a tally mark for each hop.", f"Write where you end: {end}."],
-                say="“Count the hops, not the numbers. The start is not a hop.”",
+                visual=[f"Draw {n} jumps {'forwards' if d > 0 else 'back'} from {start}.", "Tick a tally mark for each jump.", f"Write where you end: {end}."],
+                say="“Count the jumps, not the numbers. The start is not a jump.”",
                 tools=[NL_T(0, 20, 1, jumps=[[start + i * d, start + (i + 1) * d, ("+1" if d > 0 else "−1")] for i in range(n)], marks=[start]),
                        NT_T(0, 20, marker=start)])
 
@@ -244,7 +244,7 @@ _settools(P["youdo"][6], [B10_T(47), B10_T(74), B10_T(54)])
 _sup(P["youdo"][6], concrete=["Build 47, add 2 cubes: 49. True.", "Build 74, take 3 cubes: 71, not 44. False.", "4 + 5 = 9 ones, so 54 + 5 = 59. True."],
      visual=["Write each answer next to the fact.", "Compare: same or not?"], say="“Change only the ones. Then check.”", tools=[B10_T(47), B10_T(74), B10_T(54)])
 _sup(P["youdo"][7], concrete=["Put a counter on 47 on a 40 to 50 number track.", "Move it 2 times on: 48, 49.", "Then try from 2: 47 moves is slow."],
-     visual=["Draw a number line 40 to 50.", "Hop 2 from 47: 48, 49."], say="“Start at the bigger number, 47. Then only 2 hops: 48, 49.”",
+     visual=["Draw a number line 40 to 50.", "Jump 2 from 47: 48, 49."], say="“Start at the bigger number, 47. Then only 2 hops: 48, 49.”",
      tools=[NT_T(40, 50, marker=47), NL_T(40, 50, 1, jumps=[[47, 48, "+1"], [48, 49, "+1"]])])
 _settools(P["exit"][0], [B10_T(34), B10_T(78)])
 _sup(P["exit"][0], concrete=["Build 34. Add 5 cubes: 39.", "Build 78. Take 6 cubes: 72."], visual=["Sketch sticks and dots.", "Draw or cross out the ones dots."],
@@ -256,12 +256,12 @@ L["warm4_guides"] = [
     _gd(intro="In this box we add 6 and 3.", steps=["Start at 6.", "Count on 3: 7, 8, 9.", "Write 9."], point="Count on from the bigger number.",
         ell="Frame: “6 + 3 = ___.”", tier2="Use fingers or counters.", watch="Writing 8 (counted 6 as 1). Response: “Start at 6. Count 3 more.”",
         tools=[{"k": "tenframe", "count": 6, "count2": 0}, NL_T(0, 10, 1, jumps=[[6, 7, "+1"], [7, 8, "+1"], [8, 9, "+1"]])],
-        support=dict(concrete=["Put 6 counters on a ten frame.", "Add 3 more.", "Count: 9."], visual=["Draw a number line 0 to 10.", "Hop 3 from 6: 9."],
+        support=dict(concrete=["Put 6 counters on a ten frame.", "Add 3 more.", "Count: 9."], visual=["Draw a number line 0 to 10.", "Jump 3 from 6: 9."],
                      say="“6, then 7, 8, 9.”", tools=[{"k": "tenframe", "count": 9}, NL_T(0, 10, 1, jumps=[[6, 7, "+1"], [7, 8, "+1"], [8, 9, "+1"]])])),
     _gd(intro="In this box we take 4 from 9.", steps=["Show 9.", "Take away 4.", "Count what is left: 5."], point="Take away 4: 5 are left.",
         ell="Frame: “9 − 4 = ___.”", tier2="Use 9 cubes.", watch="Writing 13 (added). Response: “Take away means fewer.”",
         tools=[{"k": "counters", "n": 9}],
-        support=dict(concrete=["Make a tower of 9 cubes.", "Snap off 4.", "Count the rest: 5."], visual=["Draw 9 dots. Cross out 4.", "Or hop back 4 from 9 on a number line."],
+        support=dict(concrete=["Make a tower of 9 cubes.", "Snap off 4.", "Count the rest: 5."], visual=["Draw 9 dots. Cross out 4.", "Or jump back 4 from 9 on a number line."],
                      say="“9 take away 4 is 5.”", tools=[{"k": "counters", "n": 9}, NL_T(0, 10, 1, jumps=[[9, 8, "−1"], [8, 7, "−1"], [7, 6, "−1"], [6, 5, "−1"]])])),
     _gd(intro="In this box we find the triangle.", steps=["Count the sides of each shape.", "The triangle has 3 sides.", "Circle it."], point="A triangle has 3 straight sides and 3 corners.",
         ell="Frame: “It has ___ sides.”", tier2="Trace each side with a finger.", watch="Circling the square. Response: “Count the sides.”",

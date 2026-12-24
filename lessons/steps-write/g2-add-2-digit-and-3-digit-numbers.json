@@ -230,7 +230,8 @@
    "Start with the greatest place.",
    "476 is greater than 467."
   ],
-  "answer": "476 > 467."
+  "answer": "476 > 467.",
+  "keep": [{"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["4", "7", "6"], ["4", "6", "7"]], {"hl": 0}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["4", "7", "6"], ["4", "6", "7"]], {"hl": 1}]]}, {"k": "gk", "p": [["pv", ["Hundreds", "Tens", "Ones"], [["4", "7", "6"], ["4", "6", "7"]], {"hl": 1}], ["cmp", "476", "467"]]}]
  },
  "pre-1": {
   "goal": "We find: 45 + 20 = ?",
@@ -509,6 +510,62 @@
     4
    ]
   },
-  "fill": ["7", "4"]
+  "fill": ["7", "4"],
+  "mid": {"5": ["4", "4"]}
+ },
+ "youdo-8": {
+  "goal": "We find: how many books the library has now.",
+  "steps": [
+   "Read the story two times.",
+   "Circle 275 and 35.",
+   "Draw a Put together bar. The parts are 275 and 35. The whole is the ? box.",
+   "Add the parts: 275 + 35.",
+   "Write 275 + 35 in columns. Start with the ones. Exchange when you need to.",
+   "So 275 + 35 = 310. The library has 310 books now."
+  ],
+  "why": "The whole is missing. We add the parts. Check: 310 − 35 = 275.",
+  "say": [
+   "The whole is missing.",
+   "275 + 35 = 310.",
+   "The library has 310 books now."
+  ],
+  "answer": "275 + 35 = 310. The library has 310 books.",
+  "seePics": [{"k": "gk", "p": ["t", "Find how many books the library has now.", "k", 26]}, {"k": "story", "nums": ["275", "35"], "q": "Find how many books the library has now."}, {"k": "bar", "rows": [{"parts": [[275, "275", "r"], [35, "35", "b"]], "top": "?"}]}, [{"k": "bar", "rows": [{"parts": [[275, "275", "r"], [35, "35", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["275 + 35 = ?"]}], {"k": "col", "op": "+", "rows": ["275", "35"], "ans": "?", "heads": true, "hi": [0]}, [{"k": "bar", "rows": [{"parts": [[275, "275", "r"], [35, "35", "b"]], "top": "?"}]}, {"k": "eq", "rows": ["275 + 35 = ?"]}]],
+  "pic": {"fp": "x", "make": [["Build 275 and 35.", {"k": "gk", "p": [["row", ["b10", 2, 7, 5, {"lab": "275"}], ["b10", 0, 3, 5, {"lab": "35"}]]]}], ["Push the cubes together: 5 + 5 = 10. Exchange 10 cubes for 1 rod.", {"k": "gk", "p": [["row", ["b10", 2, 7, 0, {"lab": "270"}], ["b10", 0, 3, 0, {"lab": "30"}], ["b10", 0, 1, 0, {"lab": "10 cubes = 1 rod"}]]]}], ["Now 11 rods. Exchange 10 rods for 1 flat. Count: 3 flats and 1 rod.", {"k": "gk", "p": [["b10", 3, 1, 0, {"lab": "310"}]]}]], "see": [["The library has 275 books. It gets 35 more.", {"k": "bar", "rows": [{"top": "?", "parts": [[275, "275", "g"], [90, "35", "o"]]}]}], ["The whole is missing. Add the parts: 275 + 35.", {"k": "bar", "rows": [{"top": "275 + 35 = ?", "parts": [[275, "275", "g"], [90, "35", "o"]]}]}], ["275 + 35 = 310. The whole is 310 books.", {"k": "bar", "rows": [{"top": "310", "parts": [[275, "275", "g"], [90, "35", "o"]]}]}]]}
+ },
+ "youdo-9": {
+  "goal": "We find: 346 + 48 = .",
+  "steps": [
+   "48 is 40 and 8.",
+   "Start at 346. Jump on the tens: 346 + 40 = 386.",
+   "So jump on the ones: 386 + 8 = 394."
+  ],
+  "why": "48 is 4 tens and 8 ones, so we add the tens, then the ones.",
+  "say": [
+   "48 is 40 and 8.",
+   "346 + 40 = 386.",
+   "386 + 8 = 394."
+  ],
+  "answer": "346 + 40 = 386. 386 + 8 = 394. So 346 + 48 = 394."
+ },
+ "youdo-10": {
+  "goal": "We find: 583 + 57, and how many exchanges.",
+  "steps": [
+   "Ones: 3 + 7 = 10.",
+   "Write 0. Exchange 10 ones for 1 ten.",
+   "Tens: 8 + 5 + 1 = 14.",
+   "Write 4. Exchange 10 tens for 1 hundred.",
+   "Hundreds: 5 + 1 = 6.",
+   "So 583 + 57 = 640. There are 2 exchanges."
+  ],
+  "why": "We exchange each time a column has 10 or more.",
+  "say": [
+   "10 ones make 1 ten.",
+   "10 tens make 1 hundred.",
+   "I exchanged 2 times."
+  ],
+  "answer": "583 + 57 = 640. There are 2 exchanges.",
+  "pic": {"fp": "livqil", "first": true, "make": [["Build 583 with counters. Build 57 under it.", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 8, "O": 3}, {"T": 5, "O": 7}]}], ["Push the counters together. Look at the ones: 3 + 7 = ?", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 13, "O": 10}]}, {"k": "eq", "rows": ["3 + 7 = ?"]}]], ["3 + 7 = 10. Exchange 10 ones for 1 ten.", [{"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 13, "O": 10}], "gone": {"O": 10}}, {"k": "eq", "rows": ["3 + 7 = 10"]}]], ["Put the new ten with the other tens. Are there 10 tens or more?", {"k": "pv", "cols": "H T O", "cnt": [{"H": 5, "T": 14}], "add": {"T": 1}}]], "see": [["Look at the columns. Start with the ones.", {"k": "own", "marks": [["ring", 150, 35, 50, 104]]}], ["Ones: 3 + 7 = ?", {"k": "own", "marks": [["ring", 150, 35, 50, 104], ["t", 175, 168, "?", "b", 26]]}], ["3 + 7 = 10. Write 0. Exchange 10 ones for 1 ten.", {"k": "own", "marks": [["t", 175, 168, "0", "b", 26], ["t", 121, 208, "1", "r", 20], ["ring", 150, 35, 50, 104]]}], ["Tens: add 8, 5 and the new 1. Do they make 10 or more?", {"k": "own", "marks": [["ring", 96, 35, 50, 104], ["ring", 108, 195, 26, 26], ["t", 175, 168, "0", "b", 26], ["t", 121, 208, "1", "r", 20]]}], ["So finish the tens and the hundreds. Write how many times you exchanged.", {"k": "own", "marks": [["t", 175, 168, "0", "b", 26], ["t", 121, 208, "1", "r", 20], ["t", 121, 168, "?", "r", 26], ["t", 67, 168, "?", "r", 26]]}]], "write": [{"k": "own", "marks": [["ring", 150, 35, 50, 104]]}, {"k": "own", "marks": [["t", 175, 168, "0", "b", 28], ["t", 121, 208, "1", "r", 26], ["ring", 150, 35, 50, 104]]}, {"k": "own", "marks": [["t", 175, 168, "0", "b", 28], ["t", 121, 208, "1", "r", 26], ["ring", 96, 35, 50, 104], ["ring", 108, 195, 26, 26]]}, {"k": "own", "marks": [["t", 175, 168, "0", "b", 28], ["t", 121, 168, "4", "b", 28], ["t", 121, 208, "1", "r", 26], ["t", 67, 208, "1", "r", 26], ["ring", 96, 35, 50, 104], ["ring", 108, 195, 26, 26]]}, {"k": "own", "marks": [["t", 175, 168, "0", "b", 28], ["t", 121, 168, "4", "b", 28], ["t", 67, 168, "6", "b", 28], ["t", 121, 208, "1", "r", 26], ["t", 67, 208, "1", "r", 26], ["ring", 42, 35, 50, 104], ["ring", 54, 195, 26, 26]]}, {"k": "own", "marks": [["t", 175, 168, "0", "b", 28], ["t", 121, 168, "4", "b", 28], ["t", 67, 168, "6", "b", 28], ["t", 121, 208, "1", "r", 26], ["t", 67, 208, "1", "r", 26]]}]},
+  "ask": "Work out 583 + 57. How many exchanges do you make? // 583 + 57 = [640]   Exchanges: [2]"
  }
 }

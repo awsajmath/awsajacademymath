@@ -2,7 +2,7 @@
  "slug": "k-represent-objects",
  "scripts": {
   "56a6fcc744": "The *last number* tells how many. | There are [7] stars.",
-  "de372bd9a6": "A *corner* is where / 2 sides meet. | A square has / [4] corners.",
+  "a6b1f45c01": "A *corner* is where / 2 sides meet. | A square has / [4] corners.",
   "b2dd817b1a": "Each number is *1 more*. | 14, 15, 16, [17].",
   "b6456eaf6c": "I *count on* from 3. | 3 and 2 / make [5].",
   "bc71caef93": "Each number is *1 more*. | After 7 / comes [8].",
@@ -26,6 +26,7 @@
   "8e9ac3c14f": "I count on / from *5*. | 5 and 6 / make [11] dots.",
   "f2a953b312": "I touch each counter *once*. | There are [5] counters.",
   "2aee2aeb7e": "1 cookie, 1 counter. / *10 fill* the ten frame. | [10] cookies, [10] counters. / I circle [Yes].",
-  "556848a615": "*5 on top*, / then count on. | 5 and 3 make [8], / [not] 7. / I circle [False]."
+  "556848a615": "*5 on top*, / then count on. | 5 and 3 make [8], / [not] 7. / I circle [False].",
+  "3e297e88b9": "5 on top. / I count the *bottom* row. | A is 5 and 2, [7]. / B is 5 and 3, [8]. / Frame [A] shows 7."
  }
 }

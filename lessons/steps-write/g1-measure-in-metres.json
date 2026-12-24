@@ -196,8 +196,8 @@
   "goal": "We find: where we start measuring.",
   "steps": [
    "Look at the first mark on the ruler.",
-   "The number there is 0.",
-   "Put the end of the thing at 0.",
+   "Read the number at that mark.",
+   "Put the end of the thing at that mark.",
    "So we start measuring at 0."
   ],
   "why": "At 0 we have not measured any length yet.",
@@ -205,7 +205,8 @@
    "Find the first mark.",
    "Start at 0."
   ],
-  "answer": "On a ruler, we start measuring at 0."
+  "answer": "On a ruler, we start measuring at 0.",
+  "keep": [{"k": "rule", "hi": 6, "unit": "cm", "mark": [[0, "here"]]}, {"k": "rule", "hi": 6, "unit": "cm", "mark": [[0, "here"]]}, 0, {"k": "gk", "p": [["ruler", 6, {"o": [0, 4, "start here"]}], ["eq", "start at {b:0}", 36]]}]
  },
  "youdo-0": {
   "goal": "We find: the length of the rug.",
@@ -220,7 +221,8 @@
    "Each stick is 1 m.",
    "1 m, 2 m, 3 m."
   ],
-  "answer": "The rug is 3 m long."
+  "answer": "The rug is 3 m long.",
+  "keep": [0, 0, 1, {"k": "gk", "p": [["bar", [["rug", [[3, "", "o"]]], ["sticks", [[1, "1 m", "r"], [1, "1 m", "b"], [1, "1 m", "r"]]]], {"top": "3 m"}], ["eq", "1 + 1 + 1 = {b:3} m", 32]]}]
  },
  "youdo-2": {
   "goal": "We decide: cm or m for the playground.",
@@ -236,14 +238,15 @@
    "m for long things.",
    "A playground is long."
   ],
-  "answer": "The better unit is m."
+  "answer": "The better unit is m.",
+  "keep": [{"k": "gk", "p": [["em", "✏️", "a pencil: cm", 110]]}, {"k": "gk", "p": [["em", "🛋️", "a room: m", 110]]}, 2, {"k": "gk", "p": [["bar", [["playground", [[20, "", "g"]]], ["1 meter", [[1, "", "b"]]]], {}], ["opt", ["cm", "m"], {}]]}]
  },
  "youdo-3": {
   "goal": "We find: the height of the date palm.",
   "steps": [
    "Start at the ground: 0 m.",
-   "Go from the top of the palm across to the ruler.",
-   "Read the number there: 4 m.",
+   "Go from the top of the palm straight across.",
+   "Count the meters from the ground up to that line.",
    "So the date palm is 4 m tall."
   ],
   "why": "The top of the palm is level with 4 m.",
@@ -252,7 +255,8 @@
    "Look at the top.",
    "1, 2, 3, 4 meters."
   ],
-  "answer": "The date palm is 4 m tall."
+  "answer": "The date palm is 4 m tall.",
+  "keep": [0, 1, 2, {"k": "gk", "p": [["grid", 5, 5, {"f": [[0, 4, "r"], [0, 3, "b"], [0, 2, "r"], [0, 1, "b"]], "p": [[[[3.3, 5], [3.7, 5], [3.6, 1.7], [3.4, 1.7]], "o"], [[[3.5, 1], [3.8, 1.5], [4.7, 1.4], [4.1, 1.9], [4.4, 2.5], [3.5, 1.9], [2.6, 2.5], [2.9, 1.9], [2.3, 1.4], [3.2, 1.5]], "g"]], "a": []}], ["eq", "4 boxes up = {b:4} m", 34]]}]
  },
  "youdo-4": {
   "goal": "We find: the length to the nearest meter.",
@@ -268,7 +272,8 @@
    "2 is nearer than 3.",
    "About 2 m."
   ],
-  "answer": "The whiteboard is about 2 m long."
+  "answer": "The whiteboard is about 2 m long.",
+  "keep": [0, 1, {"k": "gk", "p": [["nl", 2, 3, 0.1, {"j": [[2.2, 2, "close"], [2.2, 3, "far"]], "m": {"2.2": "k"}, "n": {"2.2": "end"}, "l": [2, 3]}]]}, {"k": "gk", "p": [["ruler", 3, {"o": [0, 2.2, "whiteboard"], "mm": 1, "u": "m"}], ["eq", "about {b:2} m", 40]]}]
  },
  "youdo-6": {
   "goal": "We find: the length of the wall.",
@@ -283,7 +288,8 @@
    "1 stick is 1 m.",
    "1 m, 2 m, 3 m."
   ],
-  "answer": "The wall is 3 m long."
+  "answer": "The wall is 3 m long.",
+  "keep": [0, 3, 2, {"k": "gk", "p": [["bar", [["wall", [[3, "", "o"]]], ["stick", [[1, "1 m", "r"], [1, "1 m", "b"], [1, "1 m", "r"]]]], {"top": "3 m"}], ["eq", "1 + 1 + 1 = {b:3} m", 32]]}]
  },
  "wedo-1": {
   "goal": "We find: the height of the door.",

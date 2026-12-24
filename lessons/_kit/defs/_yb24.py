@@ -157,7 +157,7 @@ def _counter(cx, cy, r, k, ghost=False):
 
 def pvc(rows, n=4, sign="+", ring=(), cross=None, ghost=None, cw=150, r=13, heads=True, labels=None, big=True):
     """Th | H | T | O chart (n=4) with one row per number. rows = [(th, h, t, o), ...].
-    ring = [(row, col)]: a dashed ring round the first 10 counters of that cell (an exchange).
+    ring = [(row, col)]: a dashed ring around the first 10 counters of that cell (an exchange).
     cross = {row: (..)}: cross out the last k counters of each cell (taken away).
     ghost = {row: (..)}: k extra dashed, crossed-out counters at the end of the cell (exchanged away).
     labels = text left of each row (default: '' then sign)."""

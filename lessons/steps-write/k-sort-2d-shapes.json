@@ -17,7 +17,17 @@
   ],
   "answer": "The triangles are A and D, and the squares are B, C and E.",
   "note": "The answer key is empty; the answer here is taken from the guide (triangles A, D; squares B, C, E).",
-  "keep": [{"k": "own", "marks": [["t", 78, 104, "3", "k", 30], ["t", 234, 88, "4", "k", 30], ["t", 390, 88, "4", "k", 30], ["t", 544, 90, "3", "k", 30], ["t", 702, 88, "4", "k", 30]]}, {"k": "own", "marks": [["t", 78, 104, "3", "k", 30], ["t", 234, 88, "4", "k", 30], ["t", 390, 88, "4", "k", 30], ["t", 544, 90, "3", "k", 30], ["t", 702, 88, "4", "k", 30], ["ring", 16, 4, 124, 144], ["ring", 482, 4, 124, 144], ["t", 158, 286, "A   D", "b", 44]]}, {"k": "own", "marks": [["t", 78, 104, "3", "k", 30], ["t", 234, 88, "4", "k", 30], ["t", 390, 88, "4", "k", 30], ["t", 544, 90, "3", "k", 30], ["t", 702, 88, "4", "k", 30], ["ring", 172, 4, 124, 144], ["t", 158, 286, "A   D", "b", 44], ["t", 518, 286, "B", "b", 44]]}, {"k": "own", "marks": [["t", 78, 104, "3", "k", 30], ["t", 234, 88, "4", "k", 30], ["t", 390, 88, "4", "k", 30], ["t", 544, 90, "3", "k", 30], ["t", 702, 88, "4", "k", 30], ["ring", 328, 4, 124, 144], ["ring", 640, 4, 124, 144], ["t", 158, 286, "A   D", "b", 44], ["t", 518, 286, "B   C   E", "b", 44]]}, {"k": "own", "marks": [["t", 158, 286, "A   D", "b", 44], ["t", 518, 286, "B   C   E", "b", 44]]}]
+  "keep": [{"k": "own", "marks": [["t", 78, 104, "3", "k", 30], ["t", 234, 88, "4", "k", 30], ["t", 390, 88, "4", "k", 30], ["t", 544, 90, "3", "k", 30], ["t", 702, 88, "4", "k", 30]]}, {"k": "own", "marks": [["t", 78, 104, "3", "k", 30], ["t", 234, 88, "4", "k", 30], ["t", 390, 88, "4", "k", 30], ["t", 544, 90, "3", "k", 30], ["t", 702, 88, "4", "k", 30], ["ring", 16, 4, 124, 144], ["ring", 482, 4, 124, 144], ["t", 158, 286, "A   D", "b", 44]]}, {"k": "own", "marks": [["t", 78, 104, "3", "k", 30], ["t", 234, 88, "4", "k", 30], ["t", 390, 88, "4", "k", 30], ["t", 544, 90, "3", "k", 30], ["t", 702, 88, "4", "k", 30], ["ring", 172, 4, 124, 144], ["t", 158, 286, "A   D", "b", 44], ["t", 518, 286, "B", "b", 44]]}, {"k": "own", "marks": [["t", 78, 104, "3", "k", 30], ["t", 234, 88, "4", "k", 30], ["t", 390, 88, "4", "k", 30], ["t", 544, 90, "3", "k", 30], ["t", 702, 88, "4", "k", 30], ["ring", 328, 4, 124, 144], ["ring", 640, 4, 124, 144], ["t", 158, 286, "A   D", "b", 44], ["t", 518, 286, "B   C   E", "b", 44]]}, {"k": "own", "marks": [["t", 158, 286, "A   D", "b", 44], ["t", 518, 286, "B   C   E", "b", 44]]}],
+  "pic": {"fp": "17v16hc", "make": [
+    ["Put out 2 hoops. Take 5 shapes like these.", {"k": "own"}],
+    ["Take A. Put a stick on each side. How many sticks?", {"k": "own", "marks": [["line", 78, 46.4, 126, 129.6, "r"], ["line", 126, 129.6, 30, 129.6, "r"], ["line", 30, 129.6, 78, 46.4, "r"]], "crop": [0, 0, 160, 150]}],
+    ["A has 3 sides. It is a triangle. Put it in this hoop.", {"k": "own", "marks": [["line", 78, 46.4, 126, 129.6, "r"], ["line", 126, 129.6, 30, 129.6, "r"], ["line", 30, 129.6, 78, 46.4, "r"], ["arrow", 78, 136, 110, 240, "b"], ["t", 100, 286, "A", "b", 40]]}],
+    ["Take B. Put a stick on each side. Which hoop?", {"k": "own", "marks": [["line", 282, 88, 234, 136, "r"], ["line", 234, 136, 186, 88, "r"], ["line", 186, 88, 234, 40, "r"], ["line", 234, 40, 282, 88, "r"], ["t", 100, 286, "A", "b", 40], ["t", 168, 300, "?", "b", 32], ["t", 518, 300, "?", "b", 32]]}]], "see": [
+    ["Read the names. A triangle has 3 sides. A square has 4.", {"k": "own", "marks": [["t", 158, 286, "3 sides", "b", 30], ["t", 518, 286, "4 sides", "b", 30]]}],
+    ["Look at A. Count the sides.", [{"k": "own", "marks": [["line", 78, 46.4, 126, 129.6, "r"], ["line", 126, 129.6, 30, 129.6, "r"], ["line", 30, 129.6, 78, 46.4, "r"], ["t", 114, 82, "1", "k", 26], ["t", 78, 146, "2", "k", 26], ["t", 42, 82, "?", "k", 26]], "crop": [10, 2, 136, 160], "h": 190}, {"k": "own", "h": 200}]],
+    ["A has 3 sides. Write A here. B is turned. Count its sides.", [{"k": "own", "marks": [["line", 282, 88, 234, 136, "r"], ["line", 234, 136, 186, 88, "r"], ["line", 186, 88, 234, 40, "r"], ["line", 234, 40, 282, 88, "r"], ["t", 270, 54, "1", "k", 26], ["t", 270, 122, "2", "k", 26], ["t", 198, 122, "3", "k", 26], ["t", 198, 54, "?", "k", 26]], "crop": [166, 2, 136, 160], "h": 190}, {"k": "own", "marks": [["t", 100, 286, "A", "b", 40]], "h": 200}]],
+    ["B has 4 sides, all the same. Write B here.", [{"k": "own", "marks": [["line", 282, 88, 234, 136, "r"], ["line", 234, 136, 186, 88, "r"], ["line", 186, 88, 234, 40, "r"], ["line", 234, 40, 282, 88, "r"], ["t", 270, 54, "1", "k", 26], ["t", 270, 122, "2", "k", 26], ["t", 198, 122, "3", "k", 26], ["t", 198, 54, "4", "k", 26]], "crop": [166, 2, 136, 160], "h": 190}, {"k": "own", "marks": [["t", 100, 286, "A", "b", 40], ["t", 460, 286, "B", "b", 40]], "h": 200}]],
+    ["So count the sides of C, D and E. Write each letter.", {"k": "own", "marks": [["ring", 334, 4, 112, 140], ["ring", 490, 4, 112, 140], ["ring", 646, 4, 112, 140], ["t", 100, 286, "A", "b", 40], ["t", 460, 286, "B", "b", 40]]}]]}
  },
  "exit-1": {
   "goal": "We decide: which label fits this group, squares or triangles.",
@@ -737,5 +747,22 @@
     ["So is it still a square? Circle Yes or No.", [{"k": "own", "h": 170, "marks": [["t", 73.9, 28.1, "1", "b", 28], ["t", 73.9, 73.9, "2", "b", 28], ["t", 28.1, 73.9, "3", "b", 28], ["t", 28.1, 28.1, "4", "b", 28]]}, {"k": "gk", "p": [["opt", ["Yes", "No"]]]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We decide: how these shapes are sorted, by color or by shape.",
+  "steps": [
+   "Look at group 1. Same shape? No.",
+   "Same color? Yes: all green.",
+   "Look at group 2: all yellow.",
+   "So the shapes are sorted by color. Circle by color."
+  ],
+  "why": "Each group has mixed shapes but 1 color, green or yellow, so the rule is color.",
+  "say": [
+   "Group 1 is all green.",
+   "Group 2 is all yellow.",
+   "They are sorted by color."
+  ],
+  "answer": "The shapes are sorted by color: green and yellow.",
+  "pic": {"fp": "1vf7f41", "make": [["Copy group 1 with tiles.", {"k": "own", "crop": [0, 0, 246, 202]}], ["Pick up each tile. Are the shapes the same?", {"k": "own", "crop": [0, 0, 246, 202], "marks": [["path", "M52,53 h68 v68 h-68 Z", "g"], ["path", "M126,53 h68 v68 h-68 Z", "g"], ["path", "M89,127 h68 v68 h-68 Z", "g"]]}], ["No. Round, 4 sides and 3 sides.", {"k": "own", "crop": [0, 0, 246, 202], "marks": [["t", 86, 87, "round", "k", 18], ["t", 160, 87, "4", "k", 32], ["t", 123, 171, "3", "k", 32]]}]], "see": [["Look at the 2 groups.", {"k": "own"}], ["Look at group 2. Are the shapes the same?", {"k": "own", "marks": [["path", "M311,54 H451 V194 H311 Z", "g"]]}], ["No. The shapes are mixed.", {"k": "own", "marks": [["t", 344, 87, "4", "k", 26], ["t", 418, 97, "3", "k", 30], ["t", 381, 161, "round", "k", 16]]}], ["What is the same in group 1? In group 2?", {"k": "own", "marks": [["path", "M53,54 H193 V194 H53 Z", "g"], ["path", "M311,54 H451 V194 H311 Z", "g"]]}], ["So how are they sorted? Circle 1.", [{"k": "own", "h": 190}, {"k": "gk", "p": [["opt", ["by shape", "by color"]]]}]]], "first": true, "write": [{"k": "own", "marks": [["path", "M53,54 H193 V194 H53 Z", "g"], ["t", 86, 87, "round", "k", 16], ["t", 160, 87, "4", "k", 26], ["t", 123, 167, "3", "k", 26]]}, {"k": "own", "marks": [["path", "M53,54 H193 V194 H53 Z", "g"]]}, {"k": "own", "marks": [["path", "M311,54 H451 V194 H311 Z", "g"]]}, [{"k": "own", "h": 190, "marks": [["t", 123, 28, "green", "b", 24], ["t", 381, 28, "yellow", "b", 24]]}, {"k": "gk", "p": [["opt", ["by shape", ["by color", "now"]]]]}]]}
  }
 }

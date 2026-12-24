@@ -304,8 +304,8 @@
   "goal": "We find: 2 + 7 = ? Who makes fewer jumps?",
   "steps": [
    "Joud starts at 2 and makes 7 jumps.",
-   "Khadija starts at 7 and makes 2 jumps: 8, 9.",
-   "Both land on 9.",
+   "Khadija starts at 7 and makes 2 jumps.",
+   "Both land on the same number.",
    "2 jumps is fewer than 7 jumps.",
    "So 2 + 7 = 9. Circle Khadija."
   ],
@@ -315,7 +315,8 @@
    "Count on 2: 8, 9.",
    "Khadija makes fewer jumps."
   ],
-  "answer": "2 + 7 = 9. Khadija makes fewer jumps."
+  "answer": "2 + 7 = 9. Khadija makes fewer jumps.",
+  "keep": [2, 3, 4, {"k": "gk", "p": [["row", ["t", "Joud"], ["nl", 0, 10, 1, {"j": [[2, 3], [3, 4], [4, 5], [5, 6], [6, 7], [7, 8], [8, 9]], "m": {"2": "r", "9": "?"}, "l": 1}], {"gap": 14}], ["t", "7 jumps", "r", 24], ["row", ["t", "Khadija"], ["nl", 0, 10, 1, {"j": [[7, 8], [8, 9]], "m": {"7": "b", "9": "?"}, "l": 1}], {"gap": 14}], ["t", "2 jumps", "b", 24]]}, {"k": "gk", "p": [["row", ["t", "Joud"], ["nl", 0, 10, 1, {"j": [[2, 3], [3, 4], [4, 5], [5, 6], [6, 7], [7, 8], [8, 9]], "m": {"2": "r", "9": "b"}, "l": 1}], {"gap": 14}], ["row", ["t", "Khadija"], ["nl", 0, 10, 1, {"j": [[7, 8], [8, 9]], "m": {"7": "b", "9": "b"}, "l": 1}], {"gap": 14}], ["row", ["eq", "2 + 7 = {b:9}", 40], ["opt", ["Joud", "Khadija"], {"z": 34}], {"gap": 30}]]}]
  },
  "youdo-5": {
   "goal": "We find: 2 + 5 = ? Start at the greater number.",
@@ -435,5 +436,45 @@
     ["So circle the greater number. Count on from it. Write how many now.", [{"k": "own"}, {"k": "gk", "p": [["opt", ["2", "6"]], ["eq", "2 + 6 = [?]", 44]]}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We decide: who finds 5 + 5 the right way?",
+  "steps": [
+   "Start at 5. 5 is not a jump.",
+   "The first jump lands on 6.",
+   "Ali says 5 for the first jump. Ali is not correct.",
+   "So circle Maryam. Maryam lands on 10."
+  ],
+  "why": "5 is the start number. Count only the jumps.",
+  "say": [
+   "Start at 5.",
+   "The first jump lands on 6.",
+   "6, 7, 8, 9, 10."
+  ],
+  "answer": "Maryam is correct. 5 + 5 = 10.",
+  "pic": {"fp": "5lshb9", "make": [["Stand on 5. Do not jump yet.", {"k": "line", "lo": 4, "hi": 10, "step": 1, "pts": [[5]]}], ["Jump 1. Say the number you land on.", {"k": "line", "lo": 4, "hi": 10, "step": 1, "pts": [[5]], "jumps": [[5, 6, "1"]]}], ["Jump 4 more times. Say each number.", {"k": "line", "lo": 4, "hi": 10, "step": 1, "pts": [[5]], "jumps": [[5, 6, "1"], [6, 7, "2"], [7, 8, "3"], [8, 9, "4"], [9, 10, "5"]]}]], "see": [["Point to 5. We start here.", {"k": "own"}], ["Look at the first jump. Where does it land?", {"k": "own", "marks": [["ring", 80, 20, 68, 56]]}], ["Read Ali's 5 numbers. Read Maryam's 5 numbers.", {"k": "tab", "head": ["", "1st jump", "2nd", "3rd", "4th", "5th"], "rows": [["Ali", "5", "6", "7", "8", "9"], ["Maryam", "6", "7", "8", "9", "10"]], "first": true}], ["Look at jump 1. Who says the right number?", [{"k": "own", "h": 170, "marks": [["ring", 80, 20, 68, 56]]}, {"k": "tab", "head": ["", "1st jump", "2nd", "3rd", "4th", "5th"], "rows": [["Ali", "5", "6", "7", "8", "9"], ["Maryam", "6", "7", "8", "9", "10"]], "first": true, "hc": [1]}]], ["So circle the name of who is correct.", [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", ["Ali", "Maryam"]]]}]]], "first": true, "write": [{"k": "own"}, {"k": "own", "marks": [["ring", 80, 20, 68, 56]]}, {"k": "tab", "head": ["", "1st jump", "2nd", "3rd", "4th", "5th"], "rows": [["Ali", "5", "6", "7", "8", "9"], ["Maryam", "6", "7", "8", "9", "10"]], "first": true, "hc": [1]}, [{"k": "own", "h": 170}, {"k": "gk", "p": [["opt", ["Ali", ["Maryam", "now"]]]]}]]},
+  "ask": "Ali and Maryam find 5 + 5. Who is correct? // Ali: 5, 6, 7, 8, 9. Maryam: 6, 7, 8, 9, 10. {Ali|*Maryam}"
+ },
+ "youdo-9": {
+  "goal": "We find: 2 + 8, and who makes fewer jumps.",
+  "steps": [
+   "Yousef starts at 2 and makes 8 jumps.",
+   "Lulwa starts at 8 and makes 2 jumps.",
+   "Both land on the same number.",
+   "2 jumps is fewer than 8 jumps.",
+   "So 2 + 8 = 10. Circle Lulwa."
+  ],
+  "why": "It is the same total, but starting at 8 needs only 2 jumps.",
+  "say": [
+   "Start at 8.",
+   "Count on 2: 9, 10.",
+   "Lulwa makes fewer jumps."
+  ],
+  "answer": "2 + 8 = 10. Lulwa makes fewer jumps.",
+  "pic": {"fp": "kr2fkm", "first": true, "make": [["Get 2 red counters and 8 blue counters.", {"k": "gk", "p": [["cu", [[2, "r"]]], ["cu", [[8, "b"]]]]}], ["Yousef has 2. Count on the 8 blue counters.", {"k": "gk", "p": [["row", ["t", "Yousef", "r", 26], ["cu", [[2, "r"], [8, "b"]], {"d": 42}], {"gap": 20}]]}], ["Lulwa has 8. Count on the 2 red counters.", {"k": "gk", "p": [["row", ["t", "Yousef", "r", 26], ["cu", [[2, "r"], [8, "b"]], {"d": 42}], {"gap": 20}], ["row", ["t", "Lulwa", "b", 26], ["cu", [[8, "b"], [2, "r"]], {"d": 42}], {"gap": 28}]]}], ["Who counts on fewer counters?", "="]], "see": [["Look at the 2 number lines. Point to 2. Point to 8.", {"k": "gk", "p": [["t", "Yousef starts at 2.", "r", 24], ["nl", 0, 10, 1, {"j": [], "m": {"2": "r"}, "l": 1}], ["t", "Lulwa starts at 8.", "b", 24], ["nl", 0, 10, 1, {"j": [], "m": {"8": "r"}, "l": 1}]]}], ["Yousef starts at 2. Make 8 jumps.", {"k": "gk", "p": [["t", "Yousef starts at 2.", "r", 24], ["nl", 0, 10, 1, {"j": [[2, 3], [3, 4], [4, 5], [5, 6], [6, 7], [7, 8], [8, 9], [9, 10]], "m": {"2": "r", "10": "?"}, "l": 1}], ["t", "Lulwa starts at 8.", "b", 24], ["nl", 0, 10, 1, {"j": [], "m": {"8": "r"}, "l": 1}]]}], ["Lulwa starts at 8. Make 2 jumps.", {"k": "gk", "p": [["t", "Yousef starts at 2.", "r", 24], ["nl", 0, 10, 1, {"j": [[2, 3], [3, 4], [4, 5], [5, 6], [6, 7], [7, 8], [8, 9], [9, 10]], "m": {"2": "r", "10": "?"}, "l": 1}], ["t", "Lulwa starts at 8.", "b", 24], ["nl", 0, 10, 1, {"j": [[8, 9], [9, 10]], "m": {"8": "r", "10": "?"}, "l": 1}]]}], ["So write where they land. Circle who makes fewer jumps.", {"k": "gk", "p": [["eq", "2 + 8 = [?]", 44], ["opt", ["Yousef", ["Lulwa", ""]]]]}]], "write": [{"k": "gk", "p": [["t", "Yousef starts at 2.", "r", 24], ["nl", 0, 10, 1, {"j": [[2, 3], [3, 4], [4, 5], [5, 6], [6, 7], [7, 8], [8, 9], [9, 10]], "m": {"2": "r", "10": "?"}, "l": 1}], ["t", "Lulwa starts at 8.", "b", 24], ["nl", 0, 10, 1, {"j": [], "m": {"8": "r"}, "l": 1}]]}, {"k": "gk", "p": [["t", "Yousef starts at 2.", "r", 24], ["nl", 0, 10, 1, {"j": [[2, 3], [3, 4], [4, 5], [5, 6], [6, 7], [7, 8], [8, 9], [9, 10]], "m": {"2": "r", "10": "?"}, "l": 1}], ["t", "Lulwa starts at 8.", "b", 24], ["nl", 0, 10, 1, {"j": [[8, 9], [9, 10]], "m": {"8": "r", "10": "?"}, "l": 1}]]}, {"k": "gk", "p": [["t", "Yousef starts at 2.", "r", 24], ["nl", 0, 10, 1, {"j": [[2, 3], [3, 4], [4, 5], [5, 6], [6, 7], [7, 8], [8, 9], [9, 10]], "m": {"2": "r", "10": "?"}, "l": 1}], ["t", "Lulwa starts at 8.", "b", 24], ["nl", 0, 10, 1, {"j": [[8, 9], [9, 10]], "m": {"8": "r", "10": "?"}, "l": 1}]]}, {"k": "gk", "p": [["t", "Yousef: 8 jumps", "r", 24], ["nl", 0, 10, 1, {"j": [[2, 3], [3, 4], [4, 5], [5, 6], [6, 7], [7, 8], [8, 9], [9, 10]], "m": {"2": "r", "10": "?"}, "l": 1}], ["t", "Lulwa: 2 jumps", "b", 24], ["nl", 0, 10, 1, {"j": [[8, 9], [9, 10]], "m": {"8": "r", "10": "?"}, "l": 1}]]}, {"k": "gk", "p": [["eq", "2 + 8 = [?]", 44], ["opt", ["Yousef", ["Lulwa", "now"]]]]}]},
+  "fill": [
+   "10"
+  ],
+  "ask": "Yousef starts at 2. Lulwa starts at 8. They find 2 + 8. Who makes fewer jumps? // 2 + 8 = [10] {Yousef|*Lulwa}"
  }
 }

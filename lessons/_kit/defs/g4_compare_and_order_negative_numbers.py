@@ -264,7 +264,7 @@ L["warm4_guides"] = [
          tier2="Multiplication chart: read down the 6 column.", watch="Writing 56. Response: “10 sixes take away 1 six.”", tools=[{"k": "multchart", "col": 6, "hit": [9, 6]}],
          support=_S(["Make 10 rows of 6 counters. Take 1 row away.", "Count: 54."], ["Draw a 9 by 6 array.", "Count in 6s down the rows."], "“9 × 6 = 54.”", [{"k": "array", "rows": 9, "cols": 6, "showTotal": True}])),
     _gd0(intro="We change 2 hours to minutes.", steps=["1 hour = 60 minutes.", "2 hours = 60 + 60.", "120 minutes."], point="Each hour is 60 minutes, so 2 hours is 2 groups of 60.", ell="Frame: “2 hours is ___ minutes.”",
-         tier2="Clock: turn the minute hand round 2 times.", watch="Writing 200. Response: “How many minutes in 1 hour?”", tools=[{"k": "convert", "pair": "h-min", "rows": [1, 2]}],
+         tier2="Clock: turn the minute hand around 2 times.", watch="Writing 200. Response: “How many minutes in 1 hour?”", tools=[{"k": "convert", "pair": "h-min", "rows": [1, 2]}],
          support=_S(["Turn the minute hand of a clock round 2 full times.", "Count 60, 120."], ["Draw a bar of 2 parts, 60 in each."], "“2 groups of 60 is 120.”",
                     [{"k": "clock", "time": "8:00", "to": "10:00"}, {"k": "convert", "pair": "h-min", "rows": [1, 2]}])),
     _gd0(intro="We find the area of a 5 cm by 3 cm rectangle.", steps=["3 rows of 5 squares.", "5 + 5 + 5 = 15.", "15 square cm."], point="Area counts the squares inside: 3 rows of 5 is 3 × 5.",

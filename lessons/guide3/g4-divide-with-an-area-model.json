@@ -19,7 +19,7 @@
   {"n": 17, "say": "Use the area model and the multiplication chart.", "ask": "How many 6s fit in 158?", "look_for": {"right": "26 r 2", "mistake": "Writes 26 with no remainder: forgets the 2 left."}},
   {"n": 18, "say": "Let's check your answers.", "ask": "What were the parts on top for 584 ÷ 4?", "look_for": {"right": "1: 12 (10 + 2) · 2: 146 (100 + 40 + 6) · 3: 26 r 2", "mistake": "Starts with 4 × 20 = 80: more than 48."}},
   {"n": 19, "say": "Do the exit ticket on your own.", "ask": "What part did you take away first in 72 ÷ 3?", "look_for": {"right": "1: 24 (20 + 4) · 2: 69 (60 + 9)", "mistake": "Starts with 3 × 30 = 90: more than 72."}},
-  {"n": 20, "say": "Use the area model and the multiplication chart.", "ask": "How many 5s fit in 85?", "look_for": {"right": "17 (10 + 7)", "mistake": "Starts with 5 × 20 = 100: more than 85."}},
+  {"n": 20, "say": "Use the area model and the multiplication chart.", "ask": "How many 6s fit in 84?", "look_for": {"right": "14 (10 + 4)", "mistake": "Starts with 6 × 20 = 120: more than 84."}},
   {"n": 21, "say": "Use the area model and the multiplication chart.", "ask": "How many 5s fit in 65?", "look_for": {"right": "13 (10 + 3)", "mistake": "Starts with 5 × 20 = 100: more than 65."}},
   {"n": 22, "say": "Use the area model and the multiplication chart.", "ask": "How many 6s fit in 72?", "look_for": {"right": "12 (10 + 2)", "mistake": "Starts with 6 × 20 = 120: more than 72."}},
   {"n": 23, "say": "Use the area model and the multiplication chart.", "ask": "How many 3s fit in 135?", "look_for": {"right": "45 (40 + 5)", "mistake": "Starts with 3 × 50 = 150: more than 135."}},

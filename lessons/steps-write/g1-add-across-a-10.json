@@ -75,7 +75,8 @@
    "That is 2.",
    "8 and 2 make 10."
   ],
-  "answer": "The bond to 10 for 8 is 2."
+  "answer": "The bond to 10 for 8 is 2.",
+  "keep": [{"k": "gk", "p": [["tf", 8, 0], ["eq", "8 + [?] = 10", 38]]}, {"k": "gk", "p": [["tf", 8, 2], ["eq", "8 + [?] = 10", 38]]}, {"k": "gk", "p": [["tf", 8, 2], ["eq", "8 + {b:2} = 10", 38]]}]
  },
  "pre-2": {
   "goal": "We find: 10 + 3 = ?",
@@ -443,5 +444,42 @@
     [{"k": "own", "marks": [["t", 100, 98, "1", "b", 30]], "h": 190}, {"k": "arr", "r": 1, "c": 5, "as": "cube", "top": "5", "cuts": [4]}, {"k": "gk", "p": [["eq", "5 is 4 and {b:1}", 32]]}]
    ]
   }
+ },
+ "youdo-9": {
+  "goal": "We find: 57 + 8 = ?",
+  "steps": [
+   "How many does 57 need to make the next ten?",
+   "Split 8: fill the ten, then the rest.",
+   "Start at 57. Jump to the next ten.",
+   "Jump the rest.",
+   "So 57 + 3 = 60 and 60 + 5 = 65. 57 + 8 = 65."
+  ],
+  "why": "We make the next ten first. Then we add the rest.",
+  "say": [
+   "57 needs 3 to make 60.",
+   "8 is 3 and 5.",
+   "57 + 8 = 65."
+  ],
+  "answer": "57 + 3 = 60. 60 + 5 = 65. 57 + 8 = 65.",
+  "keep": [{"k": "gk", "p": [["row", ["b10", 0, 5, 0], ["tf", 7, 0, {"e": 1}]], ["eq", "{r:57} + [?] = 60", 38]]}, 0, 1, {"k": "gk", "p": [["nl", 56, 66, 1, {"j": [[57, 60, "+3", 0], [60, 65, "+?", 1]], "m": {"57": "r", "60": "k", "65": "?"}}]]}, {"k": "gk", "p": [["nl", 56, 66, 1, {"j": [[57, 60, "+3", 0], [60, 65, "+5", 1]], "m": {"57": "r", "60": "k", "65": "b"}}], ["eq", "{r:57} + {b:8} = [65]", 40]]}]
+ },
+ "youdo-10": {
+  "goal": "We find: 46 + 7 = ?",
+  "steps": [
+   "46 needs 4 to make the next ten: 50.",
+   "Split 7: 7 is 4 and 3.",
+   "Start at 46. Jump 4 to 50.",
+   "Jump the rest: 3 more.",
+   "So 46 + 4 = 50 and 50 + 3 = 53. 46 + 7 = 53."
+  ],
+  "why": "We make the next ten first. Then we add the rest.",
+  "say": [
+   "46 needs 4 to make 50.",
+   "7 is 4 and 3.",
+   "46 + 7 = 53."
+  ],
+  "answer": "46 + 4 = 50. 50 + 3 = 53. 46 + 7 = 53.",
+  "pic": {"fp": "nh88os", "first": true, "write": [{"k": "line", "lo": 46, "hi": 54, "step": 1, "jumps": [[46, 50, "+4"]]}, {"k": "gk", "p": [["pw", "7", ["4", "3"]]]}, {"k": "line", "lo": 46, "hi": 54, "step": 1, "jumps": [[46, 50, "+4"]]}, {"k": "line", "lo": 46, "hi": 54, "step": 1, "jumps": [[46, 50, "+4"], [50, 53, "+3"]], "ask": [53]}, [{"k": "line", "lo": 46, "hi": 54, "step": 1, "jumps": [[46, 50, "+4"], [50, 53, "+3"]], "ring": [53]}, {"k": "gk", "p": [["eq", "46 + 7 = {b:53}", 40]]}]], "see": [["Find 46 on the number line.", {"k": "own"}], ["Jump to the next ten. How big is the jump?", {"k": "line", "lo": 46, "hi": 54, "step": 1, "jumps": [[46, 50, "+?"]]}], ["7 is in 2 parts. What is left to jump?", {"k": "gk", "p": [["pw", "7", ["4", "?"]]]}], ["Jump the rest. Where do you stop?", {"k": "line", "lo": 46, "hi": 54, "step": 1, "jumps": [[46, 50, "+4"], [50, 53, "+?"]], "ask": [53]}], ["So write the missing numbers.", {"k": "line", "lo": 46, "hi": 54, "step": 1, "jumps": [[46, 50, "+4"], [50, 53, "+?"]], "ask": [53]}]], "make": [["Make 46: 4 tens and 6 ones.", {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "4 tens"}], ["tf", 6, 0], {"gap": 24}]]}], ["Get 7 blue counters. Fill the frame first.", {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "4 tens"}], ["tf", 6, 0], {"gap": 24}], ["cu", [[7, "b"]], {"per": 10}]]}], ["The frame is full. Put the rest on a new frame. How many in all?", {"k": "gk", "p": [["row", ["b10", 0, 4, 0, {"lab": "4 tens"}], ["tf", 6, 7], {"gap": 24}]]}]]},
+  "ask": "Find 46 + 7. // 46 + [4] = [50]  [50] + [3] = [53]"
  }
 }

@@ -3,7 +3,7 @@
  "lines": {
   "dc5d308018": "Give the fact: 4 × 4 = 16 is written. Double it for 8 × 4.",
   "7ccbf978a3": "Smaller: 50 − 27 with one exchange first. Then 500 − 275.",
-  "8779cad067": "Smaller: a square with sides of 2 cm first, 2 + 2 + 2 + 2. Then 5 cm sides.",
+  "fd23f9f440": "Smaller: a square with sides of 2 cm first, 2 + 2 + 2 + 2. Then 5 cm sides.",
   "1098b4c342": "Give the fact: 8 × 3 = 24 is written. Student says 24 ÷ 3.",
   "e7f3c9eba3": "Point: touch one side and say 1. Then 2, then 3.",
   "ed4e80369a": "Choice of 2: show a square corner and a wide corner. Ask, which is a right angle?",
@@ -25,6 +25,7 @@
   "3fd97455af": "Prerequisite first: ask, which 2 numbers are the same? Then choose the name.",
   "e816eff75a": "Fewer: check A and B only. Then C and D.",
   "fca7ebaaec": "Choice of 2: show this shape and a closed triangle. Ask, which one has a gap?",
-  "ad5ee8180e": "Partly done: the base of 4 squares is drawn and the middle marked. Student goes up 3 and joins."
+  "ad5ee8180e": "Partly done: the base of 4 squares is drawn and the middle marked. Student goes up 3 and joins.",
+  "3de80b6d7f": "Exit: no change to the task. Read it aloud; answer by pointing or saying."
  }
 }

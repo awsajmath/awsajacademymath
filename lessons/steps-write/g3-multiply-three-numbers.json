@@ -1,21 +1,21 @@
 {
  "exit-0": {
-  "goal": "We find: 3 × 4 × 5. We circle the pair we multiply first.",
+  "goal": "We find: 7 × 4 × 5. We circle the pair we multiply first.",
   "steps": [
    "Choose an easy pair: 4 × 5.",
    "4 × 5 = 20.",
-   "Multiply by the third number: 20 × 3 = 60.",
-   "So 3 × 4 × 5 = 60."
+   "Multiply by the third number: 20 × 7 = 140.",
+   "So 7 × 4 × 5 = 140."
   ],
-  "why": "3 groups of 20 make 60.",
+  "why": "7 groups of 20 make 140.",
   "say": [
    "4 × 5 = 20.",
-   "20 × 3 = 60.",
-   "3 × 4 × 5 = 60."
+   "20 × 7 = 140.",
+   "7 × 4 × 5 = 140."
   ],
-  "answer": "3 × 4 × 5 = 60.",
+  "answer": "7 × 4 × 5 = 140.",
   "note": "Empty Exit answer key; the answer is from the guide.",
-  "keep": [{"k": "own", "marks": [["ring", 80, 8, 130, 58]]}, [{"k": "own", "marks": [["ring", 80, 8, 130, 58]], "h": 140}, {"k": "gk", "p": [["eq", "4 × 5 = 20", 36]]}], [{"k": "own", "marks": [["ring", 80, 8, 130, 58]], "h": 140}, {"k": "grp", "n": 3, "each": 1, "as": "txt", "t": "20"}, {"k": "gk", "p": [["eq", "20 × 3 = 60", 36]]}], [{"k": "own", "marks": [["ring", 80, 8, 130, 58], ["t", 311, 37, "60", "b", 68]], "h": 140}, {"k": "grp", "n": 3, "each": 1, "as": "txt", "t": "20"}, {"k": "gk", "p": [["eq", "3 × 4 × 5 = {b:60}", 36]]}]]
+  "keep": [{"k": "own"}, {"k": "gk", "p": [["eq", "4 × 5 = 20", 36]]}, [{"k": "grp", "n": 7, "each": 1, "as": "txt", "t": "20"}, {"k": "gk", "p": [["eq", "20 × 7 = 140", 36]]}], {"k": "gk", "p": [["eq", "7 × 4 × 5 = {b:140}", 36]]}]
  },
  "exit-1": {
   "goal": "We decide: is 2 × 7 × 4 = 4 × 7 × 2 true or false?",
@@ -282,7 +282,7 @@
   "steps": [
    "Add the tens: 60 + 20 = 80.",
    "Add the ones: 4 + 8 = 12.",
-   "Put them together: 80 + 12 = 92.",
+   "Put them together: 80 + 12.",
    "So 64 + 28 = 92."
   ],
   "why": "Add tens to tens and ones to ones.",
@@ -290,7 +290,8 @@
    "Add the tens.",
    "64 + 28 = 92."
   ],
-  "answer": "64 + 28 = 92."
+  "answer": "64 + 28 = 92.",
+  "keep": [{"k": "gk", "p": [["pv", ["Tens", "Ones"], [["6", "4"], ["2", "8"]], {"names": [" ", "+"], "hl": 0}], ["eq", "60 + 20 = {b:80}", 36]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["6", "4"], ["2", "8"]], {"names": [" ", "+"], "hl": 1}], ["eq", "4 + 8 = {b:12}", 36]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["6", "4"], ["2", "8"]], {"names": [" ", "+"], "hl": [0, 1]}], ["eq", "80 + 12 = [?]", 36]]}, {"k": "gk", "p": [["pv", ["Tens", "Ones"], [["6", "4"], ["2", "8"], ["9", "2"]], {"names": [" ", "+", "="]}], ["eq", "64 + 28 = {b:92}", 36]]}]
  },
  "warm-2": {
   "goal": "We find: how much money there is in all.",

@@ -140,7 +140,7 @@ L["guide"] = {
 for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we swap the parts: 4 + 5 and 5 + 4.", steps=["Read 4 + 5 = 9.", "The parts swap: 5 + 4.", "The whole is still 9."],
         tools=[T((4, 5))], point="The parts can swap; the whole stays the same.", say="“4 and 5 make 9. Do 5 and 4 make 9?”",
-        ell="Frame: “5 and 4 make ___.”", tier2="4 red and 5 yellow counters: turn the frame round.", watch="Counting again from 1. Response: “Same counters, same whole.”"),
+        ell="Frame: “5 and 4 make ___.”", tier2="4 red and 5 yellow counters: turn the frame around.", watch="Counting again from 1. Response: “Same counters, same whole.”"),
     _gd(intro="In this problem we find the whole. The parts are 3 and 4.", steps=["Put 3 counters and 4 counters.", "Push them together.", "Count: 7."],
         tools=[PW(7, 3, 4)], point="The whole is both parts together.", say="“3 and 4 make ___.”", ell="Point: part, part, whole.",
         tier2="Real counters on a part-whole mat.", watch="Writing 1 (4 − 3). Response: “The whole is all of them.”",
@@ -274,7 +274,7 @@ def _fam(w, a, b, model="part-whole", which="all"):
 
 
 _SUP = {
-    "prereq": [dict(_fam(9, 4, 5), concrete=["Put 4 red and 5 yellow counters in a line.", "Count: 9.", "Turn the line round: 5 and 4. Still 9."],
+    "prereq": [dict(_fam(9, 4, 5), concrete=["Put 4 red and 5 yellow counters in a line.", "Count: 9.", "Turn the line around: 5 and 4. Still 9."],
                     say="“4 and 5 make 9. 5 and 4 make 9. The parts swap, the whole stays.”"),
                dict(_fam(7, 3, 4), concrete=["Put 3 counters and 4 counters on the part circles.", "Slide them into the whole circle.", "Count: 7."],
                     say="“3 and 4 make 7. The whole is both parts.”"),

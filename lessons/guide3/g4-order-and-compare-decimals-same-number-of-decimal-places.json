@@ -129,11 +129,11 @@
   },
   {
    "n": 15,
-   "say": "Start with the ones when there are ones.",
-   "ask": "What is your answer?",
+   "say": "The shortest is the smallest number.",
+   "ask": "What is the order from shortest?",
    "look_for": {
-    "right": "<. >. <.",
-    "mistake": "208 &lt; 1.198 because 9 &gt; 0."
+    "right": "1.985 km, 2.002 km, 2.212 km, 2.214 km",
+    "mistake": "Puts 1.985 last: thinks more 9s is bigger."
    }
   },
   {
@@ -150,8 +150,8 @@
    "say": "Mark your own work with a colored pen.",
    "ask": "What did you get for each problem?",
    "look_for": {
-    "right": "1: >. >. · 2: <. >. <. · 3: 1.237, 1.238, 1.239 or 1.240",
-    "mistake": "3: Writes 0.63 > 0.7: thinks 63 is more than 7."
+    "right": "1: >. >. · 2: 1.985 km, 2.002 km, 2.212 km, 2.214 km · 3: 1.237, 1.238, 1.239 or 1.240",
+    "mistake": "Puts 2.212 km before 2.002 km: does not compare the tenths first."
    }
   },
   {
@@ -183,11 +183,11 @@
   },
   {
    "n": 21,
-   "say": "The shortest is the smallest number.",
-   "ask": "What is the order from shortest?",
+   "say": "Start with the ones when there are ones.",
+   "ask": "What is your answer?",
    "look_for": {
-    "right": "1.985 km, 2.002 km, 2.212 km, 2.214 km",
-    "mistake": "Puts 1.985 last: thinks more 9s is bigger."
+    "right": "<. >. <.",
+    "mistake": "208 &lt; 1.198 because 9 &gt; 0."
    }
   },
   {

@@ -1,0 +1,231 @@
+{
+ "id": "G1_Recognise_three_quarters",
+ "module": "g1_recognise_three_quarters",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Noor says: “This is three fourths.” Circle True or False.\", svg=bar4((2,), w=320, h=100), work=TF, a=\"False. 1 part is shaded: one fourth.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 1}]\"></div><h4>Introduce</h4><p>In this problem we check Noor's idea.</p><h4>Teaching point</h4><p>Only 1 of the 4 parts is shaded: one fourth.</p><h4>How to do it</h4><ol><li>Count shaded: 1.</li><li>Circle False.</li></ol><h4>ELL access</h4><p>Students say: “I count the / *shaded* parts. | 1 is shaded: / [1 fourth]. / It is [false].”</p><h4>Tier 2-3 access</h4><p>Say it first: 3 fourths is 3 shaded parts. Then count the shaded parts here.</p><h4>Watch for</h4><p>Circling True (counts the 3 white parts). Response: “Count the shaded parts.”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 1}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Fold a paper strip into 4 equal parts.</li><li>Color the part that is shaded in Noor's bar.</li><li>Count the colored part.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;paperfold&quot;, &quot;shape&quot;: &quot;strip&quot;, &quot;parts&quot;: 4, &quot;shade&quot;: 1}]\"></div><h5>Visual</h5><ol><li>Point to Noor's bar.</li><li>Number all 4 parts, starting at 1.</li><li>Count the shaded parts.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;rectangle&quot;, &quot;parts&quot;: 4, &quot;shade&quot;: 1}]\"></div><h5>Teacher words</h5><p>“Only 1 of 4 parts is shaded: one fourth.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 1}, {&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;rectangle&quot;, &quot;parts&quot;: 4, &quot;shade&quot;: 1}, {&quot;k&quot;: &quot;paperfold&quot;, &quot;shape&quot;: &quot;strip&quot;, &quot;parts&quot;: 4, &quot;shade&quot;: 1}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Show true or false.&quot;, &quot;choices&quot;: [&quot;true&quot;, &quot;false&quot;], &quot;answer&quot;: &quot;false&quot;, &quot;correct_when&quot;: &quot;Shows false: False. 1 part is shaded: one fourth.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 1}, &quot;pics&quot;: {&quot;true&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M18 52 L42 76 L84 26\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;false&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M24 24 L76 76 M76 24 L24 76\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;}, &quot;key&quot;: &quot;wedo-2&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is Noor right that this is three fourths?",
+    "steps": [
+     "Count the equal parts: 4.",
+     "Count the shaded parts: 1.",
+     "1 of 4 is one fourth, not three fourths.",
+     "So circle False. It is one fourth."
+    ],
+    "why": "Only 1 of the 4 parts is shaded, so it is one fourth.",
+    "say": [
+     "I count the shaded parts.",
+     "1 is shaded: 1 fourth.",
+     "I circle False."
+    ],
+    "answer": "False: one fourth is shaded, not three fourths."
+   },
+   "g3": {
+    "say": "Count the shaded parts.",
+    "ask": "How many parts are shaded?",
+    "right": "False. 1 part is shaded: one fourth.",
+    "mistake": "Says True: counts the 3 parts that are not shaded."
+   },
+   "materials": "1 paper strip"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(prompt=\"Complete the sentence.\", svg=cubes_row([\"#3f9b3a\", BLU, \"#3f9b3a\", \"#3f9b3a\"], s=80), work=fr(\"{B} of the 4 cubes are green.\"), a=\"3. Three fourths of the cubes are green.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;objects&quot;, &quot;items&quot;: [{&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 3, &quot;color&quot;: &quot;green&quot;}, {&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;blue&quot;}]}]\"></div><h4>Introduce</h4><p>In this problem 3 of 4 cubes are green.</p><h4>Teaching point</h4><p>3 of 4 equal cubes: three fourths are green.</p><h4>How to do it</h4><ol><li>Count the cubes: 4.</li><li>Count green: 3.</li><li>Write 3.</li></ol><h4>ELL access</h4><p>Students say: “4 cubes are 4 *equal parts*. / I count the green ones. | [3] fourths / of the cubes are green.”</p><h4>Tier 2-3 access</h4><p>Smaller: 1 of 4 cubes is green first. Then 3 of 4.</p><h4>Watch for</h4><p>Writing 1 (blue). Response: “How many green?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;objects&quot;, &quot;items&quot;: [{&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 3, &quot;color&quot;: &quot;green&quot;}, {&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;blue&quot;}]}, {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 3}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Make a row of cubes like the slide.</li><li>Count all the cubes.</li><li>Count the green cubes.</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;objects&quot;, &quot;items&quot;: [{&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 3, &quot;color&quot;: &quot;green&quot;}, {&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;blue&quot;}]}]\"></div><h5>Visual</h5><ol><li>Point to the 4 cubes.</li><li>Touch each green cube and count.</li><li>Touch the blue cube.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;objects&quot;, &quot;items&quot;: [{&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 3, &quot;color&quot;: &quot;green&quot;}, {&quot;kind&quot;: &quot;cube&quot;, &quot;n&quot;: 1, &quot;color&quot;: &quot;blue&quot;}]}]\"></div><h5>Teacher words</h5><p>“The 4 cubes are the whole. 3 of them is three fourths.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 3}, {&quot;k&quot;: &quot;partition&quot;, &quot;shape&quot;: &quot;rectangle&quot;, &quot;parts&quot;: 4, &quot;shade&quot;: 3}, {&quot;k&quot;: &quot;paperfold&quot;, &quot;job&quot;: &quot;cubes&quot;, &quot;n&quot;: 4, &quot;on&quot;: 3}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;fingers&quot;, &quot;prompt&quot;: &quot;Show the answer on your fingers or a card.&quot;, &quot;choices&quot;: [2, 3, 4], &quot;answer&quot;: 3, &quot;correct_when&quot;: &quot;Shows 3 (fingers or the 3 card): 3. Three fourths of the cubes are green.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;fractionbar&quot;, &quot;den&quot;: 4, &quot;shaded&quot;: 3}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: how many of the 4 cubes are green.",
+    "steps": [
+     "Count all the cubes: 4.",
+     "1 cube is blue. The others are green.",
+     "Count the green cubes.",
+     "So 3 of the 4 cubes are green: three fourths."
+    ],
+    "why": "3 of the 4 cubes are green, so three fourths of the cubes are green.",
+    "say": [
+     "3 of 4 cubes are green.",
+     "That is 3 fourths."
+    ],
+    "answer": "3 of the 4 cubes are green.",
+    "pic": {
+     "make": [
+      [
+       "Take green and blue cubes. Make this row.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Touch each cube. How many cubes in all?",
+       [
+        {
+         "k": "own"
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "? cubes in all"
+         ]
+        }
+       ]
+      ],
+      [
+       "There are 4 cubes in all.",
+       [
+        {
+         "k": "own"
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "4 cubes in all"
+         ]
+        }
+       ]
+      ],
+      [
+       "Now touch only the green cubes. How many are green?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "path",
+           "M0 0H88V88H0Z",
+           "o"
+          ],
+          [
+           "path",
+           "M160 0H328V88H160Z",
+           "o"
+          ]
+         ],
+         "crop": [
+          -8,
+          -8,
+          344,
+          104
+         ]
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "? green cubes"
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Look at the row of cubes.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Read the sentence. It says 4 cubes. Point to all 4.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          44,
+          44,
+          "1",
+          "w",
+          34
+         ],
+         [
+          "t",
+          124,
+          44,
+          "2",
+          "w",
+          34
+         ],
+         [
+          "t",
+          204,
+          44,
+          "3",
+          "w",
+          34
+         ],
+         [
+          "t",
+          284,
+          44,
+          "4",
+          "w",
+          34
+         ]
+        ]
+       }
+      ],
+      [
+       "Now point to the green cubes only. Count them.",
+       {
+        "k": "own",
+        "marks": [
+         [
+          "t",
+          44,
+          44,
+          "1",
+          "w",
+          34
+         ],
+         [
+          "t",
+          204,
+          44,
+          "?",
+          "w",
+          34
+         ],
+         [
+          "t",
+          284,
+          44,
+          "?",
+          "w",
+          34
+         ]
+        ]
+       }
+      ],
+      [
+       "So write how many are green.",
+       [
+        {
+         "k": "own"
+        },
+        {
+         "k": "eq",
+         "rows": [
+          "? of the 4 cubes are green"
+         ]
+        }
+       ]
+      ]
+     ],
+     "fp": "gvsy3z"
+    },
+    "fill": [
+     "3"
+    ]
+   },
+   "g3": {
+    "say": "Count the green cubes.",
+    "ask": "How many cubes are green?",
+    "right": "3. Three fourths of the cubes are green.",
+    "mistake": "Writes 4, counting all the cubes."
+   },
+   "materials": "4 linking cubes (3 green, 1 blue)"
+  }
+ ]
+}

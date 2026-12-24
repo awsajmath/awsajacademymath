@@ -1,0 +1,859 @@
+{
+ "id": "G3_Efficient_subtraction",
+ "module": "g3_efficient_subtraction",
+ "items": [
+  {
+   "for": "wedo-2",
+   "k": 0,
+   "item": "dict(prompt=\"Find 6,254 − 2,999. Subtract 3,000. Then add 1.\", work=frs(f\"6,254 − 3,000 = {BOX}\", f\"{BOX} + 1 = {BOX}\"),\n             a=\"3,254, then 3,255\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 3200, &quot;to&quot;: 6300, &quot;step&quot;: 100, &quot;labels&quot;: &quot;ends&quot;, &quot;jumps&quot;: [[6254, 3254, &quot;\\u22123,000&quot;], [3254, 3255, &quot;+1&quot;]]}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 3200, &quot;to&quot;: 6300, &quot;step&quot;: 100, &quot;labels&quot;: &quot;ends&quot;, &quot;jumps&quot;: [[6254, 3254, &quot;\\u22123,000&quot;], [3254, 3255, &quot;+1&quot;]]}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;partwhole&quot;, &quot;parts&quot;: [2999, &quot;?&quot;], &quot;whole&quot;: 6254, &quot;answer&quot;: 3255}, {&quot;k&quot;: &quot;datatable&quot;, &quot;cols&quot;: [&quot;Number&quot;], &quot;rows&quot;: [&quot;start&quot;, &quot;\\u2212 3,000&quot;, &quot;+ 1&quot;], &quot;data&quot;: [[&quot;6,254&quot;], [&quot;3,254&quot;], [&quot;3,255&quot;]], &quot;corner&quot;: &quot;Step&quot;, &quot;work&quot;: {&quot;do&quot;: &quot;table&quot;, &quot;head&quot;: [&quot;Step&quot;, &quot;Number&quot;], &quot;rows&quot;: [[&quot;start&quot;, &quot;6,254&quot;], [&quot;\\u2212 3,000&quot;, &quot;3,254@1&quot;], [&quot;+ 1&quot;, &quot;3,255@2&quot;]], &quot;hl&quot;: [0, 1, 2], &quot;say&quot;: [&quot;Start with {6,254}. 2,999 is nearly 3,000.&quot;, &quot;Take away |3,000|: 3,254. We took 1 too many.&quot;, &quot;Add ~1~ back. The answer is [3,255]. // 3,000 is 1 more than 2,999. // 6,254 \\u2212 2,999 = *3,255*.&quot;], &quot;eq&quot;: [&quot;6,254 \\u2212 2,999 =&quot;, &quot;3,255&quot;]}}]\"></div><h4>Introduce</h4><p>In this problem we subtract 2,999.</p><h4>Teaching point</h4><p>2,999 is 1 less than 3,000: subtract 3,000, then add 1 back: 3,255.</p><h4>How to do it</h4><ol><li>6,254 − 3,000 = 3,254.</li><li>We took away 1 too many.</li><li>Add 1: 3,255.</li></ol><h4>ELL access</h4><p>Students say: “2,999 is 1 less / than *3,000*. / I add 1 back. | 6,254 − 3,000 = [3,254]. / [3,254] + 1 = [3,255].”</p><h4>Tier 2-3 access</h4><p>Smaller: 54 − 29 first (54 − 30, add 1). Then 6,254 − 2,999.</p><h4>Watch for</h4><p>Subtracting 1 (3,253). Response: “Did we take away too many or too few?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 3200, &quot;to&quot;: 6300, &quot;step&quot;: 100, &quot;labels&quot;: &quot;ends&quot;, &quot;jumps&quot;: [[6254, 3254, &quot;\\u22123,000&quot;], [3254, 3255, &quot;+1&quot;]]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build 6,254 with place value counters.</li><li>Take away 3 thousands.</li><li>Put 1 one counter back. You took 1 too many.</li><li>Write the number you have.</li></ol><h5>Visual</h5><ol><li>Draw a number line from 6,254.</li><li>Jump back 3,000.</li><li>Jump forward 1.</li><li>Write the number you land on.</li></ol><h5>Teacher words</h5><p>“2,999 is 1 less than 3,000. Take 3,000, then add 1 back.”</p><h5>More ideas</h5><p>Do 654 − 299 first: take 300, add 1.</p></details>",
+   "steps": {
+    "goal": "We find: 6,254 − 2,999.",
+    "steps": [
+     "2,999 is 1 less than 3,000.",
+     "6,254 − 3,000 = 3,254.",
+     "We took away 1 too many. Add 1 back.",
+     "So 3,254 + 1 = 3,255."
+    ],
+    "why": "3,000 is 1 more than 2,999, and we give the extra 1 back.",
+    "say": [
+     "Take away 3,000.",
+     "Add 1 back.",
+     "It is 3,255."
+    ],
+    "answer": "6,254 − 3,000 = 3,254, then 3,254 + 1 = 3,255.",
+    "ask": "Find 6,254 − 2,999. Subtract 3,000. Then add 1. // 6,254 − 3,000 = [3,254] // [3,254] + 1 = [3,255]",
+    "pic": {
+     "fp": "o9vvve",
+     "first": true,
+     "make": [
+      [
+       "Make 6,254 with place value counters.",
+       {
+        "k": "pv",
+        "cols": "Th H T O",
+        "cnt": [
+         {
+          "Th": 6,
+          "H": 2,
+          "T": 5,
+          "O": 4
+         }
+        ]
+       }
+      ],
+      [
+       "Taking away 3,000 is easy. Take away 3 thousands.",
+       {
+        "k": "pv",
+        "cols": "Th H T O",
+        "cnt": [
+         {
+          "Th": 6,
+          "H": 2,
+          "T": 5,
+          "O": 4
+         }
+        ],
+        "gone": {
+         "Th": 3
+        }
+       }
+      ],
+      [
+       "3,000 is 1 more than 2,999. We took 1 too many. Put 1 back.",
+       {
+        "k": "pv",
+        "cols": "Th H T O",
+        "cnt": [
+         {
+          "Th": 3,
+          "H": 2,
+          "T": 5,
+          "O": 5
+         }
+        ],
+        "add": {
+         "O": 1
+        }
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Look at 2,999 and 3,000 on a line. How far apart are they?",
+       {
+        "k": "line",
+        "lo": 2997,
+        "hi": 3002,
+        "step": 1,
+        "lab": [
+         2997,
+         2999,
+         3000,
+         3002
+        ],
+        "pts": [
+         [
+          2999,
+          "",
+          "r"
+         ],
+         [
+          3000,
+          "",
+          "b"
+         ]
+        ],
+        "jumps": [
+         [
+          2999,
+          3000,
+          "?"
+         ]
+        ]
+       }
+      ],
+      [
+       "Start at 6,254. Jump back 3,000. Where do you land?",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "nl",
+          2000,
+          7000,
+          500,
+          {
+           "j": [
+            [
+             6254,
+             3254,
+             "−3,000",
+             1
+            ]
+           ],
+           "m": {
+            "6254": "r",
+            "3254": "?"
+           },
+           "l": [
+            2000,
+            7000
+           ]
+          }
+         ],
+         [
+          "eq",
+          "6,254 − 3,000 = [?]"
+         ]
+        ]
+       }
+      ],
+      [
+       "We jumped back 1 too many. Look close. Jump 1 forward.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "nl",
+          3252,
+          3258,
+          1,
+          {
+           "j": [
+            [
+             3254,
+             3255,
+             "+1",
+             1
+            ]
+           ],
+           "m": {
+            "3254": "b",
+            "3255": "?"
+           },
+           "l": [
+            3252,
+            3258
+           ]
+          }
+         ],
+         [
+          "eq",
+          "3,254 + 1 = [?]"
+         ]
+        ]
+       }
+      ],
+      [
+       "So write both answers: after − 3,000 and after + 1.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "eq",
+          "6,254 − 3,000 = [?]"
+         ],
+         [
+          "eq",
+          "[?] + 1 = [?]"
+         ]
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "line",
+       "lo": 2997,
+       "hi": 3002,
+       "step": 1,
+       "lab": [
+        2997,
+        2999,
+        3000,
+        3002
+       ],
+       "pts": [
+        [
+         2999,
+         "",
+         "r"
+        ],
+        [
+         3000,
+         "",
+         "b"
+        ]
+       ],
+       "jumps": [
+        [
+         2999,
+         3000,
+         "+1"
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "nl",
+         2000,
+         7000,
+         500,
+         {
+          "j": [
+           [
+            6254,
+            3254,
+            "−3,000",
+            1
+           ]
+          ],
+          "m": {
+           "6254": "r",
+           "3254": "b"
+          },
+          "l": [
+           2000,
+           7000
+          ]
+         }
+        ],
+        [
+         "eq",
+         "6,254 − 3,000 = {b:3,254}"
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "nl",
+         3252,
+         3258,
+         1,
+         {
+          "j": [
+           [
+            3254,
+            3255,
+            "+1",
+            1
+           ]
+          ],
+          "m": {
+           "3254": "b",
+           "3255": "?"
+          },
+          "l": [
+           3252,
+           3258
+          ]
+         }
+        ],
+        [
+         "eq",
+         "3,254 + 1 = [?]"
+        ]
+       ]
+      },
+      {
+       "k": "gk",
+       "p": [
+        [
+         "nl",
+         3252,
+         3258,
+         1,
+         {
+          "j": [
+           [
+            3254,
+            3255,
+            "+1",
+            1
+           ]
+          ],
+          "m": {
+           "3254": "b",
+           "3255": "r"
+          },
+          "l": [
+           3252,
+           3258
+          ]
+         }
+        ],
+        [
+         "eq",
+         "3,254 + 1 = {r:3,255}"
+        ]
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "2,999 is 1 less than 3,000.",
+    "ask": "Did we take away too many or too few?",
+    "right": "3,254, then 3,255",
+    "mistake": "Subtracts 1 at the end and writes 3,253."
+   },
+   "materials": "18 place value counters"
+  },
+  {
+   "for": "wedo-3",
+   "k": 1,
+   "item": "dict(prompt=\"True or false? Circle one.\", work=big(\"7,300 − 2,646 = 7,299 − 2,645\") + TF,\n             a=\"True. Both numbers are 1 less, so the difference is the same: 4,654.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;a&quot;: &quot;7,299&quot;, &quot;b&quot;: &quot;2,645&quot;, &quot;op&quot;: &quot;-&quot;, &quot;mode&quot;: &quot;steps&quot;}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;column&quot;, &quot;a&quot;: &quot;7,299&quot;, &quot;b&quot;: &quot;2,645&quot;, &quot;op&quot;: &quot;-&quot;, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;base10&quot;, &quot;a&quot;: 7299, &quot;b&quot;: 2645, &quot;op&quot;: &quot;-&quot;}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 4000, &quot;to&quot;: 8000, &quot;step&quot;: 1000, &quot;labels&quot;: &quot;all&quot;, &quot;jumps&quot;: [[7299, 4654, &quot;\\u22122645&quot;]]}]\"></div><h4>Introduce</h4><p>In this problem we check if two subtractions are equal.</p><h4>Teaching point</h4><p>Both numbers are 1 less, so the difference is the same: true.</p><h4>How to do it</h4><ol><li>7,300 − 1 = 7,299.</li><li>2,646 − 1 = 2,645.</li><li>Both are 1 less: the difference stays the same.</li><li>Circle True.</li></ol><h4>Teacher words</h4><p>“Did both numbers change the same way?”</p><h4>Students say</h4><p>“Both 1 less: the difference stays the same. 7,300 − 2,646 = 7,299 − 2,645. It is true.”</p><h4>ELL access</h4><p>Students say: “Both 1 less: / the *difference* / stays the same. | 7,300 − 2,646 / = 7,299 − 2,645. / It is [true].”</p><h4>Tier 2-3 access</h4><p>Act it out: 2 cube towers. Take 1 off each; ask, is the gap the same?</p><h4>Watch for</h4><p>Circling False because the numbers are different. Response: “Is the gap different?”</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;column&quot;, &quot;a&quot;: &quot;7,299&quot;, &quot;b&quot;: &quot;2,645&quot;, &quot;op&quot;: &quot;-&quot;, &quot;mode&quot;: &quot;steps&quot;}, {&quot;k&quot;: &quot;barmodel&quot;, &quot;mode&quot;: &quot;compare&quot;, &quot;bars&quot;: [{&quot;label&quot;: &quot;A&quot;, &quot;value&quot;: 8}, {&quot;label&quot;: &quot;B&quot;, &quot;value&quot;: 5}], &quot;diff&quot;: &quot;?&quot;, &quot;answer&quot;: 3}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put 2 counters on an empty desk number line: 2,646 and 7,300.</li><li>Lay a paper strip between them to show the gap.</li><li>Move both counters 1 step back: 2,645 and 7,299.</li><li>Slide the strip back to check it still fits.</li></ol><h5>Visual</h5><ol><li>Draw 2 number lines: 2,646 to 7,300 and 2,645 to 7,299.</li><li>Draw an arrow for the gap on each line.</li><li>Compare the 2 arrows.</li></ol><h5>Teacher words</h5><p>“Both numbers are 1 less, so the difference is the same.”</p><h5>More ideas</h5><p>Use thumbs up for True, thumbs down for False.</p></details>",
+   "steps": {
+    "goal": "We decide: is 7,300 − 2,646 = 7,299 − 2,645?",
+    "steps": [
+     "7,300 − 1 = 7,299.",
+     "2,646 − 1 = 2,645.",
+     "Both numbers are 1 less. The gap stays the same: 4,654.",
+     "So circle True."
+    ],
+    "why": "Take the same from both numbers and the difference does not change.",
+    "say": [
+     "Both are 1 less.",
+     "The gap is the same.",
+     "It is True."
+    ],
+    "answer": "True. Both numbers are 1 less, so the difference is the same.",
+    "ask": "True or false? Circle one. // 7,300 − 2,646 = 7,299 − 2,645 {*True|False}",
+    "pic": {
+     "fp": "14alfoj",
+     "first": true,
+     "make": [
+      [
+       "Try small numbers first. Make a row of 8 and a row of 3. How big is the gap?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ]
+          ],
+          "lab": "8"
+         },
+         {
+          "parts": [
+           [
+            1,
+            "",
+            "b"
+           ],
+           [
+            1,
+            "",
+            "b"
+           ],
+           [
+            1,
+            "",
+            "b"
+           ],
+           [
+            5,
+            "?",
+            "y"
+           ]
+          ],
+          "lab": "3"
+         }
+        ]
+       }
+      ],
+      [
+       "Take 1 cube from each row: 7 and 2. Is the gap still the same?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ],
+           [
+            1,
+            "",
+            "r"
+           ]
+          ],
+          "lab": "7"
+         },
+         {
+          "parts": [
+           [
+            1,
+            "",
+            "b"
+           ],
+           [
+            1,
+            "",
+            "b"
+           ],
+           [
+            5,
+            "?",
+            "y"
+           ]
+          ],
+          "lab": "2"
+         }
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Draw 7,300 and 2,646. The gap is the difference.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            7300,
+            "7,300",
+            "r"
+           ]
+          ]
+         },
+         {
+          "parts": [
+           [
+            2646,
+            "2,646",
+            "b"
+           ],
+           [
+            4654,
+            "?",
+            "y"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "Put the 2 sides in a table. How does each number change?",
+       {
+        "k": "tab",
+        "rows": [
+         [
+          "7,300",
+          "2,646"
+         ],
+         [
+          "7,299",
+          "2,645"
+         ]
+        ],
+        "side": [
+         [
+          0,
+          1,
+          "− ?"
+         ]
+        ]
+       }
+      ],
+      [
+       "Draw 7,299 and 2,645 too. Both bars lose 1. Does the gap change?",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            7300,
+            "7,300",
+            "r"
+           ]
+          ]
+         },
+         {
+          "parts": [
+           [
+            2646,
+            "2,646",
+            "b"
+           ],
+           [
+            4654,
+            "?",
+            "y"
+           ]
+          ]
+         },
+         {
+          "parts": [
+           [
+            7299,
+            "7,299",
+            "r"
+           ]
+          ]
+         },
+         {
+          "parts": [
+           [
+            2645,
+            "2,645",
+            "b"
+           ],
+           [
+            4654,
+            "?",
+            "y"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       "So look at the 2 gaps. Circle True or False.",
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "parts": [
+           [
+            7300,
+            "7,300",
+            "r"
+           ]
+          ]
+         },
+         {
+          "parts": [
+           [
+            2646,
+            "2,646",
+            "b"
+           ],
+           [
+            4654,
+            "?",
+            "y"
+           ]
+          ]
+         },
+         {
+          "parts": [
+           [
+            7299,
+            "7,299",
+            "r"
+           ]
+          ]
+         },
+         {
+          "parts": [
+           [
+            2645,
+            "2,645",
+            "b"
+           ],
+           [
+            4654,
+            "?",
+            "y"
+           ]
+          ]
+         }
+        ]
+       }
+      ]
+     ],
+     "write": [
+      {
+       "k": "tab",
+       "rows": [
+        [
+         "7,300",
+         "2,646"
+        ],
+        [
+         "7,299",
+         "2,645"
+        ]
+       ],
+       "side": [
+        [
+         0,
+         1,
+         "− 1"
+        ]
+       ],
+       "ring": [
+        [
+         0,
+         0
+        ],
+        [
+         1,
+         0
+        ]
+       ]
+      },
+      {
+       "k": "tab",
+       "rows": [
+        [
+         "7,300",
+         "2,646"
+        ],
+        [
+         "7,299",
+         "2,645"
+        ]
+       ],
+       "side": [
+        [
+         0,
+         1,
+         "− 1"
+        ]
+       ],
+       "ring": [
+        [
+         0,
+         1
+        ],
+        [
+         1,
+         1
+        ]
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           7300,
+           "7,300",
+           "r"
+          ]
+         ]
+        },
+        {
+         "parts": [
+          [
+           2646,
+           "2,646",
+           "b"
+          ],
+          [
+           4654,
+           "4,654",
+           "g"
+          ]
+         ]
+        },
+        {
+         "parts": [
+          [
+           7299,
+           "7,299",
+           "r"
+          ]
+         ]
+        },
+        {
+         "parts": [
+          [
+           2645,
+           "2,645",
+           "b"
+          ],
+          [
+           4654,
+           "4,654",
+           "g"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "k": "bar",
+       "rows": [
+        {
+         "parts": [
+          [
+           7300,
+           "7,300",
+           "r"
+          ]
+         ]
+        },
+        {
+         "parts": [
+          [
+           2646,
+           "2,646",
+           "b"
+          ],
+          [
+           4654,
+           "4,654",
+           "g"
+          ]
+         ]
+        },
+        {
+         "parts": [
+          [
+           7299,
+           "7,299",
+           "r"
+          ]
+         ]
+        },
+        {
+         "parts": [
+          [
+           2645,
+           "2,645",
+           "b"
+          ],
+          [
+           4654,
+           "4,654",
+           "g"
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "g3": {
+    "say": "Both numbers are 1 less on the right side.",
+    "ask": "Is the gap different?",
+    "right": "True: both are 1 less, so the difference is the same, 4,654.",
+    "mistake": "Circles False because the numbers look different."
+   },
+   "materials": "2 counters, 1 desk number line, 1 paper strip"
+  }
+ ]
+}

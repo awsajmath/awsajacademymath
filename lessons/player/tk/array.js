@@ -73,7 +73,7 @@
   // a hidden side is only worked out when the words give the total and the other side ("40 cakes in boxes of 10")
   ARR.asks = (S, P) => { const v = S.rev || {}; if (v.r && v.c || !v.r && !v.c || near(S.r, S.c) && /square number/i.test(ARR.words(P).t)) return true; const g = TK.numsIn(ARR.words(P).t.replace(/\[[^\]]*\]/g, ' ')); return g.some(x => near(x, S.r * S.c)) && g.some(x => near(x, v.r ? S.r : S.c)); };
   // the PDF view shows the sheet's box: its empty boxes hold no answers; the same problem on the slide does
-  ARR.twin = el => { if (el.closest && el.closest('#stage')) return null; const k = x => { const c = x.cloneNode(true); c.querySelectorAll('.answer, .a, .num, .badge, .stars, svg, .jbox, .sbox').forEach(y => y.remove()); return c.textContent.replace(/[^a-z0-9×÷+−=/?]/gi, '').toLowerCase(); }, t = k(el); return t.length > 8 && [...document.querySelectorAll('#stage .ylist > li, #stage .wcell, #stage .acell, #stage .ccell, #stage .ecell')].find(x => { const u = k(x); return u === t || u.length > 12 && (t.startsWith(u) || u.startsWith(t)) && Math.abs(t.length - u.length) < 12; }) || null; };
+  ARR.twin = el => { if (el.closest && el.closest('#stage')) return null; const k = x => { const c = x.cloneNode(true); c.querySelectorAll('.answer, .a, .num, .badge, .stars, svg, .jbox, .sbox, .ms-n, .ms-ck, .ms-key, .wk').forEach(y => y.remove()); return c.textContent.replace(/[^a-z0-9×÷+−=/?]/gi, '').toLowerCase(); }, t = k(el); return t.length > 8 && [...document.querySelectorAll('#stage .ylist > li, #stage .wcell, #stage .acell, #stage .ccell, #stage .ecell')].find(x => { const u = k(x); return u === t || u.length > 12 && (t.startsWith(u) || u.startsWith(t)) && Math.abs(t.length - u.length) < 12; }) || null; };
   ARR.words = P => {
     let el = null; try { el = TK.probEl(); } catch (e) { /* */ }
     const flat = x => String(x || '').replace(/[‘’`]/g, "'").replace(/(\d)\s*(cm|mm|km|m|in|ft|yd)(?=\d)/g, '$1 $2 ').replace(/([a-z²³)\]])([.?!:])(?=\d|[A-Z])/g, '$1$2 ').replace(/→\s*(?=[×÷+−])/g, ' ').replace(/([×÷+−]\s*\d+)\s*→\s*(?=\?|\[|□|_)/g, '$1 = ').replace(/=\s*\?/g, '= [?]').replace(/[□▢]|_{2,}/g, ' [?] ').replace(/\s+/g, ' ').trim();
@@ -84,7 +84,7 @@
     const tw = !el.querySelector('.answer, .a') && !el.querySelector('.jbox[data-an]') ? ARR.twin(el) : null; if (tw) el = tw;
     const c = el.cloneNode(true), sec = el.closest && el.closest('section'), one = sec && sec !== el && sec.querySelectorAll('.wcell, .acell, .ccell, .ecell, .ylist > li').length <= 1;
     const A = el.querySelector('.answer, .a') || (one ? sec.querySelector('.answer') : null), at = A ? flat(TK.textOf(A, true)).replace(/^\s*Answer\s*:?\s*/i, '') : '';
-    c.querySelectorAll('.bar, .wtag, .st, .answer, .a, .badge, .num, .stars').forEach(x => x.remove());
+    c.querySelectorAll('.bar, .wtag, .st, .answer, .a, .badge, .num, .stars, .ms-n, .ms-ck, .ms-key, .wk').forEach(x => x.remove());
     c.querySelectorAll('.jbox, .sbox').forEach(x => { x.replaceWith(document.createTextNode(' [' + (x.getAttribute('data-an') || '?') + '] ')); });
     c.querySelectorAll('.spick, .sch').forEach(x => { x.before(document.createTextNode(' | ')); x.after(document.createTextNode(' | ')); });
     return { t: flat(TK.textOf(c, false, true)), at, el };
@@ -879,6 +879,14 @@
     const pt = String(P.text).replace(/(\d)\s*(cm|mm|km|m|in|ft|yd)(?=\d)/g, '$1 $2 '), an = TK.numsIn(at), okA = v => !at || !an.length || an.some(x => near(x, v)), yn = (at.match(/^\W*(yes|no|true|false|agree|disagree)\b/i) || [])[1], look = o.look || 'dots';
     const mk = (kind, eq, L) => L.length < 2 || L.some(x => /NaN|undefined|Infinity/.test(x.say)) ? null : { kind, eq: typeof eq === 'function' ? eq : d => `<b>${eq[0]}</b> ${E.a(eq[1], d)}`, steps: ARR.steps(L) }, end = (a, b) => E.end(a, b);
     let m;
+    /* 0 the whole from some of its equal parts: 2/7 of a number is 20, so 1 part is 20 ÷ 2 and the whole is 7 parts */
+    if ((m = t.match(/(?<![\d/])([2-9])\/(\d+) of (?:a number|my number|the \w+|\[[^\]]*\]) (?:is|=) (\d+)/i)) && o.look === 'plates' && (t.match(/\d\/\d+ of/g) || []).length === 1) {
+      const a = +m[1], d = +m[2], v = +m[3], e = v / a, T = d * e; if (a < d && d <= 10 && Number.isInteger(e) && e <= 20 && okA(T)) { const D = x => Object.assign({ look: 'plates', R: d, C: e, trk: 1 }, x), no = /^(?:no|false|disagree)$/i.test(yn || '') ? yn[0].toUpperCase() + yn.slice(1).toLowerCase() : '';
+        return mk('whole', ['The whole =', String(T)], [{ say: `The whole has ${O(d)} equal parts.<br>${O(a)} parts are ${Y(v)}.`, D: D({ show: 0, cap: { t: `${a} parts = ${v}`, k: 'y' } }), mv: [['pop', 'trk', { gap: 160 }], ['in', 'cap']] },
+          { say: `Share ${Y(v)} into ${O(a)} parts.<br>1 part: ${v} ÷ ${a} = ${B(e)}.`, D: D({ show: a, cap: { t: `${v} ÷ ${a} = ${e}`, k: 'n' } }), mv: [['rows'], ['in', 'cap']] },
+          { say: `Every part has the same: ${B(e)}.<br>Fill all ${O(d)} parts.`, D: D({ col: 'row' }), mv: [['rows', '', { from: a }]] },
+          { say: `${d} parts of ${e}: ${d} × ${e} = ${A(T)}. The whole is ${A(T)}.${no ? `<br>The answer is ${A(no)}.` : ''}` + end(`${a} parts make ${v}. All ${d} parts make the whole.`, `First ${B(e)}, then ${B(T)}.`), D: D({ col: 'row', head: { t: `${d} × ${e} = ${T}`, k: 'a' } }), mv: [['count'], ['in', 'head']] }]); }
+    }
     /* 1 every choice, every True / False line: work each one out */
     const CK = (I, x) => {      // I: [{ n: name, l: the words, r: what it makes, ok }]
       if (I.length < 2 || I.length > 8 || (!x.tf && !I.some(i => i.ok))) return null; const n = I.length, hit = I.filter(i => i.ok).map(i => i.n);

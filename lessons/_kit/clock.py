@@ -57,6 +57,8 @@ def clock_svg(h=3, m=0, size="4.5cm", hands=True, hour_hand=True, minute_hand=Tr
         if hour_hand:
             x, y = _pt(c, c, 40, hm)
             out.append(f'<line x1="{c}" y1="{c}" x2="{x:.2f}" y2="{y:.2f}" stroke="{hour_col}" stroke-width="11" stroke-linecap="round"/>')
+        if minute_hand and hour_hand and abs((m * 6 - (h % 12 + m / 60) * 30 + 180) % 360 - 180) < 12:
+            out[-2], out[-1] = out[-1], out[-2]   # nearly the same direction: long thin hand on top, so both show
         out.append(f'<circle cx="{c}" cy="{c}" r="6.5" fill="{INK}"/>')
     if numbers:                                # drawn last, with a white halo: never hidden by a hand
         for n in range(1, 13):

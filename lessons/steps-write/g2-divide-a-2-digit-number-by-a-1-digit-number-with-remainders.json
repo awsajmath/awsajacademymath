@@ -70,7 +70,7 @@
    "Share the 7 ones into 4 rows: 1 one each. 3 ones are left over.",
    "So one row is 1 ten and 1 one, with 3 left over. 47 ÷ 4 = 11 r 3."
   ],
-  "why": "We share the tens first, then the ones. Every row gets the same. What cannot go round is the remainder.",
+  "why": "We share the tens first, then the ones. Every row gets the same. What cannot go around is the remainder.",
   "say": [
    "Share the tens first.",
    "Read one row.",
@@ -276,7 +276,8 @@
    "27 is too big.",
    "24 is just below 25."
   ],
-  "answer": "The multiple of 3 just below 25 is 24."
+  "answer": "The multiple of 3 just below 25 is 24.",
+  "keep": [{"k": "gk", "p": [["trk", ["3", "6", "9", "12", "15", "18", "21", "24", "27"], {"j": "+3"}]]}, {"k": "gk", "p": [["nl", 18, 30, 1, {"j": [[18, 21, "+3", 0], [21, 24, "+3", 0], [24, 27, "+3"]], "m": {"25": "r", "27": "k"}, "l": [18, 21, 24]}]]}, {"k": "gk", "p": [["nl", 18, 30, 1, {"j": [[18, 21, "+3", 0], [21, 24, "+3", 0], [24, 27, "+3", 0]], "m": {"24": "b", "25": "r"}, "l": [18, 21, 27]}]]}]
  },
  "wedo-2": {
   "goal": "We decide: is 23 ÷ 5 = 3 r 8 true?",
@@ -347,13 +348,14 @@
    "1 and 3 are possible.",
    "4 and 5 are not."
   ],
-  "answer": "a) 1 and b) 3."
+  "answer": "a) 1 and b) 3.",
+  "keep": [{"k": "gk", "p": [["opt", ["a) 1", "b) 3", "c) 4", "d) 5"], {}]]}, {"k": "gk", "p": [["cu", [[4, "e"]], {}], ["t", "1 group needs 4", "k", 26]]}, {"k": "gk", "p": [["row", ["cu", [[1, "r"], [3, "e"]], {}], ["cu", [[3, "r"], [1, "e"]], {}], {"gap": 60}], ["t", "1 and 3 do not fill a group", "k", 26]]}, {"k": "gk", "p": [["cu", [[4, "r"]], {}], ["t", "4 fills a group", "k", 26]]}, {"k": "gk", "p": [["row", ["cu", [[4, "r"]], {}], ["cu", [[1, "r"], [3, "e"]], {}], {"gap": 60}], ["t", "5 fills a group too", "k", 26]]}, {"k": "gk", "p": [["row", ["cu", [[1, "r"], [3, "e"]], {}], ["cu", [[3, "r"], [1, "e"]], {}], {"gap": 60}], ["opt", ["a) 1", "b) 3", "c) 4", "d) 5"], {}]]}]
  },
  "youdo-7": {
   "goal": "We find: ? ÷ 5 = 6 r 2.",
   "steps": [
    "6 groups of 5 is 6 × 5 = 30.",
-   "2 more are left over: 30 + 2 = 32.",
+   "2 more are left over. Add 2 to 30.",
    "So 32 ÷ 5 = 6 r 2."
   ],
   "why": "We put the groups and the left over back together.",
@@ -362,7 +364,8 @@
    "2 more is 32.",
    "The number is 32."
   ],
-  "answer": "The missing number is 32."
+  "answer": "The missing number is 32.",
+  "keep": [{"k": "gk", "p": [["grp", 6, 5, {"k": "ring"}], ["eq", "6 × 5 = 30", 38]]}, {"k": "gk", "p": [["nl", 0, 35, 5, {"j": [[0, 5, "+5", 0], [5, 10, "+5", 0], [10, 15, "+5", 0], [15, 20, "+5", 0], [20, 25, "+5", 0], [25, 30, "+5", 0], [30, 32, "+2", 1]], "m": {"32": "?"}, "l": [0]}], ["eq", "30 + 2 = [?]", 38]]}, {"k": "gk", "p": [["nl", 0, 35, 5, {"j": [[0, 5, "+5", 0], [5, 10, "+5", 0], [10, 15, "+5", 0], [15, 20, "+5", 0], [20, 25, "+5", 0], [25, 30, "+5", 0], [30, 32, "+2", 0]], "m": {"32": "b"}, "l": [0]}], ["eq", "{b:32} ÷ 5 = 6 r 2", 38]]}]
  },
  "pre-0": {
   "goal": "We find: how many groups of 4 there are.",
@@ -411,5 +414,24 @@
   ],
   "answer": "No. 23 ÷ 5 = 4 r 3.",
   "keep": [{"k": "gk", "p": [["cu", [[23, "r"]], {"per": 10}]]}, {"k": "grp", "n": 4, "each": 5, "left": 3}, [{"k": "grp", "n": 4, "each": 5, "left": 3}, {"k": "eq", "rows": ["3 is less than 5"]}], [{"k": "grp", "n": 4, "each": 5, "left": 3}, {"k": "eq", "rows": ["23 ÷ 5 = 4 r 3"]}, {"k": "gk", "p": [["opt", ["Yes", ["No", "now"]], {"per": 4}]]}]]
+ },
+ "youdo-8": {
+  "goal": "We find: the remainder that is not possible when we divide by 5.",
+  "steps": [
+   "A remainder must be less than 5.",
+   "a) 4 is less than 5. Possible.",
+   "b) 7 is more than 5. It makes 1 more group.",
+   "c) 2 is less than 5. Possible.",
+   "So circle b) 7."
+  ],
+  "why": "7 left makes 1 more group of 5, with 2 left.",
+  "say": [
+   "Left over: less than 5.",
+   "4 and 2 are possible.",
+   "7 is not possible."
+  ],
+  "answer": "b) 7 is not possible.",
+  "ask": "We divide by 5. Circle the remainder that is not possible. {a) 4|*b) 7|c) 2}",
+  "pic": {"fp": "13xqeko", "first": true, "make": [["Put down 4 counters. Can you make a group of 5?", {"k": "gk", "p": [["cu", [[4, "r"]], {"per": 5}]]}], ["Put down 7 counters. Can you make a group of 5?", {"k": "gk", "p": [["cu", [[7, "r"]], {}]]}], ["Put down 2 counters. Can you make a group of 5?", {"k": "gk", "p": [["cu", [[2, "r"]], {"per": 5}]]}]], "see": [["We make groups of 5. Leftover ones are too few for a group.", {"k": "gk", "p": [["grp", 1, 5, {"k": "ring", "lab": "1 group"}]]}], ["Look at a) 4. Is it less than 5?", {"k": "gk", "p": [["opt", [["a) 4", "now"], "b) 7", "c) 2"], {}], ["cu", [[4, "r"]], {"per": 5}]]}], ["Look at b) 7. Is it less than 5?", {"k": "gk", "p": [["opt", ["a) 4", ["b) 7", "now"], "c) 2"], {}], ["cu", [[7, "r"]], {}]]}], ["Look at c) 2. Is it less than 5?", {"k": "gk", "p": [["opt", ["a) 4", "b) 7", ["c) 2", "now"]], {}], ["cu", [[2, "r"]], {"per": 5}]]}], ["So circle the one that still has a group of 5 in it.", {"k": "gk", "p": [["opt", ["a) 4", "b) 7", "c) 2"], {}]]}]], "write": [{"k": "gk", "p": [["grp", 1, 5, {"k": "ring", "lab": "1 group"}], ["eq", "remainder < 5", 36]]}, {"k": "gk", "p": [["opt", [["a) 4", "now"], "b) 7", "c) 2"], {}], ["cu", [[4, "r"]], {"per": 5}], ["eq", "4 < 5", 36]]}, {"k": "gk", "p": [["opt", ["a) 4", ["b) 7", "now"], "c) 2"], {}], ["row", ["grp", 1, 5, {"k": "ring"}], ["cu", [[2, "r"]], {"per": 5}], {"gap": 30}], ["eq", "7 > 5", 36]]}, {"k": "gk", "p": [["opt", ["a) 4", "b) 7", ["c) 2", "now"]], {}], ["cu", [[2, "r"]], {"per": 5}], ["eq", "2 < 5", 36]]}, {"k": "gk", "p": [["opt", ["a) 4", ["b) 7", "now"], "c) 2"], {}], ["row", ["grp", 1, 5, {"k": "ring"}], ["cu", [[2, "r"]], {"per": 5}], {"gap": 30}]]}]}
  }
 }

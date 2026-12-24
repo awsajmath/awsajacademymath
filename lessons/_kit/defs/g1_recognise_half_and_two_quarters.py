@@ -9,7 +9,7 @@ from defs.g4_recognise_equivalent_fractions import _frac, _fw, F
 
 INK = "#222"
 SH = "#7fb6e6"      # shaded part
-RING = "#E08A1E"    # ring round a group
+RING = "#E08A1E"    # ring around a group
 RED, YEL = "#e0453a", "#f2c300"
 
 

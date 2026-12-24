@@ -90,7 +90,7 @@ L = dict(
              notes="SAY: 'Amna finds the shape with the fewest sides first.' Count each: A 6, B 3, C 5, D 4. Order: B, D, C, A. ASK: 'What if we order by vertices?' (The same order.)"),
         dict(prompt="Sort: straight sides or curved sides.", svg=sortpic([("circle", "blue"), (SQUARE, "pink"), ("semi", "yellow"), (TRI, "green"), ("oval", "orange")], ["straight", "curved"]),
              a="straight: B, D · curved: A, C, E",
-             notes="SAY: 'Run your finger round the edge. Straight sides only, or a curve?' The half circle has a straight side AND a curve, so it goes in curved. ASK: 'Is a circle a polygon?' (No: no straight sides.)"),
+             notes="SAY: 'Run your finger around the edge. Straight sides only, or a curve?' The half circle has a straight side AND a curve, so it goes in curved. ASK: 'Is a circle a polygon?' (No: no straight sides.)"),
     ],
     youdo=[
         dict(stars=1, wide=True, prompt="Sort: triangles and pentagons.",
@@ -135,7 +135,7 @@ L["guide"] = {
 <h4>Avoid</h4><p>Accepting color or size as the math goal. Naming a shape by look.</p>""",
     "Warm-up": """<h4>Warm-up</h4><p>4 boxes. Boxes 1 and 2 are easier, boxes 3 and 4 are harder. 4 minutes. Read every box aloud. Rotate: add (fluency), count tens (last month), subtract (last week), length (last term).</p>""",
     "Check": """<h4>Prerequisite check</h4><ul><li>Name a shape: pentagon.</li><li>Count sides: 4.</li><li>Count vertices: 5.</li></ul>
-<div class="dnm"><b>Gate:</b> if a student can not name common 2D shapes or say what a vertex is, they can not state or check a rule. Run the WR instructional assistant pre-teach first with real tiles.</div>""",
+<div class="dnm"><b>Gate:</b> if a student cannot name common 2D shapes or say what a vertex is, they cannot state or check a rule. Run the WR instructional assistant pre-teach first with real tiles.</div>""",
     "Learn": """<h4>Teach 3 words only</h4><ul><li><b>sort</b> = put shapes into groups</li><li><b>group</b> = shapes that are the same in one way</li><li><b>rule</b> (property) = what is the same in a group</li></ul>
 <h4>Teacher words</h4><ul><li>“How could we sort these shapes into groups?”</li><li>“What is the same about every shape in this group?”</li><li>“How many sides? Which group does it belong in?”</li><li>“How have these shapes been sorted?”</li></ul>
 <h4>Routine</h4><p>See it, touch (count the sides), place it, say the rule.</p>""",
@@ -185,7 +185,7 @@ for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we order shapes by the number of sides.", point="Order shapes from fewest to most sides; vertices give the same order.", steps="1. Count the sides of each shape. 2. Write the number under it. 3. Find the fewest. 4. Keep going to the most.",
         say="“Find the shape with the fewest sides first.”", ell="Teach fewest and most with cubes.", tier2="Write each count under the shape before ordering.",
         watch="Ordering by size. Response: “Not the biggest: the fewest sides.”"),
-    _gd(intro="In this problem we sort: straight sides or curved sides.", point="Sort by straight or curved sides.", say="“Run your finger round the edge. Straight sides only, or a curve?”", student="“The circle goes in curved because it has a curved side.”",
+    _gd(intro="In this problem we sort: straight sides or curved sides.", point="Sort by straight or curved sides.", say="“Run your finger around the edge. Straight sides only, or a curve?”", student="“The circle goes in curved because it has a curved side.”",
         ell="Gesture: flat hand straight, round hand curved.", tier2="Trace each edge on a tile with a finger.",
         watch="Putting the half circle in straight. Response: “Does it have any curve? Then it goes in curved.”"),
 ]): p["guide"] = g
@@ -252,7 +252,7 @@ IRR = lambda n: {"name": n, "regular": False}
 
 def S_sort(rule_a, rule_b, shapes):
     """support card: sort real shape tiles into 2 hoops by counting sides."""
-    return S([f"Put 2 hoops (or string circles) on the table: {rule_a} and {rule_b}.", "Pick up a tile. Run a finger round it and count the sides.",
+    return S([f"Put 2 hoops (or string circles) on the table: {rule_a} and {rule_b}.", "Pick up a tile. Run a finger around it and count the sides.",
               "Put it in the hoop that fits. Say “It has ___ sides.”", "Check each hoop: every shape fits its rule."],
              ["Write the number of sides next to each shape.", f"Write the letters in 2 lists: {rule_a}, {rule_b}."],
              "“We count the sides to sort, so the color and size do not matter.”", [SH(*shapes)])
@@ -290,7 +290,7 @@ SUPPORT = {
              S_sort("triangle", "not a triangle", ["triangle", IRR("pentagon"), IRR("triangle"), "square", "right triangle"]),
              S(["Line up the 4 tiles.", "Count the sides of each. Put a number card under it.", "Move the cards in order: 3, 4, 5, 6."], ["Write the side count under each shape.", "Write the letters from fewest to most."],
                "“Fewest sides first: the number decides, not the size.”", [SH("hexagon", "triangle", "pentagon", "square"), {"k": "numcards", "from": 3, "to": 6}]),
-             S(["Run a finger round each tile.", "Any curve? Put it in curved.", "Only straight sides? Put it in straight."], ["Trace each edge: draw straight sides in blue, curves in red.", "Any red: curved."],
+             S(["Run a finger around each tile.", "Any curve? Put it in curved.", "Only straight sides? Put it in straight."], ["Trace each edge: draw straight sides in blue, curves in red.", "Any red: curved."],
                "“A half circle has a curve, so it goes in curved.”", [SH("circle", "square", "semicircle", "triangle", "oval")])],
     "youdo": [S_sort("triangles", "pentagons", ["triangle", "pentagon", IRR("pentagon")]),
               S_sort("4 sides", "not 4 sides", ["rectangle", "triangle", "kite", "hexagon", "parallelogram", "circle"]),

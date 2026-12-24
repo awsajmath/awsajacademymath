@@ -23,7 +23,7 @@ const CASES = [
   ['g2-inverse-operations', 'pre-1', 'factfamily', 1], ['g2-inverse-operations', 'wedo-0', 'factfamily', 1], ['g2-inverse-operations', 'pre-0', 'factfamily', 1], ['g3-7-times-table-and-division-facts', 'ido-0', 'factfamily', 1],
   // the mat: move a part out, put a part in, join
   ['g1-missing-number-problems', 'pre-0', 'partmat', 1], ['g1-missing-number-problems', 'pre-1', 'partmat', 1], ['k-partition-into-tens-and-ones', 'youdo-4', 'partmat', 1], ['pk-composition', 'ido-0', 'partmat', 1], ['pk-composition', 'ido-1', 'partmat', 1],
-  ['pk-composition-of-1-5', 'ido-0', 'partmat', 1], ['pk-composition', 'youdo-0', 'partmat', 1], ['pk-composition', 'youdo-1', 'partmat', 1], ['pk-composition', 'youdo-2', 'partmat', 1],
+  ['pk-composition-of-1-5', 'ido-0', 'partmat', 1], ['pk-composition', 'youdo-0', 'partmat', 1], ['pk-composition', 'youdo-4', 'partmat', 1], ['pk-composition', 'youdo-2', 'partmat', 1],
 ];
 // what a right (or a wrong) go is, for the tools with their own moves: [selector] taps or [from, to] drags
 const HOOK = `(c,ok)=>{const k=c.key||c.def.key,s=c.s;

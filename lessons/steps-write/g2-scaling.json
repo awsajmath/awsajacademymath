@@ -245,7 +245,8 @@
    "10, 20, 30.",
    "That is 30."
   ],
-  "answer": "3 groups of 10 is 30."
+  "answer": "3 groups of 10 is 30.",
+  "keep": [{"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"lab": "10"}], ["b10", 0, 1, 0, {"lab": "10"}], ["b10", 0, 1, 0, {"lab": "10"}], {"gap": 80}]]}, {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"lab": "10"}], ["b10", 0, 1, 0, {"lab": "20"}], ["b10", 0, 1, 0, {"lab": "30"}], {"gap": 80}]]}, {"k": "gk", "p": [["row", ["b10", 0, 1, 0, {"lab": "10"}], ["b10", 0, 1, 0, {"lab": "10"}], ["b10", 0, 1, 0, {"lab": "10"}], {"gap": 80}], ["eq", "10 + 10 + 10 = {b:30}", 38]]}]
  },
  "youdo-6": {
   "goal": "We find: how many more stickers Rashid has than Amna.",
@@ -512,5 +513,22 @@
     ["So add the last 4 to 8. Circle that number.", [{"k": "own", "marks": [["path", "M250,74 H316 V136 H250 Z"], ["t", 184, 156, "8", "b", 28], ["t", 284, 156, "+ 4", "b", 28]], "crop": [0, 0, 320, 176]}, {"k": "cards", "items": ["7", "12", "34", "1"], "w": 4}]]
    ]
   }
+ },
+ "youdo-8": {
+  "goal": "We decide: is twice as many as 7 the same as 9?",
+  "steps": [
+   "Twice means 2 groups.",
+   "2 groups of 7: 2 × 7 = 14.",
+   "Khalid added 2: 7 + 2 = 9.",
+   "So 14 is not 9. Khalid is not right. Circle No."
+  ],
+  "why": "Twice means 2 times the number. It does not mean 2 more.",
+  "say": [
+   "Twice means 2 times.",
+   "2 times 7 is 14.",
+   "Khalid added 2."
+  ],
+  "answer": "No. Twice as many as 7 is 14. Khalid added 2.",
+  "pic": {"fp": "9y043w", "make": [["Make a row of 7 counters.", {"k": "gk", "p": [["col", ["t", "7"], ["cu", [[7, "p"]], {"per": 12}]]]}], ["Twice means 2 times. Make one more row of 7. How many counters in 2 rows?", {"k": "gk", "p": [["col", ["cu", [[7, "p"]], {"per": 12}], ["cu", [[7, "p"]], {"per": 12}]]]}], ["2 rows of 7 make 14. Now make Khalid's way: 7 and 2 more.", {"k": "gk", "p": [["col", ["t", "twice 7"], ["cu", [[7, "p"], [7, "p"]], {"per": 15}], ["t", "Khalid"], ["cu", [[7, "p"], [2, "r"]], {"per": 15}]]]}], ["Start both rows at the same place. Are the rows the same?", {"k": "gk", "p": [["col", ["t", "twice 7"], ["cu", [[7, "p"], [7, "p"]], {"per": 15}], ["t", "Khalid: 9"], ["cu", [[7, "p"], [2, "r"]], {"per": 15}]]]}]], "see": [["Read what Khalid says. Look at the bars. The top bar is 7.", {"k": "own", "marks": [["ring", 106, 2, 72, 62]]}], ["Twice is 2 parts of 7. 7 + 7 = ?", {"k": "own", "marks": [["path", "M106,74 H242 V136 H106 Z"], ["t", 276, 105, "?", "r", 30]], "crop": [0, 0, 300, 138]}], ["7 + 7 = 14. Twice as many as 7 is 14.", {"k": "own", "marks": [["path", "M106,74 H242 V136 H106 Z"], ["t", 276, 105, "14", "b", 30]], "crop": [0, 0, 300, 138]}], ["Look at Khalid's number, 9. What did Khalid add to 7?", {"k": "bar", "rows": [{"lab": "twice 7", "parts": [[7, "7", "p"], [7, "7", "p"]], "top": "14"}, {"lab": "Khalid", "parts": [[7, "7", "p"], [2, "?", "r"]], "top": "9"}]}], ["So compare 14 and 9. Is Khalid right? Circle Yes or No.", [{"k": "bar", "rows": [{"lab": "twice 7", "parts": [[7, "7", "p"], [7, "7", "p"]], "top": "14"}, {"lab": "Khalid", "parts": [[7, "7", "p"], [2, "2", "r"]], "top": "9"}]}, {"k": "cards", "items": ["Yes", "No"]}]]]}
  }
 }

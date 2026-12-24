@@ -70,7 +70,7 @@
    "Turn 2 quarters: 1, 2. Where does the arrow point now?",
    "So circle C. The arrow points down."
   ],
-  "why": "A half turn goes halfway round, so the arrow faces the opposite way.",
+  "why": "A half turn goes halfway around, so the arrow faces the opposite way.",
   "say": [
    "A half turn is 2 quarters.",
    "Up turns to down.",
@@ -85,13 +85,13 @@
   "steps": [
    "Look at the start and the end of the turn.",
    "Count the quarter turns: 1, 2, 3, 4.",
-   "It ends where it started: all the way round.",
+   "It ends where it started: all the way around.",
    "So it is a full turn."
   ],
-  "why": "4 quarter turns go all the way round, and that is a full turn.",
+  "why": "4 quarter turns go all the way around, and that is a full turn.",
   "say": [
    "Back where it started.",
-   "All the way round.",
+   "All the way around.",
    "It is a full turn."
   ],
   "answer": "It is a full turn."
@@ -120,7 +120,7 @@
    "Turn the pencil 1 quarter, then 2 quarters.",
    "So draw the arrow pointing down."
   ],
-  "why": "A half turn goes halfway round, so the arrow faces the opposite way.",
+  "why": "A half turn goes halfway around, so the arrow faces the opposite way.",
   "say": [
    "A half turn is 2 quarters.",
    "Up turns to down.",
@@ -168,10 +168,10 @@
    "2 quarter turns make a half turn.",
    "So circle half. It is a half turn."
   ],
-  "why": "Up to down is halfway round, and halfway round is a half turn.",
+  "why": "Up to down is halfway around, and halfway around is a half turn.",
   "say": [
    "Up to down.",
-   "It is halfway round.",
+   "It is halfway around.",
    "It is a half turn."
   ],
   "answer": "Half: it is a half turn.",
@@ -198,18 +198,18 @@
   "goal": "We find: where the arrow points after a full turn.",
   "steps": [
    "Lay your pencil on the arrow. It points right.",
-   "A full turn is 4 quarter turns: all the way round.",
+   "A full turn is 4 quarter turns: all the way around.",
    "Turn the pencil 4 quarter turns: 1, 2, 3, 4.",
    "So draw the arrow pointing right, back where it started."
   ],
-  "why": "A full turn goes all the way round, so it ends where it started.",
+  "why": "A full turn goes all the way around, so it ends where it started.",
   "say": [
    "A full turn is 4 quarters.",
    "Back where it started.",
    "The arrow points right."
   ],
   "answer": "The arrow points right, back where it started.",
-  "keep": [0, {"k": "gk", "p": [["turn", 90, 360, "all the way round"]]}, {"k": "gk", "p": [["row", ["turn", 90, 90, "1"], ["turn", 180, 90, "2"], ["turn", 270, 90, "3"], ["turn", 360, 90, "4"], {"gap": 16}]]}, {"k": "shape", "shapes": [{"p": [[-1.0, 0.4], [0.1, 0.4], [0.1, 0.55], [1.0, 0.0], [0.1, -0.55], [0.1, -0.4], [-1.0, -0.4]], "c": "r", "t": "before"}, {"p": [[-1.0, 0.4], [0.1, 0.4], [0.1, 0.55], [1.0, 0.0], [0.1, -0.55], [0.1, -0.4], [-1.0, -0.4]], "c": "b", "t": "after"}]}],
+  "keep": [0, {"k": "gk", "p": [["turn", 90, 360, "all the way around"]]}, {"k": "gk", "p": [["row", ["turn", 90, 90, "1"], ["turn", 180, 90, "2"], ["turn", 270, 90, "3"], ["turn", 360, 90, "4"], {"gap": 16}]]}, {"k": "shape", "shapes": [{"p": [[-1.0, 0.4], [0.1, 0.4], [0.1, 0.55], [1.0, 0.0], [0.1, -0.55], [0.1, -0.4], [-1.0, -0.4]], "c": "r", "t": "before"}, {"p": [[-1.0, 0.4], [0.1, 0.4], [0.1, 0.55], [1.0, 0.0], [0.1, -0.55], [0.1, -0.4], [-1.0, -0.4]], "c": "b", "t": "after"}]}],
   "seePics": [-1, {"k": "gk", "p": [["row", ["turn", 90, 90, "1"], ["turn", 180, 90, "2"], ["turn", 270, 90, "3"], ["turn", 360, 90, "4"], {"gap": 16}]]}, [{"k": "gk", "p": [["turn", 90, 360, "a full turn"]]}, {"k": "eq", "rows": ["after: ?"]}]]
  },
  "youdo-4": {
@@ -220,7 +220,7 @@
    "A half turn is 2 quarter turns. Turn 2 quarters: 1, 2.",
    "So draw the pencil pointing down."
   ],
-  "why": "A half turn goes halfway round, so the pencil faces the opposite way, either way round.",
+  "why": "A half turn goes halfway around, so the pencil faces the opposite way, either way around.",
   "say": [
    "A half turn is 2 quarters.",
    "Up turns to down.",
@@ -251,16 +251,17 @@
    "Before, the candy points up.",
    "After, it points right.",
    "It turned the way clock hands go: clockwise.",
-   "Up to right is 1 quarter of the way round.",
+   "Up to right is 1 quarter of the way around.",
    "So it did a quarter turn clockwise."
   ],
-  "why": "4 quarter turns go all the way round. Up to right is 1 of them.",
+  "why": "4 quarter turns go all the way around. Up to right is 1 of them.",
   "say": [
    "It starts up.",
    "It stops right.",
    "A quarter turn clockwise."
   ],
-  "answer": "It did a quarter turn clockwise."
+  "answer": "It did a quarter turn clockwise.",
+  "keep": [{"k": "gk", "p": [["turn", 0, 0, "Before"]]}, 0, {"k": "gk", "p": [["turn", 0, 90, "clockwise"]]}, {"k": "gk", "p": [["row", ["turn", 0, 90, "1 quarter"], ["turn", 0, 360, "all the way around"], {"gap": 40}]]}, {"k": "gk", "p": [["turn", 0, 90, "Up to right"], ["opt", ["half turn clockwise", ["quarter turn clockwise", "now"]], {"z": 24}]]}]
  },
  "youdo-6": {
   "goal": "We decide: did the car do a quarter turn clockwise?",
@@ -277,7 +278,8 @@
    "The car points left.",
    "It turned counterclockwise."
   ],
-  "answer": "False. It did a quarter turn counterclockwise."
+  "answer": "False. It did a quarter turn counterclockwise.",
+  "keep": [{"k": "gk", "p": [["turn", 0, 0, "Before"]]}, 1, 2, 3, {"k": "gk", "p": [["row", ["turn", 0, -90, "The car"], ["turn", 0, 90, "clockwise"], {"gap": 40}], ["eq", "quarter turn {b:counterclockwise}", 26], ["opt", ["True", "False"], {}]]}]
  },
  "warm-3": {
   "goal": "We find: the next 2 numbers when we count in 5s.",
@@ -382,7 +384,7 @@
    ],
    "see": [
     ["Look at the 2 circles. Both turns start at the top.", {"k": "own", "marks": [["ring", 61, 5, 26, 24], ["ring", 251, 5, 26, 24]], "crop": [0, -14, 338, 190]}],
-    ["Clockwise: go round half the circle. Where does it stop?", {"k": "own", "marks": [["path", "M74.0 6.0A64 64 0 0 1 84.0 133.2", "r"], ["arrow", 90.6, 131.8, 74.0, 134.0, "r"]], "crop": [0, -14, 338, 190]}],
+    ["Clockwise: go around half the circle. Where does it stop?", {"k": "own", "marks": [["path", "M74.0 6.0A64 64 0 0 1 84.0 133.2", "r"], ["arrow", 90.6, 131.8, 74.0, 134.0, "r"]], "crop": [0, -14, 338, 190]}],
     ["Counterclockwise: go the other way from the top. Finish the half turn.", {"k": "own", "marks": [["path", "M74.0 6.0A64 64 0 0 1 84.0 133.2", "r"], ["arrow", 90.6, 131.8, 74.0, 134.0, "r"], ["path", "M264.0 6.0A64 64 0 0 0 200.0 71.1", "b"], ["arrow", 200.2, 64.4, 201.0, 81.1, "b"]], "crop": [0, -14, 338, 190]}],
     ["So do both turns stop at the same place? Circle True or False.", [{"k": "own", "crop": [0, -14, 338, 190], "h": 230, "marks": [["path", "M74.0 6.0A64 64 0 0 1 84.0 133.2", "r"], ["arrow", 90.6, 131.8, 74.0, 134.0, "r"], ["path", "M264.0 6.0A64 64 0 0 0 200.0 71.1", "b"], ["arrow", 200.2, 64.4, 201.0, 81.1, "b"]]}, {"k": "cards", "items": ["True", "False"]}]]
    ],
@@ -430,15 +432,32 @@
   "goal": "We decide: does a full turn end where it started?",
   "steps": [
    "The arrow starts here, at the top. It begins to turn.",
-   "A full turn goes all the way round.",
+   "A full turn goes all the way around.",
    "So the arrow is back where it started. Circle True."
   ],
-  "why": "A full turn is 4 quarter turns: all the way round.",
+  "why": "A full turn is 4 quarter turns: all the way around.",
   "say": [
-   "All the way round.",
+   "All the way around.",
    "Back to the start."
   ],
   "answer": "True",
   "keep": [{"k": "gk", "p": [["opt", ["True", "False"], {"per": 2}]]}, {"k": "gk", "p": [["turn", 0, 90, "start: up"]]}, {"k": "gk", "p": [["turn", 0, 360, "full turn"]]}, {"k": "gk", "p": [["turn", 0, 360, "back at the start"], ["opt", [["True", "now"], "False"], {"per": 2}]]}]
+ },
+ "youdo-8": {
+  "goal": "We decide: do the 2 quarter turns end the same?",
+  "steps": [
+   "Start at the top. A quarter turn clockwise stops at the right.",
+   "Start at the top again. Go counterclockwise.",
+   "A quarter turn stops at the left this time.",
+   "So the turns do not end the same. Circle False."
+  ],
+  "why": "A quarter turn goes to one side. The other way goes to the other side.",
+  "say": [
+   "One stops right. One stops left.",
+   "They do not end the same."
+  ],
+  "answer": "False. One faces right and one faces left.",
+  "pic": {"fp": "z8kbdy", "make": [["Put 2 arrow cards on the table. They both point up.", {"k": "own", "marks": [["path", "M1090 12L1114.8 47.2L1098.8 47.2L1098.8 92L1081.2 92L1081.2 47.2L1065.2 47.2Z", "r"], ["t", 1090, 122, "card 1", "n", 20], ["path", "M1270 12L1294.8 47.2L1278.8 47.2L1278.8 92L1261.2 92L1261.2 47.2L1245.2 47.2Z", "b"], ["t", 1270, 122, "card 2", "n", 20]], "crop": [1000, -6, 360, 144]}], ["Turn card 1 a quarter turn clockwise. It points right.", {"k": "own", "marks": [["path", "M1130 52L1094.8 76.8L1094.8 60.8L1050 60.8L1050 43.2L1094.8 43.2L1094.8 27.2Z", "r"], ["t", 1090, 122, "card 1", "n", 20], ["path", "M1270 12L1294.8 47.2L1278.8 47.2L1278.8 92L1261.2 92L1261.2 47.2L1245.2 47.2Z", "b"], ["t", 1270, 122, "card 2", "n", 20]], "crop": [1000, -6, 360, 144]}], ["Turn card 2 a quarter turn counterclockwise. Where does it point?", {"k": "own", "marks": [["path", "M1130 52L1094.8 76.8L1094.8 60.8L1050 60.8L1050 43.2L1094.8 43.2L1094.8 27.2Z", "r"], ["t", 1090, 122, "card 1", "n", 20], ["t", 1270, 52, "?", "o", 48], ["t", 1270, 122, "card 2", "n", 20]], "crop": [1000, -6, 360, 144]}]], "see": [["Look at the 2 circles. Both turns start at the top.", {"k": "own", "marks": [["ring", 61, 5, 26, 24], ["ring", 251, 5, 26, 24]], "crop": [0, -14, 338, 190]}], ["Clockwise: go round 1 fourth of the circle. Where does it stop?", {"k": "own", "marks": [["path", "M74.0 6.0A64 64 0 0 1 137.2 60", "r"], ["arrow", 135.8, 53.4, 138.0, 70.0, "r"]], "crop": [0, -14, 338, 190]}], ["Counterclockwise: go the other way from the top. Finish the quarter turn.", {"k": "own", "marks": [["path", "M74.0 6.0A64 64 0 0 1 137.2 60", "r"], ["arrow", 135.8, 53.4, 138.0, 70.0, "r"], ["path", "M264.0 6.0A64 64 0 0 0 218.7 24.7", "b"], ["arrow", 222.5, 21.1, 212.5, 32.1, "b"]], "crop": [0, -14, 338, 190]}], ["So do both turns stop at the same place? Circle True or False.", [{"k": "own", "marks": [["path", "M74.0 6.0A64 64 0 0 1 137.2 60", "r"], ["arrow", 135.8, 53.4, 138.0, 70.0, "r"], ["path", "M264.0 6.0A64 64 0 0 0 218.7 24.7", "b"], ["arrow", 222.5, 21.1, 212.5, 32.1, "b"]], "crop": [0, -14, 338, 190], "h": 230}, {"k": "cards", "items": ["True", "False"]}]]], "write": [{"k": "own", "marks": [["path", "M74.0 6.0A64 64 0 0 1 137.2 60", "r"], ["arrow", 135.8, 53.4, 138.0, 70.0, "r"]], "crop": [0, -14, 338, 190]}, {"k": "own", "marks": [["path", "M74.0 6.0A64 64 0 0 1 137.2 60", "r"], ["arrow", 135.8, 53.4, 138.0, 70.0, "r"], ["path", "M264.0 6.0A64 64 0 0 0 218.7 24.7", "b"], ["arrow", 222.5, 21.1, 212.5, 32.1, "b"]], "crop": [0, -14, 338, 190]}, {"k": "own", "marks": [["path", "M74.0 6.0A64 64 0 0 1 137.2 60", "r"], ["arrow", 135.8, 53.4, 138.0, 70.0, "r"], ["path", "M264.0 6.0A64 64 0 0 0 200.8 60", "b"], ["arrow", 202.2, 53.4, 200.0, 70.0, "b"]], "crop": [0, -14, 338, 190]}, [{"k": "own", "marks": [["path", "M74.0 6.0A64 64 0 0 1 137.2 60", "r"], ["arrow", 135.8, 53.4, 138.0, 70.0, "r"], ["path", "M264.0 6.0A64 64 0 0 0 200.8 60", "b"], ["arrow", 202.2, 53.4, 200.0, 70.0, "b"]], "crop": [0, -14, 338, 190], "h": 190}, {"k": "cards", "items": ["True", "False"]}]], "first": true},
+  "ask": "True or false? A quarter turn clockwise ends the same as a quarter turn counterclockwise. Explain. {True|*False} // I know because [one faces right and one faces left]."
  }
 }

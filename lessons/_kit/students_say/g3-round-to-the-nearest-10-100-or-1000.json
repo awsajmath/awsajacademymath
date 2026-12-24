@@ -26,6 +26,10 @@
   "c78b3d27c6": "I check the digit / *to the right*. / 5 or more rounds up. | 8,962 rounds to [9,000]. / 1,705 rounds to [2,000]. / 7,511 rounds to [8,000].",
   "c18380eec6": "4,500 to 5,499 / round to *5,000*. | I circle [4,500], [4,950], / [5,050] and [5,499].",
   "2fe750df80": "Always start / from the *first number*. / 4,549 is before 4,550. | 4,549 rounds to [4,500]. / The answer is [No].",
-  "dad232657e": "2,550 to 2,649 / round to *2,600*. / They round to 3,000 too. | It could be [2,600]."
+  "dad232657e": "2,550 to 2,649 / round to *2,600*. / They round to 3,000 too. | It could be [2,600].",
+  "4a6a8862f4": "Nearest 100: / I check the *tens*. / 3 is less than 5. | 4,735 rounds to [4,700].",
+  "1f7e1b06d6": "10: check ones. / 100: check tens. / 1,000: check *hundreds*. | [6,570], [6,600], / [7,000].",
+  "772c9842e2": "Nearest 1,000: / I check the *hundreds*. / 5 is 5 or more. | 9,540 rounds to [10,000].",
+  "1100ed2879": "6,285 is *halfway*. / A 5 rounds up / to the next ten. | 6,285 rounds to [6,290]."
  }
 }

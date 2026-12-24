@@ -237,6 +237,24 @@
   },
   {
    "n": 27,
+   "say": "Find the value. Look at the parentheses.",
+   "ask": "What do we do first?",
+   "look_for": {
+    "right": "30",
+    "mistake": "Does 4 × 6 first: forgets the parentheses."
+   }
+  },
+  {
+   "n": 28,
+   "say": "Find the value. Use long multiplication.",
+   "ask": "What do we write first in row 2?",
+   "look_for": {
+    "right": "2,240",
+    "mistake": "Writes 512: forgets the 0 in the row of tens."
+   }
+  },
+  {
+   "n": 29,
    "say": "Find the total cans, then subtract.",
    "ask": "How many cans are left?",
    "look_for": {

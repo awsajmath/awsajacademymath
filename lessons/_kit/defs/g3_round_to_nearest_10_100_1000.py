@@ -367,7 +367,7 @@ L["warm4_guides"] = [
         watch="Writing 3:07. Response: “The short hand is the hour. The long hand is the minutes.”",
         support=dict(concrete=["Use a clock with hands. Set 7:00.", "Move the long hand to the 3, counting 5, 10, 15."],
                      visual=["Write 5, 10, 15 by the 1, 2, 3 on the clock.", "Stop at the long hand: 15."],
-                     say="“The long hand on the 3 is a quarter of the way round: 15 minutes.”", ideas="Read 7:30 and 7:45 on the same clock.",
+                     say="“The long hand on the 3 is a quarter of the way around: 15 minutes.”", ideas="Read 7:30 and 7:45 on the same clock.",
                      tools=[{"k": "clock", "time": "7:15"}])),
     _gd(intro="In this box we count the sides of 2 shapes.",
         steps=["Count the sides of the pentagon: 5.", "Count the sides of the octagon: 8.", "Add: 5 + 8 = 13."],

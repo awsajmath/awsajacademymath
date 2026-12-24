@@ -101,7 +101,7 @@
    "An obtuse angle is greater than a right angle.",
    "An acute angle is less than a right angle.",
    "The right angle is always in the middle.",
-   "So yes, every obtuse angle is greater than every acute angle."
+   "So circle Yes. Obtuse is greater than a right angle. Acute is less."
   ],
   "why": "Acute is always below a right angle. Obtuse is always above it.",
   "say": [
@@ -109,7 +109,8 @@
    "Acute is less.",
    "The right angle is between them."
   ],
-  "answer": "Yes. Obtuse is greater than a right angle. Acute is less than a right angle."
+  "answer": "Yes. Obtuse is greater than a right angle. Acute is less than a right angle.",
+  "keep": [{"k": "gk", "p": [["opt", ["Yes", "No"], {}]]}, 1, 2, 3, {"k": "gk", "p": [["row", ["ang", 45, {"r": 1, "lab": "acute: less"}], ["ang", 90, {"r": 1, "lab": "right angle"}], ["ang", 130, {"r": 1, "lab": "obtuse: greater"}], {"gap": 40}], ["opt", ["Yes", "No"], {}]]}]
  },
  "pre-2": {
   "goal": "We find: the angle that is a quarter turn.",
@@ -598,5 +599,22 @@
   ],
   "answer": "False. The size of an angle is the turn, not the length of its lines.",
   "keep": [-1, {"k": "gk", "p": [["row", ["ang", 30, {"len": 200, "lab": "long lines"}], ["ang", 90, {"len": 90, "lab": "short lines"}], {"gap": 50}]]}, {"k": "gk", "p": [["row", ["ang", 30, {"len": 200, "lab": "small turn"}], ["ang", 90, {"len": 90, "lab": "greater turn"}], {"gap": 50}]]}, [{"k": "gk", "p": [["row", ["ang", 30, {"len": 200, "lab": "long lines"}], ["ang", 90, {"len": 90, "lab": "short lines"}], {"gap": 50}]], "h": 230}, {"k": "gk", "p": [["opt", ["True", ["False", "now"]], {"per": 2}]]}]]
+ },
+ "youdo-8": {
+  "goal": "We decide: are all obtuse angles the same size?",
+  "steps": [
+   "A opens more than a right angle and less than a straight line. A is obtuse.",
+   "B opens more than a right angle and less than a straight line. B is obtuse.",
+   "Lay A on B. B turns more than A.",
+   "So obtuse angles can be different sizes. Circle False."
+  ],
+  "why": "Obtuse means more than a right angle and less than a straight line. Many different turns fit.",
+  "say": [
+   "A and B are both obtuse.",
+   "B turns more than A.",
+   "They are not the same size."
+  ],
+  "answer": "False: A and B are both obtuse, but B turns more.",
+  "pic": {"fp": "1rjp8l", "make": [["Fold a square corner. Put it on A. A opens more. A is obtuse.", {"k": "gk", "p": [["row", ["ang", 110, {"r": 1, "lab": "A", "len": 100}]]]}], ["Put the square corner on B. B opens more. B is obtuse too.", {"k": "gk", "p": [["row", ["ang", 150, {"r": 1, "lab": "B", "len": 100}]]]}], ["Join 2 strips with a pin. Fit them to A, then to B. Must you open them more?", {"k": "angle", "angles": [{"parts": [[110, "", "r"]], "t": "A"}, {"parts": [[150, "", "b"]], "t": "B"}]}]], "see": [["Put the checker on A and B. Both open more than a right angle. Both are obtuse.", {"k": "own", "marks": [["path", "M109.2 73.6 L150.2 44.9 L121.5 4.0 L80.5 32.6 Z", "g"], ["path", "M350.9 73.5 L399.2 60.6 L386.3 12.3 L338.0 25.2 Z", "g"]]}], ["Now compare the turns. Trace the 2 lines of A in red.", {"k": "own", "marks": [["line", 109.2, 73.6, 180.7, 23.5, "r"], ["line", 109.2, 73.6, 37.7, 23.5, "r"]]}], ["Lay the red tracing on B. Put the corners and one line together.", {"k": "own", "marks": [["line", 350.9, 73.5, 435.2, 50.9, "r"], ["line", 350.9, 73.5, 300.8, 2.0, "r"]], "crop": [0, -20, 466, 166]}], ["Look at the other red line. Does it fit on the line of B?", {"k": "own", "marks": [["line", 350.9, 73.5, 435.2, 50.9, "r"], ["line", 350.9, 73.5, 300.8, 2.0, "r"], ["ring", 276.8, -12.0, 48, 40]], "crop": [0, -20, 466, 166]}], ["So decide: are A and B the same size? Circle True or False.", [{"k": "own", "marks": [["line", 350.9, 73.5, 435.2, 50.9, "r"], ["line", 350.9, 73.5, 300.8, 2.0, "r"]], "crop": [0, -20, 466, 166]}, {"k": "cards", "items": ["True", "False"]}]]]}
  }
 }

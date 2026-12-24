@@ -168,7 +168,8 @@
    "The ones stay the same.",
    "63 − 20 = 43."
   ],
-  "answer": "63 − 20 = 43."
+  "answer": "63 − 20 = 43.",
+  "keep": [0, 0, {"k": "gk", "p": [["nl", 33, 73, 10, {"j": [[63, 53, "−10", 0], [53, 43, "−10", 0]], "m": {"63": "r", "43": "b"}, "l": []}], ["eq", "63 − 20 = {b:43}", 38]]}]
  },
  "youdo-4": {
   "goal": "We find: the best key for 10, 20 and 45.",
@@ -565,5 +566,22 @@
   ],
   "answer": "Cats: 2 circles. Dogs: 5 circles. Fish: 3 and a half circles.",
   "keep": [{"k": "own", "marks": [["ring", 276, 6, 240, 48]]}, {"k": "own", "marks": [["ring", 134, 131, 113, 54], ["path", "M255,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M299,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"]]}, {"k": "own", "marks": [["ring", 134, 191, 113, 54], ["path", "M255,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M299,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M255,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M299,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M343,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M387,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M431,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"]]}, {"k": "own", "marks": [["ring", 134, 251, 113, 54], ["path", "M255,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M299,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M255,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M299,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M343,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M387,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M431,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M255,278 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M299,278 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M343,278 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M404,261 a17,17 0 0 0 0,34 Z", "b"]]}, {"k": "own", "marks": [["path", "M255,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M299,158 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M255,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M299,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M343,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M387,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M431,218 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M255,278 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M299,278 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M343,278 a17,17 0 1 0 34,0 a17,17 0 1 0 -34,0 Z", "b"], ["path", "M404,261 a17,17 0 0 0 0,34 Z", "b"]]}]
+ },
+ "youdo-8": {
+  "goal": "We find: how many children voted, and how many more chose green than yellow.",
+  "steps": [
+   "Count each row: blue 5, yellow 3, green 7, red 4.",
+   "For question 1, add: 5 + 3 = 8. 8 + 7 = 15. Then add 4.",
+   "For question 2, take the yellow votes away from the green votes.",
+   "So 15 + 4 = 19 children voted. 7 − 3 = 4 more chose green."
+  ],
+  "why": "All the children means add every row. How many more means find the difference.",
+  "say": [
+   "Add every row.",
+   "How many more means subtract.",
+   "19 children. 4 more for green."
+  ],
+  "answer": "19 children voted. 4 more children chose green than yellow.",
+  "pic": {"fp": "1myqouy", "make": [["Make a tower of cubes for each row: 5, 3, 7 and 4.", {"k": "bar", "rows": [{"lab": "blue", "n": [5, 1, "", "b"]}, {"lab": "yellow", "n": [3, 1, "", "y"]}, {"lab": "green", "n": [7, 1, "", "g"]}, {"lab": "red", "n": [4, 1, "", "r"]}]}], ["Join blue and yellow: 5 + 3 = ?", {"k": "bar", "rows": [{"top": "?", "parts": [[5, "5", "b"], [3, "3", "y"]]}, {"parts": [[7, "7", "g"]]}, {"parts": [[4, "4", "r"]]}]}], ["Join blue and yellow: 5 + 3 = 8. Then join the other towers too. Count all the cubes.", {"k": "bar", "rows": [{"top": "8", "parts": [[5, "5", "b"], [3, "3", "y"]]}, {"parts": [[7, "7", "g"]]}, {"parts": [[4, "4", "r"]]}]}], ["Put green next to yellow. Find the extra green cubes.", {"k": "bar", "rows": [{"lab": "green", "n": [7, 1, "", "g"]}, {"lab": "yellow", "n": [3, 1, "", "y"]}]}]], "see": [["Look at the key. 1 circle is 1 vote. Each child has 1 vote.", {"k": "own", "marks": [["path", "M256,2 h243 v56 h-243 Z", "r"]], "crop": [-2, -2, 505, 376]}], ["Count each row. How many votes?", {"k": "own", "marks": [["t", 527, 158, "?", "r", 26], ["t", 527, 218, "?", "r", 26], ["t", 527, 278, "?", "r", 26], ["t", 527, 338, "?", "r", 26]], "crop": [-2, -2, 559, 376]}], ["Blue has 5 votes, yellow 3, green 7 and red 4.", {"k": "own", "marks": [["t", 527, 158, "5", "r", 26], ["t", 527, 218, "3", "r", 26], ["t", 527, 278, "7", "r", 26], ["t", 527, 338, "4", "r", 26]], "crop": [-2, -2, 559, 376]}], ["Question 1 asks for all the children. Jump 5, then 3. 5 + 3 = ?", [{"k": "own", "marks": [["t", 527, 158, "5", "r", 26], ["t", 527, 218, "3", "r", 26], ["t", 527, 278, "7", "r", 26], ["t", 527, 338, "4", "r", 26]], "crop": [-2, -2, 559, 376], "h": 170}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 5], "ask": [8], "jumps": [[0, 5, "blue"], [5, 8, "yellow"]]}]], ["5 + 3 = 8. Jump 7 more, then 4 more. Where do you land?", [{"k": "own", "marks": [["t", 527, 158, "5", "r", 26], ["t", 527, 218, "3", "r", 26], ["t", 527, 278, "7", "r", 26], ["t", 527, 338, "4", "r", 26]], "crop": [-2, -2, 559, 376], "h": 170}, {"k": "line", "lo": 0, "hi": 20, "step": 1, "lab": [0, 5, 8], "ask": [19], "jumps": [[0, 5, "blue"], [5, 8, "yellow"], [8, 15, "green"], [15, 19, "red"]]}]], ["Question 2 is about green and yellow. Match the 2 rows. The circles after the red line are extra.", {"k": "own", "marks": [["t", 527, 218, "3", "r", 26], ["t", 527, 278, "7", "r", 26], ["line", 288, 190, 288, 306, "r"], ["path", "M290,254 h195.2 v48 h-195.2 Z", "g"]], "crop": [-2, -2, 559, 376]}], ["So write the 2 answers.", [{"k": "own", "marks": [["t", 527, 158, "5", "r", 26], ["t", 527, 218, "3", "r", 26], ["t", 527, 278, "7", "r", 26], ["t", 527, 338, "4", "r", 26]], "crop": [-2, -2, 559, 376], "h": 200}, {"k": "eq", "rows": ["5 + 3 + 7 + 4 = ?", "7 − 3 = ?"]}]]]}
  }
 }

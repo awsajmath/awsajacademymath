@@ -1,0 +1,450 @@
+{
+ "id": "G1_Count_money_notes_and_coins",
+ "module": "g1_count_money_notes_and_coins",
+ "items": [
+  {
+   "for": "wedo-3",
+   "k": 0,
+   "item": "dict(prompt=\"Dana says: “QR 5 and 4 coins of 25 dh is QR 9.” True or false? Explain.\", svg=C(500, 25, 25, 25, 25, per=5),\n             work=TF + fr(\"The total is QR {B}.\") + fr(\"I know because ___.\"), a=\"False. 4 coins of 25 dh make 100 dh, that is QR 1. QR 6.\",\n             notes=\"Dana counted the coins as 4 riyals. 25, 50, 75, 100 dh is QR 1. QR 5 + QR 1 = QR 6. False.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;bills&quot;: [5], &quot;coins&quot;: [25, 25, 25, 25]}]\"></div><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;bills&quot;: [5], &quot;coins&quot;: [25, 25, 25, 25]}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 100, &quot;step&quot;: 25, &quot;jumps&quot;: [[0, 25, &quot;+25&quot;], [25, 50, &quot;+25&quot;], [50, 75, &quot;+25&quot;], [75, 100, &quot;+25&quot;]]}, {&quot;k&quot;: &quot;partwhole&quot;, &quot;whole&quot;: &quot;?&quot;, &quot;parts&quot;: [5, 1], &quot;answer&quot;: 6}]\"></div><h4>Introduce</h4><p>In this problem we check Dana.</p><h4>Teaching point</h4><p>4 coins of 25 dh are 100 dh, QR 1, not QR 4. QR 6: false.</p><h4>How to do it</h4><ol><li>Coins: 25, 50, 75, 100 dh.</li><li>That is QR 1.</li><li>QR 5 + QR 1 = QR 6.</li><li>False.</li></ol><h4>ELL access</h4><p>Students say: “4 coins of 25 dh / make 100 dh. / That is *QR 1*. | QR 5 and QR 1 / is [QR 6]. / It is [false].”</p><h4>Tier 2-3 access</h4><p>Prerequisite first: 25, 50, 75, 100 dh is QR 1. Then QR 5 + QR 1.</p><h4>Watch for</h4><p>Saying true. Response: “Is a 25 dh coin worth 1 riyal?”</p><h4>This shows</h4><p>Values coins in dirhams.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;coins&quot;, &quot;bills&quot;: [5], &quot;coins&quot;: [25, 25, 25, 25]}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Put QR 5 on the table.</li><li>Put the 4 coins of 25 dh on a QR 1 mat.</li><li>Check if the mat is full.</li><li>Count on from QR 5.</li></ol><h5>Visual</h5><ol><li>Draw a number line from 0.</li><li>Draw a jump of 25 for each coin.</li><li>Write the number you land on.</li><li>Add the coins to QR 5.</li></ol><h5>Teacher words</h5><p>“Each coin is 25 dh, not QR 1. QR 6, so Dana is wrong.”</p></details><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;word&quot;, &quot;prompt&quot;: &quot;Show true or false.&quot;, &quot;choices&quot;: [&quot;true&quot;, &quot;false&quot;], &quot;answer&quot;: &quot;false&quot;, &quot;correct_when&quot;: &quot;Shows false: False. 4 coins of 25 dh make 100 dh, that is QR 1. QR 6.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;coins&quot;, &quot;bills&quot;: [5], &quot;coins&quot;: [25, 25, 25, 25]}, &quot;pics&quot;: {&quot;true&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M18 52 L42 76 L84 26\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot; stroke-linejoin=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;, &quot;false&quot;: &quot;&lt;svg viewBox=\\&quot;0 0 100 100\\&quot; xmlns=\\&quot;http://www.w3.org/2000/svg\\&quot;&gt;&lt;path d=\\&quot;M24 24 L76 76 M76 24 L24 76\\&quot; fill=\\&quot;none\\&quot; stroke=\\&quot;#111\\&quot; stroke-width=\\&quot;12\\&quot; stroke-linecap=\\&quot;round\\&quot;/&gt;&lt;/svg&gt;&quot;}, &quot;key&quot;: &quot;wedo-3&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is QR 5 and 4 coins of 25 dh QR 9?",
+    "steps": [
+     "Count the coins: 25, 50, 75, 100 dh.",
+     "100 dh is QR 1, not QR 4.",
+     "Now add QR 5 and QR 1.",
+     "So QR 5 + QR 1 = QR 6. Circle False. The total is QR 6."
+    ],
+    "why": "Each coin is 25 dh, not QR 1. 4 of them make QR 1.",
+    "say": [
+     "4 coins are 100 dh, QR 1.",
+     "QR 5 and QR 1.",
+     "That is QR 6."
+    ],
+    "answer": "False. The total is QR 6, because 4 coins of 25 dh make 100 dh, QR 1.",
+    "pic": {
+     "fp": "1cnn0hu",
+     "make": [
+      [
+       "Put down the QR 5 note and 4 coins of 25 dh.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "mon",
+          [
+           "n5"
+          ]
+         ],
+         [
+          "mon",
+          [
+           "c25",
+           "c25",
+           "c25",
+           "c25"
+          ]
+         ]
+        ]
+       }
+      ],
+      [
+       "Count the coins: 25, 50, 75, 100 dh.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "mon",
+          [
+           "c25",
+           "c25",
+           "c25",
+           "c25"
+          ],
+          {
+           "lab": "25, 50, 75, 100 dh"
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "100 dh is the same as QR 1. Exchange the 4 coins for 1 note.",
+       {
+        "k": "gk",
+        "p": [
+         [
+          "mon",
+          [
+           "c25",
+           "c25",
+           "c25",
+           "c25"
+          ],
+          {
+           "lab": "100 dh"
+          }
+         ],
+         [
+          "mon",
+          [
+           "n1"
+          ],
+          {
+           "lab": "the same as QR 1"
+          }
+         ]
+        ]
+       }
+      ]
+     ],
+     "see": [
+      [
+       "Read what Dana says. Point to the note. Point to the coins.",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "Count the 4 coins: 25, 50, 75, 100 dh.",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           166,
+           2,
+           462,
+           106
+          ]
+         ],
+         "h": 120,
+         "crop": [
+          -4,
+          -4,
+          640,
+          118
+         ]
+        },
+        {
+         "k": "line",
+         "lo": 0,
+         "hi": 100,
+         "step": 25,
+         "lab": 1,
+         "u": " dh",
+         "jumps": [
+          [
+           0,
+           25,
+           "25 dh"
+          ],
+          [
+           25,
+           50,
+           "25 dh"
+          ],
+          [
+           50,
+           75,
+           "25 dh"
+          ],
+          [
+           75,
+           100,
+           "25 dh"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "100 dh is QR 1. Are 4 coins the same as QR 4?",
+       [
+        {
+         "k": "own",
+         "marks": [
+          [
+           "ring",
+           166,
+           2,
+           462,
+           106
+          ]
+         ],
+         "h": 120,
+         "crop": [
+          -4,
+          -4,
+          640,
+          118
+         ]
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "lab": "",
+           "parts": [
+            [
+             25,
+             "25 dh"
+            ],
+            [
+             25,
+             "25 dh"
+            ],
+            [
+             25,
+             "25 dh"
+            ],
+            [
+             25,
+             "25 dh"
+            ]
+           ],
+           "top": "QR 1 = 100 dh"
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "Put QR 5 and QR 1 together. Is it as long as QR 9?",
+       [
+        {
+         "k": "own",
+         "h": 120
+        },
+        {
+         "k": "bar",
+         "rows": [
+          {
+           "lab": "Money",
+           "parts": [
+            [
+             5,
+             "QR 5"
+            ],
+            [
+             1,
+             "QR 1"
+            ]
+           ],
+           "top": "QR ?"
+          },
+          {
+           "lab": "Dana",
+           "parts": [
+            [
+             9,
+             "QR 9",
+             "b"
+            ]
+           ]
+          }
+         ]
+        }
+       ]
+      ],
+      [
+       "So write the total. Circle True if Dana is right. Circle False if not.",
+       [
+        {
+         "k": "own",
+         "h": 120
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "eq",
+           "Total: QR [?]",
+           34
+          ],
+          [
+           "opt",
+           [
+            "True",
+            "False"
+           ]
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "first": true,
+     "write": [
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          166,
+          2,
+          462,
+          106
+         ]
+        ],
+        "h": 120,
+        "crop": [
+         -4,
+         -4,
+         640,
+         118
+        ]
+       },
+       {
+        "k": "line",
+        "lo": 0,
+        "hi": 100,
+        "step": 25,
+        "lab": 1,
+        "u": " dh",
+        "jumps": [
+         [
+          0,
+          25,
+          "25 dh"
+         ],
+         [
+          25,
+          50,
+          "25 dh"
+         ],
+         [
+          50,
+          75,
+          "25 dh"
+         ],
+         [
+          75,
+          100,
+          "25 dh"
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "marks": [
+         [
+          "ring",
+          166,
+          2,
+          462,
+          106
+         ]
+        ],
+        "h": 120,
+        "crop": [
+         -4,
+         -4,
+         640,
+         118
+        ]
+       },
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "",
+          "parts": [
+           [
+            25,
+            "25 dh"
+           ],
+           [
+            25,
+            "25 dh"
+           ],
+           [
+            25,
+            "25 dh"
+           ],
+           [
+            25,
+            "25 dh"
+           ]
+          ],
+          "top": "QR 1 = 100 dh"
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 120
+       },
+       {
+        "k": "bar",
+        "rows": [
+         {
+          "lab": "Money",
+          "parts": [
+           [
+            5,
+            "QR 5"
+           ],
+           [
+            1,
+            "QR 1"
+           ]
+          ],
+          "top": "QR ?"
+         },
+         {
+          "lab": "Dana",
+          "parts": [
+           [
+            9,
+            "QR 9",
+            "b"
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 120
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "eq",
+          "Total: QR {b:6}",
+          34
+         ],
+         [
+          "opt",
+          [
+           "True",
+           "False"
+          ]
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    "ask": "Dana says: “QR 5 and 4 coins of 25 dh is QR 9.” True or false? Explain. {True|*False} // The total is QR [6]. I know because [4 coins of 25 dh make QR 1]."
+   },
+   "g3": {
+    "say": "Count the coins in 25s, then add the note.",
+    "ask": "What is 25 + 25 + 25 + 25?",
+    "right": "False. 4 coins of 25 dh make 100 dh, that is QR 1. QR 6.",
+    "mistake": "Agrees with Dana, counting each coin as QR 1."
+   },
+   "materials": "1 note and 4 coins, 1 QR 1 mat"
+  }
+ ]
+}

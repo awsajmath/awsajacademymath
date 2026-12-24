@@ -1,0 +1,1100 @@
+{
+ "id": "K_Compare_numbers",
+ "module": "k_compare_numbers",
+ "items": [
+  {
+   "for": "wedo-4",
+   "k": 0,
+   "item": "dict(prompt=\"Write a number. Make 6 &gt; ___ true.\", svg=towers(6), work=big(\"6 &gt; {B}\"),\n             a=\"5, 4, 3, 2, 1 or 0 (any one)\",\n             notes=\"6 is greater than ...? Any number less than 6: 5, 4, 3, 2, 1 or 0. Ask for a second answer.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;marker&quot;: 6}, {&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 6}]\"></div><h4>Introduce</h4><p>In this problem we find a number less than 6.</p><h4>Teaching point</h4><p>6 is greater than every number before it: 5, 4, 3, 2, 1 and 0. Many answers are right.</p><h4>How to do it</h4><ol><li>Find 6 on the number track.</li><li>Look at the numbers before 6: 5, 4, 3, 2, 1, 0.</li><li>Pick one of these numbers.</li><li>For example, 6 is greater than 5.</li></ol><h4>Teacher words</h4><p>“6 is greater than what? Find a number less than 6.”</p><h4>ELL access</h4><p>Students say: “6 is greater / than every number / *before* it. | For example, / 6 is greater than [5].”</p><h4>Tier 2-3 access</h4><p>Choice of 2: 5 or 8? Which is before 6 on the track?</p><h4>Watch for</h4><p>Writing 7. Response: “Is 6 greater than 7? Check on the track.”</p><h4>If stuck</h4><p>Use the tower of 6: make a shorter tower.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;marker&quot;: 6}, {&quot;k&quot;: &quot;counters&quot;, &quot;n&quot;: 6}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Build a tower of 6.</li><li>Build a shorter tower.</li><li>Count its cubes.</li><li>Say: “6 is greater than ___.”</li></ol><div class=\"gstool\" data-role=\"concrete\" data-best=\"[{&quot;k&quot;: &quot;cube&quot;, &quot;n&quot;: 6}]\"></div><h5>Visual</h5><ol><li>Point to the tower of 6 on the slide.</li><li>Cover the top cube with a finger.</li><li>Count the cubes you can see.</li></ol><div class=\"gstool\" data-role=\"visual\" data-best=\"[{&quot;k&quot;: &quot;cube&quot;, &quot;n&quot;: 6}]\"></div><h5>Teacher words</h5><p>“Every number before 6 is less than 6. There is more than 1 answer.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;marker&quot;: 6}, {&quot;k&quot;: &quot;numberline&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;labels&quot;: &quot;all&quot;, &quot;marks&quot;: [6]}, {&quot;k&quot;: &quot;numcards&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10}]\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;say&quot;, &quot;prompt&quot;: &quot;Say the numbers.&quot;, &quot;frame&quot;: &quot;Make 4 &gt; ___ true.&quot;, &quot;correct_when&quot;: &quot;Says it (or points while the adult says it): 5, 4, 3, 2, 1 or 0 (any one)&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10, &quot;marker&quot;: 6}, &quot;key&quot;: &quot;wedo-4&quot;}\"></div>",
+   "steps": {
+    "goal": "We find: a number that is less than 6.",
+    "steps": [
+     "The sign says 6 is greater than my number.",
+     "My number must be less than 6.",
+     "Numbers before 6 on the track are less than 6.",
+     "So 6 > 5 is true."
+    ],
+    "why": "6 is greater than every number before it.",
+    "say": [
+     "6 is greater than my number.",
+     "My number is before 6."
+    ],
+    "answer": "6 > 5. 4, 3, 2, 1 or 0 is right too.",
+    "pic": {
+     "fp": "19u3qp0",
+     "make": [
+      [
+       "Build a tower of 6.",
+       {
+        "k": "own",
+        "crop": [
+         -60,
+         -4,
+         226,
+         200
+        ]
+       }
+      ],
+      [
+       "Build a shorter tower next to it. You choose.",
+       {
+        "k": "own",
+        "crop": [
+         -60,
+         -4,
+         226,
+         200
+        ],
+        "marks": [
+         [
+          "t",
+          80,
+          167,
+          "?",
+          "b",
+          46
+         ]
+        ]
+       }
+      ],
+      [
+       "Say: 6 is greater than my number.",
+       [
+        {
+         "k": "own",
+         "crop": [
+          -60,
+          -4,
+          226,
+          200
+         ],
+         "marks": [
+          [
+           "t",
+           80,
+           167,
+           "?",
+           "b",
+           46
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "eq",
+           "6 > [?]",
+           44
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "The tower is 6. Read: 6 is greater than my number.",
+       [
+        {
+         "k": "own",
+         "h": 190,
+         "crop": [
+          -60,
+          -4,
+          166,
+          200
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "eq",
+           "6 > [?]",
+           56
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Find 6 on the track.",
+       [
+        {
+         "k": "own",
+         "h": 130,
+         "crop": [
+          -60,
+          -4,
+          166,
+          200
+         ]
+        },
+        {
+         "k": "own",
+         "crop": [
+          -4,
+          -4,
+          632,
+          100
+         ],
+         "marks": [
+          [
+           "fill",
+           -200,
+           -200,
+           1024,
+           592,
+           "w"
+          ],
+          [
+           "fill",
+           -200,
+           -200,
+           1024,
+           592,
+           "w"
+          ],
+          [
+           "fill",
+           -200,
+           -200,
+           1024,
+           592,
+           "w"
+          ],
+          [
+           "path",
+           "M4,4 h56 v56 h-56 Z",
+           "k"
+          ],
+          [
+           "t",
+           32,
+           32,
+           "0",
+           "k",
+           28
+          ],
+          [
+           "path",
+           "M60,4 h56 v56 h-56 Z",
+           "k"
+          ],
+          [
+           "t",
+           88,
+           32,
+           "1",
+           "k",
+           28
+          ],
+          [
+           "path",
+           "M116,4 h56 v56 h-56 Z",
+           "k"
+          ],
+          [
+           "t",
+           144,
+           32,
+           "2",
+           "k",
+           28
+          ],
+          [
+           "path",
+           "M172,4 h56 v56 h-56 Z",
+           "k"
+          ],
+          [
+           "t",
+           200,
+           32,
+           "3",
+           "k",
+           28
+          ],
+          [
+           "path",
+           "M228,4 h56 v56 h-56 Z",
+           "k"
+          ],
+          [
+           "t",
+           256,
+           32,
+           "4",
+           "k",
+           28
+          ],
+          [
+           "path",
+           "M284,4 h56 v56 h-56 Z",
+           "k"
+          ],
+          [
+           "t",
+           312,
+           32,
+           "5",
+           "k",
+           28
+          ],
+          [
+           "path",
+           "M340,4 h56 v56 h-56 Z",
+           "k"
+          ],
+          [
+           "t",
+           368,
+           32,
+           "6",
+           "k",
+           28
+          ],
+          [
+           "path",
+           "M396,4 h56 v56 h-56 Z",
+           "k"
+          ],
+          [
+           "t",
+           424,
+           32,
+           "7",
+           "k",
+           28
+          ],
+          [
+           "path",
+           "M452,4 h56 v56 h-56 Z",
+           "k"
+          ],
+          [
+           "t",
+           480,
+           32,
+           "8",
+           "k",
+           28
+          ],
+          [
+           "path",
+           "M508,4 h56 v56 h-56 Z",
+           "k"
+          ],
+          [
+           "t",
+           536,
+           32,
+           "9",
+           "k",
+           28
+          ],
+          [
+           "path",
+           "M564,4 h56 v56 h-56 Z",
+           "k"
+          ],
+          [
+           "t",
+           592,
+           32,
+           "10",
+           "k",
+           28
+          ],
+          [
+           "path",
+           "M341,5 h54 v54 h-54 Z",
+           "b"
+          ],
+          [
+           "fill",
+           342,
+           6,
+           52,
+           52,
+           "y"
+          ],
+          [
+           "t",
+           368,
+           32,
+           "6",
+           "k",
+           28
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Try 8. Is 6 greater than 8?",
+       [
+        {
+         "k": "own",
+         "h": 130,
+         "crop": [
+          -60,
+          -4,
+          166,
+          200
+         ]
+        },
+        {
+         "k": "own",
+         "crop": [
+          -4,
+          -4,
+          632,
+          100
+         ],
+         "marks": [
+          [
+           "fill",
+           -200,
+           -200,
+           1024,
+           592,
+           "w"
+          ],
+          [
+           "fill",
+           -200,
+           -200,
+           1024,
+           592,
+           "w"
+          ],
+          [
+           "fill",
+           -200,
+           -200,
+           1024,
+           592,
+           "w"
+          ],
+          [
+           "path",
+           "M4,4 h56 v56 h-56 Z",
+           "k"
+          ],
+          [
+           "t",
+           32,
+           32,
+           "0",
+           "k",
+           28
+          ],
+          [
+           "path",
+           "M60,4 h56 v56 h-56 Z",
+           "k"
+          ],
+          [
+           "t",
+           88,
+           32,
+           "1",
+           "k",
+           28
+          ],
+          [
+           "path",
+           "M116,4 h56 v56 h-56 Z",
+           "k"
+          ],
+          [
+           "t",
+           144,
+           32,
+           "2",
+           "k",
+           28
+          ],
+          [
+           "path",
+           "M172,4 h56 v56 h-56 Z",
+           "k"
+          ],
+          [
+           "t",
+           200,
+           32,
+           "3",
+           "k",
+           28
+          ],
+          [
+           "path",
+           "M228,4 h56 v56 h-56 Z",
+           "k"
+          ],
+          [
+           "t",
+           256,
+           32,
+           "4",
+           "k",
+           28
+          ],
+          [
+           "path",
+           "M284,4 h56 v56 h-56 Z",
+           "k"
+          ],
+          [
+           "t",
+           312,
+           32,
+           "5",
+           "k",
+           28
+          ],
+          [
+           "path",
+           "M340,4 h56 v56 h-56 Z",
+           "k"
+          ],
+          [
+           "t",
+           368,
+           32,
+           "6",
+           "k",
+           28
+          ],
+          [
+           "path",
+           "M396,4 h56 v56 h-56 Z",
+           "k"
+          ],
+          [
+           "t",
+           424,
+           32,
+           "7",
+           "k",
+           28
+          ],
+          [
+           "path",
+           "M452,4 h56 v56 h-56 Z",
+           "k"
+          ],
+          [
+           "t",
+           480,
+           32,
+           "8",
+           "k",
+           28
+          ],
+          [
+           "path",
+           "M508,4 h56 v56 h-56 Z",
+           "k"
+          ],
+          [
+           "t",
+           536,
+           32,
+           "9",
+           "k",
+           28
+          ],
+          [
+           "path",
+           "M564,4 h56 v56 h-56 Z",
+           "k"
+          ],
+          [
+           "t",
+           592,
+           32,
+           "10",
+           "k",
+           28
+          ],
+          [
+           "fill",
+           342,
+           6,
+           52,
+           52,
+           "y"
+          ],
+          [
+           "t",
+           368,
+           32,
+           "6",
+           "k",
+           28
+          ],
+          [
+           "path",
+           "M453,5 h54 v54 h-54 Z",
+           "b"
+          ],
+          [
+           "t",
+           424,
+           84,
+           "6 > 8 ?",
+           "k",
+           30
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Now look on the other side of 6.",
+       [
+        {
+         "k": "own",
+         "h": 130,
+         "crop": [
+          -60,
+          -4,
+          166,
+          200
+         ]
+        },
+        {
+         "k": "own",
+         "crop": [
+          -4,
+          -4,
+          632,
+          100
+         ],
+         "marks": [
+          [
+           "fill",
+           -200,
+           -200,
+           1024,
+           592,
+           "w"
+          ],
+          [
+           "fill",
+           -200,
+           -200,
+           1024,
+           592,
+           "w"
+          ],
+          [
+           "fill",
+           -200,
+           -200,
+           1024,
+           592,
+           "w"
+          ],
+          [
+           "path",
+           "M4,4 h56 v56 h-56 Z",
+           "k"
+          ],
+          [
+           "t",
+           32,
+           32,
+           "0",
+           "k",
+           28
+          ],
+          [
+           "path",
+           "M60,4 h56 v56 h-56 Z",
+           "k"
+          ],
+          [
+           "t",
+           88,
+           32,
+           "1",
+           "k",
+           28
+          ],
+          [
+           "path",
+           "M116,4 h56 v56 h-56 Z",
+           "k"
+          ],
+          [
+           "t",
+           144,
+           32,
+           "2",
+           "k",
+           28
+          ],
+          [
+           "path",
+           "M172,4 h56 v56 h-56 Z",
+           "k"
+          ],
+          [
+           "t",
+           200,
+           32,
+           "3",
+           "k",
+           28
+          ],
+          [
+           "path",
+           "M228,4 h56 v56 h-56 Z",
+           "k"
+          ],
+          [
+           "t",
+           256,
+           32,
+           "4",
+           "k",
+           28
+          ],
+          [
+           "path",
+           "M284,4 h56 v56 h-56 Z",
+           "k"
+          ],
+          [
+           "t",
+           312,
+           32,
+           "5",
+           "k",
+           28
+          ],
+          [
+           "path",
+           "M340,4 h56 v56 h-56 Z",
+           "k"
+          ],
+          [
+           "t",
+           368,
+           32,
+           "6",
+           "k",
+           28
+          ],
+          [
+           "path",
+           "M396,4 h56 v56 h-56 Z",
+           "k"
+          ],
+          [
+           "t",
+           424,
+           32,
+           "7",
+           "k",
+           28
+          ],
+          [
+           "path",
+           "M452,4 h56 v56 h-56 Z",
+           "k"
+          ],
+          [
+           "t",
+           480,
+           32,
+           "8",
+           "k",
+           28
+          ],
+          [
+           "path",
+           "M508,4 h56 v56 h-56 Z",
+           "k"
+          ],
+          [
+           "t",
+           536,
+           32,
+           "9",
+           "k",
+           28
+          ],
+          [
+           "path",
+           "M564,4 h56 v56 h-56 Z",
+           "k"
+          ],
+          [
+           "t",
+           592,
+           32,
+           "10",
+           "k",
+           28
+          ],
+          [
+           "fill",
+           342,
+           6,
+           52,
+           52,
+           "y"
+          ],
+          [
+           "t",
+           368,
+           32,
+           "6",
+           "k",
+           28
+          ],
+          [
+           "arrow",
+           334,
+           80,
+           20,
+           80,
+           "b"
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So choose 1 number. Write it.",
+       [
+        {
+         "k": "own",
+         "h": 130,
+         "crop": [
+          -60,
+          -4,
+          166,
+          200
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "eq",
+           "6 > [?]",
+           60
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "first": true,
+     "write": [
+      [
+       {
+        "k": "own",
+        "h": 190,
+        "crop": [
+         -60,
+         -4,
+         166,
+         200
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "eq",
+          "6 > [?]",
+          56
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 190,
+        "crop": [
+         -60,
+         -4,
+         166,
+         200
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "eq",
+          "6 > [?]",
+          56
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 130,
+        "crop": [
+         -60,
+         -4,
+         166,
+         200
+        ]
+       },
+       {
+        "k": "own",
+        "crop": [
+         -4,
+         -4,
+         632,
+         100
+        ],
+        "marks": [
+         [
+          "fill",
+          -200,
+          -200,
+          1024,
+          592,
+          "w"
+         ],
+         [
+          "fill",
+          -200,
+          -200,
+          1024,
+          592,
+          "w"
+         ],
+         [
+          "fill",
+          -200,
+          -200,
+          1024,
+          592,
+          "w"
+         ],
+         [
+          "path",
+          "M4,4 h56 v56 h-56 Z",
+          "k"
+         ],
+         [
+          "t",
+          32,
+          32,
+          "0",
+          "k",
+          28
+         ],
+         [
+          "path",
+          "M60,4 h56 v56 h-56 Z",
+          "k"
+         ],
+         [
+          "t",
+          88,
+          32,
+          "1",
+          "k",
+          28
+         ],
+         [
+          "path",
+          "M116,4 h56 v56 h-56 Z",
+          "k"
+         ],
+         [
+          "t",
+          144,
+          32,
+          "2",
+          "k",
+          28
+         ],
+         [
+          "path",
+          "M172,4 h56 v56 h-56 Z",
+          "k"
+         ],
+         [
+          "t",
+          200,
+          32,
+          "3",
+          "k",
+          28
+         ],
+         [
+          "path",
+          "M228,4 h56 v56 h-56 Z",
+          "k"
+         ],
+         [
+          "t",
+          256,
+          32,
+          "4",
+          "k",
+          28
+         ],
+         [
+          "path",
+          "M284,4 h56 v56 h-56 Z",
+          "k"
+         ],
+         [
+          "t",
+          312,
+          32,
+          "5",
+          "k",
+          28
+         ],
+         [
+          "path",
+          "M340,4 h56 v56 h-56 Z",
+          "k"
+         ],
+         [
+          "t",
+          368,
+          32,
+          "6",
+          "k",
+          28
+         ],
+         [
+          "path",
+          "M396,4 h56 v56 h-56 Z",
+          "k"
+         ],
+         [
+          "t",
+          424,
+          32,
+          "7",
+          "k",
+          28
+         ],
+         [
+          "path",
+          "M452,4 h56 v56 h-56 Z",
+          "k"
+         ],
+         [
+          "t",
+          480,
+          32,
+          "8",
+          "k",
+          28
+         ],
+         [
+          "path",
+          "M508,4 h56 v56 h-56 Z",
+          "k"
+         ],
+         [
+          "t",
+          536,
+          32,
+          "9",
+          "k",
+          28
+         ],
+         [
+          "path",
+          "M564,4 h56 v56 h-56 Z",
+          "k"
+         ],
+         [
+          "t",
+          592,
+          32,
+          "10",
+          "k",
+          28
+         ],
+         [
+          "fill",
+          342,
+          6,
+          52,
+          52,
+          "y"
+         ],
+         [
+          "t",
+          368,
+          32,
+          "6",
+          "k",
+          28
+         ],
+         [
+          "arrow",
+          334,
+          80,
+          20,
+          80,
+          "b"
+         ]
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 130,
+        "crop": [
+         -60,
+         -4,
+         166,
+         200
+        ]
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "eq",
+          "6 > [?]",
+          60
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    "note": "Many answers are right: 5, 4, 3, 2, 1 or 0.",
+    "fill": [
+     "5"
+    ],
+    "ask": "Write a number to make it true. // 6 > [5]"
+   },
+   "g3": {
+    "say": "Let's find a number less than 6.",
+    "ask": "What number makes 6 > ___ true?",
+    "right": "5, 4, 3, 2, 1 or 0 (any one)",
+    "mistake": "Writes 7 or 8: picks a number greater than 6."
+   },
+   "materials": "11 linking cubes"
+  }
+ ]
+}

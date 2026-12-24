@@ -44,18 +44,18 @@
   {
    "id": "G5_Nets_of_3D_shapes-exit-2",
    "n": 2,
-   "prompt": "A net has 4 rectangles and 2 squares. Which 3D shape does it make? Circle.",
+   "prompt": "A net has 3 rectangles and 2 triangles. Which 3D shape does it make? Circle.",
    "kind": "text",
    "answer_line": "a) cube b) cuboid c) triangular prism",
-   "read_aloud": "Say: \"A net has 4 rectangles and 2 squares. Which 3D shape does it make? Circle.\"",
+   "read_aloud": "Say: \"A net has 3 rectangles and 2 triangles. Which 3D shape does it make? Circle.\"",
    "ccss": "6.G.A.4",
    "source_lesson": {
     "title": "Nets of 3D shapes",
     "url": "lessons/g5-nets-of-3d-shapes/",
     "problem": "Exit 2"
    },
-   "answer": "b) cuboid",
-   "answer_full": "b) cuboid",
+   "answer": "c) triangular prism",
+   "answer_full": "c) triangular prism",
    "work": "<p class=\"choices\"><span class=\"ch\">a) cube</span><span class=\"ch\">b) cuboid</span><span class=\"ch\">c) triangular prism</span></p>",
    "teacher": {
     "introduce": "In this problem we match faces to a shape.",

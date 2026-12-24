@@ -346,8 +346,8 @@
    "Omar adds 5. The answer ends in 5.",
    "Work back: 5 − 5 = 0.",
    "Omar's number ends in 0.",
-   "A number that ends in 0 is even.",
-   "So Omar's number was even."
+   "Look for 0 in the 2 rows: even and odd.",
+   "So circle even. Omar's number ends in 0."
   ],
   "why": "0 + 5 = 5, so the number ended in 0, and numbers that end in 0 are even.",
   "say": [
@@ -356,7 +356,8 @@
    "It ends in 0.",
    "It is even."
   ],
-  "answer": "Omar's number was even. It ends in 0."
+  "answer": "Omar's number was even. It ends in 0.",
+  "keep": [0, {"k": "gk", "p": [["nl", 0, 5, 1, {"j": [[5, 0, "−5"]], "m": {"5": "r", "0": "b"}}], ["eq", "5 − 5 = {b:0}", 38]]}, {"k": "gk", "p": [["eq", "{b:0} + 5 = 5", 38], ["tbl", [["even ends in", "0", "2", "4", "6", "8"], ["odd ends in", "1", "3", "5", "7", "9"]], {}]]}, {"k": "gk", "p": [["tbl", [["even ends in", "0", "2", "4", "6", "8"], ["odd ends in", "1", "3", "5", "7", "9"]], {"hl": [[0, 1]]}]]}, {"k": "gk", "p": [["tbl", [["even ends in", "0", "2", "4", "6", "8"], ["odd ends in", "1", "3", "5", "7", "9"]], {"hl": [[0, 1]]}], ["opt", ["odd", "even"], {}]]}]
  },
  "exit-1": {
   "goal": "We find: 461 − 1. Circle the answer.",
@@ -418,5 +419,23 @@
    "The number is 526."
   ],
   "answer": "The number is 526."
+ },
+ "youdo-8": {
+  "goal": "We find: the missing numbers in 759 − ? = 753 and 231 + ? = 238.",
+  "steps": [
+   "Only the ones digits change. Look at them.",
+   "Jump back 6 from 759. You land on 753.",
+   "Jump on 7 from 231. You land on 238.",
+   "So 759 − 6 = 753 and 231 + 7 = 238."
+  ],
+  "why": "Only the ones digits change, so the missing numbers are ones.",
+  "say": [
+   "Look at the ones digits.",
+   "759 − 6 = 753.",
+   "231 + 7 = 238."
+  ],
+  "answer": "The missing numbers are 6 and 7.",
+  "ask": "Find the missing numbers. // 759 − [6] = 753     231 + [7] = 238",
+  "pic": {"fp": "1ii8ju0", "first": true, "make": [["Put down 9 counters. These are the ones in 759.", {"k": "gk", "p": [["cu", [[9, "r"]], {}]]}], ["Take away ones until 3 are left. How many did you take away?", {"k": "gk", "p": [["cu", [[9, "r"]], {"x": 6}]]}], ["Now put down 1 counter. Add more until you have 8. How many did you add?", {"k": "gk", "p": [["cu", [[1, "r"], [7, "b"]], {}]]}]], "see": [["Start at 759. We want to land on 753.", {"k": "gk", "p": [["nl", 750, 760, 1, {"l": 1, "j": [], "m": {"759": "r", "753": "b"}}]]}], ["Jump back in 1s. Count the jumps.", {"k": "gk", "p": [["nl", 750, 760, 1, {"l": 1, "j": [[759, 758, "1", 1], [758, 757, "2", 1], [757, 756, "?", 1], [756, 755, "?", 1], [755, 754, "?", 1], [754, 753, "?", 1]], "m": {"759": "r", "753": "b"}}], ["eq", "759 − [?] = 753", 36]]}], ["Start at 231. We want to land on 238.", {"k": "gk", "p": [["nl", 230, 240, 1, {"l": 1, "j": [], "m": {"231": "r", "238": "b"}}]]}], ["So jump on in 1s. Count the jumps. Write both numbers.", {"k": "gk", "p": [["nl", 230, 240, 1, {"l": 1, "j": [[231, 232, "1", 1], [232, 233, "2", 1], [233, 234, "?", 1], [234, 235, "?", 1], [235, 236, "?", 1], [236, 237, "?", 1], [237, 238, "?", 1]], "m": {"231": "r", "238": "b"}}], ["eq", "231 + [?] = 238", 36]]}]], "write": [{"k": "gk", "p": [["row", ["pv", ["H", "T", "O"], [["7", "5", "9"], ["7", "5", "3"]], {"hl": 2}], ["pv", ["H", "T", "O"], [["2", "3", "1"], ["2", "3", "8"]], {"hl": 2}], {"gap": 40}]]}, {"k": "gk", "p": [["nl", 750, 760, 1, {"l": 1, "j": [[759, 758, "1", 1], [758, 757, "2", 1], [757, 756, "3", 1], [756, 755, "4", 1], [755, 754, "5", 1], [754, 753, "6", 1]], "m": {"759": "r", "753": "b"}}], ["eq", "759 − [6] = 753", 36]]}, {"k": "gk", "p": [["nl", 230, 240, 1, {"l": 1, "j": [[231, 232, "1", 1], [232, 233, "2", 1], [233, 234, "3", 1], [234, 235, "4", 1], [235, 236, "5", 1], [236, 237, "6", 1], [237, 238, "7", 1]], "m": {"231": "r", "238": "b"}}], ["eq", "231 + [7] = 238", 36]]}, {"k": "gk", "p": [["nl", 750, 760, 1, {"l": 1, "j": [[759, 753, "−6", 0]], "m": {"759": "r", "753": "b"}}], ["nl", 230, 240, 1, {"l": 1, "j": [[231, 238, "+7", 0]], "m": {"231": "r", "238": "b"}}]]}]}
  }
 }

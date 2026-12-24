@@ -1,0 +1,26 @@
+{
+ "id": "K_Add_subtract_within_5_column",
+ "module": "k_add_subtract_within_5_column",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Count. Write the answer.\", svg=col(4, \"+\", 1, pic=row(\"cookie\", 4, s=60, add=1)), a=\"5\")",
+   "num": {
+    "3": "4",
+    "4": "5"
+   },
+   "fix": [
+    [
+     "Writing 31",
+     "Writing 41"
+    ]
+   ],
+   "g3": {
+    "ask": "What is 4 + 1?",
+    "right": "5",
+    "mistake": "Writes 41: copies the digits."
+   },
+   "line": "4 + 1 = 5 with cookies. Shows: adds in a column.",
+   "materials": "5 linking cubes"
+  }
+ }
+}

@@ -88,16 +88,17 @@
  "warm-3": {
   "goal": "We find: 248,615 rounded to the nearest 10,000.",
   "steps": [
-   "248,615 is between 240,000 and 250,000.",
-   "Mark halfway: 245,000.",
-   "248,615 is after halfway.",
-   "248,615 is nearer 250,000 than 240,000.",
+   "Circle the ten thousands digit: 4.",
+   "Underline its neighbor: 8. The neighbor decides.",
+   "Look at 8. Is it 4 or less, or 5 or more? || 8 is 5 or more. Up the score.",
+   "4 ten thousands and 1 more is how many? || 5 ten thousands.",
+   "Every digit to the right of the ten thousands becomes 0.",
    "So 248,615 rounds to 250,000."
   ],
   "why": "248,615 is after halfway, 245,000, so it is nearer 250,000.",
   "say": [
-   "248,615 is between 240,000 and 250,000.",
-   "It is after halfway.",
+   "8 is 5 or more.",
+   "Up the score.",
    "248,615 rounds to 250,000."
   ],
   "answer": "248,615 rounds to 250,000."
@@ -423,7 +424,7 @@
   ],
   "answer": "Both are 4. Circle =.",
   "pic": {
-   "fp": "1i8efl0",
+   "fp": "1r232x1",
    "make": [
     ["Top: take 18 counters. Take 6 away. How many are left?", [{"k": "arr", "r": 3, "c": 6, "as": "dot", "xo": 6}, {"k": "eq", "rows": ["18 − 6 = ?"]}]],
     ["12 are left.", [{"k": "arr", "r": 3, "c": 6, "as": "dot", "xo": 6}, {"k": "eq", "rows": ["18 − 6 = 12"]}]],
@@ -442,7 +443,8 @@
     ["So write the 2 answers. Circle = if they are the same. Circle ≠ if they are not.", [{"k": "own", "marks": [["t", 99, 92.8, "1", "r", 26], ["t", 189.8, 92.8, "2", "r", 26], ["t", 161.4, 220.4, "1", "r", 26], ["t", 70.6, 220.4, "2", "r", 26]], "h": 230}, {"k": "cards", "items": ["=", "≠"]}]]
    ]
   },
-  "box": ["4", "4"]
+  "box": ["4", "4"],
+  "mid": {"1": ["12", null, null, null]}
  },
  "youdo-7": {
   "goal": "We find: where the ( ) and [ ] go to make 12.",
@@ -456,7 +458,7 @@
   "say": [
    "2 times 6 is 12.",
    "3 plus 4 minus 1 is 6.",
-   "Brackets go round this part."
+   "Brackets go around this part."
   ],
   "answer": "2 × [(3 + 4) − 1] = 12.",
   "pic": {

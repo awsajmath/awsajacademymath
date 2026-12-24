@@ -462,5 +462,25 @@
    ]
   },
   "fill": ["75"]
+ },
+ "youdo-8": {
+  "goal": "We decide: is Maryam right that 65 + 48 = 62 + 45?",
+  "steps": [
+   "65 + 48 = 113, but 62 + 45 = 107. Not the same.",
+   "Maryam took 3 from both numbers. The total is 6 less.",
+   "65 to 62 is 3 less. The other number must be 3 more.",
+   "So the answer is No. 48 + 3 = 51, and 65 + 48 = 62 + 51."
+  ],
+  "why": "To keep the total, take 3 from one number and give it to the other.",
+  "say": [
+   "3 less here.",
+   "3 more there.",
+   "The total stays the same."
+  ],
+  "answer": "No. 62 + 45 = 107, not 113. 65 + 48 = 62 + 51.",
+  "pic": {"fp": "cd3xdo", "make": [["Build 65 and 48 with ten rods and ones.", {"k": "gk", "p": [["row", ["t", "65", "b", 24], ["b10", 0, 6, 5]], ["row", ["t", "48", "b", 24], ["b10", 0, 4, 8]]]}], ["Take 3 cubes from each number, like Maryam. 6 cubes are gone. Is the total the same?", {"k": "gk", "p": [["row", ["t", "65", "b", 24], ["b10", 0, 6, 5, {"x": [0, 0, 3]}]], ["row", ["t", "48", "b", 24], ["b10", 0, 4, 8, {"x": [0, 0, 3]}]]]}], ["Put the 6 cubes back. Now move 3 cubes from 65 to 48. No cube is gone.", {"k": "gk", "p": [["row", ["t", "65", "b", 24], ["b10", 0, 6, 5, {"x": [0, 0, 3]}]], ["row", ["t", "48", "b", 24], ["b10", 0, 4, 8, {"a": [0, 0, 3]}]]]}]], "see": [["Look at the 2 bars. Maryam says 65 + 48 = 62 + 45.", {"k": "own", "marks": []}], ["Look between the bars. Maryam took 3 from both numbers.", {"k": "own", "marks": [["ring", 102.5, 66, 68, 32], ["ring", 322.5, 66, 68, 32]]}], ["Look at the ends of the bars. The bottom bar is shorter.", {"k": "own", "marks": [["fill", 427.5, 98, 22, 62, "y"], ["line", 450, 2, 450, 162, "r"]], "crop": [0, 0, 470, 164]}], ["Draw 2 bars with the same length. 62 is 3 less than 65. The other part must be longer.", {"k": "bar", "rows": [{"parts": [[65, "65", "o"], [48, "48", "g"]]}, {"parts": [[62, "62", "o"], [51, "?", "w", "d"]]}]}], ["So is Maryam right? Circle Yes or No. Write the number that keeps the total.", [{"k": "bar", "rows": [{"parts": [[65, "65", "o"], [48, "48", "g"]]}, {"parts": [[62, "62", "o"], [51, "?", "w", "d"]]}]}, {"k": "cards", "items": ["Yes", "No"]}]]]},
+  "fill": [
+   "51"
+  ]
  }
 }

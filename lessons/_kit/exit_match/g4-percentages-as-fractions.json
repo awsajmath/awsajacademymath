@@ -1,0 +1,23 @@
+{
+ "id": "G4_Percentages_as_fractions",
+ "module": "g4_percentages_as_fractions",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Write 67% as a fraction.\", work=big(\"67% = {F}\"), a=\"67/100\")",
+   "num": {
+    "24": "67",
+    "0.24": "0.67",
+    "2": "6",
+    "4": "7",
+    "76": "33",
+    "20": "60"
+   },
+   "g3": {
+    "ask": "What is 67% as a fraction?",
+    "right": "1: 67/100 · 2: Yes. 3/10 = 30/100 = 30%.",
+    "mistake": "Writes 67/10: uses the wrong denominator."
+   },
+   "line": "67% = 67 hundredths: percent to a fraction over 100."
+  }
+ }
+}

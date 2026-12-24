@@ -171,21 +171,22 @@
   "answer": "757 > 747."
  },
  "youdo-2": {
-  "goal": "We find: <, > or = for 614 and 641.",
+  "goal": "We find: all the numbers less than 718.",
   "steps": [
-   "Line up the digits. Start at the left.",
-   "The hundreds are the same.",
-   "Compare the tens: 1 and 4.",
-   "1 is less than 4.",
-   "So write <: 614 < 641."
+   "Line up each number under 718. Start at the left.",
+   "634: hundreds 6 and 7. Less. 800: hundreds 8 and 7. Greater.",
+   "715: ones 5 and 8. Less. 720: tens 2 and 1. Greater.",
+   "66: no hundreds. Less. 1,000: 718 has no thousands. Greater.",
+   "So circle 634, 715 and 66."
   ],
-  "why": "The first different column decides: 4 tens is more than 1 ten.",
+  "why": "Compare each number with 718, from the left. The first different column decides.",
   "say": [
+   "Line up under 718.",
    "Start at the left.",
-   "First different column: the tens.",
-   "641 is greater than 614."
+   "Circle each one less than 718."
   ],
-  "answer": "614 < 641."
+  "answer": "634, 715 and 66.",
+  "note": "Some numbers are only in the card picture or choice chips."
  },
  "exit-0": {
   "goal": "We find: <, > or = for 538 and 583.",
@@ -226,22 +227,21 @@
   "keep": [{"k": "pv", "cols": "H T O", "rows": ["450", "405", "540", "454", "445"]}, [{"k": "pv", "cols": "H T O", "rows": ["450", "405"], "hl": ["T"]}, {"k": "eq", "rows": ["405 < 450"]}], [{"k": "pv", "cols": "H T O", "rows": ["450", "540"], "hl": ["H"]}, {"k": "eq", "rows": ["540 > 450"]}], [{"k": "pv", "cols": "H T O", "rows": ["450", "454"], "hl": ["O"]}, {"k": "eq", "rows": ["454 > 450"]}], [{"k": "pv", "cols": "H T O", "rows": ["450", "445"], "hl": ["T"]}, {"k": "eq", "rows": ["445 < 450"]}], [{"k": "own", "marks": [["ring", 138, 8, 78, 54], ["ring", 265, 8, 78, 54]]}, {"k": "eq", "rows": ["540 > 450", "454 > 450"]}]]
  },
  "youdo-4": {
-  "goal": "We find: all the numbers less than 718.",
+  "goal": "We find: <, > or = for 614 and 641.",
   "steps": [
-   "Line up each number under 718. Start at the left.",
-   "634: hundreds 6 and 7. Less. 800: hundreds 8 and 7. Greater.",
-   "715: ones 5 and 8. Less. 720: tens 2 and 1. Greater.",
-   "66: no hundreds. Less. 1,000: 718 has no thousands. Greater.",
-   "So circle 634, 715 and 66."
+   "Line up the digits. Start at the left.",
+   "The hundreds are the same.",
+   "Compare the tens: 1 and 4.",
+   "1 is less than 4.",
+   "So write <: 614 < 641."
   ],
-  "why": "Compare each number with 718, from the left. The first different column decides.",
+  "why": "The first different column decides: 4 tens is more than 1 ten.",
   "say": [
-   "Line up under 718.",
    "Start at the left.",
-   "Circle each one less than 718."
+   "First different column: the tens.",
+   "641 is greater than 614."
   ],
-  "answer": "634, 715 and 66.",
-  "note": "Some numbers are only in the card picture or choice chips."
+  "answer": "614 < 641."
  },
  "youdo-6": {
   "goal": "We find: the greatest number, 489, 498, 849 or 839.",
@@ -379,7 +379,8 @@
    "2 hundreds is more.",
    "Film A is longer."
   ],
-  "answer": "Film A is longer: 200 > 185."
+  "answer": "Film A is longer: 200 > 185.",
+  "keep": [1, 3, {"k": "gk", "p": [["bar", [["Film A", [[200, "200 minutes", "r"]]], ["Film B", [[185, "185 minutes", "b"]]]], {}], ["eq", "200 {b:>} 185", 38], ["eq", "Film {b:A} is longer.", 30]]}]
  },
  "youdo-8": {
   "goal": "We find: a digit that makes 621 > 6?4 true.",

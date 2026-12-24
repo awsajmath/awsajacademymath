@@ -3,7 +3,7 @@ CCSS lesson 'Decompose a fraction into a sum of fractions'). Builds on defs/_g4_
 defs/g4_recognise_equivalent_fractions.py (imported, never edited):
   xeq     an equation row like eqm, plus colored fractions ('c', n, d, color) and < > = circles ('o' or ('o', '<'))
   fbars   rows of fraction bars of the same length, with a stacked label, colored parts, crossed-out parts
-  nline   a number line in equal fraction steps, with marked points and colored hops
+  nline   a number line in equal fraction steps, with marked points and colored jumps
   cards2  fraction cards that can also hold mixed numbers
   order_row  write-in boxes with < (or >) between and a 'smallest → greatest' caption
 """
@@ -179,7 +179,7 @@ def nline(d, hi=1, w=520, fs=26, labels="all", marks=(), hops=(), ring=(), tick_
                 body += _frac(x, y + 22 + fs * 1.1, i, d, fs)
         elif tick_boxes:
             body += _box(x - fs * 0.55, y + 20, fs * 1.1, fs * 1.0)
-    # hops
+    # jumps
     pos = 0
     for st, c, lab in hops:
         xa, xb = x0 + pos * step, x0 + (pos + st) * step

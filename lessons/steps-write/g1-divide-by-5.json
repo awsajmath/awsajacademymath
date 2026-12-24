@@ -155,7 +155,7 @@
   "goal": "We find: how many in each group when we share 10 into 5.",
   "steps": [
    "Draw 5 groups.",
-   "Deal 1 to each group, round and round.",
+   "Deal 1 to each group, around and around.",
    "Stop at 10. Count 1 group: 2.",
    "So there are 2 in each group. 10 ÷ 5 = 2."
   ],
@@ -290,7 +290,7 @@
   "steps": [
    "We know: 50 riyals. 5 children share equally.",
    "Share, so we deal onto 5 children.",
-   "Deal 1 riyal to each child, round and round.",
+   "Deal 1 riyal to each child, around and around.",
    "Stop at 50. Count 1 child: 10.",
    "So each child gets 10 riyals."
   ],
@@ -300,7 +300,8 @@
    "Deal 1 to each child.",
    "Each child gets 10 riyals."
   ],
-  "answer": "Each child gets 10 riyals."
+  "answer": "Each child gets 10 riyals.",
+  "keep": [1, 0, {"k": "gk", "p": [["grp", 5, 1, {"lab": "child"}]]}, {"k": "gk", "p": [["row", ["col", ["arr", 5, 2], ["t", "child"]], ["col", ["arr", 5, 2], ["t", "child"]], ["col", ["arr", 5, 2], ["t", "child"]], ["col", ["arr", 5, 2], ["t", "child"]], ["col", ["arr", 5, 2], ["t", "child"]], {"gap": 30}]]}, {"k": "gk", "p": [["grp", 5, 10, {"t": "10", "c": ["b"], "lab": "child"}], ["eq", "50 ÷ 5 = {b:10}", 38]]}]
  },
  "youdo-4": {
   "goal": "We find: 6 × 5 = ? and 30 ÷ 5 = ?",
@@ -376,28 +377,28 @@
  "exit-0": {
   "goal": "We find: how many groups of 5 birds.",
   "steps": [
-   "We know: 20 birds. Groups of 5.",
+   "We know: 35 birds. Groups of 5.",
    "Groups of 5, so we ring 5 at a time.",
-   "Count in 5s to 20: 5, 10, 15, 20.",
+   "Count in 5s to 35: 5, 10, 15, 20, 25, 30, 35.",
    "Count the groups.",
-   "So there are 4 groups. 20 ÷ 5 = 4."
+   "So there are 7 groups. 35 ÷ 5 = 7."
   ],
-  "why": "4 × 5 = 20, so 20 birds make 4 groups of 5.",
+  "why": "7 × 5 = 35, so 35 birds make 7 groups of 5.",
   "say": [
-   "20 birds in groups of 5.",
-   "Count in 5s: 5, 10, 15, 20.",
-   "That is 4 groups.",
-   "20 ÷ 5 = 4."
+   "35 birds in groups of 5.",
+   "Count in 5s: 5, 10, 15, 20, 25, 30, 35.",
+   "That is 7 groups.",
+   "35 ÷ 5 = 7."
   ],
-  "answer": "There are 4 groups. 20 ÷ 5 = 4.",
-  "keep": [{"k": "gk", "p": [["cu", [[20, "r"]]], ["t", "20 birds", "k", 26]]}, {"k": "gk", "p": [["row", ["grp", 1, 5, {"k": "ring", "lab": "5"}], ["cu", [[15, "r"]], {"per": 5}], {"gap": 40}]]}, {"k": "gk", "p": [["grp", 4, 5, {"k": "ring", "lab": ["5", "10", "15", "20"]}]]}, [{"k": "gk", "p": [["grp", 4, 5, {"k": "ring"}]]}, {"k": "gk", "p": [["eq", "20 ÷ 5 = [?]", 36]]}], [{"k": "gk", "p": [["grp", 4, 5, {"k": "ring", "lab": ["1", "2", "3", "4"]}]]}, {"k": "gk", "p": [["eq", "20 ÷ 5 = {b:4}", 36]]}]]
+  "answer": "There are 7 groups. 35 ÷ 5 = 7.",
+  "keep": [{"k": "gk", "p": [["cu", [[35, "r"]]], ["t", "35 birds", "k", 26]]}, {"k": "gk", "p": [["row", ["grp", 1, 5, {"k": "ring", "lab": "5"}], ["cu", [[30, "r"]], {"per": 5}], {"gap": 40}]]}, {"k": "gk", "p": [["grp", 7, 5, {"k": "ring", "lab": ["5", "10", "15", "35"]}]]}, [{"k": "gk", "p": [["grp", 7, 5, {"k": "ring"}]]}, {"k": "gk", "p": [["eq", "35 ÷ 5 = [?]", 36]]}], [{"k": "gk", "p": [["grp", 7, 5, {"k": "ring", "lab": ["1", "2", "3", "7"]}]]}, {"k": "gk", "p": [["eq", "35 ÷ 5 = {b:7}", 36]]}]]
  },
  "exit-1": {
   "goal": "We find: how many pencils each child gets.",
   "steps": [
    "We know: 40 pencils. 5 children share them.",
    "Shared, so we deal onto 5 children.",
-   "Deal 1 pencil to each child, round and round.",
+   "Deal 1 pencil to each child, around and around.",
    "Stop when all 40 are used. Count the pencils of 1 child.",
    "So each child gets 8 pencils. 40 ÷ 5 = 8."
   ],

@@ -1,0 +1,431 @@
+{
+ "warm-0": {
+  "goal": "We find: how many dots there are.",
+  "steps": [
+   "Look at the dots.",
+   "Touch each dot. Count. How many?",
+   "So there are 3 dots."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3.",
+   "3 dots."
+  ],
+  "answer": "There are 3 dots.",
+  "pic": {
+   "fp": "i74i53",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 146, 146]},
+    {"k": "own", "crop": [-4, -4, 146, 146], "marks": [["paint", "M19.6 32.6a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M56 69a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M92.4 105.4a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["t", 32.6, 32.6, "1", "k", 36], ["t", 69, 69, "2", "k", 36], ["t", 105.4, 105.4, "?", "k", 36]]},
+    {"k": "own", "crop": [-4, -4, 146, 146], "marks": [["paint", "M19.6 32.6a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M56 69a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["paint", "M92.4 105.4a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y", 1], ["t", 32.6, 32.6, "1", "k", 36], ["t", 69, 69, "2", "k", 36], ["t", 105.4, 105.4, "3", "b", 44]]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: the missing number.",
+  "steps": [
+   "Point and count: 15, 16.",
+   "Step on 1 more. What number is next?",
+   "So the missing number is 17."
+  ],
+  "why": "When we count on, each number is 1 more.",
+  "say": [
+   "15, 16, 17.",
+   "Then 18, 19."
+  ],
+  "answer": "The missing number is 17.",
+  "pic": {
+   "fp": "kq5x5",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -46, 386, 132], "marks": [["ring", 9, 9, 64, 64], ["ring", 83, 9, 64, 64]]},
+    {"k": "own", "crop": [-4, -46, 386, 132], "marks": [["ring", 83, 9, 64, 64], ["path", "M115 0Q151.0 -46 187 0M186.1 -7.9L187 0L179.5 -2.8", "o"]]},
+    {"k": "own", "crop": [-4, -46, 386, 132], "marks": [["path", "M115 0Q151.0 -46 187 0M186.1 -7.9L187 0L179.5 -2.8", "o"], ["fill", 158, 10, 62, 62, "w"], ["t", 189, 45, "17", "b", 60]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: how many boxes are empty.",
+  "steps": [
+   "Look at the boxes. Find the empty boxes.",
+   "Touch each empty box. Count. How many?",
+   "So 3 boxes are empty."
+  ],
+  "why": "Empty means no counter is inside.",
+  "say": [
+   "No counter means empty.",
+   "1, 2, 3."
+  ],
+  "answer": "3 boxes are empty.",
+  "pic": {
+   "fp": "1da1f2p",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 296, 128]},
+    {"k": "own", "crop": [-4, -4, 296, 128], "marks": [["t", 144, 88, "1", "k", 44], ["t", 200, 88, "2", "k", 44], ["t", 256, 88, "?", "k", 44]]},
+    {"k": "own", "crop": [-4, -4, 296, 128], "marks": [["t", 144, 88, "1", "k", 44], ["t", 200, 88, "2", "k", 44], ["t", 256, 88, "3", "b", 52]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the night picture.",
+  "steps": [
+   "Look at the 2 pictures.",
+   "Look at the sky. Which one is dark?",
+   "So the picture with the moon is night. Circle it."
+  ],
+  "why": "At night the sky is dark. We see the moon and stars.",
+  "say": [
+   "The sun is out: day.",
+   "The moon is out: night."
+  ],
+  "answer": "The picture on the right is night. It is dark, with a moon and stars.",
+  "pic": {
+   "fp": "1kd466d",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -6, 526.0, 158]},
+    {"k": "own", "crop": [-4, -6, 526.0, 158], "marks": [["path", "M84 9h129a14 14 0 0 1 14 14v100a14 14 0 0 1 -14 14h-129a14 14 0 0 1 -14 -14v-100a14 14 0 0 1 14 -14Z", "y"], ["path", "M361 9h129a14 14 0 0 1 14 14v100a14 14 0 0 1 -14 14h-129a14 14 0 0 1 -14 -14v-100a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-4, -6, 526.0, 158], "marks": [["path", "M348.5 -3h154a14 14 0 0 1 14 14v124a14 14 0 0 1 -14 14h-154a14 14 0 0 1 -14 -14v-124a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the shape with 3 sides.",
+  "steps": [
+   "Look at the 3 shapes.",
+   "Trace the sides. Which shape has 3?",
+   "So the triangle has 3 sides. Circle it."
+  ],
+  "why": "A triangle has 3 sides, even when it is turned.",
+  "say": [
+   "Trace: 1, 2, 3 sides.",
+   "3 sides is a triangle."
+  ],
+  "answer": "The triangle in the middle has 3 sides.",
+  "pic": {
+   "fp": "1h6o6m7",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -6, 588, 134]},
+    {"k": "own", "crop": [-4, -6, 588, 134], "marks": [["path", "M74 21L154 21L154 101L74 101Z", "y"], ["path", "M360 23L272 23L316 99Z", "y"], ["oval", 478.9, 21, 80, 80]]},
+    {"k": "own", "crop": [-4, -6, 588, 134], "marks": [["t", 316, 14, "1", "k", 20], ["t", 351, 69, "2", "k", 24], ["t", 281, 69, "3", "k", 24], ["path", "M262 -1h108a14 14 0 0 1 14 14v96a14 14 0 0 1 -14 14h-108a14 14 0 0 1 -14 -14v-96a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: how many pieces are in the square.",
+  "steps": [
+   "Look at the square. It has pieces.",
+   "Touch each piece. Count. How many?",
+   "So the square has 2 pieces. Circle 2."
+  ],
+  "why": "Each color is 1 piece.",
+  "say": [
+   "Orange is 1. Blue is 2.",
+   "2 pieces."
+  ],
+  "answer": "The square has 2 pieces.",
+  "pic": {
+   "fp": "1avu8pd",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -4, 268, 242], "marks": [["path", "M72 1h112a6 6 0 0 1 6 6v112a6 6 0 0 1 -6 6h-112a6 6 0 0 1 -6 -6v-112a6 6 0 0 1 6 -6Z", "y"]]},
+    {"k": "own", "crop": [-6, -4, 268, 242], "marks": [["t", 108, 45, "1", "k", 40], ["t", 147, 83, "?", "k", 40]]},
+    {"k": "own", "crop": [-6, -4, 268, 242], "marks": [["t", 108, 45, "1", "k", 40], ["t", 147, 83, "2", "b", 46], ["path", "M104 144h48a14 14 0 0 1 14 14v60a14 14 0 0 1 -14 14h-48a14 14 0 0 1 -14 -14v-60a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: the shapes we make when we cut.",
+  "steps": [
+   "Look at the line. It goes corner to corner.",
+   "Cut on the line. What shapes come out?",
+   "Count the sides of 1 piece. How many?",
+   "So we make 2 triangles."
+  ],
+  "why": "Each piece has 3 sides, so it is a triangle.",
+  "say": [
+   "I cut the rectangle.",
+   "I made 2 triangles."
+  ],
+  "answer": "We make 2 triangles.",
+  "pic": {
+   "fp": "1t7qk7p",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 896, 200], "marks": [["paint", "M1 10a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "y", 1], ["paint", "M273 170a9 9 0 1 0 18 0a9 9 0 1 0 -18 0Z", "y", 1], ["paint", "M462 14h406v150h-406Z", "w", 1], ["t", 665.0, 89.0, "?", "k", 60]]},
+    {"k": "own", "crop": [-4, -4, 896, 200], "marks": [["line", 10, 10, 282, 170, "r"], ["paint", "M462 14h406v150h-406Z", "w", 1], ["t", 665.0, 89.0, "?", "k", 60]]},
+    {"k": "own", "crop": [-4, -4, 896, 200], "marks": [["line", 10, 10, 282, 170, "r"], ["t", 462, 95, "1", "k", 26], ["t", 564, 166, "2", "k", 26], ["t", 614, 58, "?", "k", 28]]},
+    {"k": "own", "crop": [-4, -4, 896, 200], "marks": [["line", 10, 10, 282, 170, "r"], ["path", "M478 26h176a14 14 0 0 1 14 14v108a14 14 0 0 1 -14 14h-176a14 14 0 0 1 -14 -14v-108a14 14 0 0 1 14 -14Z", "b"], ["path", "M690 26h176a14 14 0 0 1 14 14v108a14 14 0 0 1 -14 14h-176a14 14 0 0 1 -14 -14v-108a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: a new shape with 3 sides.",
+  "steps": [
+   "Look at the 2 triangles.",
+   "Turn them. Put the red sides together.",
+   "Count the sides of the new shape.",
+   "So 2 triangles make 1 big triangle."
+  ],
+  "why": "The new shape has 3 sides, so it is a triangle.",
+  "say": [
+   "I join 2 triangles.",
+   "1, 2, 3 sides.",
+   "I made a big triangle."
+  ],
+  "answer": "2 triangles make a big triangle. It has 3 sides.",
+  "pic": {
+   "fp": "6fnkgd",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -12, 744, 264], "marks": [["paint", "M484 6h240v190h-240Z", "w", 1], ["t", 604.0, 101.0, "?", "k", 60]]},
+    {"k": "own", "crop": [-4, -12, 744, 264], "marks": [["line", 8, 146, 161, 146, "r"], ["line", 207, 56, 360, 56, "r"], ["paint", "M484 6h240v190h-240Z", "w", 1], ["t", 604.0, 101.0, "?", "k", 60]]},
+    {"k": "own", "crop": [-4, -12, 744, 264], "marks": [["line", 8, 146, 161, 146, "r"], ["line", 207, 56, 360, 56, "r"], ["line", 616, 8, 616, 195, "r"], ["t", 548, 95, "1", "k", 28], ["t", 684, 95, "2", "k", 28], ["t", 616, 224, "?", "k", 28]]},
+    {"k": "own", "crop": [-4, -12, 744, 264], "marks": [["line", 8, 146, 161, 146, "r"], ["line", 207, 56, 360, 56, "r"], ["path", "M506 195L726 195L616 8Z", "b"], ["t", 544, 92, "1", "k", 28], ["t", 688, 92, "2", "k", 28], ["t", 616, 220, "3", "b", 34]]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: a new shape with 4 sides.",
+  "steps": [
+   "Look at the 2 triangles.",
+   "Turn them. Put the red sides together.",
+   "Count the sides of the new shape.",
+   "So the new shape has 4 sides."
+  ],
+  "why": "We join the same pieces in a new way.",
+  "say": [
+   "I join 2 triangles.",
+   "1, 2, 3, 4 sides.",
+   "The new shape leans."
+  ],
+  "answer": "2 triangles make a shape with 4 sides that leans.",
+  "pic": {
+   "fp": "1qvdaw0",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -28, 790, 186], "marks": [["paint", "M456 -18h322v130h-322Z", "w", 1], ["t", 617.0, 47.0, "?", "k", 60]]},
+    {"k": "own", "crop": [-4, -28, 790, 186], "marks": [["line", 8, 13, 8, 93, "r"], ["line", 322, 13, 322, 93, "r"], ["paint", "M456 -18h322v130h-322Z", "w", 1], ["t", 617.0, 47.0, "?", "k", 60]]},
+    {"k": "own", "crop": [-4, -28, 790, 186], "marks": [["line", 8, 13, 8, 93, "r"], ["line", 322, 13, 322, 93, "r"], ["line", 621, 8, 621, 98, "r"], ["t", 536, 42, "1", "k", 28], ["t", 698, -12, "2", "k", 28], ["t", 712, 66, "3", "k", 28], ["t", 544, 126, "?", "k", 34]]},
+    {"k": "own", "crop": [-4, -28, 790, 186], "marks": [["line", 8, 13, 8, 93, "r"], ["line", 322, 13, 322, 93, "r"], ["path", "M468 98L621 98L774 8L621 8Z", "b"], ["t", 536, 42, "1", "k", 28], ["t", 698, -12, "2", "k", 28], ["t", 712, 66, "3", "k", 28], ["t", 544, 126, "4", "b", 34]]}
+   ]
+  },
+  "note": "A rectangle or another shape with 4 sides is right too."
+ },
+ "wedo-1": {
+  "goal": "We find: the shapes we see when we fold.",
+  "steps": [
+   "Look at the line. It goes corner to corner.",
+   "Fold on the line. Corner touches corner.",
+   "Open it. What shapes do you see?",
+   "So we see 2 triangles."
+  ],
+  "why": "The fold line makes 2 shapes. Each has 3 sides.",
+  "say": [
+   "I fold the square.",
+   "I open it.",
+   "I see 2 triangles."
+  ],
+  "answer": "We see 2 triangles.",
+  "pic": {
+   "fp": "zx685y",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-14, -14, 498, 198], "marks": [["paint", "M4 10a6 6 0 1 0 12 0a6 6 0 1 0 -12 0Z", "y", 1], ["paint", "M154 160a6 6 0 1 0 12 0a6 6 0 1 0 -12 0Z", "y", 1], ["paint", "M304 4h162v162h-162Z", "w", 1], ["t", 385.0, 85.0, "?", "k", 60]]},
+    {"k": "own", "crop": [-14, -14, 498, 198], "marks": [["arrow", 20, 150, 146, 24, "o"], ["fill", 304, 4, 170, 164, "w"], ["paint", "M310 10L460 10L460 160Z", "b", 1]]},
+    {"k": "own", "crop": [-14, -14, 498, 198], "marks": [["t", 410, 60, "?", "k", 46], ["t", 360, 112, "?", "k", 46]]},
+    {"k": "own", "crop": [-14, -14, 498, 198], "marks": [["path", "M310 10L460 10L460 160Z", "b"], ["path", "M310 10L310 160L460 160Z", "b"], ["t", 410, 60, "1", "k", 46], ["t", 360, 112, "2", "b", 52]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: the shapes we make when we cut.",
+  "steps": [
+   "Look at the line. It goes down the middle.",
+   "Cut on the line. What shapes come out?",
+   "Count the sides of 1 piece. How many?",
+   "So we make 2 rectangles."
+  ],
+  "why": "Each piece has 2 long sides and 2 short sides.",
+  "say": [
+   "I cut the square.",
+   "I made 2 rectangles."
+  ],
+  "answer": "We make 2 rectangles.",
+  "pic": {
+   "fp": "1rtrej1",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 526, 192], "marks": [["ring", 74, 0, 22, 160], ["paint", "M336 14h176v150h-176Z", "w", 1], ["t", 424.0, 89.0, "?", "k", 60]]},
+    {"k": "own", "crop": [-6, -6, 526, 192], "marks": [["line", 85, 10, 85, 160, "r"], ["paint", "M336 14h176v150h-176Z", "w", 1], ["t", 424.0, 89.0, "?", "k", 60]]},
+    {"k": "own", "crop": [-6, -6, 526, 192], "marks": [["line", 85, 10, 85, 160, "r"], ["t", 383, 24, "1", "k", 28], ["t", 345, 90, "2", "k", 28], ["t", 383, 158, "3", "k", 28], ["t", 431, 90, "?", "k", 30]]},
+    {"k": "own", "crop": [-6, -6, 526, 192], "marks": [["line", 85, 10, 85, 160, "r"], ["path", "M361 29h44a14 14 0 0 1 14 14v94a14 14 0 0 1 -14 14h-44a14 14 0 0 1 -14 -14v-94a14 14 0 0 1 14 -14Z", "b"], ["path", "M457 29h44a14 14 0 0 1 14 14v94a14 14 0 0 1 -14 14h-44a14 14 0 0 1 -14 -14v-94a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-3": {
+  "goal": "We find: how many small squares we make.",
+  "steps": [
+   "Cut down the middle.",
+   "Now cut across the middle.",
+   "Count the small squares. How many?",
+   "So we make 4 small squares."
+  ],
+  "why": "2 cuts make 4 pieces. They are all the same size.",
+  "say": [
+   "Cut down. Cut across.",
+   "1, 2, 3, 4 small squares."
+  ],
+  "answer": "We make 4 small squares.",
+  "pic": {
+   "fp": "ehnrhd",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 480, 182], "marks": [["line", 85, 10, 85, 160, "r"], ["paint", "M300 4h166v162h-166Z", "w", 1], ["t", 383.0, 85.0, "?", "k", 60]]},
+    {"k": "own", "crop": [-6, -6, 480, 182], "marks": [["line", 85, 10, 85, 160, "r"], ["line", 10, 85, 160, 85, "r"], ["paint", "M300 4h166v162h-166Z", "w", 1], ["t", 383.0, 85.0, "?", "k", 60]]},
+    {"k": "own", "crop": [-6, -6, 480, 182], "marks": [["line", 85, 10, 85, 160, "r"], ["line", 10, 85, 160, 85, "r"], ["t", 343, 45, "1", "k", 42], ["t", 423.5, 45, "2", "k", 42], ["t", 343, 125, "3", "k", 42], ["t", 423.5, 125, "?", "k", 42]]},
+    {"k": "own", "crop": [-6, -6, 480, 182], "marks": [["line", 85, 10, 85, 160, "r"], ["line", 10, 85, 160, 85, "r"], ["t", 343, 45, "1", "k", 42], ["t", 423.5, 45, "2", "k", 42], ["t", 343, 125, "3", "k", 42], ["t", 423.5, 125, "4", "b", 50]]}
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the shapes we make when we cut.",
+  "steps": [
+   "Look at the line on the triangle.",
+   "Trace 1 piece. Count the sides. How many?",
+   "So we make 2 triangles. Circle them."
+  ],
+  "why": "Each piece has 3 sides, so it is a triangle.",
+  "say": [
+   "I cut on the line.",
+   "1, 2, 3 sides.",
+   "I made 2 triangles."
+  ],
+  "answer": "We make 2 triangles.",
+  "pic": {
+   "fp": "8dhob4",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 578, 478], "marks": [["ring", 240, 0, 35, 164]]},
+    {"k": "own", "crop": [-6, -6, 578, 478], "marks": [["path", "M162.5 174.5L257.5 174.5L257.5 10Z", "r"], ["t", 192, 86, "1", "k", 30], ["t", 276, 86, "2", "k", 30], ["t", 212, 194, "? ", "o", 36]]},
+    {"k": "own", "crop": [-6, -6, 578, 478], "marks": [["line", 257.5, 10, 257.5, 174.5, "r"], ["path", "M13 214h301a14 14 0 0 1 14 14v91a14 14 0 0 1 -14 14h-301a14 14 0 0 1 -14 -14v-91a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the shapes we make when we cut.",
+  "steps": [
+   "Look at the line on the square.",
+   "Trace 1 piece. Count the sides. How many?",
+   "So we make 2 rectangles. Circle them."
+  ],
+  "why": "Each piece has 2 long sides and 2 short sides.",
+  "say": [
+   "I cut on the line.",
+   "1, 2, 3, 4 sides.",
+   "I made 2 rectangles."
+  ],
+  "answer": "We make 2 rectangles.",
+  "pic": {
+   "fp": "8dhob4",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 588, 482], "marks": [["ring", 168, 78, 164, 34]]},
+    {"k": "own", "crop": [-6, -6, 588, 482], "marks": [["path", "M177.5 10L347.5 10L347.5 95L177.5 95Z", "r"], ["t", 262, 28, "1", "k", 30], ["t", 330, 52, "2", "k", 30], ["t", 262, 114, "3", "k", 30], ["t", 148, 52, "?", "k", 32]]},
+    {"k": "own", "crop": [-6, -6, 588, 482], "marks": [["line", 177.5, 95, 347.5, 95, "r"], ["path", "M355 233h208a14 14 0 0 1 14 14v63a14 14 0 0 1 -14 14h-208a14 14 0 0 1 -14 -14v-63a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: the shape the 2 triangles make.",
+  "steps": [
+   "Look at the 2 triangles on top.",
+   "Put the red sides together. What shape?",
+   "So they make a big triangle. Circle it."
+  ],
+  "why": "2 triangles can join to make 1 big triangle.",
+  "say": [
+   "I join 2 triangles.",
+   "I made a big triangle."
+  ],
+  "answer": "The 2 triangles make the big triangle.",
+  "pic": {
+   "fp": "2wmks5",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 360, 464], "marks": [["path", "M22 -1h124a14 14 0 0 1 14 14v69a14 14 0 0 1 -14 14h-124a14 14 0 0 1 -14 -14v-69a14 14 0 0 1 14 -14Z", "y"], ["path", "M202 -1h124a14 14 0 0 1 14 14v69a14 14 0 0 1 -14 14h-124a14 14 0 0 1 -14 -14v-69a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-6, -6, 360, 464], "marks": [["line", 16, 88, 152, 88, "r"], ["line", 196, 8, 332, 8, "r"]]},
+    {"k": "own", "crop": [-6, -6, 360, 464], "marks": [["line", 91, 137, 91, 256, "r"], ["path", "M12 118h158a14 14 0 0 1 14 14v137a14 14 0 0 1 -14 14h-158a14 14 0 0 1 -14 -14v-137a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: the shapes we make when we cut.",
+  "steps": [
+   "Look at the line. It goes corner to corner.",
+   "Trace 1 piece. Count the sides. How many?",
+   "So we make 2 triangles. Circle them."
+  ],
+  "why": "Each piece has 3 sides, so it is a triangle.",
+  "say": [
+   "I cut on the line.",
+   "1, 2, 3 sides.",
+   "I made 2 triangles."
+  ],
+  "answer": "We make 2 triangles.",
+  "pic": {
+   "fp": "18e21sw",
+   "first": true,
+   "see": [],
+   "write": [
+    [{"k": "own", "crop": [-8, 4, 330, 176], "marks": [["paint", "M11.899999999999999 161a6 6 0 1 0 12 0a6 6 0 1 0 -12 0Z", "y", 1], ["paint", "M253.7 18.8a6 6 0 1 0 12 0a6 6 0 1 0 -12 0Z", "y", 1]], "h": 230}, {"k": "own", "crop": [362, 24, 900, 132]}],
+    [{"k": "own", "crop": [-8, 4, 330, 176], "marks": [["path", "M17.9 161L17.9 18.8L259.7 18.8Z", "r"], ["t", 34, 86, "1", "k", 30], ["t", 130, 36, "2", "k", 30], ["t", 172, 108, "?", "k", 34]], "h": 230}, {"k": "own", "crop": [362, 24, 900, 132]}],
+    [{"k": "own", "crop": [-8, 4, 330, 176], "marks": [["line", 17.9, 161, 259.7, 18.8, "r"]], "h": 230}, {"k": "own", "crop": [362, 24, 900, 132], "marks": [["path", "M655 29h304a14 14 0 0 1 14 14v94a14 14 0 0 1 -14 14h-304a14 14 0 0 1 -14 -14v-94a14 14 0 0 1 14 -14Z", "b"]]}]
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: where to draw the line.",
+  "steps": [
+   "Put your finger on 1 corner.",
+   "Find the corner far across from it.",
+   "So draw a line. It makes 2 triangles."
+  ],
+  "why": "A line from corner to corner makes 2 shapes with 3 sides.",
+  "say": [
+   "Corner to corner.",
+   "I made 2 triangles."
+  ],
+  "answer": "A line from corner to corner makes 2 triangles.",
+  "pic": {
+   "fp": "zyu87d",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 232, 232], "marks": [["paint", "M1 8a7 7 0 1 0 14 0a7 7 0 1 0 -14 0Z", "y", 1]]},
+    {"k": "own", "crop": [-8, -8, 232, 232], "marks": [["paint", "M1 8a7 7 0 1 0 14 0a7 7 0 1 0 -14 0Z", "y", 1], ["paint", "M201 208a7 7 0 1 0 14 0a7 7 0 1 0 -14 0Z", "y", 1], ["t", 186, 186, "?", "k", 34]]},
+    {"k": "own", "crop": [-8, -8, 232, 232], "marks": [["line", 8, 8, 208, 208, "b"], ["paint", "M1 8a7 7 0 1 0 14 0a7 7 0 1 0 -14 0Z", "y", 1], ["paint", "M201 208a7 7 0 1 0 14 0a7 7 0 1 0 -14 0Z", "y", 1], ["t", 145, 72, "1", "k", 44], ["t", 72, 145, "2", "k", 44]]}
+   ]
+  },
+  "note": "A line between the other 2 corners is right too."
+ }
+}

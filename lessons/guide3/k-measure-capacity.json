@@ -22,8 +22,8 @@
   {"n": 20, "say": "Let's fill 2 bottles.", "ask": "How many cups fill 2 bottles?", "look_for": {"right": "6", "mistake": "Writes 3: counts only 1 bottle."}},
   {"n": 21, "say": "Let's find the rows of full cups.", "ask": "Which rows have full cups?", "look_for": {"right": "A and C", "mistake": "Circles B too: thinks half-full cups count."}},
   {"n": 22, "say": "Let's check Rashid.", "ask": "Is Rashid right?", "look_for": {"right": "No. Each cup must be full.", "mistake": "Says Yes: counts cups that are not full."}},
-  {"n": 23, "say": "Let's compare capacity.", "ask": "Which has the greater capacity?", "look_for": {"right": "A (4 cups is more than 2 cups)", "mistake": "Circles B: picks the taller bottle."}},
-  {"n": 24, "say": "Let's fill 2 jugs.", "ask": "How many cups fill 2 jugs?", "look_for": {"right": "8 (4 and 4 more)", "mistake": "Says 4: counts only 1 jug."}},
+  {"n": 23, "say": "Let's compare capacity.", "ask": "Which has the greater capacity?", "look_for": {"right": "B (5 cups is more than 3 cups)", "mistake": "Circles A: picks the taller bottle."}},
+  {"n": 24, "say": "Let's fill 2 buckets.", "ask": "How many cups fill 2 buckets?", "look_for": {"right": "10 (5 and 5 more)", "mistake": "Says 5: counts only 1 bucket."}},
   {"n": 25, "say": "Let's fill a bucket with jugs.", "ask": "How many cups fill the bucket?", "look_for": {"right": "15 (5, 10, 15)", "mistake": "Writes 8 (5 + 3)."}},
   {"n": 26, "say": "Let's compare capacity.", "ask": "Which has the greater capacity?", "look_for": {"right": "A (9 cups)", "mistake": "Circles B: picks the taller jug."}}
  ]}

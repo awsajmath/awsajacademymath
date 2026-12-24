@@ -1,18 +1,401 @@
 {
  "warm-1": {
-  "goal": "We find: the square. We circle it.",
+  "goal": "We find: the square.",
   "steps": [
    "Look at the 3 shapes.",
-   "Run your finger along each side. Count the sides.",
-   "Find the shape with 4 straight sides, all the same.",
-   "So the square is in the middle. Circle it."
+   "Count the sides. Which shape has 4?",
+   "So the middle shape is the square. Circle it."
   ],
-  "why": "It has 4 straight sides, all the same, so it is a square.",
+  "why": "A square has 4 sides that are the same.",
   "say": [
-   "A square has 4 sides,",
-   "all the same.",
-   "I circle the square."
+   "4 sides, all the same.",
+   "This is the square."
   ],
-  "answer": "I circle the square in the middle."
+  "answer": "The square is in the middle.",
+  "pic": {
+   "fp": "76bzfl",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 406, 130]},
+    {"k": "own", "crop": [-8, -8, 406, 130], "marks": [["t", 30, 54, "1", "k", 24], ["t", 84, 54, "2", "k", 24], ["t", 57, 82, "3", "k", 24], ["t", 195, 31, "1", "k", 24], ["t", 221, 57, "2", "k", 24], ["t", 195, 83, "3", "k", 24], ["t", 169, 57, "?", "k", 24]]},
+    {"k": "own", "crop": [-8, -8, 406, 130], "marks": [["t", 195, 31, "1", "k", 24], ["t", 221, 57, "2", "k", 24], ["t", 195, 83, "3", "k", 24], ["t", 169, 57, "4", "b", 28], ["path", "M153 1h84a14 14 0 0 1 14 14v84a14 14 0 0 1 -14 14h-84a14 14 0 0 1 -14 -14v-84a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-0": {
+  "goal": "We find: how many dots there are.",
+  "steps": [
+   "Look at the dots.",
+   "Touch each dot. Count. How many?",
+   "So there are 5 dots."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3, 4, 5.",
+   "5 dots."
+  ],
+  "answer": "There are 5 dots.",
+  "pic": {
+   "fp": "i74i53",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 146, 146]},
+    {"k": "own", "crop": [-4, -4, 146, 146], "marks": [["paint", "M19.6 32.6a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y"], ["t", 32.6, 32.6, "1", "k", 26], ["paint", "M92.4 32.6a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y"], ["t", 105.4, 32.6, "2", "k", 26], ["paint", "M56 69a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y"], ["t", 69, 69, "3", "k", 26], ["paint", "M19.6 105.4a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y"], ["t", 32.6, 105.4, "4", "k", 26], ["paint", "M92.4 105.4a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y"], ["t", 105.4, 105.4, "?", "k", 26]]},
+    {"k": "own", "crop": [-4, -4, 146, 146], "marks": [["paint", "M19.6 32.6a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y"], ["t", 32.6, 32.6, "1", "k", 26], ["paint", "M92.4 32.6a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y"], ["t", 105.4, 32.6, "2", "k", 26], ["paint", "M56 69a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y"], ["t", 69, 69, "3", "k", 26], ["paint", "M19.6 105.4a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y"], ["t", 32.6, 105.4, "4", "k", 26], ["paint", "M92.4 105.4a13 13 0 1 0 26 0a13 13 0 1 0 -26 0Z", "y"], ["t", 105.4, 105.4, "5", "b", 32]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: the shorter pencil.",
+  "steps": [
+   "Look at the 2 pencils.",
+   "Line up the left ends. Which stops first?",
+   "So the blue pencil is shorter. Circle it."
+  ],
+  "why": "Shorter means it stops first.",
+  "say": [
+   "Line up the left ends.",
+   "Blue stops first.",
+   "Blue is shorter."
+  ],
+  "answer": "The blue pencil is shorter.",
+  "pic": {
+   "fp": "1tzkaq6",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 382, 170]},
+    [{"k": "own", "crop": [-8, -8, 382, 170], "h": 200}, {"k": "own", "crop": [0, 3000, 624, 150], "marks": [["line", 40, 3004, 40, 3146, "n"], ["paint", "M42 3014h261v40h-261Z", "b", 1], ["paint", "M303 3014L349 3034L303 3054Z", "o"], ["paint", "M42 3014h18v40h-18Z", "r"], ["paint", "M42 3092h485v40h-485Z", "g", 1], ["paint", "M527 3092L573 3112L527 3132Z", "o"], ["paint", "M42 3092h18v40h-18Z", "r"]]}],
+    [{"k": "own", "crop": [-8, -8, 382, 170], "marks": [["path", "M83 -1h200a14 14 0 0 1 14 14v42a14 14 0 0 1 -14 14h-200a14 14 0 0 1 -14 -14v-42a14 14 0 0 1 14 -14Z", "b"]], "h": 200}, {"k": "own", "crop": [0, 3000, 624, 150], "marks": [["line", 40, 3004, 40, 3146, "n"], ["paint", "M42 3014h261v40h-261Z", "b", 1], ["paint", "M303 3014L349 3034L303 3054Z", "o"], ["paint", "M42 3014h18v40h-18Z", "r"], ["paint", "M42 3092h485v40h-485Z", "g", 1], ["paint", "M527 3092L573 3112L527 3132Z", "o"], ["paint", "M42 3092h18v40h-18Z", "r"], ["arrow", 420, 3034, 358, 3034]]}]
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: how many groups of 2 there are.",
+  "steps": [
+   "Look at the seeds.",
+   "Put a ring around 2 seeds.",
+   "Ring 2 more, then 2 more. How many groups?",
+   "So there are 3 groups of 2."
+  ],
+  "why": "We count the groups, not the seeds.",
+  "say": [
+   "2, and 2, and 2.",
+   "3 groups of 2."
+  ],
+  "answer": "There are 3 groups of 2.",
+  "pic": {
+   "fp": "ls1egy",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 294, 178]},
+    {"k": "own", "crop": [-8, -8, 294, 178], "marks": [["path", "M13 0h52a14 14 0 0 1 14 14v108a14 14 0 0 1 -14 14h-52a14 14 0 0 1 -14 -14v-108a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-8, -8, 294, 178], "marks": [["path", "M13 0h52a14 14 0 0 1 14 14v108a14 14 0 0 1 -14 14h-52a14 14 0 0 1 -14 -14v-108a14 14 0 0 1 14 -14Z", "y"], ["path", "M113 0h52a14 14 0 0 1 14 14v108a14 14 0 0 1 -14 14h-52a14 14 0 0 1 -14 -14v-108a14 14 0 0 1 14 -14Z", "y"], ["path", "M213 0h52a14 14 0 0 1 14 14v108a14 14 0 0 1 -14 14h-52a14 14 0 0 1 -14 -14v-108a14 14 0 0 1 14 -14Z", "y"], ["t", 39, 152, "1", "k", 34], ["t", 139, 152, "2", "k", 34], ["t", 239, 152, "?", "k", 34]]},
+    {"k": "own", "crop": [-8, -8, 294, 178], "marks": [["path", "M13 0h52a14 14 0 0 1 14 14v108a14 14 0 0 1 -14 14h-52a14 14 0 0 1 -14 -14v-108a14 14 0 0 1 14 -14Z", "b"], ["path", "M113 0h52a14 14 0 0 1 14 14v108a14 14 0 0 1 -14 14h-52a14 14 0 0 1 -14 -14v-108a14 14 0 0 1 14 -14Z", "b"], ["path", "M213 0h52a14 14 0 0 1 14 14v108a14 14 0 0 1 -14 14h-52a14 14 0 0 1 -14 -14v-108a14 14 0 0 1 14 -14Z", "b"], ["t", 39, 152, "1", "k", 34], ["t", 139, 152, "2", "k", 34], ["t", 239, 152, "3", "b", 40]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: the 2 towers that are the same.",
+  "steps": [
+   "Look at the 3 towers.",
+   "Count each tower. Which 2 are the same?",
+   "So red and blue are the same. Circle them."
+  ],
+  "why": "The same means both have 3 cubes.",
+  "say": [
+   "3 cubes and 3 cubes.",
+   "They are the same."
+  ],
+  "answer": "The red tower and the blue tower are the same.",
+  "pic": {
+   "fp": "gh5ufp",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 236, 158]},
+    {"k": "own", "crop": [-8, -8, 236, 158], "marks": [["t", 26, 114, "1", "k", 30], ["t", 26, 70, "2", "k", 30], ["t", 26, 26, "3", "k", 30], ["t", 110, 114, "1", "k", 30], ["t", 110, 70, "2", "k", 30], ["t", 194, 114, "1", "k", 30], ["t", 194, 70, "2", "k", 30], ["t", 194, 26, "3", "k", 30]]},
+    {"k": "own", "crop": [-8, -8, 236, 158], "marks": [["t", 26, 114, "1", "k", 30], ["t", 26, 70, "2", "k", 30], ["t", 26, 26, "3", "k", 30], ["t", 110, 114, "1", "k", 30], ["t", 110, 70, "2", "k", 30], ["t", 194, 114, "1", "k", 30], ["t", 194, 70, "2", "k", 30], ["t", 194, 26, "3", "k", 30], ["path", "M11 -3h30a14 14 0 0 1 14 14v119a14 14 0 0 1 -14 14h-30a14 14 0 0 1 -14 -14v-119a14 14 0 0 1 14 -14Z", "b"], ["path", "M179 -3h30a14 14 0 0 1 14 14v119a14 14 0 0 1 -14 14h-30a14 14 0 0 1 -14 -14v-119a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: how many apples there are.",
+  "steps": [
+   "Look at the apples: 2 and 2.",
+   "Count all the apples. How many?",
+   "So there are 4 apples. Circle 4."
+  ],
+  "why": "We count both groups to find how many in all.",
+  "say": [
+   "2 and 2.",
+   "1, 2, 3, 4.",
+   "4 apples."
+  ],
+  "answer": "There are 4 apples in all.",
+  "pic": {
+   "fp": "djloh6",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 384, 216], "marks": [["path", "M19 1h114a14 14 0 0 1 14 14v44a14 14 0 0 1 -14 14h-114a14 14 0 0 1 -14 -14v-44a14 14 0 0 1 14 -14Z", "y"], ["path", "M233 1h114a14 14 0 0 1 14 14v44a14 14 0 0 1 -14 14h-114a14 14 0 0 1 -14 -14v-44a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-8, -8, 384, 216], "marks": [["t", 38, 42, "1", "k", 30], ["t", 116, 42, "2", "k", 30], ["t", 252, 42, "3", "k", 30], ["t", 330, 42, "?", "k", 30]]},
+    {"k": "own", "crop": [-8, -8, 384, 216], "marks": [["t", 38, 42, "1", "k", 30], ["t", 116, 42, "2", "k", 30], ["t", 252, 42, "3", "k", 30], ["t", 330, 42, "4", "b", 36], ["path", "M152 94h64a14 14 0 0 1 14 14v80a14 14 0 0 1 -14 14h-64a14 14 0 0 1 -14 -14v-80a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: double 5.",
+  "steps": [
+   "Look at the red row and the yellow row.",
+   "Count the red row. How many?",
+   "There are 5. Count on the yellow row.",
+   "So double 5 is 10."
+  ],
+  "why": "Double means the same number 2 times.",
+  "say": [
+   "5 and 5 is 10.",
+   "Double 5 is 10."
+  ],
+  "answer": "Double 5 is 10.",
+  "pic": {
+   "fp": "fzirb3",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 454, 196]},
+    [{"k": "own", "crop": [-8, -8, 454, 196], "marks": [["t", 47, 47, "1", "k", 32], ["t", 133, 47, "2", "k", 32], ["t", 219, 47, "3", "k", 32], ["t", 305, 47, "4", "k", 32], ["t", 391, 47, "?", "k", 32]], "h": 280}, {"k": "own", "crop": [0, 3000, 624, 52], "marks": [["t", 281, 3026, "Double 5 is", "k", 36], ["t", 433, 3026, "?", "k", 36]]}],
+    [{"k": "own", "crop": [-8, -8, 454, 196], "marks": [["t", 47, 47, "1", "k", 32], ["t", 133, 47, "2", "k", 32], ["t", 219, 47, "3", "k", 32], ["t", 305, 47, "4", "k", 32], ["t", 391, 47, "5", "k", 32], ["t", 47, 133, "6", "k", 32], ["t", 133, 133, "7", "k", 32], ["t", 219, 133, "8", "k", 32], ["t", 305, 133, "9", "k", 32], ["t", 391, 133, "?", "k", 32]], "h": 280}, {"k": "own", "crop": [0, 3000, 624, 52], "marks": [["t", 281, 3026, "Double 5 is", "k", 36], ["t", 433, 3026, "?", "k", 36]]}],
+    [{"k": "own", "crop": [-8, -8, 454, 196], "marks": [["t", 47, 47, "1", "k", 32], ["t", 133, 47, "2", "k", 32], ["t", 219, 47, "3", "k", 32], ["t", 305, 47, "4", "k", 32], ["t", 391, 47, "5", "k", 32], ["t", 47, 133, "6", "k", 32], ["t", 133, 133, "7", "k", 32], ["t", 219, 133, "8", "k", 32], ["t", 305, 133, "9", "k", 32], ["t", 391, 133, "10", "b", 38]], "h": 280}, {"k": "own", "crop": [0, 3000, 624, 52], "marks": [["t", 281, 3026, "Double 5 is", "k", 36], ["t", 433, 3026, "10", "b", 42]]}]
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: the number we double to make 4.",
+  "steps": [
+   "Look: 4 cubes make 2 towers.",
+   "Count 1 tower. How many cubes?",
+   "So double 2 is 4. The number is 2."
+  ],
+  "why": "Both towers are the same. Each has 2.",
+  "say": [
+   "2 and 2 is 4.",
+   "Double 2 is 4."
+  ],
+  "answer": "The number is 2. Double 2 is 4.",
+  "pic": {
+   "fp": "dbged",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 354, 144]},
+    {"k": "own", "crop": [-8, -8, 354, 144], "marks": [["path", "M190 1h40a14 14 0 0 1 14 14v96a14 14 0 0 1 -14 14h-40a14 14 0 0 1 -14 -14v-96a14 14 0 0 1 14 -14Z", "y"], ["t", 210, 91, "1", "k", 34], ["t", 210, 35, "?", "k", 34]]},
+    [{"k": "own", "crop": [-8, -8, 354, 144], "marks": [["t", 210, 91, "1", "k", 34], ["t", 210, 35, "2", "b", 40], ["t", 306, 91, "1", "k", 34], ["t", 306, 35, "2", "b", 40]]}, {"k": "own", "crop": [0, 3000, 624, 52], "marks": [["t", 242, 3026, "Double", "k", 36], ["t", 330, 3026, "2", "b", 42], ["t", 394, 3026, "is 4", "k", 36]]}]
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: double 3.",
+  "steps": [
+   "Look at the spots on both wings.",
+   "Count 1 wing. How many?",
+   "There are 3. Count on the other wing.",
+   "So double 3 is 6."
+  ],
+  "why": "Both wings have the same number.",
+  "say": [
+   "3 and 3 is 6.",
+   "Double 3 is 6."
+  ],
+  "answer": "Double 3 is 6.",
+  "pic": {
+   "fp": "1dd3go7",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 308, 298], "h": 330},
+    [{"k": "own", "crop": [-4, -4, 308, 298], "marks": [["paint", "M84.6 106.1a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z", "y"], ["t", 99.6, 106.1, "1", "k", 26], ["paint", "M84.6 166.1a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z", "y"], ["t", 99.6, 166.1, "2", "k", 26], ["paint", "M84.6 226.1a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z", "y"], ["t", 99.6, 226.1, "?", "k", 26]], "h": 330}, {"k": "own", "crop": [0, 3000, 624, 52], "marks": [["t", 294, 3026, "Double 3 is", "k", 36], ["t", 433, 3026, "?", "k", 36]]}],
+    [{"k": "own", "crop": [-4, -4, 308, 298], "marks": [["paint", "M84.6 106.1a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z", "y"], ["t", 99.6, 106.1, "1", "k", 26], ["paint", "M84.6 166.1a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z", "y"], ["t", 99.6, 166.1, "2", "k", 26], ["paint", "M84.6 226.1a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z", "y"], ["t", 99.6, 226.1, "3", "k", 26], ["paint", "M185.4 106.1a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z", "y"], ["t", 200.4, 106.1, "4", "k", 26], ["paint", "M185.4 166.1a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z", "y"], ["t", 200.4, 166.1, "5", "k", 26], ["paint", "M185.4 226.1a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z", "y"], ["t", 200.4, 226.1, "?", "k", 26]], "h": 330}, {"k": "own", "crop": [0, 3000, 624, 52], "marks": [["t", 294, 3026, "Double 3 is", "k", 36], ["t", 433, 3026, "?", "k", 36]]}],
+    [{"k": "own", "crop": [-4, -4, 308, 298], "marks": [["paint", "M84.6 106.1a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z", "y"], ["t", 99.6, 106.1, "1", "k", 26], ["paint", "M84.6 166.1a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z", "y"], ["t", 99.6, 166.1, "2", "k", 26], ["paint", "M84.6 226.1a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z", "y"], ["t", 99.6, 226.1, "3", "k", 26], ["paint", "M185.4 106.1a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z", "y"], ["t", 200.4, 106.1, "4", "k", 24], ["paint", "M185.4 166.1a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z", "y"], ["t", 200.4, 166.1, "5", "k", 24], ["paint", "M185.4 226.1a15 15 0 1 0 30 0a15 15 0 1 0 -30 0Z", "y"], ["t", 200.4, 226.1, "6", "b", 30]], "h": 330}, {"k": "own", "crop": [0, 3000, 624, 52], "marks": [["t", 294, 3026, "Double 3 is", "k", 36], ["t", 433, 3026, "6", "b", 42]]}]
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: the number we double to make 8.",
+  "steps": [
+   "Look at the card. It says 8.",
+   "Put 8 cubes in 2 equal rows.",
+   "Count 1 row. How many?",
+   "So double 4 is 8. Put a counter on 4."
+  ],
+  "why": "Each row has 4. 4 and 4 is 8.",
+  "say": [
+   "4 and 4 is 8.",
+   "Double 4 is 8."
+  ],
+  "answer": "The number is 4. Double 4 is 8.",
+  "pic": {
+   "fp": "1ow04ce",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 432, 244], "marks": [["path", "M310 43h94a14 14 0 0 1 14 14v114a14 14 0 0 1 -14 14h-94a14 14 0 0 1 -14 -14v-114a14 14 0 0 1 14 -14Z", "y"]]},
+    [{"k": "own", "crop": [-8, -8, 432, 244], "h": 210}, {"k": "own", "crop": [0, 3000, 624, 146], "marks": [["paint", "M200 3006h56v56h-56Z", "r", 1], ["paint", "M256 3006h56v56h-56Z", "r", 1], ["paint", "M312 3006h56v56h-56Z", "r", 1], ["paint", "M368 3006h56v56h-56Z", "r", 1], ["paint", "M200 3080h56v56h-56Z", "b", 1], ["paint", "M256 3080h56v56h-56Z", "b", 1], ["paint", "M312 3080h56v56h-56Z", "b", 1], ["paint", "M368 3080h56v56h-56Z", "b", 1]]}],
+    [{"k": "own", "crop": [-8, -8, 432, 244], "h": 210}, {"k": "own", "crop": [0, 3000, 624, 146], "marks": [["paint", "M200 3006h56v56h-56Z", "r", 1], ["paint", "M256 3006h56v56h-56Z", "r", 1], ["paint", "M312 3006h56v56h-56Z", "r", 1], ["paint", "M368 3006h56v56h-56Z", "r", 1], ["paint", "M200 3080h56v56h-56Z", "b", 1], ["paint", "M256 3080h56v56h-56Z", "b", 1], ["paint", "M312 3080h56v56h-56Z", "b", 1], ["paint", "M368 3080h56v56h-56Z", "b", 1], ["t", 228.0, 3034.0, "1", "k", 30], ["t", 284.0, 3034.0, "2", "k", 30], ["t", 340.0, 3034.0, "3", "k", 30], ["t", 396.0, 3034.0, "?", "k", 30]]}],
+    [{"k": "own", "crop": [-8, -8, 432, 244], "marks": [["paint", "M13 169a46 46 0 1 0 92 0a46 46 0 1 0 -92 0Z", "b"], ["t", 59, 169, "4", "k", 56]], "h": 210}, {"k": "own", "crop": [0, 3000, 624, 146], "marks": [["paint", "M200 3006h56v56h-56Z", "r", 1], ["paint", "M256 3006h56v56h-56Z", "r", 1], ["paint", "M312 3006h56v56h-56Z", "r", 1], ["paint", "M368 3006h56v56h-56Z", "r", 1], ["paint", "M200 3080h56v56h-56Z", "b", 1], ["paint", "M256 3080h56v56h-56Z", "b", 1], ["paint", "M312 3080h56v56h-56Z", "b", 1], ["paint", "M368 3080h56v56h-56Z", "b", 1], ["t", 228.0, 3034.0, "1", "k", 30], ["t", 284.0, 3034.0, "2", "k", 30], ["t", 340.0, 3034.0, "3", "k", 30], ["t", 396.0, 3034.0, "4", "b", 36]]}]
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: double 1 on the caterpillar.",
+  "steps": [
+   "Look at the dot card. It has 1.",
+   "Draw 1 dot again. How many dots?",
+   "So double 1 is 2. Circle 2."
+  ],
+  "why": "Double means the same again: 1 and 1.",
+  "say": [
+   "1 and 1 is 2.",
+   "Double 1 is 2."
+  ],
+  "answer": "Double 1 is 2.",
+  "pic": {
+   "fp": "xenffr",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 554, 294], "marks": [["path", "M217 -2h104a14 14 0 0 1 14 14v104a14 14 0 0 1 -14 14h-104a14 14 0 0 1 -14 -14v-104a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-8, -8, 554, 294], "marks": [["paint", "M349 4h120v120h-120Z", "w", 1], ["paint", "M249 64a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "y"], ["t", 269, 64, "1", "k", 32], ["paint", "M389 64a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "y"], ["t", 409, 64, "?", "k", 32]]},
+    {"k": "own", "crop": [-8, -8, 554, 294], "marks": [["paint", "M349 4h120v120h-120Z", "w", 1], ["paint", "M249 64a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "y"], ["t", 269, 64, "1", "k", 32], ["paint", "M389 64a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "y"], ["t", 409, 64, "2", "b", 38], ["oval", 350, 169, 100, 100, "b"]]}
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: the same spots for the other wing.",
+  "steps": [
+   "Count the spots. How many?",
+   "There are 2. Which wing has no spots?",
+   "So draw 2 spots. Double 2 is 4."
+  ],
+  "why": "A double has the same on both wings.",
+  "say": [
+   "2 and 2 is 4.",
+   "Double 2 is 4."
+  ],
+  "answer": "We draw 2 spots. Double 2 is 4.",
+  "pic": {
+   "fp": "typ8vg",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 358, 347], "marks": [["paint", "M99.4 144.8a16.8 16.8 0 1 0 33.6 0a16.8 16.8 0 1 0 -33.6 0Z", "y"], ["t", 116.2, 144.8, "1", "k", 28], ["paint", "M99.4 235.8a16.8 16.8 0 1 0 33.6 0a16.8 16.8 0 1 0 -33.6 0Z", "y"], ["t", 116.2, 235.8, "?", "k", 28]]},
+    {"k": "own", "crop": [-4, -4, 358, 347], "marks": [["paint", "M99.4 144.8a16.8 16.8 0 1 0 33.6 0a16.8 16.8 0 1 0 -33.6 0Z", "y"], ["t", 116.2, 144.8, "1", "k", 28], ["paint", "M99.4 235.8a16.8 16.8 0 1 0 33.6 0a16.8 16.8 0 1 0 -33.6 0Z", "y"], ["t", 116.2, 235.8, "2", "k", 28], ["t", 230, 190, "?", "k", 50]]},
+    [{"k": "own", "crop": [-4, -4, 358, 347], "marks": [["paint", "M99.4 144.8a16.8 16.8 0 1 0 33.6 0a16.8 16.8 0 1 0 -33.6 0Z", "y"], ["t", 116.2, 144.8, "1", "k", 28], ["paint", "M99.4 235.8a16.8 16.8 0 1 0 33.6 0a16.8 16.8 0 1 0 -33.6 0Z", "y"], ["t", 116.2, 235.8, "2", "k", 28], ["paint", "M217.0 144.8a16.8 16.8 0 1 0 33.6 0a16.8 16.8 0 1 0 -33.6 0Z", "y"], ["t", 233.8, 144.8, "3", "k", 28], ["paint", "M217.0 235.8a16.8 16.8 0 1 0 33.6 0a16.8 16.8 0 1 0 -33.6 0Z", "y"], ["t", 233.8, 235.8, "4", "b", 34]], "h": 320}, {"k": "own", "crop": [0, 3000, 624, 52], "marks": [["t", 294, 3026, "Double 2 is", "k", 36], ["t", 433, 3026, "4", "b", 42]]}]
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: how many cubes there are in all.",
+  "steps": [
+   "Count the red tower. How many?",
+   "There are 3. Color 3 on the other tower.",
+   "Count all the cubes. How many?",
+   "So double 3 is 6. Circle 6."
+  ],
+  "why": "Both towers have 3. They are the same.",
+  "say": [
+   "3 and 3 is 6.",
+   "Double 3 is 6."
+  ],
+  "answer": "There are 6 cubes. Double 3 is 6.",
+  "pic": {
+   "fp": "1rpkjlm",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 328, 358], "marks": [["t", 95, 174, "1", "k", 30], ["t", 95, 106, "2", "k", 30], ["t", 95, 38, "?", "k", 30]]},
+    {"k": "own", "crop": [-6, -6, 328, 358], "marks": [["t", 95, 174, "1", "k", 30], ["t", 95, 106, "2", "k", 30], ["t", 95, 38, "3", "k", 30], ["paint", "M187 4h68v68h-68Z", "r", 1], ["paint", "M187 72h68v68h-68Z", "r", 1], ["paint", "M187 140h68v68h-68Z", "r", 1]]},
+    {"k": "own", "crop": [-6, -6, 328, 358], "marks": [["paint", "M187 4h68v68h-68Z", "r", 1], ["paint", "M187 72h68v68h-68Z", "r", 1], ["paint", "M187 140h68v68h-68Z", "r", 1], ["t", 95, 174, "1", "k", 30], ["t", 95, 106, "2", "k", 30], ["t", 95, 38, "3", "k", 30], ["t", 221, 174, "4", "k", 30], ["t", 221, 106, "5", "k", 30], ["t", 221, 38, "?", "k", 30]]},
+    {"k": "own", "crop": [-6, -6, 328, 358], "marks": [["paint", "M187 4h68v68h-68Z", "r", 1], ["paint", "M187 72h68v68h-68Z", "r", 1], ["paint", "M187 140h68v68h-68Z", "r", 1], ["t", 95, 174, "1", "k", 30], ["t", 95, 106, "2", "k", 30], ["t", 95, 38, "3", "k", 30], ["t", 221, 174, "4", "k", 30], ["t", 221, 106, "5", "k", 30], ["t", 221, 38, "6", "b", 36], ["path", "M126 240h64a14 14 0 0 1 14 14v80a14 14 0 0 1 -14 14h-64a14 14 0 0 1 -14 -14v-80a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: double 4.",
+  "steps": [
+   "Look. There are 4 counters.",
+   "Draw 4 more. Count all. How many?",
+   "So double 4 is 8. Circle 8."
+  ],
+  "why": "Double 4 means 4 and 4 more.",
+  "say": [
+   "4 and 4 is 8.",
+   "Double 4 is 8."
+  ],
+  "answer": "Double 4 is 8.",
+  "pic": {
+   "fp": "79xw1n",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-6, -6, 520, 348], "marks": [["t", 54, 54, "1", "k", 32], ["t", 154, 54, "2", "k", 32], ["t", 254, 54, "3", "k", 32], ["t", 354, 54, "4", "k", 32]]},
+    {"k": "own", "crop": [-6, -6, 520, 348], "marks": [["paint", "M23.6 154a30.4 30.4 0 1 0 60.8 0a30.4 30.4 0 1 0 -60.8 0Z", "y", 1], ["paint", "M123.6 154a30.4 30.4 0 1 0 60.8 0a30.4 30.4 0 1 0 -60.8 0Z", "y", 1], ["paint", "M223.6 154a30.4 30.4 0 1 0 60.8 0a30.4 30.4 0 1 0 -60.8 0Z", "y", 1], ["paint", "M323.6 154a30.4 30.4 0 1 0 60.8 0a30.4 30.4 0 1 0 -60.8 0Z", "y", 1], ["t", 54, 54, "1", "k", 32], ["t", 154, 54, "2", "k", 32], ["t", 254, 54, "3", "k", 32], ["t", 354, 54, "4", "k", 32], ["t", 54, 154, "5", "k", 32], ["t", 154, 154, "6", "k", 32], ["t", 254, 154, "7", "k", 32], ["t", 354, 154, "?", "k", 32]]},
+    {"k": "own", "crop": [-6, -6, 520, 348], "marks": [["paint", "M23.6 154a30.4 30.4 0 1 0 60.8 0a30.4 30.4 0 1 0 -60.8 0Z", "y", 1], ["paint", "M123.6 154a30.4 30.4 0 1 0 60.8 0a30.4 30.4 0 1 0 -60.8 0Z", "y", 1], ["paint", "M223.6 154a30.4 30.4 0 1 0 60.8 0a30.4 30.4 0 1 0 -60.8 0Z", "y", 1], ["paint", "M323.6 154a30.4 30.4 0 1 0 60.8 0a30.4 30.4 0 1 0 -60.8 0Z", "y", 1], ["t", 54, 54, "1", "k", 32], ["t", 154, 54, "2", "k", 32], ["t", 254, 54, "3", "k", 32], ["t", 354, 54, "4", "k", 32], ["t", 54, 154, "5", "k", 32], ["t", 154, 154, "6", "k", 32], ["t", 254, 154, "7", "k", 32], ["t", 354, 154, "8", "b", 38], ["path", "M222 230h64a14 14 0 0 1 14 14v80a14 14 0 0 1 -14 14h-64a14 14 0 0 1 -14 -14v-80a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: the domino that shows a double.",
+  "steps": [
+   "Look at the 3 dominoes.",
+   "Count both sides. Which has the same?",
+   "So 4 and 4 is a double. Circle it."
+  ],
+  "why": "A double has the same number on both sides.",
+  "say": [
+   "4 and 4 are the same.",
+   "It is a double."
+  ],
+  "answer": "The middle domino is a double: 4 and 4.",
+  "pic": {
+   "fp": "1wrwmf4",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-52, -8, 332, 430]},
+    {"k": "own", "crop": [-52, -8, 332, 430], "marks": [["t", -34, 59, "2", "k", 40], ["t", 262, 59, "3", "k", 40], ["t", -34, 207, "4", "k", 40], ["t", 262, 207, "4", "k", 40], ["t", -34, 355, "1", "k", 40], ["t", 262, 355, "5", "k", 40]]},
+    {"k": "own", "crop": [-52, -8, 332, 430], "marks": [["t", -34, 59, "2", "k", 40], ["t", 262, 59, "3", "k", 40], ["t", -34, 207, "4", "k", 40], ["t", 262, 207, "4", "k", 40], ["t", -34, 355, "1", "k", 40], ["t", 262, 355, "5", "k", 40], ["path", "M11 145h206a14 14 0 0 1 14 14v96a14 14 0 0 1 -14 14h-206a14 14 0 0 1 -14 -14v-96a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: the number we double to make 10.",
+  "steps": [
+   "Look at the card. It says 10.",
+   "Put 10 cubes in 2 equal rows.",
+   "Count 1 row. How many?",
+   "So double 5 is 10. Circle 5."
+  ],
+  "why": "Each row has 5. 5 and 5 is 10.",
+  "say": [
+   "5 and 5 is 10.",
+   "Double 5 is 10."
+  ],
+  "answer": "The number is 5. Double 5 is 10.",
+  "pic": {
+   "fp": "1rr0k3v",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 392, 520], "marks": [["ring", -3, 160, 184, 184]]},
+    [{"k": "own", "crop": [-8, -8, 392, 520], "h": 236}, {"k": "own", "crop": [0, 3000, 624, 146], "marks": [["paint", "M172 3006h56v56h-56Z", "r", 1], ["paint", "M228 3006h56v56h-56Z", "r", 1], ["paint", "M284 3006h56v56h-56Z", "r", 1], ["paint", "M340 3006h56v56h-56Z", "r", 1], ["paint", "M396 3006h56v56h-56Z", "r", 1], ["paint", "M172 3080h56v56h-56Z", "b", 1], ["paint", "M228 3080h56v56h-56Z", "b", 1], ["paint", "M284 3080h56v56h-56Z", "b", 1], ["paint", "M340 3080h56v56h-56Z", "b", 1], ["paint", "M396 3080h56v56h-56Z", "b", 1]]}],
+    [{"k": "own", "crop": [-8, -8, 392, 520], "h": 236}, {"k": "own", "crop": [0, 3000, 624, 146], "marks": [["paint", "M172 3006h56v56h-56Z", "r", 1], ["paint", "M228 3006h56v56h-56Z", "r", 1], ["paint", "M284 3006h56v56h-56Z", "r", 1], ["paint", "M340 3006h56v56h-56Z", "r", 1], ["paint", "M396 3006h56v56h-56Z", "r", 1], ["paint", "M172 3080h56v56h-56Z", "b", 1], ["paint", "M228 3080h56v56h-56Z", "b", 1], ["paint", "M284 3080h56v56h-56Z", "b", 1], ["paint", "M340 3080h56v56h-56Z", "b", 1], ["paint", "M396 3080h56v56h-56Z", "b", 1], ["t", 200.0, 3034.0, "1", "k", 30], ["t", 256.0, 3034.0, "2", "k", 30], ["t", 312.0, 3034.0, "3", "k", 30], ["t", 368.0, 3034.0, "4", "k", 30], ["t", 424.0, 3034.0, "?", "k", 30]]}],
+    [{"k": "own", "crop": [-8, -8, 392, 520], "marks": [["path", "M258 174h108a14 14 0 0 1 14 14v128a14 14 0 0 1 -14 14h-108a14 14 0 0 1 -14 -14v-128a14 14 0 0 1 14 -14Z", "b"]], "h": 236}, {"k": "own", "crop": [0, 3000, 624, 146], "marks": [["paint", "M172 3006h56v56h-56Z", "r", 1], ["paint", "M228 3006h56v56h-56Z", "r", 1], ["paint", "M284 3006h56v56h-56Z", "r", 1], ["paint", "M340 3006h56v56h-56Z", "r", 1], ["paint", "M396 3006h56v56h-56Z", "r", 1], ["paint", "M172 3080h56v56h-56Z", "b", 1], ["paint", "M228 3080h56v56h-56Z", "b", 1], ["paint", "M284 3080h56v56h-56Z", "b", 1], ["paint", "M340 3080h56v56h-56Z", "b", 1], ["paint", "M396 3080h56v56h-56Z", "b", 1], ["t", 200.0, 3034.0, "1", "k", 30], ["t", 256.0, 3034.0, "2", "k", 30], ["t", 312.0, 3034.0, "3", "k", 30], ["t", 368.0, 3034.0, "4", "k", 30], ["t", 424.0, 3034.0, "5", "b", 36]]}]
+   ]
+  }
  }
 }

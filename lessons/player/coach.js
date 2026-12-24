@@ -228,17 +228,13 @@
   let P, A;
 
   /* ---------------------------------------------------------------- the top bar */
-  // Back names where it goes: the site's own note (awsajReturn.label, when the website saves one), else this lesson's place
-  // in the pathway the teacher follows (seqbar.js: "Grade 3 · Week 5", or the strand), else "the website"
+  // Back names where it goes (re-audit 23 Dec, S08 option A): "Back to the Tigers week", "Back to Grade 3", "Back to Home",
+  // "Back to Multiplication and Division" (aplus.js backTarget: awsajReturn.label when the website saves one, else the page
+  // the teacher came from)
   function backName() {
-    let r = null; try { r = JSON.parse(localStorage.getItem('awsajReturn') || 'null'); } catch (e) { }
-    let fresh = false; try { fresh = !!(r && r.href && new URL(r.href).origin === location.origin && Date.now() - (r.t || 0) < 864e5); } catch (e) { }
-    if (!fresh) return 'the website';
-    if (r.label) return String(r.label);
-    const w = window.AwsajSeq && window.AwsajSeq.where ? window.AwsajSeq.where() : null;
-    if (w && w.kind === 'grade' && w.grade) return w.grade + (w.week ? ' · ' + w.week : '');
-    if (w && w.strand) return w.strand;
-    return 'the website';
+    const AP = window.AwsajAplus;
+    try { if (AP && AP.backTarget) return AP.backTarget().name; } catch (e) { }
+    return 'Home';
   }
   function kicker() {
     const w = window.AwsajSeq && window.AwsajSeq.where ? window.AwsajSeq.where() : null;
@@ -251,6 +247,8 @@
   function words() {
     const b = $('#apBack .bl'), n = backName();
     if (b) { b.textContent = 'Back to ' + n; $('#apBack').title = 'Back to ' + n + ' (the page you opened this lesson from)'; }
+    // the title: one line, cut with "…" when it does not fit; the whole title in the hover tip (S08)
+    const t = $('#aphdr .ttl b'); if (t && !t.title && !t.dataset.awtip) t.title = 'Lesson title\n' + (L.title || t.textContent || '').trim();   // the site tip: gold "Lesson title", the whole title under it
     const k = $('#aphdr .ly-k'); if (k) k.textContent = kicker();
     unitWords();
   }
@@ -288,10 +286,12 @@
   // the parts row: its pieces get tighter until they fit (Paper words, then the dots' gaps, then the Homework count)
   function fitRow() {
     const pb = $('#coachRow #partbar'); if (!pb) return;
-    pb.classList.remove('ly-t1', 'ly-t2', 'ly-t3', 'ly-t4', 'ly-t5');
+    pb.classList.remove('ly-t1', 'ly-t2', 'ly-t3', 'ly-t4', 'ly-t5', 'ly-t6');
     const over = () => { const t = pb.querySelector('.pb-track'); return t && t.scrollWidth > t.clientWidth + 1 || pb.scrollWidth > pb.clientWidth + 1; };
-    ['ly-t1', 'ly-t2', 'ly-t3', 'ly-t4', 'ly-t5'].forEach(c => { if (over()) pb.classList.add(c); });
+    ['ly-t1', 'ly-t2', 'ly-t3', 'ly-t4', 'ly-t5', 'ly-t6'].forEach(c => { if (over()) pb.classList.add(c); });
   }
+
+  window.AwsajFitParts = fitRow;      // partbar.js: after it draws the parts again (the "slide 9 of 14" chip moves to another part)
 
   /* ---------------------------------------------------------------- the view: Slides · PDF · Both */
   const sheetView = () => document.body.classList.contains('sheetmode') || (A.view && A.view() === 'sheet');
@@ -325,6 +325,7 @@
       setTimeout(() => { dispatchEvent(new Event('resize')); ringSheet(true); }, 80);
     } else {
       A.ly({ deckW: null, extraR: 0 });
+      const sh = $('#sheet'); if (sh) sh.scrollTop = 0; lastQ = null;
       setTimeout(() => dispatchEvent(new Event('resize')), 60);
     }
     syncView();
@@ -340,7 +341,7 @@
   function ringSheet(force) {
     if (!both || !A.sheetEntry || !P.focusSheet) return;
     let m = null; try { m = A.sheetEntry(); } catch (e) { }
-    if (!m) return;
+    if (!m || !(P.sheetPages && P.sheetPages()[m.p])) return;      // its page is not loaded yet: the next look finds it
     const key = m.q + '/' + m.p + '/' + m.l;
     if (key === lastQ && !force) return; lastQ = key;
     try { P.focusSheet(m); } catch (e) { }
@@ -389,6 +390,7 @@
     { id: 'back', sel: '#apBack', t: 'Back', d: 'Back to the page you came from.', at: 'below' },
     { id: 'view', sel: '#aphdr .ly-view', t: 'View', d: 'Slides, the PDF sheet, or Both side by side.', at: 'below' },
     { id: 'tools', sel: '#aphdr .ly-tools', t: 'Tools', d: 'Number Fluency, Resources, Print, this map. More has every other button, Settings and Feedback.', at: 'below' },
+    { id: 'nf', sel: '#nfRoot', t: 'Number Fluency', d: 'Tap the problem to pause and change the seconds or the level. Tap Lesson at the top to go back to your slide.', at: 'center' },
     { id: 'parts', sel: '#coachRow .pb-track', t: 'Lesson parts', d: 'Tap a part or a dot to go there. Paper opens the paper version.', at: 'below' },
     { id: 'clock', sel: '#coachChip', t: 'Lesson clock', d: 'Time for this part. Tap it for Pause and Plan.', at: 'below' },
     { id: 'rail', sel: '#apPen', t: 'Pens', d: 'Pointer, Pen, Magic pen, Board, zoom and undo.', at: 'right' },
@@ -401,7 +403,8 @@
   ];
   let map;
   function rect(it) {
-    const e = $(it.sel); if (!e) return null;
+    if (root.classList.contains('nf-over') && !['back', 'view', 'tools', 'nf'].includes(it.id)) return null;   // under Number Fluency: only what shows
+    let e = $(it.sel); if (it.id === 'nf' && e && e.shadowRoot) e = e.shadowRoot.querySelector('.nf'); if (!e) return null;
     const cs = getComputedStyle(e); if (cs.display === 'none' || cs.visibility === 'hidden') return null;
     const r = e.getBoundingClientRect(); if (r.width < 4 || r.height < 4) return null;
     const x = Math.max(0, r.left), y = Math.max(0, r.top);

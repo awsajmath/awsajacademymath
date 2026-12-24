@@ -2,7 +2,7 @@
  "slug": "g4-find-the-whole",
  "lines": {
   "edee670f4c": "Give the first step: 10 × 6 = 60 is written. Student takes away 1 six.",
-  "10c3170d8d": "Smaller: 3:15 to 3:30 first (15 minutes). Then on to 3:45.",
+  "ae83d2a522": "Smaller: 3:15 to 3:30 first (15 minutes). Then on to 3:45.",
   "4779c4e669": "Partly done: the ones are done (7 + 6 = 13, exchange 1 ten). Student does the tens and hundreds.",
   "5c667a4925": "Choice of 2: show only 8 and 5. Count in 8s: 8, 16, 24. Ask, do we land on 24?",
   "0f6b533cbe": "Pattern first: count in 5s: 5, 10, 15, 20, 25, 30. Count the 6 jumps.",
@@ -25,6 +25,8 @@
   "3f559d786c": "Fewer: do A only first (30 ÷ 3 = 10, 10 × 4 = 40). Then B.",
   "1e073c2627": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
   "6e235e0404": "Exit: no change to the task. Read it aloud; answer by pointing or saying.",
-  "8242fde018": "Give the first step: 1 fifth = 600 ÷ 2 = 300 is written. Student finds the whole, then what is left."
+  "8242fde018": "Give the first step: 1 fifth = 600 ÷ 2 = 300 is written. Student finds the whole, then what is left.",
+  "79e8dd5d3f": "Give the first step: 6 is written in every part of the bar. Student finds the total.",
+  "60f7e090d4": "Give the first step: 24 ÷ 3 = 8 is written. Student finds all 5 parts."
  }
 }

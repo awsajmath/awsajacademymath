@@ -1,0 +1,326 @@
+{
+ "id": "K_Recognise_numbers_as_words",
+ "module": "k_recognise_numbers_as_words",
+ "items": [
+  {
+   "for": "wedo-4",
+   "k": 8,
+   "item": "dict(prompt=\"Dana says: “This word is six.” Circle True or False.\", svg=WORD(\"seven\"), work='<p class=\"frame\"><span class=\"pick\">True</span> <span class=\"pick\">False</span></p>', a=\"False. The word is seven.\")",
+   "guide": "<div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;numbertrack&quot;, &quot;from&quot;: 0, &quot;to&quot;: 10}]\"></div><h4>Introduce</h4><p>In this problem we check Dana.</p><h4>Teaching point</h4><p>The card says s-e-v-e-n: seven, not six. False.</p><h4>How to do it</h4><ol><li>Read the word.</li><li>Look at the second letter: e.</li><li>Circle False.</li></ol><h4>Teacher words</h4><p>“Read the card. Is it six?”</p><h4>ELL access</h4><p>Students say: “I read *each letter*. / s-e-v-e-n is seven. | The word is [seven]. / It is [false].”</p><h4>Tier 2-3 access</h4><p>Pair it: show the word six next to seven. Ask, which letters are different?</p><h4>Watch for</h4><p>Circling True. Response: “six has i-x. Is it there?”</p><h4>If stuck</h4><p>Reteach the prerequisite: the grid. Find the word in the grid and read the numeral above it.</p><details class=\"gsupport\"><summary>Concrete/visual access</summary><div class=\"gtools\" data-tools=\"[{&quot;k&quot;: &quot;fingers&quot;, &quot;n&quot;: 7}]\"></div><h5>Concrete (hands-on)</h5><ol><li>Lay the six and seven cards side by side.</li><li>Point to each letter on both cards.</li><li>Find the letters that are different.</li><li>Find the card that matches the word on the slide.</li></ol><h5>Visual</h5><ol><li>Point to the word on the slide.</li><li>Copy s-i-x and s-e-v-e-n.</li><li>Circle the letters that are different.</li></ol><h5>Teacher words</h5><p>“The card says s-e-v-e-n: seven. Dana is wrong.”</p></details><div class=\"gbest\" data-src=\"best\" data-best=\"[{&quot;k&quot;: &quot;numeralwrite&quot;, &quot;n&quot;: 7, &quot;show_amount&quot;: true}, {&quot;k&quot;: &quot;fingers&quot;, &quot;n&quot;: 7}, {&quot;k&quot;: &quot;matchline&quot;, &quot;a&quot;: 1, &quot;b&quot;: 2, &quot;kind_a&quot;: &quot;counter&quot;, &quot;kind_b&quot;: &quot;counter&quot;, &quot;work&quot;: {&quot;do&quot;: &quot;find&quot;, &quot;one&quot;: &quot;word seven&quot;, &quot;of&quot;: [&quot;6&quot;, &quot;7&quot;], &quot;i&quot;: 1, &quot;names&quot;: [&quot;six&quot;, &quot;seven&quot;], &quot;ask&quot;: &quot;Read the [word]. It starts with s, e, v.&quot;, &quot;no&quot;: [&quot;s, i, x. Not this word&quot;], &quot;yes&quot;: &quot;Seven: s, e, v, e, n&quot;, &quot;fin&quot;: &quot;The word is seven&quot;, &quot;wh&quot;: &quot;Dana says six. This is False.&quot;, &quot;echo&quot;: &quot;The word is &lt;b&gt;seven&lt;/b&gt;, not six.&quot;, &quot;eq&quot;: &quot;This word is six:&quot;, &quot;res&quot;: &quot;False&quot;}}]\" data-meta=\"{&quot;numeralwrite&quot;: {&quot;name&quot;: &quot;Write the number (formation)&quot;, &quot;why&quot;: &quot;Animated stroke order for 0-20 with a start dot and arrows; students trace with finger or pen, then write it free.&quot;, &quot;planned&quot;: true}}\"></div><div class=\"gnopencil\" data-np=\"{&quot;mode&quot;: &quot;hold_up&quot;, &quot;card&quot;: &quot;yesno&quot;, &quot;prompt&quot;: &quot;Show yes or no: is Dana right?&quot;, &quot;choices&quot;: [&quot;yes&quot;, &quot;no&quot;], &quot;answer&quot;: &quot;no&quot;, &quot;correct_when&quot;: &quot;Shows no (card or thumb down): False. The word is seven.&quot;, &quot;tool&quot;: {&quot;k&quot;: &quot;fingers&quot;, &quot;n&quot;: 7}, &quot;key&quot;: &quot;wedo-4&quot;}\"></div>",
+   "steps": {
+    "goal": "We decide: is this word six?",
+    "steps": [
+     "six is s, i, x.",
+     "This word is s, e, v, e, n.",
+     "Letter 2 is not the same.",
+     "So circle False. The word is seven."
+    ],
+    "why": "six and seven both start with s. Look at all the letters.",
+    "say": [
+     "Look at letter 2.",
+     "six has i.",
+     "This word is seven."
+    ],
+    "answer": "False. The word is seven.",
+    "pic": {
+     "fp": "gv9qto",
+     "make": [
+      [
+       "Take the letter cards s, i, x. Read: six.",
+       {
+        "k": "cards",
+        "items": [
+         "s",
+         "i",
+         "x"
+        ]
+       }
+      ],
+      [
+       "Put them under the word on the card.",
+       [
+        {
+         "k": "own",
+         "h": 130
+        },
+        {
+         "k": "cards",
+         "items": [
+          "s",
+          "i",
+          "x"
+         ]
+        }
+       ]
+      ],
+      [
+       "Look at the first letters. Are they the same?",
+       [
+        {
+         "k": "own",
+         "h": 130,
+         "marks": [
+          [
+           "line",
+           45,
+           72,
+           63,
+           72,
+           "b"
+          ]
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "s",
+          "i",
+          "x"
+         ],
+         "now": [
+          0
+         ]
+        }
+       ]
+      ],
+      [
+       "Check the other letters. Are they the same?",
+       [
+        {
+         "k": "own",
+         "h": 130,
+         "marks": [
+          [
+           "line",
+           68,
+           72,
+           163,
+           72,
+           "b"
+          ]
+         ]
+        },
+        {
+         "k": "cards",
+         "items": [
+          "s",
+          "i",
+          "x"
+         ],
+         "now": [
+          1,
+          2
+         ]
+        }
+       ]
+      ]
+     ],
+     "see": [
+      [
+       "Read the word on the card. Is it six?",
+       {
+        "k": "own"
+       }
+      ],
+      [
+       "This is how we write six. Look at letter 2.",
+       [
+        {
+         "k": "own",
+         "h": 150
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "t",
+           "six",
+           "k",
+           52
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "Is letter 2 the same in both words?",
+       [
+        {
+         "k": "own",
+         "h": 150,
+         "marks": [
+          [
+           "line",
+           68,
+           74,
+           88,
+           74,
+           "b"
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "eq",
+           "s{r:i}x",
+           52
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "One word has e. One word has i.",
+       [
+        {
+         "k": "own",
+         "h": 150,
+         "marks": [
+          [
+           "line",
+           68,
+           74,
+           88,
+           74,
+           "b"
+          ]
+         ]
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "eq",
+           "s{b:e}...      s{r:i}...",
+           52
+          ]
+         ]
+        }
+       ]
+      ],
+      [
+       "So circle True or False.",
+       [
+        {
+         "k": "own",
+         "h": 170
+        },
+        {
+         "k": "gk",
+         "p": [
+          [
+           "opt",
+           [
+            "True",
+            "False"
+           ],
+           {}
+          ]
+         ]
+        }
+       ]
+      ]
+     ],
+     "first": true,
+     "write": [
+      [
+       {
+        "k": "own",
+        "h": 150
+       },
+       {
+        "k": "cards",
+        "items": [
+         "s",
+         "i",
+         "x"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 150,
+        "marks": [
+         [
+          "line",
+          45,
+          72,
+          163,
+          72,
+          "b"
+         ]
+        ]
+       },
+       {
+        "k": "cards",
+        "items": [
+         "s",
+         "i",
+         "x"
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 150,
+        "marks": [
+         [
+          "line",
+          68,
+          74,
+          88,
+          74,
+          "b"
+         ]
+        ]
+       },
+       {
+        "k": "cards",
+        "items": [
+         "s",
+         "i",
+         "x"
+        ],
+        "now": [
+         1
+        ]
+       }
+      ],
+      [
+       {
+        "k": "own",
+        "h": 150
+       },
+       {
+        "k": "gk",
+        "p": [
+         [
+          "opt",
+          [
+           "True",
+           [
+            "False",
+            "now"
+           ]
+          ]
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   },
+   "g3": {
+    "say": "Let's check Dana.",
+    "ask": "Is Dana right?",
+    "right": "False. The word is seven.",
+    "mistake": "Circles True: mixes up six and seven (both start with s)."
+   },
+   "materials": "1 set of word cards"
+  }
+ ]
+}

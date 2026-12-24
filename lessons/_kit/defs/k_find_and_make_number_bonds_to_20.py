@@ -364,7 +364,7 @@ set_nopencil(L, {
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[9, 10, 11], answer=10, correct_when='Shows 10 (fingers or the 10 card): 10', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': 20, 'parts': [10, '?']}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[9, 10, 11], answer=10, correct_when='Shows 10 (fingers or the 10 card): 10. 20.', tool={'k': 'tenframe', 'count': 5, 'count2': 5}),
         dict(mode='hold_up', card='number', prompt='Hold up the number card for your answer.', choices=[15, 16, 17], answer=16, correct_when='Shows the 16 card: 16', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': 20, 'parts': ['?', 4]}),
-        dict(mode='point', prompt='Point to the makes that 20.', correct_when='Points to b) 11 + 9', tool={'k': 'tenframe', 'count': 11, 'count2': 8, 'frames': 2}),
+        dict(mode='point', prompt='Point to the one that makes 20.', correct_when='Points to b) 11 + 9', tool={'k': 'tenframe', 'count': 11, 'count2': 8, 'frames': 2}),
         dict(mode='point', prompt='Point to all that make 20.', correct_when='Points to 10 + 10, 18 + 2, 15 + 5', tool={'k': 'tenframe', 'count': 10, 'count2': 10, 'frames': 2}),
         dict(mode='hold_up', card='fingers', prompt='Show the number with your fingers or a card.', choices=[0, 1, 2], answer=1, correct_when='Shows 1 (fingers or the 1 card): 1. 17.', tool={'k': 'barmodel', 'mode': 'partwhole', 'whole': 20, 'parts': ['?', 1]}),
     ],

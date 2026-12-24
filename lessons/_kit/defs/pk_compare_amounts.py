@@ -214,7 +214,7 @@ _add26(L, {
         (None, None, _S(["Put 3 real balls in a line.", "Touch each one and count: 1, 2, 3."], ["Point to each ball in the picture.", "The last number is how many: 3."],
                         "“One number for each ball. The last number tells how many.”", [OB(("ball", 3, None)), {"k": "fingers", "n": 3}])),
         ("In this problem we sort socks into 2 groups.", [OB(("sock", 2, "red"), ("sock", 2, "yellow"))],
-         _S(["Put 2 red and 2 yellow socks in a pile.", "Put the red socks in one hoop, the yellow socks in the other."], ["Color a circle round each red sock.", "Color a different circle round each yellow sock."],
+         _S(["Put 2 red and 2 yellow socks in a pile.", "Put the red socks in one hoop, the yellow socks in the other."], ["Color a circle around each red sock.", "Color a different circle around each yellow sock."],
             "“Things that are the same go together: red with red, yellow with yellow.”", [OB(("sock", 2, "red"), ("sock", 2, "yellow"))])),
     ],
     "ido": [
@@ -401,7 +401,7 @@ def _more(kind, plural, top, bot, col, at):
     note = dict(intro=f"In this problem we compare {top} {plural} and {bot} {plural}.", point=f"★ {big} {plural} is more than {small}. Line them up: the set with some left over has more.",
                 steps=["Look at the 2 sets.", "Match each one on top to one below.", "Some have no partner: that set has more.", f"Circle the {where} set."],
                 tell="“Which set has some left over?”", ell=f"Frame: “This set has more {plural}.”", tier2=f"Build the 2 sets with counters: {top} and {bot}. Line them up.",
-                watch="Circling the set with fewer. Response: “More means a lot. Match them. Which set has some left over?”",
+                watch="Circling the set with fewer. Response: “More has some left over. Match them. Which set has some left over?”",
                 stuck="Reteach the prerequisite: match one to one: give each child a cup. “Does every child have a cup? Who has none?”",
                 tools=[CMP(top, bot), OB((kind, top, None), (kind, bot, None))])
     sup = _S([f"Build the 2 sets with counters: {top} and {bot}.", "Line them up, one under one.", f"{big - small} counters have no partner."],

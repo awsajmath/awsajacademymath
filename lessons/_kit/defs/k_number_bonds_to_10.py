@@ -127,7 +127,7 @@ def bar10(a, s=36, h=46):
 
 
 def sweets_grid(s=44):
-    """10 wrapped sweets in 2 rows of 5."""
+    """10 wrapped candies in 2 rows of 5."""
     body = ""
     for i in range(10):
         cx, cy = 14 + (i % 5) * (s + 30) + s / 2, 8 + (i // 5) * (s + 10) + s / 2
@@ -215,7 +215,7 @@ L = dict(
              a="4 and 6 make 10. 4 + 6 = 10",
              notes="DO: Build a tower of 10 cubes: 4 red, 6 green. Touch and count the red, then the green. SAY: '4 red. 6 green. 10 in all. 4 and 6 are a number bond to 10.' Write 4 + 6 = 10."),
         dict(wide=True, prompt="Write 2 facts.", svg=_tf(7, 3, write=True), work=bond() + bond(), a="7 + 3 = 10 and 3 + 7 = 10",
-             notes="THINK ALOUD: '7 red and 3 yellow: 7 + 3 = 10.' Turn the frame round. 'Now 3 yellow first: 3 + 7 = 10. Same 2 parts. Same bond.'"),
+             notes="THINK ALOUD: '7 red and 3 yellow: 7 + 3 = 10.' Turn the frame around. 'Now 3 yellow first: 3 + 7 = 10. Same 2 parts. Same bond.'"),
     ],
     wedo=[
         dict(wide=True, prompt="Find the bond to 10.", svg=_tf(1, 9, write=True), work=bond(), a="1 + 9 = 10",
@@ -237,7 +237,7 @@ L = dict(
         dict(stars=2, wide=True, prompt="Complete the bar model.", svg=bar10(7, s=30, h=40), work=bond(7), a="3. 7 + 3 = 10"),
         dict(stars=2, wide=True, prompt="How many more cubes make 10?", svg=cubes_rod(6), work=f'<p class="frame">6 + {BOX} = 10</p>', a="4. 6 + 4 = 10"),
         dict(stars=2, wide=True, prompt="10 candies. Saad has 4. Mo has the rest. How many candies does Mo have?", svg=sweets_grid(),
-             work=f'<p class="frame">Mo has {BOX} sweets.</p>', a="6 candies. 4 + 6 = 10"),
+             work=f'<p class="frame">Mo has {BOX} candies.</p>', a="6 candies. 4 + 6 = 10"),
         dict(stars=3, wide=True, prompt="Nasser says 5 + 4 = 10. Is Nasser right?", svg=_tf(5, 4, write=True),
              work=yes_no() + bond(5), a="No. The frame is not full. 5 + 5 = 10"),
         dict(stars=3, wide=True, prompt="Color 2 ways to make 10.", svg=svg.stack(_tf(0), _tf(0), gap=16).replace('<svg ', '<svg data-write="1" ', 1),
@@ -266,7 +266,7 @@ L["guide"] = {
 <h4>Teacher words</h4><ul><li>“What bond to 10 can you see?”</li><li>“How many red? How many yellow? How many in all?”</li><li>“The whole is 10. What is the missing part?”</li><li>“If 7 and 3 make 10, what else do we know?”</li></ul>
 <h4>Routine</h4><p>See it, touch it, say it, write it. Rehearse the stem: choral, partner, on your own.</p>""",
     "I Do": """<h4>Teaching route</h4><ol><li>Build a tower of 10 with two colors.</li><li>Count each color.</li><li>Say “___ and ___ are a number bond to 10.”</li><li>Write ___ + ___ = 10, then swap the parts on a ten frame.</li></ol>
-<h4>Watch for</h4><ul><li><b>Writes 4 + 6 with no “= 10”:</b> “Say the whole. 4 + 6 = 10.”</li><li><b>“7 + 3 and 3 + 7 are different”:</b> turn the frame round. “Same 2 parts. Same bond.”</li></ul>""",
+<h4>Watch for</h4><ul><li><b>Writes 4 + 6 with no “= 10”:</b> “Say the whole. 4 + 6 = 10.”</li><li><b>“7 + 3 and 3 + 7 are different”:</b> turn the frame around. “Same 2 parts. Same bond.”</li></ul>""",
     "We Do": """<h4>Partner talk</h4><p>Partner A points to the red, then the yellow. Partner B says the stem. Swap.</p>
 <h4>Watch for</h4><ul><li><b>Cannot find the missing part:</b> “10 in the frame. 2 are red. Count the empty squares.”</li><li><b>Misses 10 + 0:</b> “Is the frame full? Then it is a bond to 10.”</li></ul>
 <h4>If stuck</h4><p>Use 5 and 5 first, then come back to the other bonds.</p>""",
@@ -293,7 +293,7 @@ for p, g in zip(L["prereq"], [
     _gd(intro="In this problem we count 2 colors in all.",
         steps=["Count the red: 3.", "Keep counting the yellow: 4, 5.", "Write 5."], tools=[TFR(3, 2), {"k": "partwhole", "whole": 5, "parts": [3, 2]}],
         point="In all means both parts counted together.", say="“How many red? How many yellow? How many in all?”",
-        ell="Gesture “in all”: sweep both hands round both colors.", watch="Saying only one color (3). Response: “Count the red, then keep counting the yellow.”",
+        ell="Gesture “in all”: sweep both hands around both colors.", watch="Saying only one color (3). Response: “Count the red, then keep counting the yellow.”",
         tier2="Give real red and yellow counters to copy the frame and count all of them."),
     _gd(intro="In this problem we find a missing part. The whole is 8.",
         steps=["The whole is 8.", "One part is 6.", "Count on from 6 to 8: 2.", "Write 2."], tools=[{"k": "partwhole", "whole": 8, "parts": [6, "?"], "answer": 2}, CTR(8)],
@@ -317,10 +317,10 @@ for p, g in zip(L["ido"], [
         ell="Point to each color before you say the number; students echo.", tier2="Students build the same tower with real cubes.",
         watch="Counting the whole tower and saying only 10. Response: “Yes, 10 is the whole. Now tell me the 2 parts.”"),
     _gd(intro="In this problem we write 2 facts for one ten frame.",
-        steps=["Count the red: 7. Count the yellow: 3.", "Write 7 + 3 = 10.", "Turn the frame round: yellow first.", "Write 3 + 7 = 10."], tools=[TFR(7, 3), PW(7, 3)],
+        steps=["Count the red: 7. Count the yellow: 3.", "Write 7 + 3 = 10.", "Turn the frame around: yellow first.", "Write 3 + 7 = 10."], tools=[TFR(7, 3), PW(7, 3)],
         point="The parts can swap. It is the same bond.", say="“If 7 + 3 = 10, what else do we know? Same 2 parts, same whole.”", student="“7 + 3 = 10, and 3 + 7 = 10.”",
-        watch="Thinking 3 + 7 is a new bond. Response: turn the frame round. “Same 2 parts. Same bond.”", ell="Teach “swap”: cross your arms. Students swap and say “3 + 7 = 10.”",
-        tier2="Students turn their own real ten frame round and read it again."),
+        watch="Thinking 3 + 7 is a new bond. Response: turn the frame around. “Same 2 parts. Same bond.”", ell="Teach “swap”: cross your arms. Students swap and say “3 + 7 = 10.”",
+        tier2="Students turn their own real ten frame around and read it again."),
 ]): p["guide"] = g
 for p, g in zip(L["wedo"], [
     _gd(intro="In this problem we find the bond to 10 on a ten frame.",

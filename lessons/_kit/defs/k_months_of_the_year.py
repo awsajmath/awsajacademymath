@@ -31,7 +31,7 @@ L = dict(
     wrm="WRM Year 1 · Summer Block 6 · Step 3",
     prereq=[
         dict(q=wq("How many days in a week?", None, "{B} days"), a="7", slide="How many days are in a week?"),
-        dict(q=wq("Circle the day before Friday.", None, None) + mc(["Thursday", "Saturday"]), a="a) Thursday", slide="Which day comes before Friday?"),
+        dict(q=wq("Circle the day before Friday.", None, None) + mc(["Thursday", "Saturday"]), a="Thursday", slide="Which day comes before Friday?"),
         dict(q=wq("Count.", trk([10, 11, None], cell=64, h=60, fs=30)), a="12", slide="Count on: 10, 11, ___"),
     ],
     intro=dict(
@@ -49,7 +49,7 @@ L = dict(
     wedo=[
         dict(prompt="Circle the missing month.", svg=CARDS("January", "", "March"), work=choices(["February", "April"]), a="February"),
         dict(wide=True, prompt="Circle the month before July.", svg=CARDS("?", "July", "August"), work=choices(["June", "August"]), a="June"),
-        dict(wide=True, prompt="Look at 14 June. Circle the day.", svg=week_row("June", 14, mark=14),
+        dict(wide=True, prompt="Look at June 14. Circle the day.", svg=week_row("June", 14, mark=14),
              work=choices(["Sunday", "Monday", "Tuesday"]), a="Sunday"),
         dict(prompt="Jassim says: “A year has 10 months.” Circle True or False.", svg=None, work=TF + fr("{B} months"), a="False. 12 months."),
     ],
@@ -62,7 +62,7 @@ L = dict(
         dict(stars=2, wide=True, prompt="How many days in April?", svg=calendar("April", 3, 30), work=fr("{B} days"), a="30"),
         dict(stars=3, prompt="Circle all the months between April and August.", svg=None, work=choices(["May", "June", "July", "September"]),
              a="May, June, July"),
-        dict(stars=3, wide=True, prompt="Look at 3 March. Circle the day.", svg=week_row("March", 1, mark=3),
+        dict(stars=3, wide=True, prompt="Look at March 3. Circle the day.", svg=week_row("March", 1, mark=3),
              work=choices(["Monday", "Tuesday", "Wednesday"]), a="Tuesday"),
     ],
     exit=[
@@ -111,7 +111,7 @@ attach(L, {
     "prereq": [
         N("In this problem we recall the days.", "There are 7 days in a week.", ["Say the days.", "Count them: 7."], "Choral: the days song.",
           "Use 7 day cards.", "Writing 5. Response: “Count all the day cards.”", tools=[{"k": "numcards", "from": 1, "to": 7}]),
-        N("In this problem we find the day before.", "Thursday comes before Friday.", ["Say the days.", "Circle Thursday."], "Frame: “Thursday is before Friday.”",
+        N("In this problem we find the day before.", "Thursday comes before Friday.", ["Say the days.", "Write Thursday."], "Frame: “Thursday is before Friday.”",
           "Use day cards.", "Circling Saturday. Response: “Before means it comes first.”"),
         N("In this problem we count to 12.", "After 11 comes 12: there are 12 months.", ["Say 10, 11.", "Write 12."], "Choral count.",
           "Use a number track.", "Writing 13. Response: “Count on 1.”", tools=[{"k": "numberline", "from": 0, "to": 12}]),
@@ -130,7 +130,7 @@ attach(L, {
         N("In this problem we find the month before.", "June comes just before July.", ["Say the months to July.", "Circle June."],
           "Frame: “The month before July is June.”", "Use the strip.", "Circling August. Response: “Before means it comes first.”"),
         N("In this problem we read a calendar.", "Find 14, then go up its column: Sunday.", ["Find 14.", "Go up to the top.", "Circle Sunday."],
-          "Frame: “14 June is a Sunday.”", "Trace up with a finger.", "Circling Monday. Response: “Go straight up.”"),
+          "Frame: “June 14 is a Sunday.”", "Trace up with a finger.", "Circling Monday. Response: “Go straight up.”"),
         N("In this problem we check Jassim.", "Count the month cards: 12, not 10.", ["Count the cards.", "Circle False.", "Write 12."],
           "Frame: “False. A year has 12 months.”", "Count the cards together.", "Agreeing with Jassim. Response: “Count them.”"),
     ],
@@ -151,7 +151,7 @@ attach(L, {
           "Frame: “May, June and July are between.”", "Cover April and August on the strip.", "Circling September. Response: “Is it before August?”",
           tell="“There can be more than 1 answer.”", reveals="Orders months. Skip if overloaded."),
         N("In this problem we read a calendar.", "Find 3, go up its column: Tuesday.", ["Find 3.", "Go up.", "Circle Tuesday."],
-          "Frame: “3 March is a Tuesday.”", "Trace up with a finger.", "Circling Monday. Response: “Go straight up from 3.”",
+          "Frame: “March 3 is a Tuesday.”", "Trace up with a finger.", "Circling Monday. Response: “Go straight up from 3.”",
           tell="“Find the date, then go up.”", reveals="Reads a calendar. Skip if overloaded."),
     ],
     "exit": [
@@ -187,7 +187,7 @@ _SUP = {
                     say="“There are 7 days in a week.”", tools=[{"k": "numcards", "from": 1, "to": 7}]),
                dict(concrete=["Lay the 7 day cards in order.", "Point to Friday. Step 1 card back: Thursday."], visual=["Write Thursday, Friday, Saturday in a row.", "Ring the one before Friday."],
                     say="“Before means it comes first: Thursday, then Friday.”", tools=[{"k": "calendar", "month": "June", "year": 2026}]),
-               dict(concrete=["Put a counter on 11 on a number track.", "Move 1 step: 12."], visual=["Draw a track 9 to 13. Ring 11.", "Hop 1 right: 12."],
+               dict(concrete=["Put a counter on 11 on a number track.", "Move 1 step: 12."], visual=["Draw a track 9 to 13. Ring 11.", "Jump 1 right: 12."],
                     say="“10, 11, 12. The next number is 12.”", tools=[{"k": "numbertrack", "from": 9, "to": 13, "marker": 11}])],
     "ido": [dict(concrete=["Lay the 12 month cards in a line.", "Turn each card over as you count: 1 to 12."], visual=["Write 1 to 12 under the cards.", "The last number is 12."],
                  say="“There are 12 months in a year. January is first, December is last.”", tools=[YR, {"k": "numcards", "from": 1, "to": 12}]),
@@ -318,7 +318,7 @@ set_nopencil(L, {
     ],
     "prereq": [
         dict(mode='hold_up', card='fingers', prompt='Show how many days with your fingers or a card.', choices=[6, 7, 8], answer=7, correct_when='Shows 7 (fingers or the 7 card): 7', tool={'k': 'calendar', 'month': 'June', 'year': 2026}),
-        dict(mode='point', prompt='Point to the day before Friday.', correct_when='Points to a) Thursday', tool={'k': 'calendar', 'month': 'June', 'year': 2026}),
+        dict(mode='point', prompt='Point to the day before Friday.', correct_when='Points to Thursday', tool={'k': 'calendar', 'month': 'June', 'year': 2026}),
         dict(mode='hold_up', card='number', prompt='Hold up the number card for your answer.', choices=[11, 12, 13], answer=12, correct_when='Shows the 12 card: 12', tool={'k': 'numbertrack', 'from': 9, 'to': 13, 'marker': 11, 'hide': [12]}),
     ],
     "ido": [

@@ -1,0 +1,510 @@
+{
+ "warm-0": {
+  "goal": "We find: how many fingers are up.",
+  "steps": [
+   "Touch each finger. Count. How many?",
+   "So there are 5 fingers."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3, 4, 5.",
+   "5 fingers."
+  ],
+  "answer": "There are 5 fingers.",
+  "pic": {
+   "fp": "19n2h3b",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-22, -28, 168, 192], "marks": [["t", 5, 16, "1", "k", 25], ["t", 28, -2, "2", "k", 25], ["t", 61, -10, "3", "k", 25], ["t", 95, 0, "4", "k", 25], ["t", 133, 50, "?", "k", 18]]},
+    {"k": "own", "crop": [-22, -28, 168, 192], "marks": [["t", 5, 16, "1", "k", 25], ["t", 28, -2, "2", "k", 25], ["t", 61, -10, "3", "k", 25], ["t", 95, 0, "4", "k", 25], ["t", 124, 54, "5", "b", 33]]}
+   ]
+  }
+ },
+ "warm-1": {
+  "goal": "We find: the double. A double is 2 groups the same.",
+  "steps": [
+   "Look at the 2 pairs of dice.",
+   "Match the dots. Which pair is the same?",
+   "So 2 and 2 match. Circle them."
+  ],
+  "why": "A double has the same number on both sides.",
+  "say": [
+   "2 and 1 is not the same.",
+   "2 and 2 is the same.",
+   "It is a double."
+  ],
+  "answer": "The bottom pair, 2 and 2, is the double.",
+  "pic": {
+   "fp": "126zu1n",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-10, -6, 216, 234]},
+    {"k": "own", "crop": [-10, -6, 216, 234], "marks": [["line", 40, 33, 136, 51, "b"], ["line", 40, 150, 117, 150, "b"], ["line", 79, 190, 156, 190, "b"]]},
+    {"k": "own", "crop": [-10, -6, 216, 234], "marks": [["line", 40, 33, 136, 51, "b"], ["line", 40, 150, 117, 150, "b"], ["line", 79, 190, 156, 190, "b"], ["path", "M10 114h176a14 14 0 0 1 14 14v84a14 14 0 0 1 -14 14h-176a14 14 0 0 1 -14 -14v-84a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-2": {
+  "goal": "We find: how many stones fill the jug.",
+  "steps": [
+   "Look at the stones in the jug.",
+   "Count the stones. How many?",
+   "So 3 stones fill the jug. Circle 3."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "1, 2, 3.",
+   "3 stones fill the jug."
+  ],
+  "answer": "3 stones fill the jug.",
+  "pic": {
+   "fp": "rxyd3z",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -6, 240, 242]},
+    {"k": "own", "crop": [-4, -6, 240, 242], "marks": [["t", 54, 80, "1", "k", 28], ["t", 54, 124, "2", "k", 28], ["t", 54, 212, "?", "k", 20]]},
+    {"k": "own", "crop": [-4, -6, 240, 242], "marks": [["t", 54, 80, "1", "k", 28], ["t", 54, 124, "2", "k", 28], ["t", 54, 168, "3", "b", 36], ["path", "M175 77h42a14 14 0 0 1 14 14v48a14 14 0 0 1 -14 14h-42a14 14 0 0 1 -14 -14v-48a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "warm-3": {
+  "goal": "We find: the day picture.",
+  "steps": [
+   "Look at the 2 pictures.",
+   "Look at the sky. Where is the sun?",
+   "So the sun shows day. Circle it."
+  ],
+  "why": "We see the sun in the day. The moon is out at night.",
+  "say": [
+   "The moon is for night.",
+   "The sun is for day."
+  ],
+  "answer": "The picture with the sun is the day picture.",
+  "pic": {
+   "fp": "8du1kg",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-8, -8, 358, 146]},
+    {"k": "own", "crop": [-8, -8, 358, 146], "marks": [["oval", 64, 18, 60, 58], ["oval", 245, 7, 85, 85]]},
+    {"k": "own", "crop": [-8, -8, 358, 146], "marks": [["path", "M197 -3h134a14 14 0 0 1 14 14v108a14 14 0 0 1 -14 14h-134a14 14 0 0 1 -14 -14v-108a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "pre-0": {
+  "goal": "We find: how many fish.",
+  "steps": [
+   "Look at the fish.",
+   "Touch each fish. Count. How many?",
+   "So there are 7 fish."
+  ],
+  "why": "The last number we say tells how many.",
+  "say": [
+   "Touch and count.",
+   "1, 2, 3, 4, 5, 6, 7.",
+   "7 fish."
+  ],
+  "answer": "There are 7 fish.",
+  "pic": {
+   "fp": "g56iyt",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, 6, 468, 102]},
+    {"k": "own", "crop": [-4, 6, 468, 102], "marks": [["t", 33, 68, "1", "k", 26], ["t", 99, 68, "2", "k", 26], ["t", 165, 68, "3", "k", 26], ["t", 231, 68, "4", "k", 26], ["t", 297, 68, "5", "k", 26], ["t", 363, 68, "6", "k", 26], ["t", 429, 68, "?", "k", 20]]},
+    {"k": "own", "crop": [-4, 6, 468, 102], "marks": [["t", 33, 68, "1", "k", 26], ["t", 99, 68, "2", "k", 26], ["t", 165, 68, "3", "k", 26], ["t", 231, 68, "4", "k", 26], ["t", 297, 68, "5", "k", 26], ["t", 363, 68, "6", "k", 26], ["t", 429, 68, "7", "b", 34]]}
+   ]
+  }
+ },
+ "pre-1": {
+  "goal": "We find: how many dots. We look and do not count.",
+  "steps": [
+   "Look fast at the dots.",
+   "See 2 and 2. How many dots?",
+   "So there are 4 dots."
+  ],
+  "why": "4 dots make a square shape: 2 and 2.",
+  "say": [
+   "I see 2 and 2.",
+   "That is 4."
+  ],
+  "answer": "There are 4 dots.",
+  "pic": {
+   "fp": "1ly7ydp",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 166, 106]},
+    {"k": "own", "crop": [-4, -4, 166, 106], "marks": [["path", "M22 10h4a12 12 0 0 1 12 12v54a12 12 0 0 1 -12 12h-4a12 12 0 0 1 -12 -12v-54a12 12 0 0 1 12 -12Z", "y"], ["path", "M72 10h4a12 12 0 0 1 12 12v54a12 12 0 0 1 -12 12h-4a12 12 0 0 1 -12 -12v-54a12 12 0 0 1 12 -12Z", "y"], ["t", 130, 49, "?", "k", 26]]},
+    {"k": "own", "crop": [-4, -4, 166, 106], "marks": [["path", "M22 10h4a12 12 0 0 1 12 12v54a12 12 0 0 1 -12 12h-4a12 12 0 0 1 -12 -12v-54a12 12 0 0 1 12 -12Z", "y"], ["path", "M72 10h4a12 12 0 0 1 12 12v54a12 12 0 0 1 -12 12h-4a12 12 0 0 1 -12 -12v-54a12 12 0 0 1 12 -12Z", "y"], ["t", 130, 49, "4", "b", 48]]}
+   ]
+  }
+ },
+ "ido-0": {
+  "goal": "We find: how many fish in all.",
+  "steps": [
+   "Count the small fish. How many?",
+   "There are 4. Count the big fish.",
+   "Now count them all. How many?",
+   "So 4 and 4 make 8."
+  ],
+  "why": "In all means both groups together.",
+  "say": [
+   "4 here. 4 here.",
+   "4 and 4 make 8."
+  ],
+  "answer": "4 and 4 make 8. There are 8 fish in all.",
+  "pic": {
+   "fp": "lqkch",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, 0, 468, 250], "marks": [["t", 66, 113, "1", "k", 26], ["t", 159, 113, "2", "k", 26], ["t", 66, 148, "3", "k", 26], ["t", 173, 148, "?", "k", 20]]},
+    {"k": "own", "crop": [-4, 0, 468, 250], "marks": [["t", 66, 113, "1", "k", 26], ["t", 159, 113, "2", "k", 26], ["t", 66, 148, "3", "k", 26], ["t", 159, 148, "4", "k", 26], ["t", 309, 130, "1", "k", 26], ["t", 380, 130, "2", "k", 26], ["t", 309, 190, "3", "k", 26], ["t", 380, 194, "?", "k", 20]]},
+    {"k": "own", "crop": [-4, 0, 468, 250], "marks": [["t", 66, 113, "1", "k", 26], ["t", 159, 113, "2", "k", 26], ["t", 66, 148, "3", "k", 26], ["t", 159, 148, "4", "k", 26], ["t", 309, 130, "5", "k", 26], ["t", 380, 130, "6", "k", 26], ["t", 309, 190, "7", "k", 26], ["t", 380, 194, "?", "k", 20]]},
+    {"k": "own", "crop": [-4, 0, 468, 250], "marks": [["t", 66, 113, "1", "k", 26], ["t", 159, 113, "2", "k", 26], ["t", 66, 148, "3", "k", 26], ["t", 159, 148, "4", "k", 26], ["t", 309, 130, "5", "k", 26], ["t", 380, 130, "6", "k", 26], ["t", 309, 190, "7", "k", 26], ["t", 380, 193, "8", "b", 34]]}
+   ]
+  }
+ },
+ "ido-1": {
+  "goal": "We find: how many shells in all.",
+  "steps": [
+   "Count the yellow shells. How many?",
+   "There are 2. Count the pink shells.",
+   "Now count them all. How many?",
+   "So 2 and 3 make 5."
+  ],
+  "why": "In all means both groups together.",
+  "say": [
+   "2 here. 3 here.",
+   "2 and 3 make 5."
+  ],
+  "answer": "2 and 3 make 5. There are 5 shells in all.",
+  "pic": {
+   "fp": "18oj3dx",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, 0, 468, 250], "marks": [["t", 78, 170, "1", "k", 26], ["t", 148, 170, "?", "k", 20]]},
+    {"k": "own", "crop": [-4, 0, 468, 250], "marks": [["t", 78, 170, "1", "k", 26], ["t", 148, 170, "2", "k", 26], ["t", 311, 138, "1", "k", 26], ["t", 381, 138, "2", "k", 26], ["t", 346, 200, "?", "k", 20]]},
+    {"k": "own", "crop": [-4, 0, 468, 250], "marks": [["t", 78, 170, "1", "k", 26], ["t", 148, 170, "2", "k", 26], ["t", 311, 138, "3", "k", 26], ["t", 381, 138, "4", "k", 26], ["t", 346, 200, "?", "k", 20]]},
+    {"k": "own", "crop": [-4, 0, 468, 250], "marks": [["t", 78, 170, "1", "k", 26], ["t", 148, 170, "2", "k", 26], ["t", 311, 138, "3", "k", 26], ["t", 381, 138, "4", "k", 26], ["t", 346, 200, "5", "b", 34]]}
+   ]
+  }
+ },
+ "wedo-1": {
+  "goal": "We find: how many flowers in all.",
+  "steps": [
+   "Count the orange flowers. How many?",
+   "There are 2. Count the purple flowers.",
+   "Now count them all. How many?",
+   "So 2 and 4 make 6."
+  ],
+  "why": "In all means both groups together.",
+  "say": [
+   "2 here. 4 here.",
+   "2 and 4 make 6."
+  ],
+  "answer": "2 and 4 make 6. There are 6 flowers in all.",
+  "pic": {
+   "fp": "efe3ac",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -2, 487, 186], "marks": [["paint", "M20 146a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "w", 1], ["t", 40, 146, "1", "k", 28], ["t", 120, 146, "?", "k", 20]]},
+    {"k": "own", "crop": [-4, -2, 487, 186], "marks": [["paint", "M20 146a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "w", 1], ["t", 40, 146, "1", "k", 28], ["paint", "M100 146a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "w", 1], ["t", 120, 146, "2", "k", 28], ["paint", "M180 146a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "w", 1], ["t", 200, 146, "1", "k", 28], ["paint", "M259 146a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "w", 1], ["t", 279, 146, "2", "k", 28], ["paint", "M339 146a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "w", 1], ["t", 359, 146, "3", "k", 28], ["t", 439, 146, "?", "k", 20]]},
+    {"k": "own", "crop": [-4, -2, 487, 186], "marks": [["paint", "M20 146a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "w", 1], ["t", 40, 146, "1", "k", 28], ["paint", "M100 146a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "w", 1], ["t", 120, 146, "2", "k", 28], ["paint", "M180 146a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "w", 1], ["t", 200, 146, "3", "k", 28], ["paint", "M259 146a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "w", 1], ["t", 279, 146, "4", "k", 28], ["paint", "M339 146a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "w", 1], ["t", 359, 146, "5", "k", 28], ["t", 439, 146, "?", "k", 20]]},
+    {"k": "own", "crop": [-4, -2, 487, 186], "marks": [["paint", "M20 146a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "w", 1], ["t", 40, 146, "1", "k", 28], ["paint", "M100 146a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "w", 1], ["t", 120, 146, "2", "k", 28], ["paint", "M180 146a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "w", 1], ["t", 200, 146, "3", "k", 28], ["paint", "M259 146a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "w", 1], ["t", 279, 146, "4", "k", 28], ["paint", "M339 146a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "w", 1], ["t", 359, 146, "5", "k", 28], ["paint", "M419 146a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "w", 1], ["t", 439, 146, "6", "b", 36]]}
+   ]
+  }
+ },
+ "wedo-2": {
+  "goal": "We find: another way to see 2 groups in 6 flowers.",
+  "steps": [
+   "Count the pink flowers. How many?",
+   "There are 3. Count the blue flowers.",
+   "Now count them all. How many?",
+   "So 3 and 3 make 6."
+  ],
+  "why": "In all means both groups together.",
+  "say": [
+   "3 here. 3 here.",
+   "3 and 3 make 6."
+  ],
+  "answer": "3 and 3 make 6. There are 6 flowers in all.",
+  "pic": {
+   "fp": "1rdt0ej",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -2, 487, 186], "marks": [["paint", "M20 146a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "w", 1], ["t", 40, 146, "1", "k", 28], ["paint", "M100 146a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "w", 1], ["t", 120, 146, "2", "k", 28], ["t", 200, 146, "?", "k", 20]]},
+    {"k": "own", "crop": [-4, -2, 487, 186], "marks": [["paint", "M20 146a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "w", 1], ["t", 40, 146, "1", "k", 28], ["paint", "M100 146a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "w", 1], ["t", 120, 146, "2", "k", 28], ["paint", "M180 146a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "w", 1], ["t", 200, 146, "3", "k", 28], ["paint", "M259 146a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "w", 1], ["t", 279, 146, "1", "k", 28], ["paint", "M339 146a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "w", 1], ["t", 359, 146, "2", "k", 28], ["t", 439, 146, "?", "k", 20]]},
+    {"k": "own", "crop": [-4, -2, 487, 186], "marks": [["paint", "M20 146a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "w", 1], ["t", 40, 146, "1", "k", 28], ["paint", "M100 146a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "w", 1], ["t", 120, 146, "2", "k", 28], ["paint", "M180 146a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "w", 1], ["t", 200, 146, "3", "k", 28], ["paint", "M259 146a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "w", 1], ["t", 279, 146, "4", "k", 28], ["paint", "M339 146a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "w", 1], ["t", 359, 146, "5", "k", 28], ["t", 439, 146, "?", "k", 20]]},
+    {"k": "own", "crop": [-4, -2, 487, 186], "marks": [["paint", "M20 146a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "w", 1], ["t", 40, 146, "1", "k", 28], ["paint", "M100 146a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "w", 1], ["t", 120, 146, "2", "k", 28], ["paint", "M180 146a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "w", 1], ["t", 200, 146, "3", "k", 28], ["paint", "M259 146a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "w", 1], ["t", 279, 146, "4", "k", 28], ["paint", "M339 146a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "w", 1], ["t", 359, 146, "5", "k", 28], ["paint", "M419 146a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z", "w", 1], ["t", 439, 146, "6", "b", 36]]}
+   ]
+  },
+  "note": "Other groups are right too, such as 2 and 4 or 1 and 5."
+ },
+ "wedo-3": {
+  "goal": "We find: how many counters in all.",
+  "steps": [
+   "Count the red counters. How many?",
+   "There are 3. Count the yellow counters.",
+   "Now count them all. How many?",
+   "So 3 and 4 make 7."
+  ],
+  "why": "In all means both groups together.",
+  "say": [
+   "3 here. 4 here.",
+   "3 and 4 make 7."
+  ],
+  "answer": "3 and 4 make 7. There are 7 counters in all.",
+  "pic": {
+   "fp": "a8fbam",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 454, 176], "marks": [["t", 66.8, 47, "1", "w", 28], ["t", 104, 84, "2", "w", 28], ["t", 99, 121, "?", "k", 20]]},
+    {"k": "own", "crop": [-4, -4, 454, 176], "marks": [["t", 66.8, 47, "1", "w", 28], ["t", 104, 84, "2", "w", 28], ["t", 141, 121, "3", "w", 28], ["t", 304.8, 47, "1", "k", 28], ["t", 379, 47, "2", "k", 28], ["t", 304.8, 121, "3", "k", 28], ["t", 379, 157, "?", "k", 20]]},
+    {"k": "own", "crop": [-4, -4, 454, 176], "marks": [["t", 66.8, 47, "1", "w", 28], ["t", 104, 84, "2", "w", 28], ["t", 141, 121, "3", "w", 28], ["t", 304.8, 47, "4", "k", 28], ["t", 379, 47, "5", "k", 28], ["t", 304.8, 121, "6", "k", 28], ["t", 379, 157, "?", "k", 20]]},
+    {"k": "own", "crop": [-4, -4, 454, 176], "marks": [["t", 66.8, 47, "1", "w", 28], ["t", 104, 84, "2", "w", 28], ["t", 141, 121, "3", "w", 28], ["t", 304.8, 47, "4", "k", 28], ["t", 379, 47, "5", "k", 28], ["t", 304.8, 121, "6", "k", 28], ["t", 379, 121, "7", "b", 36]]}
+   ]
+  }
+ },
+ "wedo-4": {
+  "goal": "We find: how many fish and starfish in all.",
+  "steps": [
+   "Count the fish. How many?",
+   "There are 5. Count the starfish.",
+   "Now count them all. How many?",
+   "So 5 and 3 make 8."
+  ],
+  "why": "In all means both groups together.",
+  "say": [
+   "5 here. 3 here.",
+   "5 and 3 make 8."
+  ],
+  "answer": "5 and 3 make 8. There are 8 in all.",
+  "pic": {
+   "fp": "1y8jkcw",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, 0, 468, 250], "marks": [["t", 58, 131, "1", "k", 24], ["t", 112, 131, "2", "k", 24], ["t", 166, 131, "3", "k", 24], ["t", 85, 177, "4", "k", 24], ["t", 139, 184, "?", "k", 20]]},
+    {"k": "own", "crop": [-4, 0, 468, 250], "marks": [["t", 58, 131, "1", "k", 24], ["t", 112, 131, "2", "k", 24], ["t", 166, 131, "3", "k", 24], ["t", 85, 177, "4", "k", 24], ["t", 139, 177, "5", "k", 24], ["t", 312, 105, "1", "k", 24], ["t", 377, 105, "2", "k", 24], ["t", 345, 198, "?", "k", 20]]},
+    {"k": "own", "crop": [-4, 0, 468, 250], "marks": [["t", 58, 131, "1", "k", 24], ["t", 112, 131, "2", "k", 24], ["t", 166, 131, "3", "k", 24], ["t", 85, 177, "4", "k", 24], ["t", 139, 177, "5", "k", 24], ["t", 312, 105, "6", "k", 24], ["t", 377, 105, "7", "k", 24], ["t", 345, 198, "?", "k", 20]]},
+    {"k": "own", "crop": [-4, 0, 468, 250], "marks": [["t", 58, 131, "1", "k", 24], ["t", 112, 131, "2", "k", 24], ["t", 166, 131, "3", "k", 24], ["t", 85, 177, "4", "k", 24], ["t", 139, 177, "5", "k", 24], ["t", 312, 105, "6", "k", 24], ["t", 377, 105, "7", "k", 24], ["t", 345, 160, "8", "b", 32]]}
+   ]
+  }
+ },
+ "youdo-0": {
+  "goal": "We find: how many counters in all.",
+  "steps": [
+   "Count the red counters. How many?",
+   "There is 1. Count the yellow counters.",
+   "Now count them all. How many?",
+   "So 1 and 3 make 4. Circle 4."
+  ],
+  "why": "In all means both groups together.",
+  "say": [
+   "1 here. 3 here.",
+   "1 and 3 make 4."
+  ],
+  "answer": "1 and 3 make 4. There are 4 counters in all.",
+  "pic": {
+   "fp": "13go7ah",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -6, 432, 242], "marks": [["t", 77, 85, "?", "k", 17]]},
+    {"k": "own", "crop": [-4, -6, 432, 242], "marks": [["t", 74, 115, "1", "w", 24], ["t", 222, 85, "1", "k", 24], ["t", 252, 115, "2", "k", 24], ["t", 245, 145, "?", "k", 17]]},
+    {"k": "own", "crop": [-4, -6, 432, 242], "marks": [["t", 74, 115, "1", "w", 24], ["t", 222, 85, "2", "k", 24], ["t", 252, 115, "3", "k", 24], ["t", 245, 145, "?", "k", 17]]},
+    {"k": "own", "crop": [-4, -6, 432, 242], "marks": [["t", 74, 115, "1", "w", 24], ["t", 222, 85, "2", "k", 24], ["t", 252, 115, "3", "k", 24], ["t", 282, 145, "4", "b", 32], ["path", "M367 77h42a14 14 0 0 1 14 14v48a14 14 0 0 1 -14 14h-42a14 14 0 0 1 -14 -14v-48a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-1": {
+  "goal": "We find: how many counters in all.",
+  "steps": [
+   "Count the red counters. How many?",
+   "There are 2. Count the yellow counters.",
+   "Now count them all. How many?",
+   "So 2 and 3 make 5. Circle 5."
+  ],
+  "why": "In all means both groups together.",
+  "say": [
+   "2 here. 3 here.",
+   "2 and 3 make 5."
+  ],
+  "answer": "2 and 3 make 5. There are 5 counters in all.",
+  "pic": {
+   "fp": "13go7ah",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -6, 432, 242], "marks": [["t", 44, 85, "1", "w", 24], ["t", 107, 115, "?", "k", 17]]},
+    {"k": "own", "crop": [-4, -6, 432, 242], "marks": [["t", 44, 85, "1", "w", 24], ["t", 104, 145, "2", "w", 24], ["t", 222, 85, "1", "k", 24], ["t", 252, 115, "2", "k", 24], ["t", 245, 145, "?", "k", 17]]},
+    {"k": "own", "crop": [-4, -6, 432, 242], "marks": [["t", 44, 85, "1", "w", 24], ["t", 104, 145, "2", "w", 24], ["t", 222, 85, "3", "k", 24], ["t", 252, 115, "4", "k", 24], ["t", 245, 145, "?", "k", 17]]},
+    {"k": "own", "crop": [-4, -6, 432, 242], "marks": [["t", 44, 85, "1", "w", 24], ["t", 104, 145, "2", "w", 24], ["t", 222, 85, "3", "k", 24], ["t", 252, 115, "4", "k", 24], ["t", 282, 145, "5", "b", 32], ["path", "M367 77h42a14 14 0 0 1 14 14v48a14 14 0 0 1 -14 14h-42a14 14 0 0 1 -14 -14v-48a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-2": {
+  "goal": "We find: how many counters in all.",
+  "steps": [
+   "Count the red counters. How many?",
+   "There are 4. Count the yellow counters.",
+   "Now count them all. How many?",
+   "So 4 and 2 make 6. Circle 6."
+  ],
+  "why": "In all means both groups together.",
+  "say": [
+   "4 here. 2 here.",
+   "4 and 2 make 6."
+  ],
+  "answer": "4 and 2 make 6. There are 6 counters in all.",
+  "pic": {
+   "fp": "13go7ah",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -6, 432, 242], "marks": [["t", 44, 85, "1", "w", 24], ["t", 104, 85, "2", "w", 24], ["t", 44, 145, "3", "w", 24], ["t", 104, 176, "?", "k", 17]]},
+    {"k": "own", "crop": [-4, -6, 432, 242], "marks": [["t", 44, 85, "1", "w", 24], ["t", 104, 85, "2", "w", 24], ["t", 44, 145, "3", "w", 24], ["t", 104, 145, "4", "w", 24], ["t", 222, 85, "1", "k", 24], ["t", 282, 176, "?", "k", 17]]},
+    {"k": "own", "crop": [-4, -6, 432, 242], "marks": [["t", 44, 85, "1", "w", 24], ["t", 104, 85, "2", "w", 24], ["t", 44, 145, "3", "w", 24], ["t", 104, 145, "4", "w", 24], ["t", 222, 85, "5", "k", 24], ["t", 282, 176, "?", "k", 17]]},
+    {"k": "own", "crop": [-4, -6, 432, 242], "marks": [["t", 44, 85, "1", "w", 24], ["t", 104, 85, "2", "w", 24], ["t", 44, 145, "3", "w", 24], ["t", 104, 145, "4", "w", 24], ["t", 222, 85, "5", "k", 24], ["t", 282, 145, "6", "b", 32], ["path", "M367 77h42a14 14 0 0 1 14 14v48a14 14 0 0 1 -14 14h-42a14 14 0 0 1 -14 -14v-48a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "exit-0": {
+  "goal": "We find: how many counters in all.",
+  "steps": [
+   "Count the red counters. How many?",
+   "There are 2. Count the yellow counters.",
+   "Now count them all. How many?",
+   "So 2 and 5 make 7. Circle 7."
+  ],
+  "why": "In all means both groups together.",
+  "say": [
+   "2 here. 5 here.",
+   "2 and 5 make 7."
+  ],
+  "answer": "2 and 5 make 7. There are 7 counters in all.",
+  "pic": {
+   "fp": "1adfg20",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 798, 236], "marks": [["t", 74.3, 49.3, "1", "w", 26], ["t", 153.7, 202.7, "?", "k", 24]]},
+    {"k": "own", "crop": [-4, -4, 798, 236], "marks": [["t", 74.3, 49.3, "1", "w", 26], ["t", 153.7, 128.7, "2", "w", 26], ["t", 332.3, 49.3, "1", "k", 26], ["t", 411.7, 49.3, "2", "k", 26], ["t", 372, 89, "3", "k", 26], ["t", 332.3, 128.7, "4", "k", 26], ["t", 411.7, 202.7, "?", "k", 24]]},
+    {"k": "own", "crop": [-4, -4, 798, 236], "marks": [["t", 74.3, 49.3, "1", "w", 26], ["t", 153.7, 128.7, "2", "w", 26], ["t", 332.3, 49.3, "3", "k", 26], ["t", 411.7, 49.3, "4", "k", 26], ["t", 372, 89, "5", "k", 26], ["t", 332.3, 128.7, "6", "k", 26], ["t", 411.7, 202.7, "?", "k", 24]]},
+    {"k": "own", "crop": [-4, -4, 798, 236], "marks": [["t", 74.3, 49.3, "1", "w", 26], ["t", 153.7, 128.7, "2", "w", 26], ["t", 332.3, 49.3, "3", "k", 26], ["t", 411.7, 49.3, "4", "k", 26], ["t", 372, 89, "5", "k", 26], ["t", 332.3, 128.7, "6", "k", 26], ["t", 411.7, 128.7, "7", "b", 34], ["path", "M632 43h52a14 14 0 0 1 14 14v64a14 14 0 0 1 -14 14h-52a14 14 0 0 1 -14 -14v-64a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-3": {
+  "goal": "We find: how many fish in all.",
+  "steps": [
+   "Count the orange fish. How many?",
+   "There are 4. Count the purple fish.",
+   "Now count them all. How many?",
+   "So 4 and 1 make 5. Circle 5."
+  ],
+  "why": "In all means both groups together.",
+  "say": [
+   "4 here. 1 here.",
+   "4 and 1 make 5."
+  ],
+  "answer": "4 and 1 make 5. There are 5 fish in all.",
+  "pic": {
+   "fp": "189g6vi",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 426, 240], "marks": [["t", 46, 120, "1", "k", 26], ["t", 119, 120, "2", "k", 26], ["t", 46, 176, "3", "k", 26], ["t", 119, 182, "?", "k", 20]]},
+    {"k": "own", "crop": [-4, -4, 426, 240], "marks": [["t", 46, 120, "1", "k", 26], ["t", 119, 120, "2", "k", 26], ["t", 46, 176, "3", "k", 26], ["t", 119, 176, "4", "k", 26], ["t", 239, 155, "?", "k", 20]]},
+    {"k": "own", "crop": [-4, -4, 426, 240], "marks": [["t", 46, 120, "1", "k", 26], ["t", 119, 120, "2", "k", 26], ["t", 46, 176, "3", "k", 26], ["t", 119, 176, "4", "k", 26], ["t", 239, 155, "?", "k", 20]]},
+    {"k": "own", "crop": [-4, -4, 426, 240], "marks": [["t", 46, 120, "1", "k", 26], ["t", 119, 120, "2", "k", 26], ["t", 46, 176, "3", "k", 26], ["t", 119, 176, "4", "k", 26], ["t", 239, 152, "5", "b", 34], ["path", "M361 77h42a14 14 0 0 1 14 14v48a14 14 0 0 1 -14 14h-42a14 14 0 0 1 -14 -14v-48a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "youdo-5": {
+  "goal": "We find: how many flowers in all.",
+  "steps": [
+   "Count the orange flowers. How many?",
+   "There are 3. Count the purple flowers.",
+   "Now count them all. How many?",
+   "So 3 and 5 make 8. Circle 8."
+  ],
+  "why": "In all means both groups together.",
+  "say": [
+   "3 here. 5 here.",
+   "3 and 5 make 8."
+  ],
+  "answer": "3 and 5 make 8. There are 8 flowers in all.",
+  "pic": {
+   "fp": "1t0i8sy",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -4, 529, 250], "marks": [["paint", "M23 126a17 17 0 1 0 34 0a17 17 0 1 0 -34 0Z", "w", 1], ["t", 40, 126, "1", "k", 26], ["paint", "M86 126a17 17 0 1 0 34 0a17 17 0 1 0 -34 0Z", "w", 1], ["t", 103, 126, "2", "k", 26], ["t", 166, 126, "?", "k", 18]]},
+    {"k": "own", "crop": [-4, -4, 529, 250], "marks": [["paint", "M23 126a17 17 0 1 0 34 0a17 17 0 1 0 -34 0Z", "w", 1], ["t", 40, 126, "1", "k", 26], ["paint", "M86 126a17 17 0 1 0 34 0a17 17 0 1 0 -34 0Z", "w", 1], ["t", 103, 126, "2", "k", 26], ["paint", "M149 126a17 17 0 1 0 34 0a17 17 0 1 0 -34 0Z", "w", 1], ["t", 166, 126, "3", "k", 26], ["paint", "M212 126a17 17 0 1 0 34 0a17 17 0 1 0 -34 0Z", "w", 1], ["t", 229, 126, "1", "k", 26], ["paint", "M275 126a17 17 0 1 0 34 0a17 17 0 1 0 -34 0Z", "w", 1], ["t", 292, 126, "2", "k", 26], ["paint", "M338 126a17 17 0 1 0 34 0a17 17 0 1 0 -34 0Z", "w", 1], ["t", 355, 126, "3", "k", 26], ["paint", "M401 126a17 17 0 1 0 34 0a17 17 0 1 0 -34 0Z", "w", 1], ["t", 418, 126, "4", "k", 26], ["t", 481, 126, "?", "k", 18]]},
+    {"k": "own", "crop": [-4, -4, 529, 250], "marks": [["paint", "M23 126a17 17 0 1 0 34 0a17 17 0 1 0 -34 0Z", "w", 1], ["t", 40, 126, "1", "k", 26], ["paint", "M86 126a17 17 0 1 0 34 0a17 17 0 1 0 -34 0Z", "w", 1], ["t", 103, 126, "2", "k", 26], ["paint", "M149 126a17 17 0 1 0 34 0a17 17 0 1 0 -34 0Z", "w", 1], ["t", 166, 126, "3", "k", 26], ["paint", "M212 126a17 17 0 1 0 34 0a17 17 0 1 0 -34 0Z", "w", 1], ["t", 229, 126, "4", "k", 26], ["paint", "M275 126a17 17 0 1 0 34 0a17 17 0 1 0 -34 0Z", "w", 1], ["t", 292, 126, "5", "k", 26], ["paint", "M338 126a17 17 0 1 0 34 0a17 17 0 1 0 -34 0Z", "w", 1], ["t", 355, 126, "6", "k", 26], ["paint", "M401 126a17 17 0 1 0 34 0a17 17 0 1 0 -34 0Z", "w", 1], ["t", 418, 126, "7", "k", 26], ["t", 481, 126, "?", "k", 18]]},
+    {"k": "own", "crop": [-4, -4, 529, 250], "marks": [["paint", "M23 126a17 17 0 1 0 34 0a17 17 0 1 0 -34 0Z", "w", 1], ["t", 40, 126, "1", "k", 26], ["paint", "M86 126a17 17 0 1 0 34 0a17 17 0 1 0 -34 0Z", "w", 1], ["t", 103, 126, "2", "k", 26], ["paint", "M149 126a17 17 0 1 0 34 0a17 17 0 1 0 -34 0Z", "w", 1], ["t", 166, 126, "3", "k", 26], ["paint", "M212 126a17 17 0 1 0 34 0a17 17 0 1 0 -34 0Z", "w", 1], ["t", 229, 126, "4", "k", 26], ["paint", "M275 126a17 17 0 1 0 34 0a17 17 0 1 0 -34 0Z", "w", 1], ["t", 292, 126, "5", "k", 26], ["paint", "M338 126a17 17 0 1 0 34 0a17 17 0 1 0 -34 0Z", "w", 1], ["t", 355, 126, "6", "k", 26], ["paint", "M401 126a17 17 0 1 0 34 0a17 17 0 1 0 -34 0Z", "w", 1], ["t", 418, 126, "7", "k", 26], ["paint", "M464 126a17 17 0 1 0 34 0a17 17 0 1 0 -34 0Z", "w", 1], ["t", 481, 126, "8", "b", 34], ["path", "M327 166h42a14 14 0 0 1 14 14v48a14 14 0 0 1 -14 14h-42a14 14 0 0 1 -14 -14v-48a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ },
+ "wedo-0": {
+  "goal": "We find: how many fish in all.",
+  "steps": [
+   "Look. 3 fish here. 2 fish here.",
+   "Count all the fish. How many?",
+   "So 3 and 2 make 5."
+  ],
+  "why": "In all means both groups together.",
+  "say": [
+   "3 here. 2 here.",
+   "3 and 2 make 5."
+  ],
+  "answer": "3 and 2 make 5. There are 5 fish in all.",
+  "pic": {
+   "fp": "lqkch",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-14, 0, 476, 358], "marks": [["path", "M64 82h90a14 14 0 0 1 14 14v62a14 14 0 0 1 -14 14h-90a14 14 0 0 1 -14 -14v-62a14 14 0 0 1 14 -14Z", "y"], ["path", "M298 108h88a14 14 0 0 1 14 14v12a14 14 0 0 1 -14 14h-88a14 14 0 0 1 -14 -14v-12a14 14 0 0 1 14 -14Z", "y"]]},
+    {"k": "own", "crop": [-14, 0, 476, 358], "marks": [["t", 80, 130, "1", "k", 24], ["t", 142, 130, "2", "k", 24], ["t", 111, 182, "3", "k", 24], ["t", 312, 156, "4", "k", 24], ["t", 374, 162, "?", "k", 18]]},
+    {"k": "own", "crop": [-14, 0, 476, 358], "marks": [["t", 80, 130, "1", "k", 24], ["t", 142, 130, "2", "k", 24], ["t", 111, 182, "3", "k", 24], ["t", 312, 156, "4", "k", 24], ["t", 374, 160, "5", "b", 32], ["fill", 212, 300, 52, 52, "w"], ["t", 238, 326, "5", "b", 44]]}
+   ]
+  }
+ },
+ "youdo-4": {
+  "goal": "We find: how many fish in all when we draw 1 more.",
+  "steps": [
+   "Count the fish. How many?",
+   "There are 5. Draw 1 more fish.",
+   "Now count them all. How many?",
+   "So 5 and 1 make 6. Circle 6."
+  ],
+  "why": "1 more fish joins the 5 fish.",
+  "say": [
+   "5 fish. Draw 1 more.",
+   "5 and 1 make 6."
+  ],
+  "answer": "1 fish is drawn. 5 and 1 make 6.",
+  "pic": {
+   "fp": "18osah1",
+   "first": true,
+   "see": [],
+   "write": [
+    {"k": "own", "crop": [-4, -6, 530, 242], "marks": [["t", 48, 119, "1", "k", 26], ["t", 107, 119, "2", "k", 26], ["t", 166, 119, "3", "k", 26], ["t", 77, 171, "4", "k", 26], ["t", 136, 177, "?", "k", 20]]},
+    {"k": "own", "crop": [-4, -6, 530, 242], "marks": [["t", 48, 119, "1", "k", 26], ["t", 107, 119, "2", "k", 26], ["t", 166, 119, "3", "k", 26], ["t", 77, 171, "4", "k", 26], ["t", 136, 171, "5", "k", 26], ["paint", "M296 123L276 107V139Z", "o", 1], ["paint", "M291 123a27 18 0 1 0 54 0a27 18 0 1 0 -54 0Z", "o", 1], ["path", "M331 118a1 1 0 1 0 2 0a1 1 0 1 0 -2 0Z", "k"]]},
+    {"k": "own", "crop": [-4, -6, 530, 242], "marks": [["paint", "M296 123L276 107V139Z", "o", 1], ["paint", "M291 123a27 18 0 1 0 54 0a27 18 0 1 0 -54 0Z", "o", 1], ["path", "M331 118a1 1 0 1 0 2 0a1 1 0 1 0 -2 0Z", "k"], ["t", 48, 119, "1", "k", 26], ["t", 107, 119, "2", "k", 26], ["t", 166, 119, "3", "k", 26], ["t", 77, 171, "4", "k", 26], ["t", 136, 171, "5", "k", 26], ["t", 318, 166, "?", "k", 20]]},
+    {"k": "own", "crop": [-4, -6, 530, 242], "marks": [["paint", "M296 123L276 107V139Z", "o", 1], ["paint", "M291 123a27 18 0 1 0 54 0a27 18 0 1 0 -54 0Z", "o", 1], ["path", "M331 118a1 1 0 1 0 2 0a1 1 0 1 0 -2 0Z", "k"], ["t", 48, 119, "1", "k", 26], ["t", 107, 119, "2", "k", 26], ["t", 166, 119, "3", "k", 26], ["t", 77, 171, "4", "k", 26], ["t", 136, 171, "5", "k", 26], ["t", 318, 160, "6", "b", 34], ["path", "M461 77h42a14 14 0 0 1 14 14v48a14 14 0 0 1 -14 14h-42a14 14 0 0 1 -14 -14v-48a14 14 0 0 1 14 -14Z", "b"]]}
+   ]
+  }
+ }
+}

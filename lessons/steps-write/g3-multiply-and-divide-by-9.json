@@ -52,7 +52,7 @@
   "goal": "We find: the time 30 minutes after 4:15.",
   "steps": [
    "Start at 4:15.",
-   "30 minutes: the minute hand goes half way round.",
+   "30 minutes: the minute hand goes half way around.",
    "15 + 30 = 45 minutes. The hour is still 4.",
    "So 30 minutes after 4:15 is 4:45."
   ],
@@ -62,7 +62,8 @@
    "15 + 30 = 45 minutes.",
    "The time is 4:45."
   ],
-  "answer": "30 minutes after 4:15 is 4:45."
+  "answer": "30 minutes after 4:15 is 4:45.",
+  "keep": [0, 1, {"k": "gk", "p": [["clk", 4, 15, {"a": [15, 45]}], ["eq", "15 + 30 = {b:45} minutes", 30]]}, {"k": "gk", "p": [["row", ["clk", 4, 15, {"lab": "4:15"}], ["clk", 4, 45, {"lab": "4:45"}], {"gap": 50}], ["eq", "30 minutes after 4:15 is {b:4:45}", 26]]}]
  },
  "pre-0": {
   "goal": "We find: 4 × 10 = ?",
@@ -148,7 +149,7 @@
   "steps": [
    "27 fish. 9 tanks.",
    "Share equally means divide: 27 ÷ 9.",
-   "Deal 1 fish to each tank, round and round.",
+   "Deal 1 fish to each tank, around and around.",
    "All 27 are gone. Each tank has 3.",
    "So there are 3 fish in each tank."
   ],
