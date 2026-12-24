@@ -590,7 +590,7 @@ window.AwsajThings = {"apple":"<svg x=\"7\" y=\"18.9\" width=\"86\" height=\"86\
                max, step, un, lab }], ask }   best { know: [[value, picture, name]], th: [{ p, n, i, why, v }], opts, ans, tf }   lboz { n }
      clock     list { at, rows: [[words, time]], steps }   turn { p: [{ q, back, n }], ask }   unit { what, u, why }   day { when, p, ask }
                clocks { c: [[name, time or null]] }   trips { p: [[name, start, end]] }
-     timeline  hours { v, claim, half }   strip { c: [[picture, 'day' | 'night']] }   line { a, b, tick, pts, hops }
+     timeline, numberline   hours { v, claim, half }   strip { c: [[picture, 'day' | 'night']] }   line { a, b, tick, pts, hops }
      timer     sand { s: [0 to 1], pick }   toast { s, pick }   count { n, what }
      jug, pour, pourfill   glass { g: [levels], ask, pick, cups, fin (own last step: with why, echo, h, show) }   wide { w: [a, b] }   cups { p: [[name, cups]], ask }   best (as above) */
 (function () {
@@ -874,5 +874,5 @@ window.AwsajThings = {"apple":"<svg x=\"7\" y=\"18.9\" width=\"86\" height=\"86\
     def.draw = function (ctx) { const D = ctx.s.dm; if (D && D.task) { if (window.AwsajTry && window.AwsajTry.draw(ctx, (c, d) => { const [q, H] = DRAW[d.Z.s](d.Z); c.v.box.innerHTML = `<svg viewBox="0 0 600 ${Math.round(H)}" xmlns="${NS}" role="img" aria-label="${esc(def.title)}">${q}</svg>`; size(c, 600, Math.round(H)); })) return; if (ctx.s.cm && window.AwsajCount && window.AwsajCount.moving(ctx)) { drawTask(ctx); return; } if (ctx.mode === 'show') { const [q, H] = DRAW[D.Z.s](D.Z); ctx.v.box.innerHTML = `<svg viewBox="0 0 600 ${Math.round(H)}" xmlns="${NS}" role="img" aria-label="${esc(def.title)}">${q}</svg>`; size(ctx, 600, Math.round(H)); return; } delete ctx.s.dm; } return w0.call(this, ctx); };
   }
   window.AwsajTask = { hook, plan, draw: DRAW };
-  ['clock', 'timeline', 'timer', 'jug', 'scale'].forEach(k => hook(TK.defs[k]));
+  ['clock', 'timeline', 'timer', 'jug', 'scale', 'numberline'].forEach(k => hook(TK.defs[k]));
 })();

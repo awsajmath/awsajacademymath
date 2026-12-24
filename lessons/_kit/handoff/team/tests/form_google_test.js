@@ -24,12 +24,13 @@ const GSI = m => `window.google={accounts:{oauth2:{hasGrantedAllScopes:()=>true,
     const p = await ctx.newPage(), errs = []; p.on('pageerror', e => errs.push(e.message)); await p.route('**/__form.html', r => r.fulfill({ contentType: 'text/html; charset=utf-8', body: `<!doctype html><button data-assign-test="${test}">Assign</button><script src="lessons/student/assign.js"></script>` })); await p.goto(B + '__form.html'); await p.waitForFunction(() => window.AwsajAssign);
     await p.click('[data-assign-test]'); await p.waitForSelector('.asg-all', { timeout: 20000 }); await p.waitForTimeout(400); const f = await p.$('[data-go=form]');
     if (!f) { await ctx.close(); return { none: true }; }
-    if (DIR && !mode) await p.screenshot({ path: `${DIR}/panel.png` });
-    await f.click(); await p.waitForSelector('.asg-os, .asg-m .bad', { timeout: 20000 }); await p.waitForTimeout(200); const m = await p.innerText('.asg-m'), wide = await p.evaluate(() => { const c = document.querySelector('.asg-c'); return c.scrollWidth <= c.clientWidth + 1; }), free = !(await p.$('.asg-c button:disabled'));
-    if (DIR) await p.screenshot({ path: `${DIR}/${mode || 'done'}${vp ? '-phone' : ''}.png` });
-    await ctx.close(); return { calls, m, wide, free, errs };
+    if (DIR && !mode && test === 'g5-fractions-b/standard-pre') await p.screenshot({ path: `${DIR}/panel.png` });
+    await f.click(); await p.waitForSelector('.asg-two, .asg-m .bad', { timeout: 20000 }); await p.waitForTimeout(200); const m = await p.innerText('.asg-m'), wide = await p.evaluate(() => { const c = document.querySelector('.asg-c'); return c.scrollWidth <= c.clientWidth + 1; }), free = !(await p.$('.asg-c button:disabled'));
+    if (DIR && test === 'g5-fractions-b/standard-pre') await p.screenshot({ path: `${DIR}/${mode || 'done'}${vp ? '-phone' : ''}.png` });
+    const fast = await p.evaluate(() => { const a = document.querySelector('.asg-two .goo'); return a ? a.href : ''; }); await ctx.close(); return { calls, m, wide, free, errs, fast };
   }
-  const [a, phone, closed, denied, blocked, half, school, other] = await Promise.all([run(''), run('', { width: 390, height: 780 }), run('closed'), run('denied'), run('blocked'), run('half'), run('school'), run('', null, 'g5-fractions-b/standard-post')]);
+  const [a, phone, closed, denied, blocked, half, school, other] = await Promise.all([run(''), run('', { width: 390, height: 780 }), run('closed'), run('denied'), run('blocked'), run('half'), run('school'), run('', null, 'diagnostic/place-value')]);
+  const kinds = await Promise.all(['quiz-g5-standard/w14', 'quiz-path-measurement-g4/w01', 'domain-g5-nf/post', 'rung-measurement-g4/rung-pre', 'strand-measurement/B', 'pk-numbers-1-2-3/standard-pre'].map(async k => [k, await run('', null, k)]));
   const its = a.calls.filter(c => /batchUpdate/.test(c[1])).flatMap(c => c[2].requests).filter(q => q.createItem).map(q => q.createItem), seen = new Map(its.map(i => [i.location.index, i.item])), F = [...seen.values()];
   ok(a.calls.every(c => c[3] === 'Bearer T') && a.calls.filter(c => c[1] === '/v1/forms').length === 1, 'one Form, signed in'); ok(/Fractions B/.test(a.calls[0][2].info.title) && /Version A/.test(a.calls[0][2].info.title), 'title: ' + JSON.stringify(a.calls[0][2]));
   ok(F.length >= 20 && [...seen.keys()].sort((x, y) => x - y).every((k, i) => k === i), 'every place once: ' + F.length); ok(/^1a?\. /.test(seen.get(0).title) && /^17[a-z]?\. /.test(seen.get(F.length - 1).title), 'numbers as on paper: ' + seen.get(F.length - 1).title);
@@ -39,6 +40,8 @@ const GSI = m => `window.google={accounts:{oauth2:{hasGrantedAllScopes:()=>true,
   ok(a.calls.some(c => /setPublishSettings/.test(c[1]) && c[2].publishSettings.publishState.isAcceptingResponses) && a.calls.some(c => /F1\/permissions/.test(c[1]) && c[2].view === 'published'), 'published and open to students');
   ok(/Your Form is ready/.test(a.m) && a.free && a.wide && phone.wide, 'ready: ' + a.m); ok(/window was closed/.test(closed.m) && closed.free && !closed.calls.length, 'closed: ' + closed.m); ok(/choose Allow/.test(denied.m) && !denied.calls.length, 'denied: ' + denied.m);
   ok(/school account/.test(blocked.m) && blocked.calls.length === 1, 'blocked: ' + blocked.m); ok(/could not make/.test(half.m) && half.calls.some(c => c[0] === 'PATCH' && c[2].trashed), 'half a Form goes in the bin'); ok(/Your Form is ready/.test(school.m), 'a school that keeps Forms to itself');
-  ok(other.none, 'only the one assessment has it'); ok(![a, phone, closed, denied, blocked, half, school].flatMap(x => x.errs).length, 'script errors');
+  ok(other.none, 'no question list, no Form');
+  for (const [k, r] of kinds) { const I = r.none ? [] : r.calls.filter(c => /batchUpdate/.test(c[1])).flatMap(c => c[2].requests).filter(q => q.createItem).map(q => q.createItem.item); ok(I.length > 1 && /Your Form is ready/.test(r.m) && !r.errs.length && I.every(i => i.questionItem.question.grading.correctAnswers.answers.length && !/\n/.test(i.title)) && I.some(i => i.questionItem.image), k + ': ' + I.length + ' boxes ' + (r.m || 'no choice')); }
+  const share = new URL(a.fast).searchParams; ok(/docs\.google\.com\/forms\/.*viewform$/.test(share.get('url')) && /Fractions B/.test(share.get('title')) && /Fast/.test(a.m) && /Grade importing/.test(a.m) && /All students/.test(a.m), 'fast and with grades: ' + a.fast); ok(![a, phone, closed, denied, blocked, half, school].flatMap(x => x.errs).length, 'script errors');
   console.log(`form_google_test: ${pass} passed, ${fail} failed · ${F.length} boxes`); await b.close(); process.exit(fail ? 1 : 0);
 })();
