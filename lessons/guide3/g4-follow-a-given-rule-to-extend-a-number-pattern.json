@@ -216,6 +216,51 @@
     "right": "1: 15, 21, 27, 33 · 2: Subtract 4. 34",
     "mistake": "Adds 5, not 6, after the first jump."
    }
+  },
+  {
+   "n": 25,
+   "say": "Start at 8. Add 4 each time.",
+   "ask": "What is 12 + 4?",
+   "look_for": {
+    "right": "16, 20, 24",
+    "mistake": "Adds 8 each time."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Start at 90. Subtract 10 each time.",
+   "ask": "What is 80 − 10?",
+   "look_for": {
+    "right": "70, 60, 50",
+    "mistake": "Adds 10 and goes up."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Find how the numbers change.",
+   "ask": "How do we get from 35 to 31?",
+   "look_for": {
+    "right": "Subtract 4. 19, 15",
+    "mistake": "Says add 4: reads the pattern backwards."
+   }
+  },
+  {
+   "n": 28,
+   "say": "Start at 1. Multiply by 3 each time.",
+   "ask": "What is 3 × 3?",
+   "look_for": {
+    "right": "9, 27, 81",
+    "mistake": "Writes 6, 9, 12: adds 3 each time."
+   }
+  },
+  {
+   "n": 29,
+   "say": "Omar saves QR 6 more each week.",
+   "ask": "What comes after 36?",
+   "look_for": {
+    "right": "No: 6, 12, 18, 24, 30, 36, 42. It jumps past 40.",
+    "mistake": "Says yes: thinks every even number is in the pattern."
+   }
   }
  ]
 }

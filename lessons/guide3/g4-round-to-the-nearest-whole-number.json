@@ -216,6 +216,51 @@
     "right": "1: 6; 7 · 2: 5; 5.5",
     "mistake": "Writes 6 for 6.85: cuts off the decimal."
    }
+  },
+  {
+   "n": 25,
+   "say": "6.3 is between 6 and 7.",
+   "ask": "What number is halfway?",
+   "look_for": {
+    "right": "6",
+    "mistake": "Writes 7: always rounds up."
+   }
+  },
+  {
+   "n": 26,
+   "say": "21.7 is between 21 and 22.",
+   "ask": "Is 21.7 before or after halfway?",
+   "look_for": {
+    "right": "22",
+    "mistake": "Writes 21: drops the 7."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Look at the tenths digit each time.",
+   "ask": "Does 5.5 round to 5 or 6?",
+   "look_for": {
+    "right": "a) 4.5, c) 4.9 and d) 5.09",
+    "mistake": "Circles 5.5: halfway goes up to 6."
+   }
+  },
+  {
+   "n": 28,
+   "say": "QR 24.50 is exactly halfway.",
+   "ask": "Which way does halfway round?",
+   "look_for": {
+    "right": "QR 25",
+    "mistake": "Writes QR 24: rounds halfway down."
+   }
+  },
+  {
+   "n": 29,
+   "say": "Sara says 7.48 rounds to 8.",
+   "ask": "Is 7.48 more or less than 7.5?",
+   "look_for": {
+    "right": "False. It is closer to 7.",
+    "mistake": "Says True: rounds 7.48 to 7.5, then to 8."
+   }
   }
  ]
 }

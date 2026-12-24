@@ -216,6 +216,51 @@
     "right": "1: 17 · 2: 18 (360 × 18 = 6,480)",
     "mistake": "Item 2: writes 16: thinks a bigger total needs a smaller divisor."
    }
+  },
+  {
+   "n": 25,
+   "say": "Use the multiples of 11.",
+   "ask": "How many 11s in 35?",
+   "look_for": {
+    "right": "32",
+    "mistake": "Writes 3 and stops: does not bring down the 2."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Use the multiples of 12.",
+   "ask": "How many 12s in 50?",
+   "look_for": {
+    "right": "42",
+    "mistake": "Writes 24: swaps the digits."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Use the multiples of 24.",
+   "ask": "How many 24s in 86?",
+   "look_for": {
+    "right": "36",
+    "mistake": "Forgets to subtract 72 before the next digit."
+   }
+  },
+  {
+   "n": 28,
+   "say": "672 riyals is shared by 28 shirts.",
+   "ask": "How many 28s in 67?",
+   "look_for": {
+    "right": "QR 24",
+    "mistake": "Multiplies 672 by 28."
+   }
+  },
+  {
+   "n": 29,
+   "say": "This number has 4 digits.",
+   "ask": "How many 17s in 39?",
+   "look_for": {
+    "right": "234 people",
+    "mistake": "Forgets to bring down the last digit and writes 23."
+   }
   }
  ]
 }

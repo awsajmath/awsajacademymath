@@ -18,7 +18,7 @@ const pagesOf = async d => (fs.readFileSync(await d.path(), 'latin1').match(/\/T
     const p = await page('index.html'); await p.waitForTimeout(2500);
     await p.evaluate(() => [...document.querySelectorAll('button,a')].find(e => /^5\s*Grade 5/.test(e.innerText.trim())).click());
     const B = p.locator(`[data-assign-lesson*="${S}"]`).first(); await B.waitFor({ timeout: 15000 });
-    ok(await p.locator('[data-assign-lesson]').count() === 1, 'only the sample lesson has Assign');
+    const cnt = await p.evaluate(() => [document.querySelectorAll('[data-assign-lesson]').length, document.querySelectorAll('.ll-g-practice .ll-b:first-child').length]); ok(cnt[0] > 5 && cnt[0] === cnt[1], 'every lesson row has Assign: ' + cnt);
     await p.evaluate(S => { const e = document.querySelector(`[data-assign-lesson*="${S}"]`); window.scrollBy(0, e.getBoundingClientRect().top - 140); }, S); await p.waitForTimeout(300);
     const row = await B.evaluate(e => { const g = e.parentElement, r = g.getBoundingClientRect(), x = e.getBoundingClientRect(); return { names: [...g.children].map(c => c.innerText.trim()), inside: x.right <= r.right + 1 && g.scrollWidth <= g.clientWidth + 1 }; });
     ok(row.names.join() === 'Print,HW,Extra,Mastery,Assign' && row.inside, 'the row fits: ' + JSON.stringify(row)); await shot(p, 'row');
@@ -34,7 +34,7 @@ const pagesOf = async d => (fs.readFileSync(await d.path(), 'latin1').match(/\/T
     ok(await p.locator('[data-go=seesaw]').isDisabled() && !(await p.getAttribute('[data-go=google]', 'href')), 'nothing ticked: nothing to send');
     await p.keyboard.press('Escape'); ok(!(await p.$('.asg')) && await B.evaluate(e => e === document.activeElement), 'Escape closes, back to the button');
     // the assessment
-    const T = p.locator('[data-assign-test]').first(); await T.scrollIntoViewIfNeeded(); await shot(p, 'test-row'); await T.click(); await p.waitForSelector('.asg-all');
+    const T = p.locator('[data-assign-test="g5-fractions-b/standard-pre"]').first(); await T.scrollIntoViewIfNeeded(); await shot(p, 'test-row'); await T.click(); await p.waitForSelector('.asg-all');
     ok(/17 questions/.test(await p.innerText('.asg-all')) && /\?t=g5-fractions-b\/standard-pre$/.test(await p.getAttribute('[data-go=page]', 'href')), 'assessment panel'); await shot(p, 'test-panel');
     await p.close();
   }
@@ -57,6 +57,11 @@ const pagesOf = async d => (fs.readFileSync(await d.path(), 'latin1').match(/\/T
     await p.waitForSelector('#done:not([hidden])'); await shot(p, 'done'); await p.click('#close'); await p.close();
   }
   async function others() {
+    {   // a weekly quiz's page is only in its folder's packed file on the site: still one card for each question. A paper in frames: whole pages
+      const p = await ctx.newPage(); await p.route(/tests\/quiz-[^/]+\/[^/]+\.(html|json)$/, r => r.fulfill({ status: 404, body: '' })); await p.goto(BASE + 'lessons/student/'); await p.waitForFunction(() => window.AwsajParts);
+      const q = await p.evaluate(async () => { const o = []; for (const t of ['quiz-g5-standard/w13', 'diagnostic/place-value']) { const x = await window.AwsajParts.load({ t }); o.push(x.title, x.items.length, !!x.items[0].whole); } return o.join('|'); });
+      ok(q === 'Week 3 quiz: Fractions and decimals|5|false|Assessment|9|true', 'packed quiz, framed paper: ' + q); await p.close();
+    }
     for (const [q, m] of [[`?l=${S}`, /not complete/], ['?t=g5-fractions-b/standard-pre-key', /not complete/], ['?l=../../x&p=exit', /not complete/]]) { const p = await page('lessons/student/' + q); await p.waitForTimeout(300); ok(m.test(await p.innerText('#msg')), 'a wrong link says so: ' + q); await p.close(); }
     const p = await page(`lessons/student/?l=${S}&p=mastery,hw`, { width: 390, height: 780 }); await p.waitForFunction(() => window.__ready, null, { timeout: 30000 });
     ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth && document.querySelector('#card').getBoundingClientRect().width > 300), 'a phone: it fits'); await shot(p, 'phone');

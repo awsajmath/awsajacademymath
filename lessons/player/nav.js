@@ -292,7 +292,7 @@
       h += row('mats', 'list', 'Materials list', 'What to get ready: manipulatives and how many', '', null);
     }
     const n = PPARTS.filter(([k]) => pick[k] && canPart(k)).length;
-    h += `<button class="pp-go" data-go="1" ${n ? '' : 'disabled'}>${LU('printer')} Print what is ticked<small>${n ? 'Opens in a new tab: print or save as PDF there' : 'Tick at least one row'}</small></button>`;
+    h += `<button class="pp-go" data-go="1" ${n ? '' : 'disabled'}>${LU('printer')} Print what is ticked<small>${n ? (POP ? 'See the pages, then print or save as PDF' : 'Opens in a new tab: print or save as PDF there') : 'Tick at least one row'}</small></button>`;
     h += `<div class="pp-more">Open the PDF: ${open(L.sheet, 'Student sheet')}${extraUrl ? ' · ' + open(extraUrl, 'Extra Practice') : ''}</div>`;
     // the warm-up and exit ticket as papers of their own (partbar.js finds them); the lesson's own are in the Student sheet's Parts
     if (L.warmPaper || L.exitPaper) h += `<div class="pp-more">On their own: ${[open(L.warmPaper, 'Quick facts warm-up'), open(L.exitPaper, 'Exit ticket')].filter(Boolean).join(' · ')}</div>`;
@@ -312,7 +312,7 @@
   printBox.addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;
     /* teacher wording presets */ if (b.dataset.twpre) { twPreset(b.dataset.twpre); return renderPrint(); }
-    if (b.dataset.x) return closeAll();
+    if (b.dataset.x) return POP ? POP.close() : closeAll();
     if (b.dataset.shortgo) { closeAll(); return window.AwsajShort.print(b.dataset.shortgo); }
     if (b.dataset.shortset) { closeAll(); return window.AwsajShort.open(); }
     if (b.dataset.build) { closeAll(); return window.AwsajRegen && window.AwsajRegen.xpBuilder(); }
@@ -323,6 +323,27 @@
     const a = b.dataset.a; closeAll();
     if (a === 'marked') $('printBtn').click();
   });
+
+  /* ---------- the Print menu on its own, on the site's own page (?printpop=1, home/printpop.js; Tim 24 Dec) ----------
+     A lesson row's Print opens this lesson in a frame over the lessons page: only the Print menu shows, and the document
+     to print opens in the same frame, with a Back button. POP is the site page's side of it. */
+  const POP = /[?&]printpop=1/.test(location.search) && window.parent !== window ? (() => { try { return window.parent.AwsajPrintPop || null; } catch (e) { return null; } })() : null;
+  const popDoc = on => { const d = $('ppDoc'); if (d) d.remove(); if (POP) POP.doc(!!on); };
+  if (POP) {
+    document.documentElement.classList.add('printpop');
+    POP.back = () => popDoc(false);
+    const tabOpen = window.open.bind(window);
+    // an iPad or iPhone prints the whole page and not the frame, so there the document keeps its own tab
+    const ios = /iPad|iPhone/.test(navigator.userAgent) || (/Mac/.test(navigator.platform) && navigator.maxTouchPoints > 1);
+    window.open = function (u, ...a) {               // every print document (here, regenbtns.js, short.js) starts as an empty new tab
+      if (u || ios) return tabOpen(u, ...a);
+      popDoc(true);
+      const f = document.createElement('iframe'); f.id = 'ppDoc'; f.title = 'The pages to print'; document.body.appendChild(f);
+      const w = f.contentWindow; w.close = () => popDoc(false);
+      f.addEventListener('load', () => w.addEventListener('keydown', POP.key, true));   // after the pages are written: writing them clears the window's listeners
+      return w;
+    };
+  }
 
   /* ---------- one document from the ticked parts ---------- */
   const lessonBase = () => new URL('.', location.href).href;
@@ -885,7 +906,7 @@ ${body || '<p class="none">No teacher wording for this part yet.</p>'}`;
   }
 
   /* ---------- open / close, where am I ---------- */
-  function closeAll() { tocBox.classList.remove('open'); printBox.classList.remove('open'); $('navToc').classList.remove('on'); $('navPrint').classList.remove('on'); }
+  function closeAll() { if (POP) return; tocBox.classList.remove('open'); printBox.classList.remove('open'); $('navToc').classList.remove('on'); $('navPrint').classList.remove('on'); }
   function toggle(which) {
     // the new layout (A+, aplus.js) has Contents as a tab of its side deck
     if (which === 'toc' && window.AwsajAplus && window.AwsajAplus.ready) { closeAll(); window.AwsajAplus.activate('contents'); return; }
@@ -911,6 +932,7 @@ ${body || '<p class="none">No teacher wording for this part yet.</p>'}`;
   window.addEventListener('keydown', e => {
     const t = e.target; if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
     if ($('fbm') && $('fbm').classList.contains('open')) return;
+    if (POP) return;                                 // home/printpop.js has the Escape key
     if (e.key === 'Escape' && (tocBox.classList.contains('open') || printBox.classList.contains('open'))) { e.stopImmediatePropagation(); e.preventDefault(); closeAll(); return; }
     if (e.ctrlKey || e.metaKey || e.altKey) return;
     if (e.key === 'c' || e.key === 'C') { e.preventDefault(); e.stopImmediatePropagation(); toggle('toc'); }
@@ -934,7 +956,7 @@ ${body || '<p class="none">No teacher wording for this part yet.</p>'}`;
   const n = nav(); if (n && n.fit) n.fit(); else window.dispatchEvent(new Event('resize'));
 
   // lessons/<slug>/#print (the site's READY popup: 🖨 Print) opens the print checklist
-  if (/(^#|&)print\b/.test(location.hash)) setTimeout(() => toggle('print'), 400);
+  if (/(^#|&)print\b/.test(location.hash)) setTimeout(() => { toggle('print'); if (POP) POP.ready(); }, 400);
   // lessons/<slug>/#extra (the site's Extra Practice link) opens the lesson at its first Extra Practice slide, in the presentation
   if (/(^#|&)extra\b/.test(location.hash)) setTimeout(() => { const n = nav(); if (XP0 >= 0 && n) n.go(XP0, -1); else if (extraUrl) location.replace(extraUrl); }, 300);
   // the Extra Practice page's own problems (extra.html) for the builder's "also add" (regenbtns.js): scoped CSS + pages

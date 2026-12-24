@@ -216,6 +216,51 @@
     "right": "1: 9/15 < 10/15 , so 3/5 < 2/3 · 2: True (for example 3/5 > 2/5 )",
     "mistake": "Writing 3/5 > 2/3 because 3 > 2."
    }
+  },
+  {
+   "n": 25,
+   "say": "Change thirds to ninths first.",
+   "ask": "1 third is how many ninths?",
+   "look_for": {
+    "right": "3/9 < 4/9, so 1/3 < 4/9",
+    "mistake": "Compares 1 and 4 before the parts are the same size."
+   }
+  },
+  {
+   "n": 26,
+   "say": "Change fifths to tenths first.",
+   "ask": "4 fifths is how many tenths?",
+   "look_for": {
+    "right": "8/10 > 7/10, so 4/5 > 7/10",
+    "mistake": "Says 7/10 is greater because 7 is more than 4."
+   }
+  },
+  {
+   "n": 27,
+   "say": "Change both fractions to eighteenths.",
+   "ask": "What times 6 makes 18?",
+   "look_for": {
+    "right": "15/18 > 14/18, so 5/6 > 7/9",
+    "mistake": "Changes only the denominators and keeps 5 and 7."
+   }
+  },
+  {
+   "n": 28,
+   "say": "Change 1 half to twelfths.",
+   "ask": "1 half is how many twelfths?",
+   "look_for": {
+    "right": "5/12, 1/2, 7/12",
+    "mistake": "Puts 1/2 first because 1 is the smallest numerator."
+   }
+  },
+  {
+   "n": 29,
+   "say": "Change both distances to twentieths.",
+   "ask": "3 fourths is how many twentieths?",
+   "look_for": {
+    "right": "15/20 < 16/20. Ali runs farther.",
+    "mistake": "Says Noor: fourths are bigger parts, so thinks 3/4 is more."
+   }
   }
  ]
 }

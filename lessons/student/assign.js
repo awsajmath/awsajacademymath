@@ -2,15 +2,15 @@
    PDF to add to an activity: Seesaw has no way in for a website) or Google Classroom (its share link, with the student page).
    Any [data-assign-lesson="lessons/<slug>/"], [data-assign-test="<folder>/<form>"] or [data-assign-nf="G3.L1"] (Number Fluency,
    steps 1 to 3 in assign-nf.js) button opens the panel. The rows ask
-   AwsajAssign.on(key) before they draw the button: ON lists what has it, so it can start with a sample; '*' = everything. */
+   AwsajAssign.on(key) before they draw the button: ON lists what has it: a key = that one, '*' = everything. */
 (function () {
   'use strict';
   if (window.AwsajAssign) return;
-  const ON = ['g5-multiply-fractions-by-integers', 'g5-fractions-b/standard-pre', 'g5-fractions-b/standard-post'];
+  const ON = ['*'];   // every lesson and assessment (Tim, 24 Dec)
   const HERE = document.currentScript.src.replace(/assign\.js.*$/, ''), ROOT = new URL('../../', HERE).href, SEESAW = 'https://app.seesaw.me/', MAX = 20;
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const css = document.createElement('link'); css.rel = 'stylesheet'; css.href = HERE + 'assign.css'; document.head.append(css);
-  const on = k => ON.includes('*') || ON.includes(k), testOf = u => ((/lessons\/tests\/([a-z0-9-]+\/[A-Za-z0-9-]+)\.(?:pdf|html)$/.exec(String(u || '')) || [])[1] || '');
+  const on = k => ON.includes('*') || ON.includes(k), testOf = u => ((/lessons\/tests\/((?!skills-tracker)[a-z0-9-]+\/[A-Za-z0-9-]+)\.(?:pdf|html)$/.exec(String(u || '')) || [])[1] || '');
   const get = (u, d) => fetch(ROOT + u).then(r => (r.ok ? (/json$/.test(u) ? r.json() : r.text()) : d)).catch(() => d);
   const need = (f, g) => (window[g] ? Promise.resolve(window[g]) : new Promise((ok, no) => { const s = document.createElement('script'); s.src = HERE + f; s.onload = () => ok(window[g]); s.onerror = () => no(new Error('load')); document.head.append(s); })), engine = () => need('parts.js', 'AwsajParts');
   let box, from, job, KEEP = 'awsajAssign:parts';
@@ -46,7 +46,7 @@
     if (!parts.some(p => ticked.includes(p[0]))) ticked = ['youdo', 'exit'];
     if (title) box.querySelector('#asgT').textContent = 'Assign · ' + title;
     const c = box.querySelector('.asg-c');
-    c.innerHTML = (nf ? '<div class="asg-nf"></div>' : test ? `<div class="asg-s">${n(1)}<b>What students get</b></div><div class="asg-all"><b>The whole assessment</b><small>${plural(set.items.length, 'question')}. No answers, no Show me.</small></div>`
+    c.innerHTML = (nf ? '<div class="asg-nf"></div>' : test ? `<div class="asg-s">${n(1)}<b>What students get</b></div><div class="asg-all"><b>The whole assessment</b><small>${plural(set.items.length, set.items[0].whole ? 'page' : 'question')}. No answers, no Show me.</small></div>`
       : `<div class="asg-s">${n(1)}<b>Choose the parts</b><span class="asg-k" role="status"></span></div><div class="asg-g">${parts.map(p => `<label><input type="checkbox" value="${p[0]}"${ticked.includes(p[0]) ? ' checked' : ''}><i aria-hidden="true"></i><span><b>${p[1]}</b><small>${p[2]}</small></span></label>`).join('')}</div>`) +
       `<div class="asg-s">${n(nf ? 4 : 2)}<b>Choose where</b></div><div class="asg-g"><button type="button" class="asg-go see" data-go="seesaw"><b>Seesaw</b><small>Saves one PDF, then opens Seesaw</small></button><a class="asg-go goo" data-go="google" target="_blank" rel="noreferrer"><b>Google Classroom</b><small>Opens a new post with the link in it</small></a></div>` +
       `<div class="asg-l"><a data-go="page" target="_blank" rel="noreferrer">See the student page</a><button type="button" data-go="copy">Copy the student link</button><button type="button" data-go="pdf">Get the PDF</button>${nf ? '<button type="button" data-go="key">Get the answer key</button>' : ''}</div><div class="asg-m" role="status"></div>`;

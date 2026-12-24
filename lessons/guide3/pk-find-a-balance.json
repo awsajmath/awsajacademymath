@@ -17,5 +17,10 @@
   {"n": 15, "say": "Now try this one on your own.", "ask": "How many cubes?", "look_for": {"right": "4", "mistake": "Guesses without looking at the picture."}},
   {"n": 16, "say": "Now try this one on your own.", "ask": "What is the answer?", "look_for": {"right": "the ball (it needs more cubes)", "mistake": "Guesses without looking at the picture."}},
   {"n": 17, "say": "Let's check our answers.", "ask": "Which object is heavier?", "look_for": {"right": "1: 2 · 2: the bottom scale (level) · 3: 4 · 4: the ball", "mistake": "Circles the apple: thinks fewer cubes means heavier."}},
-  {"n": 18, "say": "Count the cubes on the scale.", "ask": "How many cubes?", "look_for": {"right": "3: The mass of the plum is 3 cubes.", "mistake": "Circles 2 or 4: touches a cube twice or misses one."}}
+  {"n": 18, "say": "Count the cubes on the scale.", "ask": "How many cubes?", "look_for": {"right": "3: The mass of the plum is 3 cubes.", "mistake": "Circles 2 or 4: touches a cube twice or misses one."}},
+  {"n": 19, "say": "Touch each cube. Count.", "ask": "How many cubes?", "look_for": {"right": "3", "mistake": "Counts 1 cube two times."}},
+  {"n": 20, "say": "Look for the level scale.", "ask": "Which scale is level?", "look_for": {"right": "The top scale", "mistake": "Circles the scale that tips."}},
+  {"n": 21, "say": "Touch each cube. Count.", "ask": "How many cubes?", "look_for": {"right": "5", "mistake": "Misses a cube and says 4."}},
+  {"n": 22, "say": "Look for the level scale.", "ask": "Which scale is level?", "look_for": {"right": "The bottom scale", "mistake": "Circles the scale with more cubes."}},
+  {"n": 23, "say": "Look at the cubes for each object.", "ask": "Which one needs fewer cubes?", "look_for": {"right": "The ball", "mistake": "Circles the teddy: it needs more cubes, so it is heavier."}}
  ]}
