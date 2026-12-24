@@ -1010,7 +1010,7 @@
       !texts.some(t => { const cx = t.left + t.width / 2, cy = t.top + t.height / 2; return cx > r.left && cx < r.right && cy > r.top && cy < r.bottom; }));
     if (empty.length > 30) return [];          // a grid to shade or draw on, not answer boxes
     // reading order: rows top to bottom, each row left to right
-    empty.sort((a, b) => Math.abs(a.r.top - b.r.top) > Math.min(a.r.height, b.r.height) / 2 ? a.r.top - b.r.top : a.r.left - b.r.left);
+    empty.sort((a, b) => Math.abs(a.r.top - b.r.top) > Math.min(a.r.height, b.r.height) * 0.55 ? a.r.top - b.r.top : a.r.left - b.r.left);
     return empty.map(e => e.c);
   }
   // the words printed right before and after an answer space on its line ("100 = [ ] tens": "100 =" and "tens")
@@ -1209,6 +1209,7 @@
   function solve(prob, ans, sheet) {
     if (cache.has(prob)) return cache.get(prob);
     const S = slotsOf(prob, sheet), vals = new Map();
+    S.cells = S.cells.filter(c => c.getAttribute('opacity') !== '0');      // an unseen box only says "no boxes on this drawing"
     const seen = nums(textOf(prob));
     const pre = b => b.getAttribute && b.getAttribute('data-an');
     [...S.boxes, ...S.cells].forEach(b => { if (pre(b)) vals.set(b, pre(b)); });      // the builder wrote the answer on the space
@@ -1276,6 +1277,11 @@
     });
     const ch = choicesOf(prob, sheet, ans);
     const r = { vals, boxes: S.boxes, cells: S.cells, choices: ch.all, right: ch.right, ans: ans || '' };
+    // a number below 0 keeps its sign ("5 − 8 = [ ]", answer −3): only when the answer's numbers are the spaces' numbers, one by one
+    const fa = flat(noParen(ans || '')), sg = [...fa.matchAll(/(^|[\s,;=])(-?)(\d[\d,]*(?:\.\d+)?)/g)], sl = [...S.boxes, ...S.cells];
+    const one = sg.length === 1;
+    if (sg.some(m => m[2]) && (one || sg.length === sl.length) && nums(fa).length === sg.length && sl.length && sl.every((b, i) => (vals.get(b) || (one ? sg[0][3] : '')) === sg[one ? 0 : i][3].replace(/,$/, '')))
+      sl.forEach((b, i) => { if ((vals.get(b) || (sl.length === 1 && /^-\d[\d,.]*$/.test(fa))) && sg[one ? 0 : i][2] && (b instanceof SVGElement || !/-$/.test(flat(around(b).before)))) vals.set(b, '\u2212' + (vals.get(b) || fa.slice(1))); });
     cache.set(prob, r); return r;
   }
   // ----- choices: the sheet's choice boxes; on the slides, the words of a "Circle ..." problem's frame -----
@@ -1562,8 +1568,32 @@
     if (S.line && S.kind === 'slide') return !S.line.hidden;
     return S.root.getAttribute('data-mg-rev') === '1';
   }
-  // one warm-up box (warmans.js): its answer in its own spaces, or a ring round the right choice card. True when it shows there.
-  // Only when the spaces (or the cards) hold the whole answer: "QR 5 and 50 dh" is not 5, "3 eighths" is not 3 (the line says it)
+  // the spaces of one fraction or mixed number ("5 eighths − 2 eighths = [ ]": 3 eighths; "19/15 = [ ] [ ]/15": 1 and 4). True when all are filled
+  const PARTS = ['', '', 'hal(?:f|ves)', 'thirds?', '(?:fourth|quarter)s?', 'fifths?', 'sixths?', 'sevenths?', 'eighths?', 'ninths?', 'tenths?', '', 'twelfths?'];
+  function wholeFrac(all, main) {
+    main = main.replace(/[\u00bc-\u00be\u2150-\u215e]/g, c => ' ' + c.normalize('NFKD').replace('\u2044', '/')).replace(/\s+/g, ' ').trim();      // 1⅞
+    const m = main.match(/^((?:(\d+) )?(\d+)\s?\/\s?(\d+))(?: = .*)?$/), w = !m && main.match(/^(\d+) ([a-z]+)(?: = .*)?$/i), wd = w ? PARTS.findIndex(x => x && new RegExp('^' + x + '$', 'i').test(w[2])) : -1;
+    if (!m && !(w && wd > 0) || !all.length || all.some(s => s.hasAttribute('data-an'))) return false;
+    const say = m ? m[1] : w[1] + ' ' + w[2], whole = m ? m[2] : undefined, top = m ? m[3] : w[1], low = m ? m[4] : String(wd);
+    const line = all.filter(s => !(s instanceof SVGElement)), pic = all.filter(s => s instanceof SVGElement), put = [];
+    if (line.length > 1) return false;
+    if (line.length) {
+      const b = line[0], { before, after } = around(b);
+      if (b.closest('.sfrac') || /[\d/]$/.test(flat(before)) || /[a-z\d/]/i.test(flat(after))) return false;
+      put.push([b, say]);
+    }
+    if (pic.length) {
+      const svg = pic[0].closest('svg'); if (pic.some(c => c.closest('svg') !== svg)) return false;
+      const R = pic.map(c => ({ c, r: c.getBoundingClientRect() })).sort((a, b) => a.r.left + a.r.width / 2 - b.r.left - b.r.width / 2), txt = [...svg.querySelectorAll('text')].map(t => t.textContent.trim());
+      if (whole) { const first = R.shift(); if (R.some(x => x.r.left < first.r.right - 2)) return false; put.push([first.c, whole]); }
+      R.sort((a, b) => a.r.top - b.r.top);
+      if (R.length === 2 && Math.abs(R[0].r.left + R[0].r.width / 2 - R[1].r.left - R[1].r.width / 2) < 6) put.push([R[0].c, top], [R[1].c, low]);
+      else if (R.length === 1 && txt.includes(low)) { const d = [...svg.querySelectorAll('text')].find(t => t.textContent.trim() === low && t.getBoundingClientRect().top > R[0].r.top + 4 && Math.abs(t.getBoundingClientRect().left + t.getBoundingClientRect().width / 2 - R[0].r.left - R[0].r.width / 2) < R[0].r.width / 2); if (!d) return false; put.push([R[0].c, top]); }
+      else return false;
+    }
+    put.forEach(([s, v]) => { showSlot(s, v, true); s.setAttribute('data-mg-rev', '1'); });
+    return true;
+  }
   function cellShow(p) {
     const a = probAns({ kind: 'slide' }, p); if (!a) return false;
     const main = flat(noParen(a)), sq = s => String(s).replace(/\s+/g, '').toLowerCase();
@@ -1576,16 +1606,18 @@
       if (!right.length || right.length === pills.length || new Set(got).size !== got.length || right.length !== want.length) return false;
       right.forEach(c => c.classList.add('mg-pick')); return true;
     }
+    if (wholeFrac(slotsIn(p), main)) return true;
     const R = solve(p, a, false), all = [...R.boxes, ...R.cells]; if (!all.length) return false;
     let v = all.map(s => R.vals.get(s) || ''), unit = false;
     const sign = all.length === 1 && (/^[<>=]$/.test(v[0]) || /<[^<>]*>|compare/i.test(prompt(p))) && (main.match(/[<>=]/g) || []);      // "Write <, > or =": the sign, not a number
     if (sign) { if (sign.length !== 1) return false; v = [sign[0]]; }
     else {
       if (v.some(x => !x) || /[<>]/.test(main)) return false;
-      const rest = all.length === 1 && main.startsWith(v[0]) ? main.slice(v[0].length).trim() : null;
+      const w0 = flat(v[0]);
+      const rest = all.length === 1 && main.startsWith(w0) ? main.slice(w0.length).trim() : null;
       if (rest && /^\d[\d.,]*$/.test(v[0]) && /^(dh|QR|cm|mm|m|km|g|kg|ml|l|L)$/.test(rest) && !/[a-z\d]/i.test(sides(all[0])[1])) { v = [main]; unit = true; }   // "50 dh + 25 dh = [ ]": 75 dh, with its unit
       const line = all.length === 1 && !(all[0] instanceof SVGElement) ? flat(around(all[0]).after) : '';
-      if (!(rest === '' || v[0] === main || (rest && line && sq(line).startsWith(sq(rest))) || (all.length > 1 && /\d/.test(main) && !/[a-z=]/i.test(main) && fracNums(main).join() === v.join()))) return false;
+      if (!(rest === '' || w0 === main || (rest && line && sq(line).startsWith(sq(rest))) || (all.length > 1 && /\d/.test(main) && !/[a-z=]/i.test(main) && fracNums(main).join() === v.join()))) return false;
     }
     all.forEach((s, i) => { if (!s.hasAttribute('data-mg-on')) showSlot(s, v[i], unit); s.setAttribute('data-mg-rev', '1'); });
     return true;
@@ -1596,6 +1628,7 @@
       const a = probAns(S, p); if (!a) return;
       if (S.kind === 'sheet' && /^hw-/.test(p.dataset.q || '') && window.AwsajHomework) { window.AwsajHomework.reveal(p, a); n++; return; }
       const R = solve(p, a, S.kind === 'sheet');
+      if (S.kind === 'slide' && !(R.choices.length && R.right.length) && wholeFrac([...slotsIn(p)], flat(noParen(a)))) { n++; return; }
       const slots = [...R.boxes, ...R.cells].filter(s => { const v = R.vals.get(s); return v != null && v !== ''; });
       slots.forEach(s => { if (!s.hasAttribute('data-mg-on')) showSlot(s, R.vals.get(s)); s.setAttribute('data-mg-rev', '1'); });
       let ringed = false;
@@ -1629,7 +1662,12 @@
   const SELF = (document.currentScript || {}).src || '';
   if (SELF && L.id) fetch(new URL('show_answers.json', SELF)).then(r => r.ok ? r.json() : {}).then(d => { SHOWN = d[L.id] || {}; }).catch(() => { });
   function fillLine(S) {
-    const d = SHOWN[slideKey(S.root)]; if (!d) return;
+    const d = SHOWN[slideKey(S.root)];
+    // boxes that hold their answer (data-an, written by the lesson)
+    const own = [...S.root.querySelectorAll('.sbox[data-an]')].filter(b => !b.closest('.answer'));
+    own.forEach(b => { if (!b.hasAttribute('data-mg-on')) showSlot(b, b.getAttribute('data-an'), true); b.setAttribute('data-mg-rev', '1'); });
+    if (own.length) { S.root.setAttribute('data-mg-red', '1'); S.root.setAttribute('data-mg-rev', '1'); }
+    if (!d) return;
     const v = Array.isArray(d) ? d : d.v, all = slotsIn(S.root); if (all.length !== v.length) return;
     const fill = (s, x) => { if (!s || x === '') return; if (!s.hasAttribute('data-mg-on')) showSlot(s, x, true); s.setAttribute('data-mg-rev', '1'); };
     const at = d.at ? shapesIn(S.root) : []; for (const i in d.at || {}) fill(at[i], d.at[i]);
