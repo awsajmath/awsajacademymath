@@ -80,6 +80,7 @@ button{cursor:pointer}
 .pb2 svg{width:24px;height:24px}
 .pb2.black{background:var(--ink);color:#fff}.pb2.black small{color:#E8DCC0}.pb2.black svg{fill:var(--gold);stroke:var(--gold)}
 .pb2.green{background:var(--green);color:#fff}.pb2.green small{color:#EFFAEF}.pb2.green svg{stroke:#fff}
+.pb2.blue{background:#1F4E8C;color:#fff}.pb2.blue small{color:#E6EEF8}.pb2.blue svg{stroke:#fff}
 .pb2.gold{background:var(--gold);color:var(--ink)}.pb2.gold svg{fill:var(--ink)}
 .links{display:flex;gap:14px;flex-wrap:wrap;font:600 15px var(--f)}.links button{background:none;border:0;padding:4px 0;font:700 15px var(--f);text-decoration:underline;text-underline-offset:3px;color:var(--ink)}
 .row{display:flex;align-items:center;gap:12px;width:100%;min-height:58px;background:#fff;border:2px solid var(--ink);border-radius:10px;padding:6px 12px;text-align:left;color:var(--ink)}
@@ -149,6 +150,7 @@ dialog .dcl button{height:48px;padding:0 22px;border:0;border-radius:10px;backgr
 </ol></div><div class="dcl"><button onclick="this.closest('dialog').close()">Close</button></div></dialog>
 <script src="home/calendar.js"></script><script src="home/when.js"></script><!-- the school calendar and week (R10: each group's suggested level) -->
 <script src="lessons/player/numfluency.js"></script>
+<script src="lessons/student/assign.js"></script><!-- Assign: Number Fluency to Seesaw or Google Classroom -->
 <script src="lessons/player/tips.js"></script><script src="home/howto.js"></script><!-- black hover tips; the shared How this works panel (wave 4) -->
 <script>
 (function () {
@@ -162,7 +164,7 @@ dialog .dcl button{height:48px;padding:0 22px;border:0;border-radius:10px;backgr
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
   var SV = function (p) { return '<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + p + '</svg>'; };
   var ZAP = '<path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/>';
-  var IC = { zap: SV(ZAP), play: SV('<polygon points="6 3 20 12 6 21 6 3"/>'), right: SV('<path d="m9 18 6-6-6-6"/>'), check: SV('<path d="M20 6 9 17l-5-5"/>'),
+  var IC = { zap: SV(ZAP), send: SV('<path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/>'), play: SV('<polygon points="6 3 20 12 6 21 6 3"/>'), right: SV('<path d="m9 18 6-6-6-6"/>'), check: SV('<path d="M20 6 9 17l-5-5"/>'),
     monitor: SV('<rect width="20" height="14" x="2" y="3" rx="2"/><line x1="8" x2="16" y1="21" y2="21"/><line x1="12" x2="12" y1="17" y2="21"/>'),
     printer: SV('<path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"/><rect x="6" y="14" width="12" height="8" rx="1"/>'),
     file: SV('<path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/>'),
@@ -292,6 +294,7 @@ dialog .dcl button{height:48px;padding:0 22px;border:0;border-radius:10px;backgr
       '<button class="row" data-do="nod">' + IC.hash + '<span><b>Number of the Day</b><small>NOD Levels 1 to 7</small></span><span class="ch">' + IC.right + '</span></button>' +
       '<button class="row" data-do="rec">' + IC.grid + '<span><b>Recording paper</b><small>for board rounds</small></span><span class="ch">' + IC.right + '</span></button>' +
       '<button class="pb2 green" data-do="sheets">' + IC.printer + '<span><small>Print</small>Print a sheet</span><span class="r">' + gname(S.g) + ' · Level ' + S.l + '</span></button>' +
+      '<button class="pb2 blue" data-assign-nf="' + S.g + '.L' + S.l + '">' + IC.send + '<span><small>Assign</small>Seesaw or Google</span><span class="r">' + gname(S.g) + ' · Level ' + S.l + '</span></button>' +
       '<div class="mark"><b>' + IC.check + ' Mark a sheet with the class</b><form id="markF"><input id="markC" placeholder="NF-4821-3K7Q" aria-label="The sheet’s code" autocomplete="off" spellcheck="false"><button>Mark it ›</button></form></div></div></article>' +
       // 3 follow the ladder
       '<article class="door"><div class="dh"><span class="num">3</span>Level by level · through the year</div><div class="db">' +

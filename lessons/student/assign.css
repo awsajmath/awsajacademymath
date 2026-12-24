@@ -18,6 +18,13 @@
 .asg-m>*{margin:8px 0 0}.asg-m p{font-size:17px}.asg-m ol{margin:8px 0;padding-left:26px;font-size:17px}.asg-m li{margin:5px 0}.asg-m .bad{color:#B3261E;font-weight:700}
 .asg-open{display:inline-flex;align-items:center;min-height:50px;padding:0 22px;border-radius:12px;background:#1A1614;color:#FBF7EF;font-weight:700;font-size:17px;text-decoration:none}.asg-u{width:100%;min-height:46px;border:1px solid #D6CDBD;border-radius:10px;padding:0 12px;font:inherit}
 @media (max-width:560px){.asg-g{grid-template-columns:1fr}}
+/* Number Fluency (assign-nf.js): the choices as chips */
+.asg-cs{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.asg-nf .asg-s:not(:first-child),.asg-nf+.asg-s{margin-top:16px}.asg-nf .asg-s{margin-bottom:8px}
+.asg-ch{min-height:44px;padding:0 14px;border-radius:10px;border:2px solid #D6CDBD;background:#fff;color:#1A1614;font:600 16px Archivo,Arial,sans-serif;cursor:pointer}.asg-ch:hover{border-color:#1A1614}.asg-ch[aria-pressed=true]{background:#F6C96A;border-color:#1A1614}
+.asg-lb{display:block;font-size:15px;color:#3B322A;margin:8px 0 5px}.asg-r{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:8px}
+.asg select{min-height:46px;max-width:100%;padding:0 10px;border:2px solid #1A1614;border-radius:10px;background:#fff;color:#1A1614;font:600 16px Archivo,Arial,sans-serif}.asg-r select+select{flex:1;min-width:220px}
+.asg-mix{margin-top:8px;max-height:230px;overflow:auto;border:2px solid #D6CDBD;border-radius:12px;background:#fff;padding:6px 12px;display:grid;grid-template-columns:1fr 1fr;gap:0 16px}.asg-mix>b{grid-column:1/-1;margin:8px 0 2px;font-size:15px}
+.asg-mix label{display:flex;align-items:center;gap:10px;min-height:44px;font-size:15px;cursor:pointer}.asg-mix input{width:24px;height:24px;flex:none;accent-color:#1A1614}@media (max-width:560px){.asg-mix{grid-template-columns:1fr}}
 /* the buttons: on a lesson row, and the fourth part of an assessment's block */
 .ll-lb .ll-gb>.ll-b.ll-asg{background:#1F4E8C;color:#fff;border-color:#1F4E8C;font-weight:700;cursor:pointer}
 button.ab3-p.ab3-assign{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;justify-content:center;gap:2px;min-height:52px;padding:5px 12px;background:#1F4E8C;color:#fff;border-left:2px solid #1A1614}

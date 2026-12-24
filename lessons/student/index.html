@@ -25,6 +25,7 @@ button:focus-visible{outline:4px solid #1565C0;outline-offset:2px}button:disable
 #card{position:relative;background:#fff;box-shadow:0 1px 8px rgba(26,22,20,.18);line-height:0}
 #card canvas{display:block}#ink{position:absolute;inset:0;touch-action:none;cursor:crosshair}[data-tool=type] #ink{cursor:text}
 #type{position:absolute;border:2px dashed #1565C0;background:#fff;color:#0D47A1;font-family:Lexend,sans-serif;font-weight:700;padding:0 4px;outline:0;border-radius:6px;-webkit-user-select:text;user-select:text}
+#days{margin:auto;text-align:center}#days h2{font-size:34px;margin:0 0 22px}#days div{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;max-width:760px}#days a{font-weight:700;font-size:24px;color:#1A1614;text-decoration:none;background:#fff;border:2px solid #1A1614;border-radius:14px;padding:20px 26px;min-width:136px}#days a:hover,#days a:focus-visible{background:#F6C96A}
 #msg{margin:auto;max-width:640px;text-align:center;font-size:24px;padding:24px}
 #done{position:fixed;inset:0;background:rgba(20,16,12,.45);display:grid;place-items:center;padding:16px}
 #done>div{background:#fff;border:2px solid #1A1614;border-radius:18px;padding:26px 30px;max-width:620px;width:100%}
@@ -36,11 +37,13 @@ button:focus-visible{outline:4px solid #1565C0;outline-offset:2px}button:disable
 </head>
 <body>
 <!-- The student page (Tim, 23 Dec): what students open from Google Classroom or Seesaw. ?l=<lesson slug>&p=youdo,exit (the parts
-     the teacher ticked) or ?t=<assessment folder>/<form>. One problem at a time to write on; no Guide, no Show answer, no way to
+     the teacher ticked) or ?t=<assessment folder>/<form>,
+     or ?f=<sheet or drill>&x=<facts>&n=<seed>&d=<days> (Number Fluency; more than one day asks which day first). One problem at a time to write on; no Guide, no Show answer, no way to
      the rest of the lesson. Nothing is sent or kept on the site: the writing stays in this tab (sessionStorage) until the
      student saves it as a PDF, which they add to their assignment. -->
 <header hidden><h1 id="title"></h1><span id="part"></span><span id="count"></span></header>
 <main><p id="msg" role="status">Opening your work…</p>
+  <div id="days" hidden><h2>Which day?</h2><div></div></div>
   <div id="pens" role="group" aria-label="Writing tools" hidden><button type="button" data-tool="type">Type</button><button type="button" data-tool="pen">Pen</button><button type="button" data-tool="erase">Eraser</button><button type="button" id="undo">Undo</button></div>
   <div id="box" hidden><div id="card"></div></div></main>
 <footer hidden><button type="button" id="back">‹ Back</button><button type="button" id="next" class="go">Next ›</button><button type="button" id="save">Save my work</button></footer>
@@ -71,7 +74,7 @@ button:focus-visible{outline:4px solid #1565C0;outline-offset:2px}button:disable
   function show() {
     endType(); var it = set.items[at], b = $('box').getBoundingClientRect(), z = Math.min((b.width - 8) / it.w, (b.height - 8) / it.h, 4), d = Math.min(2, devicePixelRatio || 1), my = ++job;
     view = { z: z, k: z * d };
-    $('part').textContent = it.part.name; $('part').style.background = it.part.color; $('count').innerHTML = (set.items.some(function (x) { return /^(learn|mchart)/.test(x.q || 'learn'); }) ? 'Page' : 'Problem') + ' <b>' + (at + 1) + '</b> of ' + set.items.length;
+    $('part').textContent = it.part.name; $('part').style.background = it.part.color; $('count').innerHTML = (set.word || (set.items.some(function (x) { return /^(learn|mchart)/.test(x.q || 'learn'); }) ? 'Page' : 'Problem')) + ' <b>' + (at + 1) + '</b> of ' + set.items.length;
     $('back').disabled = !at; $('next').disabled = at === set.items.length - 1; $('save').classList.toggle('go', $('next').disabled); $('next').classList.toggle('go', !$('next').disabled); keep();
     return it.draw(view.k).then(function (c) {
       if (my !== job) return; c.setAttribute('role', 'img'); c.setAttribute('aria-label', it.part.name + ', problem ' + (at + 1));
@@ -127,8 +130,14 @@ button:focus-visible{outline:4px solid #1565C0;outline-offset:2px}button:disable
   $('save').onclick = $('again').onclick = saveWork; $('close').onclick = function () { $('done').hidden = true; };
   var rt; addEventListener('resize', function () { if (!set || $('type')) return; clearTimeout(rt); rt = setTimeout(show, 200); });
 
-  AwsajParts.load({ l: Q.get('l'), t: Q.get('t'), p: (Q.get('p') || '').split(',') }).then(function (s) {
-    set = s; document.title = s.title; $('title').textContent = s.title; $('msg').hidden = true;
+  var days = Q.get('f') ? Math.min(10, +Q.get('d') || 1) : 1;
+  if (days > 1 && !Q.get('day')) {                                  // a packet: one day at a time, each day its own work and PDF
+    $('msg').hidden = true; $('days').hidden = false; document.title = 'Number Fluency';
+    for (var k = 1; k <= days; k++) { var a = document.createElement('a'); a.href = location.search + '&day=' + k; a.textContent = 'Day ' + k; $('days').lastElementChild.append(a); }
+    window.__ready = true; return;
+  }
+  AwsajParts.load({ l: Q.get('l'), t: Q.get('t'), p: (Q.get('p') || '').split(','), f: Q.get('f'), x: Q.get('x'), n: Q.get('n'), d: days, day: days > 1 ? Q.get('day') : 0 }).then(function (s) {
+    if (days > 1) s.title += ', Day ' + Q.get('day'); set = s; document.title = s.title; $('title').textContent = s.title; $('msg').hidden = true;
     document.querySelectorAll('header, footer, #pens, #box').forEach(function (e) { e.hidden = false; });
     return Promise.all([document.fonts.load('700 20px Lexend'), document.fonts.load('400 20px Lexend')]).then(show).then(function () { window.__ready = true; });
   }).catch(function (e) { $('msg').hidden = false; $('msg').textContent = /link|problems|part/.test(e.message) ? e.message : 'This work could not open. Check the internet, then try again.'; console.error(e); });
