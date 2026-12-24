@@ -1395,6 +1395,7 @@ ${picks.length ? `<div class="prw"><div class="rdside prs">${shHTML('paper', I('
     }
     const css = `@page{size:A4;margin:0}body{margin:0;background:#E9E6DF;font-family:Andika,Lexend,'Segoe UI',sans-serif;color:#111}
 .tools{padding:10px;font:15px Lexend,system-ui;text-align:center}.tools button{font:700 16px Lexend,system-ui;padding:10px 18px;border-radius:10px;border:2px solid #1F4E8C;background:#1F4E8C;color:#fff;cursor:pointer}
+.paper:after{content:'© 2027 Cultivating the Digital';position:absolute;left:0;right:0;bottom:5.4mm;text-align:center;font:400 6pt/2.2mm Lexend,sans-serif;color:#666}
 .paper{width:210mm;height:297mm;margin:0 auto 10px;background:#fff;box-sizing:border-box;padding:12mm 13mm 9mm;display:flex;flex-direction:column;position:relative}
 .nd{display:flex;align-items:flex-end;gap:10px;font-size:14px;height:30px;padding-right:60px}.nd i{border-bottom:1.5px solid #333;height:18px;display:inline-block}
 .pg{position:absolute;right:13mm;top:9mm;width:44px;height:44px;border-radius:50%;background:#1f4e8c;color:#fff;font:700 24px Lexend,sans-serif;display:flex;align-items:center;justify-content:center}
