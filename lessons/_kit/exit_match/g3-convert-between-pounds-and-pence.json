@@ -1,0 +1,58 @@
+{
+ "id": "G3_Convert_between_pounds_and_pence",
+ "module": "g3_convert_between_pounds_and_pence",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Convert QR 7 and 45 dh to dirhams.\", work=fr(\"{B} dh\"), a=\"745 dh\")",
+   "num": {
+    "3": "7",
+    "65": "45",
+    "365": "745",
+    "300": "700"
+   },
+   "fix": [
+    [
+     "Writing 3,065",
+     "Writing 7,045"
+    ],
+    [
+     "\"bills\": [1, 1, 1], \"coins\": [50, 10, 5], \"grade\": 7",
+     "\"bills\": [5, 1, 1], \"coins\": [25, 10, 10], \"grade\": 3"
+    ],
+    [
+     "&quot;bills&quot;: [1, 1, 1], &quot;coins&quot;: [50, 10, 5], &quot;grade&quot;: 7",
+     "&quot;bills&quot;: [5, 1, 1], &quot;coins&quot;: [25, 10, 10], &quot;grade&quot;: 3"
+    ],
+    [
+     "\"to\": 4",
+     "\"to\": 8"
+    ],
+    [
+     "&quot;to&quot;: 4",
+     "&quot;to&quot;: 8"
+    ],
+    [
+     "[100, \"QR 1\", \"b\"], [100, \"QR 1\", \"b\"], [100, \"QR 1\", \"b\"], [45",
+     "[100, \"QR 1\", \"b\"], [100, \"QR 1\", \"b\"], [100, \"QR 1\", \"b\"], [100, \"QR 1\", \"b\"], [100, \"QR 1\", \"b\"], [100, \"QR 1\", \"b\"], [100, \"QR 1\", \"b\"], [45"
+    ],
+    [
+     "[100, &quot;QR 1&quot;, &quot;b&quot;], [100, &quot;QR 1&quot;, &quot;b&quot;], [100, &quot;QR 1&quot;, &quot;b&quot;], [45",
+     "[100, &quot;QR 1&quot;, &quot;b&quot;], [100, &quot;QR 1&quot;, &quot;b&quot;], [100, &quot;QR 1&quot;, &quot;b&quot;], [100, &quot;QR 1&quot;, &quot;b&quot;], [100, &quot;QR 1&quot;, &quot;b&quot;], [100, &quot;QR 1&quot;, &quot;b&quot;], [100, &quot;QR 1&quot;, &quot;b&quot;], [45"
+    ],
+    [
+     "[[0, 2, \"7",
+     "[[0, 6, \"7"
+    ],
+    [
+     "[[0, 2, &quot;7",
+     "[[0, 6, &quot;7"
+    ]
+   ],
+   "g3": {
+    "ask": "How many hundreds are in 458?",
+    "right": "1: 745 dh · 2: QR 4 and 58 dh",
+    "mistake": "Writes QR 45 and 8 dh for 458 dh: splits at the tens."
+   }
+  }
+ }
+}

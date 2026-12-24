@@ -1,0 +1,14 @@
+{
+ "id": "G4_Numbers_to_100000",
+ "module": "g4_numbers_to_100000",
+ "swap": [
+  [
+   "youdo-1",
+   "youdo-3"
+  ],
+  [
+   "youdo-2",
+   "youdo-4"
+  ]
+ ]
+}

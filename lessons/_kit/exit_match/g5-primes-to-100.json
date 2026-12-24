@@ -1,0 +1,141 @@
+{
+ "id": "G5_Primes_to_100",
+ "module": "g5_primes_to_100",
+ "new": {
+  "exit-0": {
+   "item": "dict(prompt=\"Is 31 prime? Circle. Explain.\", work=yes_no() + S(\"31 has □ factors: □ and □.\"), a=\"Yes. Its only factors are 1 and 31.\")",
+   "text": [
+    [
+     "It is the only even prime.",
+     ""
+    ]
+   ],
+   "fix": [
+    [
+     "if 2 is prime",
+     "if 31 is prime"
+    ],
+    [
+     "2 is prime: factors 1 and 2.",
+     "31 is prime: factors 1 and 31."
+    ],
+    [
+     "Factors of 2: 1 and 2.",
+     "Factors of 31: 1 and 31."
+    ],
+    [
+     "2 has [1] and [2]. / 2 [is] prime.",
+     "31 has [1] and [31]. / 31 [is] prime."
+    ],
+    [
+     "Saying no because 2 is even. Note it: re-teach with the factors of 2.",
+     "Saying no without a test. Note it: re-teach with ÷ 2, ÷ 3 and ÷ 5."
+    ],
+    [
+     "Knows the even prime and justifies",
+     "Tests a number for factors and justifies"
+    ],
+    [
+     "Take 2 counters.",
+     "Take 31 counters."
+    ],
+    [
+     "The rectangles that work: 1 × 2.",
+     "The rectangles that work: 1 × 31."
+    ],
+    [
+     "Only 1 rectangle: 2 factors, so 2 is prime.",
+     "Only 1 rectangle: 2 factors, so 31 is prime."
+    ],
+    [
+     "{\"k\": \"array\", \"rows\": 1, \"cols\": 2, \"showTotal\": true}, ",
+     ""
+    ],
+    [
+     "{&quot;k&quot;: &quot;array&quot;, &quot;rows&quot;: 1, &quot;cols&quot;: 2, &quot;showTotal&quot;: true}, ",
+     ""
+    ],
+    [
+     "\"n\": 2}",
+     "\"n\": 31}"
+    ],
+    [
+     "&quot;n&quot;: 2}",
+     "&quot;n&quot;: 31}"
+    ],
+    [
+     ", {\"k\": \"multchart\", \"col\": 2, \"hit\": [1, 2]}",
+     ", {\"k\": \"hundred\", \"shade\": [31]}"
+    ],
+    [
+     ", {&quot;k&quot;: &quot;multchart&quot;, &quot;col&quot;: 2, &quot;hit&quot;: [1, 2]}",
+     ", {&quot;k&quot;: &quot;hundred&quot;, &quot;shade&quot;: [31]}"
+    ],
+    [
+     "is 2 prime",
+     "is 31 prime"
+    ]
+   ],
+   "steps_set": {
+    "goal": "We decide: is 31 prime?",
+    "steps": [
+     "A prime has exactly 2 factors.",
+     "Test 31: ÷ 2 no, ÷ 3 no, ÷ 5 no. || 7 × 7 = 49 is past 31, so we stop.",
+     "31 has 2 factors: 1 and 31.",
+     "So circle Yes. 31 is prime."
+    ],
+    "why": "31 has exactly 2 factors: 1 and 31.",
+    "say": [
+     "A prime has exactly 2 factors.",
+     "31 has 1 and 31.",
+     "31 is prime."
+    ],
+    "answer": "Yes. 31 has factors 1 and 31, so 31 is prime."
+   },
+   "g3": {
+    "ask": "Is 31 prime?",
+    "right": "Yes. Its only factors are 1 and 31.",
+    "mistake": "Saying no without testing ÷ 2, ÷ 3 and ÷ 5."
+   },
+   "keep": [
+    {
+     "k": "eq",
+     "rows": [
+      "prime: exactly 2 factors"
+     ]
+    },
+    {
+     "k": "tab",
+     "head": [
+      "÷ 2",
+      "÷ 3",
+      "÷ 5"
+     ],
+     "rows": [
+      [
+       "15 left 1",
+       "10 left 1",
+       "6 left 1"
+      ]
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "1 × 31 = 31"
+     ]
+    },
+    {
+     "k": "cards",
+     "items": [
+      "Yes",
+      "No"
+     ],
+     "now": [
+      0
+     ]
+    }
+   ]
+  }
+ }
+}

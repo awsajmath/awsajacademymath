@@ -1,0 +1,20 @@
+{
+ "id": "PK_Even_and_odd_sharing",
+ "module": "pk_even_and_odd_sharing",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Show 10 counters in 2 groups. Circle odd or even.\", svg=stack(side(counters(10, s=64, gap=16, per=5), stack(plate(0, pw=220), plate(0, pw=220), gap=20), gap=60), eo_choice(write=False), gap=24), work=\"\", a=\"5 and 5: even. (If time: 7 counters: 3 and 3, 1 left over: odd.)\")",
+   "num": {
+    "8": "10",
+    "4": "5"
+   },
+   "g3": {
+    "ask": "Is 10 odd or even?",
+    "right": "5 and 5: even.",
+    "mistake": "Says odd: counts one plate as 6.",
+    "say": "Share 10 counters between the 2 plates."
+   },
+   "keep": null
+  }
+ }
+}

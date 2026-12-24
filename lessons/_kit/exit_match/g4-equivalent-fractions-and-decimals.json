@@ -1,0 +1,61 @@
+{
+ "id": "G4_Equivalent_fractions_and_decimals",
+ "module": "g4_equivalent_fractions_and_decimals",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Write 7/20 and 4/5 as decimals.\", work=big(f\"7/20 = {BOX}\") + big(f\"4/5 = {BOX}\"), a=\"0.35 and 0.8\")",
+   "num": {
+    "0.25": "0.35",
+    "0.6": "0.8",
+    "60": "80",
+    "3": "4",
+    "1": "7",
+    "4": "20",
+    "25": "35"
+   },
+   "fix": [
+    [
+     "7 fourth",
+     "7 twentieths"
+    ],
+    [
+     "20 × 35 = 100",
+     "20 × 5 = 100"
+    ],
+    [
+     "Multiply the top by 35 too",
+     "Multiply the top by 5 too"
+    ],
+    [
+     "6 tenths",
+     "8 tenths"
+    ],
+    [
+     "Share 100 cubes into 20 groups: 35 in each.",
+     "Share 100 cubes into 20 groups: 5 in each. Take 7 groups: 35."
+    ],
+    [
+     "0.4 or 0.35",
+     "0.7 or 0.45"
+    ],
+    [
+     "\"from\": 0, \"to\": 7",
+     "\"from\": 0, \"to\": 1"
+    ],
+    [
+     "&quot;from&quot;: 0, &quot;to&quot;: 7",
+     "&quot;from&quot;: 0, &quot;to&quot;: 1"
+    ],
+    [
+     "Converts a unit fraction and scales a non-unit one",
+     "Makes hundredths from twentieths and fifths"
+    ]
+   ],
+   "g3": {
+    "ask": "What is 7/20 as a decimal?",
+    "right": "0.35 and 0.8",
+    "mistake": "Writes 0.7: copies the numerator."
+   }
+  }
+ }
+}

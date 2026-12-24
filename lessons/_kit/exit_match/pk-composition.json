@@ -1,0 +1,10 @@
+{
+ "id": "PK_Composition",
+ "module": "pk_composition",
+ "swap": [
+  [
+   "youdo-1",
+   "youdo-4"
+  ]
+ ]
+}

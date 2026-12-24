@@ -1,0 +1,10 @@
+{
+ "id": "G4_Compare_and_order_numbers_to_100000",
+ "module": "g4_compare_and_order_numbers_to_100000",
+ "swap": [
+  [
+   "youdo-2",
+   "youdo-3"
+  ]
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "id": "G2_Measure_capacity_and_volume_in_litres_and_millilitres",
+ "module": "g2_measure_capacity_and_volume_in_litres_and_millilitres",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Find the volume.\", svg=J(700, n=10), work=fr(\"Each interval is {B} mL.\") + fr(\"The volume is {B} mL.\"), a=\"100 mL; 700 mL\")",
+   "num": {
+    "250": "100",
+    "750": "700",
+    "4": "10",
+    "3": "7"
+   },
+   "fix": [
+    [
+     "the 7rd mark",
+     "the 7th mark"
+    ],
+    [
+     "[100], [500], [700]",
+     "[100], [200], [300], [400], [500], [600], [700]"
+    ],
+    [
+     "\"minor\": 2",
+     "\"minor\": 1"
+    ],
+    [
+     "&quot;minor&quot;: 2",
+     "&quot;minor&quot;: 1"
+    ],
+    [
+     "Count on 1 step",
+     "Count on 2 steps"
+    ],
+    [
+     "count on 1 step",
+     "count on 2 steps"
+    ],
+    [
+     "500 + 100 = 700",
+     "500 + 200 = 700"
+    ],
+    [
+     "500 + 100",
+     "500 + 200"
+    ],
+    [
+     "Writing 300",
+     "Writing 520"
+    ]
+   ],
+   "g3": {
+    "ask": "What is each interval worth?",
+    "right": "100 mL; 700 mL",
+    "mistake": "Writes 520 mL: counts each interval as 10 mL."
+   },
+   "np": {
+    "mode": "hold_up",
+    "card": "number",
+    "prompt": "Show the volume with your number cards.",
+    "choices": [
+     520,
+     700,
+     750
+    ],
+    "answer": 700,
+    "correct_when": "Shows 700"
+   },
+   "keep": [
+    {
+     "k": "own"
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "1,000 ÷ 10 = ?"
+     ]
+    },
+    {
+     "k": "line",
+     "lo": 0,
+     "hi": 1000,
+     "step": 100,
+     "lab": [
+      0,
+      500,
+      1000
+     ],
+     "jumps": [
+      [
+       500,
+       600,
+       ""
+      ],
+      [
+       600,
+       700,
+       ""
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "eq",
+       "500 + 200 = {b:700} mL",
+       34
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

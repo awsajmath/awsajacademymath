@@ -1,0 +1,220 @@
+{
+ "id": "G2_How_many_ways",
+ "module": "g2_how_many_ways",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Rashid has 6 hats and 2 scarves. How many combinations? Write a multiplication.\", work=MUL, a=\"6 × 2 = 12\")",
+   "num": {
+    "3": "6",
+    "6": "12"
+   },
+   "fix": [
+    [
+     "6 + 2 = 5",
+     "6 + 2 = 8"
+    ],
+    [
+     "\"choices\": [5, 12, 7]",
+     "\"choices\": [8, 12, 10]"
+    ],
+    [
+     "&quot;choices&quot;: [5, 12, 7]",
+     "&quot;choices&quot;: [8, 12, 10]"
+    ]
+   ],
+   "g3": {
+    "ask": "How many combinations for 6 hats and 2 scarves?",
+    "right": "1: 6 × 2 = 12 · 2: No. For every fruit there are 3 drinks: 5 × 3 = 15.",
+    "mistake": "Writes 6 + 2 = 8 for 1: adds instead of multiplying."
+   },
+   "keep": [
+    {
+     "k": "tab",
+     "head": [
+      "",
+      "scarf 1",
+      "scarf 2"
+     ],
+     "rows": [
+      [
+       "hat 1",
+       "",
+       ""
+      ],
+      [
+       "hat 2",
+       "",
+       ""
+      ],
+      [
+       "hat 3",
+       "",
+       ""
+      ],
+      [
+       "hat 4",
+       "",
+       ""
+      ],
+      [
+       "hat 5",
+       "",
+       ""
+      ],
+      [
+       "hat 6",
+       "",
+       ""
+      ]
+     ],
+     "first": true
+    },
+    {
+     "k": "tab",
+     "head": [
+      "",
+      "scarf 1",
+      "scarf 2"
+     ],
+     "rows": [
+      [
+       "hat 1",
+       "✓",
+       "✓"
+      ],
+      [
+       "hat 2",
+       "",
+       ""
+      ],
+      [
+       "hat 3",
+       "",
+       ""
+      ],
+      [
+       "hat 4",
+       "",
+       ""
+      ],
+      [
+       "hat 5",
+       "",
+       ""
+      ],
+      [
+       "hat 6",
+       "",
+       ""
+      ]
+     ],
+     "first": true
+    },
+    {
+     "k": "tab",
+     "head": [
+      "",
+      "scarf 1",
+      "scarf 2",
+      "Count"
+     ],
+     "rows": [
+      [
+       "hat 1",
+       "✓",
+       "✓",
+       "2"
+      ],
+      [
+       "hat 2",
+       "✓",
+       "✓",
+       "4"
+      ],
+      [
+       "hat 3",
+       "✓",
+       "✓",
+       "6"
+      ],
+      [
+       "hat 4",
+       "✓",
+       "✓",
+       "8"
+      ],
+      [
+       "hat 5",
+       "✓",
+       "✓",
+       "10"
+      ],
+      [
+       "hat 6",
+       "✓",
+       "✓",
+       "12"
+      ]
+     ],
+     "first": true
+    },
+    [
+     {
+      "k": "tab",
+      "head": [
+       "",
+       "scarf 1",
+       "scarf 2",
+       "Count"
+      ],
+      "rows": [
+       [
+        "hat 1",
+        "✓",
+        "✓",
+        "2"
+       ],
+       [
+        "hat 2",
+        "✓",
+        "✓",
+        "4"
+       ],
+       [
+        "hat 3",
+        "✓",
+        "✓",
+        "6"
+       ],
+       [
+        "hat 4",
+        "✓",
+        "✓",
+        "8"
+       ],
+       [
+        "hat 5",
+        "✓",
+        "✓",
+        "10"
+       ],
+       [
+        "hat 6",
+        "✓",
+        "✓",
+        "12"
+       ]
+      ],
+      "first": true
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "6 × 2 = 12"
+      ]
+     }
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,119 @@
+{
+ "id": "G1_Find_a_quarter",
+ "module": "g1_find_a_quarter",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, multistep=False, prompt=\"Share 24 into 4 equal groups. Find a quarter of 24.\", svg=plates([0, 0, 0, 0], empty=True), work=big(f\"{Q} of 24 = {{B}}\"), a=\"6\")",
+   "num": {
+    "16": "24"
+   },
+   "fix": [
+    [
+     ": 4 in each",
+     ": 6 in each"
+    ],
+    [
+     "Count 1 plate: 4",
+     "Count 1 plate: 6"
+    ],
+    [
+     "Write 4.",
+     "Write 6."
+    ],
+    [
+     "[4] in each",
+     "[6] in each"
+    ],
+    [
+     "24 is [4]",
+     "24 is [6]"
+    ],
+    [
+     "is 4 in each",
+     "is 6 in each"
+    ],
+    [
+     "\"each\": 4",
+     "\"each\": 6"
+    ],
+    [
+     "&quot;each&quot;: 4",
+     "&quot;each&quot;: 6"
+    ],
+    [
+     "\"answer\": 4",
+     "\"answer\": 6"
+    ],
+    [
+     "&quot;answer&quot;: 4",
+     "&quot;answer&quot;: 6"
+    ],
+    [
+     "\"choices\": [3, 4, 5]",
+     "\"choices\": [5, 6, 7]"
+    ],
+    [
+     "&quot;choices&quot;: [3, 4, 5]",
+     "&quot;choices&quot;: [5, 6, 7]"
+    ],
+    [
+     "Shows 4 (fingers or the 4 card): 4",
+     "Shows 6 (fingers or the 6 card): 6"
+    ],
+    [
+     "Writing 24 or 8",
+     "Writing 24 or 12"
+    ],
+    [
+     "of 24 is 4",
+     "of 24 is 6"
+    ],
+    [
+     "gives 4 in each",
+     "gives 6 in each"
+    ],
+    [
+     "4 in each group.",
+     "6 in each group."
+    ],
+    [
+     "[\"grp\", 4, 4",
+     "[\"grp\", 4, 6"
+    ],
+    [
+     "[&quot;grp&quot;, 4, 4",
+     "[&quot;grp&quot;, 4, 6"
+    ],
+    [
+     "[\"4\", \"4\", \"4\", \"4\"]",
+     "[\"6\", \"6\", \"6\", \"6\"]"
+    ],
+    [
+     "[&quot;4&quot;, &quot;4&quot;, &quot;4&quot;, &quot;4&quot;]",
+     "[&quot;6&quot;, &quot;6&quot;, &quot;6&quot;, &quot;6&quot;]"
+    ],
+    [
+     "{b:4}",
+     "{b:6}"
+    ],
+    [
+     "[12, \"r\"]",
+     "[20, \"r\"]"
+    ],
+    [
+     "[12, &quot;r&quot;]",
+     "[20, &quot;r&quot;]"
+    ],
+    [
+     "12 left",
+     "20 left"
+    ]
+   ],
+   "g3": {
+    "ask": "What is a fourth of 24?",
+    "right": "6",
+    "mistake": "Writes 12, finding half."
+   }
+  }
+ }
+}

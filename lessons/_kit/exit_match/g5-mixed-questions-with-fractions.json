@@ -1,0 +1,55 @@
+{
+ "id": "G5_Mixed_questions_with_fractions",
+ "module": "g5_mixed_questions_with_fractions",
+ "swap": [
+  [
+   "youdo-6",
+   "youdo-7"
+  ]
+ ],
+ "new": {
+  "exit-1": {
+   "item": "dict(wide=True, prompt=\"Find the answer. Do × before +.\", work=fr(\"3/4 + 3/4 × 4 = {B}\"), a=\"3 3/4\")",
+   "num": {
+    "2": "3",
+    "3": "4",
+    "6": "12"
+   },
+   "fix": [
+    [
+     "Writing 4 (left",
+     "Writing 6 (left"
+    ],
+    [
+     "\"den\": 4, \"shaded\": 8, \"bars\": 4",
+     "\"den\": 4, \"shaded\": 15, \"bars\": 4"
+    ],
+    [
+     "&quot;den&quot;: 4, &quot;shaded&quot;: 8, &quot;bars&quot;: 4",
+     "&quot;den&quot;: 4, &quot;shaded&quot;: 15, &quot;bars&quot;: 4"
+    ],
+    [
+     "[3, 4, \"3/4\", \"b\"], [3, 4, \"3/4\", \"g\"]",
+     "[3, 4, \"3/4\", \"b\"], [3, 4, \"3/4\", \"g\"], [3, 4, \"3/4\", \"y\"]"
+    ],
+    [
+     "[3, 4, &quot;3/4&quot;, &quot;b&quot;], [3, 4, &quot;3/4&quot;, &quot;g&quot;]",
+     "[3, 4, &quot;3/4&quot;, &quot;b&quot;], [3, 4, &quot;3/4&quot;, &quot;g&quot;], [3, 4, &quot;3/4&quot;, &quot;y&quot;]"
+    ],
+    [
+     "thirds",
+     "fourths"
+    ],
+    [
+     "3 third strips",
+     "3 fourth strips"
+    ]
+   ],
+   "g3": {
+    "ask": "What is the perimeter?",
+    "right": "1: 4 1/2 m (1 1/2 + 3/4 = 2 1/4 ; 2 1/4 × 2) · 2: 3 3/4",
+    "mistake": "Item 1: writes 2 1/4 m: adds only 2 sides."
+   }
+  }
+ }
+}

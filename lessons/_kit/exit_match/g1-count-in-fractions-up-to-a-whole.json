@@ -1,0 +1,174 @@
+{
+ "id": "G1_Count_in_fractions_up_to_a_whole",
+ "module": "g1_count_in_fractions_up_to_a_whole",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Write the fractions.\", svg=fbar_col(5, [1, 2, 3, 4, 5], w=54, h=110, gap=24), work=OLD[\"work\"].replace(\"</p>\", \" &nbsp; \" + OLD[\"work\"].split(\" &nbsp; \")[-1]).replace(\">4<\", \">5<\"), a=\"1 fifth, 2 fifths, 3 fifths, 4 fifths, 5 fifths (5 fifths = 1 whole)\")",
+   "num": {
+    "4": "5"
+   },
+   "text": [
+    [
+     "fourths",
+     "fifths"
+    ],
+    [
+     "fourth",
+     "fifth"
+    ],
+    [
+     "quarters",
+     "fifths"
+    ],
+    [
+     "quarter",
+     "fifth"
+    ]
+   ],
+   "fix": [
+    [
+     "<span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">5</span></span>, <span class=\"sfrac\"><span class=\"fn\">5</span><span class=\"fd\">5</span></span>",
+     "<span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">5</span></span>, <span class=\"sfrac\"><span class=\"fn\">4</span><span class=\"fd\">5</span></span>, <span class=\"sfrac\"><span class=\"fn\">5</span><span class=\"fd\">5</span></span>"
+    ],
+    [
+     "<span class=&quot;sfrac&quot;><span class=&quot;fn&quot;>3</span><span class=&quot;fd&quot;>5</span></span>, <span class=&quot;sfrac&quot;><span class=&quot;fn&quot;>5</span><span class=&quot;fd&quot;>5</span></span>",
+     "<span class=&quot;sfrac&quot;><span class=&quot;fn&quot;>3</span><span class=&quot;fd&quot;>5</span></span>, <span class=&quot;sfrac&quot;><span class=&quot;fn&quot;>4</span><span class=&quot;fd&quot;>5</span></span>, <span class=&quot;sfrac&quot;><span class=&quot;fn&quot;>5</span><span class=&quot;fd&quot;>5</span></span>"
+    ],
+    [
+     "[3 fifths], [5 fifths]",
+     "[3 fifths], / [4 fifths], [5 fifths]"
+    ],
+    [
+     "3 fifths, 5 fifths",
+     "3 fifths, 4 fifths, 5 fifths"
+    ]
+   ],
+   "steps_set": {
+    "steps": [
+     "Count the shaded parts of each bar: 1, 2, 3, 4, 5. This is the top number.",
+     "Count all the parts of a bar: 5. This is the bottom number.",
+     "So the fractions are 1/5, 2/5, 3/5, 4/5 and 5/5."
+    ],
+    "answer": "1/5, 2/5, 3/5, 4/5, 5/5"
+   },
+   "g3": {
+    "ask": "How many fifths make 1 whole?",
+    "right": "1 fifth, 2 fifths, 3 fifths, 4 fifths, 5 fifths (5 fifths = 1 whole)",
+    "mistake": "Writes 5/1 for 5 fifths: swaps the top and bottom numbers."
+   },
+   "np": {
+    "mode": "say",
+    "card": "word",
+    "prompt": "Count in fifths out loud. Point to each bar.",
+    "correct_when": "Says 1 fifth, 2 fifths, 3 fifths, 4 fifths, 5 fifths (1 whole)"
+   },
+   "keep": [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "fr",
+       [
+        [
+         1,
+         5,
+         "1"
+        ],
+        [
+         2,
+         5,
+         "2"
+        ],
+        [
+         3,
+         5,
+         "3"
+        ],
+        [
+         4,
+         5,
+         "4"
+        ],
+        [
+         5,
+         5,
+         "5"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "fr",
+       [
+        [
+         1,
+         5,
+         "?/5"
+        ],
+        [
+         2,
+         5,
+         "?/5"
+        ],
+        [
+         3,
+         5,
+         "?/5"
+        ],
+        [
+         4,
+         5,
+         "?/5"
+        ],
+        [
+         5,
+         5,
+         "?/5"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "fr",
+       [
+        [
+         1,
+         5,
+         "1/5"
+        ],
+        [
+         2,
+         5,
+         "2/5"
+        ],
+        [
+         3,
+         5,
+         "3/5"
+        ],
+        [
+         4,
+         5,
+         "4/5"
+        ],
+        [
+         5,
+         5,
+         "5/5"
+        ]
+       ]
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

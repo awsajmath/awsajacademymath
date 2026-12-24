@@ -1,0 +1,25 @@
+{
+ "id": "G5_Use_ratio_language",
+ "module": "g5_use_ratio_language",
+ "new": {
+  "exit-1": {
+   "item": "dict(wide=True, prompt=\"For every red cube, there are 5 green cubes. There are 30 green cubes. Find the number of red cubes.\", work=fr(\"There are {B} red cubes.\"), a=\"6\")",
+   "num": {
+    "3": "5",
+    "12": "30",
+    "4": "6"
+   },
+   "fix": [
+    [
+     "Writing 36",
+     "Writing 150"
+    ]
+   ],
+   "g3": {
+    "ask": "What is 30 ÷ 5?",
+    "right": "1: For every 2 red, there is 1 yellow. · 2: 6",
+    "mistake": "Writing 6 and 3 for 1: does not simplify."
+   }
+  }
+ }
+}

@@ -1,0 +1,10 @@
+{
+ "id": "PK_Bonds_to_10_3_parts",
+ "module": "pk_bonds_to_10_3_parts",
+ "swap": [
+  [
+   "youdo-1",
+   "youdo-4"
+  ]
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "id": "G1_The_10_times_table",
+ "module": "g1_the_10_times_table",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"How many cookies are there?\", svg=jars(9), work=fr(\"9 × 10 = {B}\"), a=\"90\")",
+   "num": {
+    "4": "9",
+    "40": "90"
+   },
+   "fix": [
+    [
+     "\"choices\": [39, 90, 41]",
+     "\"choices\": [80, 90, 100]"
+    ],
+    [
+     "&quot;choices&quot;: [39, 90, 41]",
+     "&quot;choices&quot;: [80, 90, 100]"
+    ],
+    [
+     "Writing 14",
+     "Writing 19"
+    ]
+   ],
+   "g3": {
+    "ask": "What is 9 × 10?",
+    "right": "1: 90 · 2: 60 years old",
+    "mistake": "Writes 16 for Gran, adding."
+   }
+  }
+ }
+}

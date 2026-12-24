@@ -1,0 +1,49 @@
+{
+ "id": "G3_Estimate_with_money",
+ "module": "g3_estimate_with_money",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Round QR 7 and 80 dh to the nearest riyal.\", work=fr(\"about QR {B}\"), a=\"QR 8\")",
+   "num": {
+    "6": "7",
+    "55": "80",
+    "7": "8"
+   },
+   "fix": [
+    [
+     "655",
+     "780"
+    ],
+    [
+     "600 to 700",
+     "700 to 800"
+    ],
+    [
+     "650",
+     "750"
+    ],
+    [
+     "\"from\": 600, \"to\": 700",
+     "\"from\": 700, \"to\": 800"
+    ],
+    [
+     "&quot;from&quot;: 600, &quot;to&quot;: 700",
+     "&quot;from&quot;: 700, &quot;to&quot;: 800"
+    ],
+    [
+     "\"bills\": [5, 1], \"coins\": [50, 5]",
+     "\"bills\": [5, 1, 1], \"coins\": [50, 25, 5]"
+    ],
+    [
+     "&quot;bills&quot;: [5, 1], &quot;coins&quot;: [50, 5]",
+     "&quot;bills&quot;: [5, 1, 1], &quot;coins&quot;: [50, 25, 5]"
+    ]
+   ],
+   "g3": {
+    "ask": "What is QR 4 and 85 dh to the nearest riyal?",
+    "right": "1: QR 8 · 2: QR 8",
+    "mistake": "Writes QR 7 and 55 dh for box 2: finds the exact total."
+   }
+  }
+ }
+}

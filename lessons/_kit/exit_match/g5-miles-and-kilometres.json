@@ -1,0 +1,68 @@
+{
+ "id": "G5_Miles_and_kilometres",
+ "module": "g5_miles_and_kilometres",
+ "new": {
+  "exit-1": {
+   "item": "dict(wide=True, prompt=\"Convert 72 km to miles.\", svg=None, work=fr(\"72 km ≈ {B} miles\"), a=\"45\")",
+   "num": {
+    "40": "72",
+    "25": "45"
+   },
+   "fix": [
+    [
+     "72 = 8 × 5; 5 × 5 = 45",
+     "72 = 8 × 9; 5 × 9 = 45"
+    ],
+    [
+     "Scale 5.",
+     "Scale 5 by it."
+    ],
+    [
+     "72 is 8 × 5.",
+     "72 is 8 × 9."
+    ],
+    [
+     "*multiply both* by 5",
+     "*multiply both* by 9"
+    ],
+    [
+     "5 × 5 = [45]",
+     "5 × 9 = [45]"
+    ],
+    [
+     "Writing 64",
+     "Writing 115"
+    ],
+    [
+     "72 km: 5 strips",
+     "72 km: 9 strips"
+    ],
+    [
+     "5 mile strips: 45",
+     "9 strips of 5 miles: 45"
+    ],
+    [
+     "8 × 5 = 72, 5 × 5 = 45",
+     "8 × 9 = 72, 5 × 9 = 45"
+    ],
+    [
+     "72 km is 5 times",
+     "72 km is 9 times"
+    ],
+    [
+     "5 × 5 = 45",
+     "5 × 9 = 45"
+    ],
+    [
+     "same factor: × 5",
+     "same factor: × 9"
+    ]
+   ],
+   "g3": {
+    "ask": "What is 20 miles in km?",
+    "right": "1: 32 · 2: 45",
+    "mistake": "Writing 23 by adding 3."
+   }
+  }
+ }
+}

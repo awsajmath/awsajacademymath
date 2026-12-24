@@ -1,0 +1,28 @@
+{
+ "id": "G4_Square_numbers",
+ "module": "g4_square_numbers",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Is 81 a square number? Complete.\", work=fr(\"81 = {B} × {B} = {B}²\"), a=\"9 × 9 = 9². Yes.\")",
+   "num": {
+    "25": "81",
+    "5": "9"
+   },
+   "fix": [
+    [
+     "\"rcuts\": [1, 2, 3, 4]",
+     "\"rcuts\": [1, 2, 3, 4, 5, 6, 7, 8]"
+    ],
+    [
+     "&quot;rcuts&quot;: [1, 2, 3, 4]",
+     "&quot;rcuts&quot;: [1, 2, 3, 4, 5, 6, 7, 8]"
+    ]
+   ],
+   "g3": {
+    "ask": "Is 81 a square number?",
+    "right": "1: 9 × 9 = 9². Yes. · 2: 6 × 6 = 36. No, Nasser did 6 × 2.",
+    "mistake": "Agrees with Nasser: reads 6² as 6 × 2 = 12."
+   }
+  }
+ }
+}

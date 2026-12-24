@@ -1,0 +1,154 @@
+{
+ "id": "G2_Minutes_and_seconds",
+ "module": "g2_minutes_and_seconds",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Change 3 minutes and 25 seconds to seconds.\", svg=None, work=fr(\"{B} seconds\"), a=\"205\")",
+   "num": {
+    "2": "3",
+    "17": "25",
+    "137": "205",
+    "120": "180"
+   },
+   "text": [
+    [
+     "60 + 60",
+     "60 + 60 + 60"
+    ]
+   ],
+   "fix": [
+    [
+     "\"parts\": [60, 60, 25]",
+     "\"parts\": [60, 60, 60, 25]"
+    ],
+    [
+     "&quot;parts&quot;: [60, 60, 25]",
+     "&quot;parts&quot;: [60, 60, 60, 25]"
+    ],
+    [
+     "60, 180",
+     "60, 120, 180"
+    ],
+    [
+     "Writing 217",
+     "Writing 325"
+    ],
+    [
+     "[60, \"60\", \"b\"], [60, \"60\", \"b\"]",
+     "[60, \"60\", \"b\"], [60, \"60\", \"b\"], [60, \"60\", \"b\"]"
+    ],
+    [
+     "[60, &quot;60&quot;, &quot;b&quot;], [60, &quot;60&quot;, &quot;b&quot;]",
+     "[60, &quot;60&quot;, &quot;b&quot;], [60, &quot;60&quot;, &quot;b&quot;], [60, &quot;60&quot;, &quot;b&quot;]"
+    ],
+    [
+     "[[0, 1, \"180\"]]",
+     "[[0, 2, \"180\"]]"
+    ],
+    [
+     "[[0, 1, &quot;180&quot;]]",
+     "[[0, 2, &quot;180&quot;]]"
+    ]
+   ],
+   "g3": {
+    "ask": "How many seconds is 3 minutes and 25 seconds?",
+    "right": "1: 205 · 2: No: 4 minutes and 5 seconds",
+    "mistake": "1: writes 325: puts the 3 minutes next to 25, not 180 + 25."
+   }
+  },
+  "exit-1": {
+   "item": "dict(wide=True, prompt=\"Is 245 seconds 2 minutes and 45 seconds? Circle Yes or No.\", svg=None, work=choices([\"Yes\", \"No\"]) + fr(\"245 seconds = {B} minutes and {B} seconds\"), a=\"No: 4 minutes and 5 seconds\")",
+   "num": {
+    "327": "245",
+    "300": "240",
+    "5": "4",
+    "3": "2",
+    "180": "120"
+   },
+   "text": [
+    [
+     "3 minutes and 27",
+     "2 minutes and 45"
+    ],
+    [
+     "5 minutes and 27",
+     "4 minutes and 5"
+    ]
+   ],
+   "fix": [
+    [
+     "27 left",
+     "5 left"
+    ],
+    [
+     "[27] seconds",
+     "[5] seconds"
+    ],
+    [
+     "[1, 2, 2, 4, 4]",
+     "[1, 2, 3, 4]"
+    ],
+    [
+     "[2, 120], [2, 120], [4, 240], [4, 240]",
+     "[2, 120], [3, 180], [4, 240]"
+    ],
+    [
+     "60, 120, 120, 240, 240",
+     "60, 120, 180, 240"
+    ],
+    [
+     "6 paper strips",
+     "5 paper strips"
+    ],
+    [
+     "\"to\": 360",
+     "\"to\": 300"
+    ],
+    [
+     "&quot;to&quot;: 360",
+     "&quot;to&quot;: 300"
+    ],
+    [
+     "= 27 seconds are left",
+     "= 5 seconds are left"
+    ],
+    [
+     "240 + 27",
+     "240 + 5"
+    ],
+    [
+     "[120, 120, \"2 min\"], [120, 240, \"4 min\"], [240, 240, \"4 min\"]",
+     "[120, 180, \"3 min\"], [180, 240, \"4 min\"]"
+    ],
+    [
+     "[120, 120, &quot;2 min&quot;], [120, 240, &quot;4 min&quot;], [240, 240, &quot;4 min&quot;]",
+     "[120, 180, &quot;3 min&quot;], [180, 240, &quot;4 min&quot;]"
+    ],
+    [
+     "\"hi\": 360",
+     "\"hi\": 300"
+    ],
+    [
+     "&quot;hi&quot;: 360",
+     "&quot;hi&quot;: 300"
+    ],
+    [
+     "[240, 245, \"27\"]",
+     "[240, 245, \"5\"]"
+    ],
+    [
+     "[240, 245, &quot;27&quot;]",
+     "[240, 245, &quot;5&quot;]"
+    ],
+    [
+     "245 − 240 = 27",
+     "245 − 240 = 5"
+    ],
+    [
+     "{b:27}",
+     "{b:5}"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "id": "G5_Area_of_a_parallelogram",
+ "module": "g5_area_of_a_parallelogram",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Find the area.\", svg=para_lab(9, 4, slant=5), work=EQ, a=\"9 × 4 = 36 cm²\")",
+   "num": {
+    "6": "9",
+    "5": "4",
+    "7": "5",
+    "30": "36"
+   },
+   "fix": [
+    [
+     "Writing 42",
+     "Writing 45"
+    ]
+   ],
+   "g3": {
+    "ask": "What is the height when the area is 45 and the base is 9?",
+    "right": "1: 9 × 4 = 36 cm² · 2: 5 cm",
+    "mistake": "Using the slant side: 9 × 5 = 45."
+   },
+   "keep": [
+    {
+     "k": "own"
+    },
+    {
+     "k": "own"
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "9 × 4 = ?"
+     ]
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "9 × 4 = 36"
+     ]
+    }
+   ]
+  },
+  "exit-1": {
+   "item": "dict(wide=True, prompt=\"The area is 45 cm². The base is 9 cm. Find the perpendicular height.\", work=fr(\"height = {B} cm\"), a=\"5 cm\")",
+   "num": {
+    "12": "45",
+    "3": "9",
+    "4": "5"
+   }
+  }
+ }
+}

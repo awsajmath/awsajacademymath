@@ -1,0 +1,100 @@
+{
+ "id": "G3_Solve_problems_with_money",
+ "module": "g3_solve_problems_with_money",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Find the difference between QR 2 and 80 dh and QR 6 and 35 dh.\", work=QR, a=\"QR 3 and 55 dh\")",
+   "num": {
+    "3": "2",
+    "70": "80",
+    "8": "6",
+    "45": "35",
+    "30": "20",
+    "4": "3",
+    "75": "55",
+    "370": "280",
+    "845": "635",
+    "475": "355"
+   },
+   "fix": [
+    [
+     "QR 12 and 15 dh",
+     "QR 9 and 15 dh"
+    ]
+   ],
+   "g3": {
+    "ask": "How much are 2 drinks?",
+    "right": "1: QR 3 and 55 dh · 2: QR 8 and 75 dh",
+    "mistake": "Writes QR 6 and 25 dh for 2: counts only 1 drink."
+   }
+  },
+  "exit-1": {
+   "item": "dict(wide=True, prompt=\"Reem buys 2 drinks for QR 2 and 50 dh each and a sandwich for QR 3 and 75 dh. How much does she spend?\", work=QR, a=\"QR 8 and 75 dh\", multistep=False)",
+   "num": {
+    "1": "2",
+    "3": "5",
+    "4": "3",
+    "25": "75",
+    "7": "8",
+    "150": "250",
+    "425": "375",
+    "725": "875",
+    "300": "500"
+   },
+   "fix": [
+    [
+     "buys 5 things",
+     "buys 3 things"
+    ],
+    [
+     "Step 2: 2 × QR",
+     "Step 1: 2 × QR"
+    ],
+    [
+     "the 5 amounts",
+     "the 3 amounts"
+    ],
+    [
+     "QR 2 + QR 2 + QR 3 = QR 6",
+     "QR 2 + QR 2 + QR 3 = QR 7"
+    ],
+    [
+     "125 dh is QR 2 and 75 dh",
+     "175 dh is QR 1 and 75 dh"
+    ],
+    [
+     "125",
+     "175"
+    ],
+    [
+     "100 dh for QR 2",
+     "100 dh for QR 1"
+    ],
+    [
+     "QR 6 + QR 2 = QR 8",
+     "QR 7 + QR 1 = QR 8"
+    ],
+    [
+     "100 dh make QR 2",
+     "100 dh make QR 1"
+    ],
+    [
+     "for a QR 2 note",
+     "for a QR 1 note"
+    ],
+    [
+     "Writing QR 5 and 75 dh",
+     "Writing QR 6 and 25 dh"
+    ],
+    [
+     "[\"Total\", \"6\"",
+     "[\"Total\", \"7\""
+    ],
+    [
+     "[&quot;Total&quot;, &quot;6&quot;",
+     "[&quot;Total&quot;, &quot;7&quot;"
+    ]
+   ]
+  }
+ }
+}

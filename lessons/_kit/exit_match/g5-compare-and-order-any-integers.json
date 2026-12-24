@@ -1,0 +1,10 @@
+{
+ "id": "G5_Compare_and_order_any_integers",
+ "module": "g5_compare_and_order_any_integers",
+ "swap": [
+  [
+   "youdo-1",
+   "youdo-3"
+  ]
+ ]
+}

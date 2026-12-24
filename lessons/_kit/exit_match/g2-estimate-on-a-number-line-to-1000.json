@@ -1,0 +1,19 @@
+{
+ "id": "G2_Estimate_on_a_number_line_to_1000",
+ "module": "g2_estimate_number_line_to_1000",
+ "swap": [
+  [
+   "youdo-2",
+   "youdo-3"
+  ]
+ ],
+ "new": {
+  "youdo-2": {
+   "item": "dict(OLD, work=frame(\"The arrow is closer to\") + '<p class=\"choices\"><span class=\"ch\">300</span><span class=\"ch\">400</span></p>')",
+   "num": {},
+   "text": [],
+   "fix": [],
+   "like": "youdo-3"
+  }
+ }
+}

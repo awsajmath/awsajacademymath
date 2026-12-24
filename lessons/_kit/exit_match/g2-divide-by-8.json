@@ -1,0 +1,19 @@
+{
+ "id": "G2_Divide_by_8",
+ "module": "g2_divide_by_8",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"48 coins are shared between 8 people. How many each?\", work=fr(\"{B} coins each\") + D(48), a=\"6\")",
+   "num": {
+    "32": "48",
+    "4": "6",
+    "24": "40"
+   },
+   "g3": {
+    "ask": "How many coins does each person get?",
+    "right": "1: 6 · 2: 5. 5 groups of 8 make 40.",
+    "mistake": "Writes 8 for 1: gives the number of people."
+   }
+  }
+ }
+}

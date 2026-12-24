@@ -1,0 +1,53 @@
+{
+ "id": "G2_Divide_by_3",
+ "module": "g2_divide_by_3",
+ "new": {
+  "exit-0": {
+   "item": "dict(prompt=\"Ebtisam shares 12 balloons into 3 bags. How many in each bag?\", work=fr(\"12 ÷ 3 = {B}\"), a=\"4\", calc=False)",
+   "num": {
+    "21": "12",
+    "7": "4"
+   },
+   "fix": [
+    [
+     "Writing 18",
+     "Writing 9"
+    ],
+    [
+     "[18, \"r\"]",
+     "[9, \"r\"]"
+    ],
+    [
+     "[18, &quot;r&quot;]",
+     "[9, &quot;r&quot;]"
+    ],
+    [
+     "\"choices\": [6, 4, 8]",
+     "\"choices\": [3, 4, 5]"
+    ],
+    [
+     "&quot;choices&quot;: [6, 4, 8]",
+     "&quot;choices&quot;: [3, 4, 5]"
+    ]
+   ],
+   "g3": {
+    "ask": "What is 12 ÷ 3?",
+    "right": "1: 4 · 2: 11",
+    "mistake": "Writing 9: taking away 3."
+   }
+  },
+  "exit-1": {
+   "item": "dict(prompt=\"How many groups of 3 can be made from 33?\", work=fr(\"33 ÷ 3 = {B}\"), a=\"11\", calc=False)",
+   "num": {
+    "30": "33",
+    "10": "11"
+   },
+   "fix": [
+    [
+     "Writing 27",
+     "Writing 30"
+    ]
+   ]
+  }
+ }
+}

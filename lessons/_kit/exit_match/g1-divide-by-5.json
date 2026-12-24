@@ -1,0 +1,36 @@
+{
+ "id": "G1_Divide_by_5",
+ "module": "g1_divide_by_5",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"35 birds. Put them in groups of 5. Find the groups.\", work=big(\"35 ÷ 5 = {B}\"), a=\"7\")",
+   "num": {
+    "20": "35",
+    "4": "7"
+   },
+   "fix": [
+    [
+     "\"choices\": [3, 7, 5]",
+     "\"choices\": [6, 7, 8]"
+    ],
+    [
+     "&quot;choices&quot;: [3, 7, 5]",
+     "&quot;choices&quot;: [6, 7, 8]"
+    ],
+    [
+     "[15, \"r\"]",
+     "[30, \"r\"]"
+    ],
+    [
+     "[15, &quot;r&quot;]",
+     "[30, &quot;r&quot;]"
+    ]
+   ],
+   "g3": {
+    "ask": "What is 35 ÷ 5?",
+    "right": "1: 7 · 2: 8",
+    "mistake": "Writes 30 for 35 ÷ 5, taking away 5."
+   }
+  }
+ }
+}

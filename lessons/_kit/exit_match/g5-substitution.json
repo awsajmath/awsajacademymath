@@ -1,0 +1,57 @@
+{
+ "id": "G5_Substitution",
+ "module": "g5_substitution",
+ "new": {
+  "exit-0": {
+   "item": "dict(prompt=\"a = 6. Find the value of 5a + 2. Show the substitution.\", work=frs(\"5 × 6 = {B}\", \"5a + 2 = {B}\"), a=\"30; 32\")",
+   "num": {
+    "4": "6",
+    "3": "5",
+    "1": "2",
+    "12": "30",
+    "13": "32"
+   },
+   "text": [
+    [
+     "3a + 1",
+     "5a + 2"
+    ],
+    [
+     "3a",
+     "5a"
+    ]
+   ],
+   "fix": [
+    [
+     "substitute 2 letter",
+     "substitute 1 letter"
+    ],
+    [
+     "Writing 35 or 8",
+     "Writing 58 or 13"
+    ],
+    [
+     "[6, \"a\", \"o\"], [6, \"a\", \"o\"], [6, \"a\", \"o\"]",
+     "[6, \"a\", \"o\"], [6, \"a\", \"o\"], [6, \"a\", \"o\"], [6, \"a\", \"o\"], [6, \"a\", \"o\"]"
+    ],
+    [
+     "[6, &quot;a&quot;, &quot;o&quot;], [6, &quot;a&quot;, &quot;o&quot;], [6, &quot;a&quot;, &quot;o&quot;]",
+     "[6, &quot;a&quot;, &quot;o&quot;], [6, &quot;a&quot;, &quot;o&quot;], [6, &quot;a&quot;, &quot;o&quot;], [6, &quot;a&quot;, &quot;o&quot;], [6, &quot;a&quot;, &quot;o&quot;]"
+    ],
+    [
+     "[6, \"6\", \"o\"], [6, \"6\", \"o\"], [6, \"6\", \"o\"]",
+     "[6, \"6\", \"o\"], [6, \"6\", \"o\"], [6, \"6\", \"o\"], [6, \"6\", \"o\"], [6, \"6\", \"o\"]"
+    ],
+    [
+     "[6, &quot;6&quot;, &quot;o&quot;], [6, &quot;6&quot;, &quot;o&quot;], [6, &quot;6&quot;, &quot;o&quot;]",
+     "[6, &quot;6&quot;, &quot;o&quot;], [6, &quot;6&quot;, &quot;o&quot;], [6, &quot;6&quot;, &quot;o&quot;], [6, &quot;6&quot;, &quot;o&quot;], [6, &quot;6&quot;, &quot;o&quot;]"
+    ]
+   ],
+   "g3": {
+    "ask": "What is 2 × 12?",
+    "right": "1: 30; 32 · 2: 24; 19",
+    "mistake": "Writing 7 for 2: does 12 − 5 and forgets the 2."
+   }
+  }
+ }
+}

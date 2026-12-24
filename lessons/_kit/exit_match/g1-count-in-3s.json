@@ -1,0 +1,10 @@
+{
+ "id": "G1_Count_in_3s",
+ "module": "g1_count_in_3s",
+ "swap": [
+  [
+   "youdo-2",
+   "youdo-5"
+  ]
+ ]
+}

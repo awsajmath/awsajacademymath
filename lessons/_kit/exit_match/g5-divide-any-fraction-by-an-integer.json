@@ -1,0 +1,92 @@
+{
+ "id": "G5_Divide_any_fraction_by_an_integer",
+ "module": "g5_divide_any_fraction_by_an_integer",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Find the answer.\", work=fr(\"5/6 ÷ 3 = {F}\"), a=\"5/18\")",
+   "num": {
+    "4": "5",
+    "5": "6",
+    "15": "18"
+   },
+   "fix": [
+    [
+     "5 fifteenths",
+     "5 eighteenths"
+    ],
+    [
+     "fifths",
+     "sixths"
+    ],
+    [
+     "every fifth",
+     "every sixth"
+    ],
+    [
+     "5 eighths (adding)",
+     "5 ninths (adding)"
+    ]
+   ],
+   "g3": {
+    "ask": "What is 5/6 ÷ 3?",
+    "right": "5/18",
+    "mistake": "Writes 15/18: multiplies the top and the bottom by 3."
+   },
+   "keep": [
+    {
+     "k": "frac",
+     "items": [
+      [
+       5,
+       6,
+       "5/6",
+       "b"
+      ]
+     ]
+    },
+    {
+     "k": "frac",
+     "items": [
+      [
+       5,
+       6,
+       "5/6",
+       "b",
+       3
+      ]
+     ]
+    },
+    {
+     "k": "frac",
+     "items": [
+      [
+       5,
+       18,
+       "5/18",
+       "b"
+      ]
+     ]
+    },
+    [
+     {
+      "k": "frac",
+      "items": [
+       [
+        5,
+        18,
+        "5/18",
+        "b"
+       ]
+      ]
+     },
+     {
+      "k": "eq",
+      "rows": [
+       "5/6 ÷ 3 = 5/18"
+      ]
+     }
+    ]
+   ]
+  }
+ }
+}

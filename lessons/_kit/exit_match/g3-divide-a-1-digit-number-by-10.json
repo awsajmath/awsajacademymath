@@ -1,0 +1,26 @@
+{
+ "id": "G3_Divide_a_1digit_number_by_10",
+ "module": "g3_divide_a_1digit_number_by_10",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Complete.\", work=fr(f'9 ÷ 10 = {BOX}') + fr(f'{BOX} ÷ 10 = 0.4'), a=\"0.9 and 4\")",
+   "num": {
+    "7": "9",
+    "0.7": "0.9",
+    "8": "4",
+    "0.8": "0.4"
+   },
+   "fix": [
+    [
+     "Writing 70 or 0.08",
+     "Writing 90 or 0.04"
+    ]
+   ],
+   "g3": {
+    "ask": "What number divided by 10 is 0.4?",
+    "right": "1: 0.9 and 4 · 2: 6 tenths. 6 ÷ 10 = 0.6",
+    "mistake": "Writes 0.04 for ___ ÷ 10 = 0.4: divides 0.4 by 10 again."
+   }
+  }
+ }
+}

@@ -1,0 +1,174 @@
+{
+ "id": "G1_Choose_notes_and_coins",
+ "module": "g1_choose_notes_and_coins",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Circle coins that make 45 dh.\", svg=C(25, 10, 10, 5, 1, per=5), a=\"25 + 10 + 10\")",
+   "num": {
+    "35": "45"
+   },
+   "text": [
+    [
+     "25 + 10, or 25 + 5 + 5",
+     "25 + 10 + 10"
+    ]
+   ],
+   "fix": [
+    [
+     "[25, 10, 5, 5, 1]",
+     "[25, 10, 10, 5, 1]"
+    ],
+    [
+     "\"answer\": 10",
+     "\"answer\": 20"
+    ],
+    [
+     "&quot;answer&quot;: 10",
+     "&quot;answer&quot;: 20"
+    ],
+    [
+     "\"to\": 40, \"labels\": \"ends\"",
+     "\"to\": 50, \"labels\": \"ends\""
+    ],
+    [
+     "&quot;to&quot;: 40, &quot;labels&quot;: &quot;ends&quot;",
+     "&quot;to&quot;: 50, &quot;labels&quot;: &quot;ends&quot;"
+    ],
+    [
+     "25 + 10 or 25 + 5 + 5",
+     "25 + 10 + 10"
+    ],
+    [
+     "Count on 10 dh to make 45",
+     "Count on 10 dh, then 10 dh more: 35, 45"
+    ],
+    [
+     "So 25 + 10 = 45, or 25 + 5 + 5 = 45",
+     "So 25 + 10 + 10 = 45"
+    ],
+    [
+     "[25 + 10] = 45. / Or [25 + 5 + 5].",
+     "[25 + 10 + 10] = 45."
+    ],
+    [
+     "25, 10, 5, 5 and 1 dh",
+     "25, 10, 10, 5 and 1 dh"
+    ],
+    [
+     "[25, 45, \"+10\"]",
+     "[25, 35, \"+10\"], [35, 45, \"+10\"]"
+    ],
+    [
+     "[25, 45, &quot;+10&quot;]",
+     "[25, 35, &quot;+10&quot;], [35, 45, &quot;+10&quot;]"
+    ],
+    [
+     "I choose 25 dh and 10 dh because",
+     "I choose 25 dh, 10 dh and 10 dh because"
+    ]
+   ],
+   "steps_set": {
+    "steps": [
+     "Start with the biggest coin that fits: 25 dh.",
+     "45 is 20 more: add two 10 dh coins.",
+     "Check: 25, 35, 45.",
+     "So circle 25 dh, 10 dh and 10 dh."
+    ],
+    "why": "25 + 10 + 10 = 45, so the 3 coins make 45 dh.",
+    "say": [
+     "Biggest first: 25.",
+     "Count on 10, then 10.",
+     "25, 35, 45."
+    ],
+    "answer": "Circle 25 dh, 10 dh and 10 dh."
+   },
+   "g3": {
+    "ask": "What goes with 25 dh to make 45 dh?",
+    "right": "25 + 10 + 10",
+    "mistake": "Picks 25 dh, 10 dh and 5 dh: makes 40 dh."
+   },
+   "keep": [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "mon",
+       [
+        "c25"
+       ]
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "mon",
+       [
+        "c25",
+        "c10",
+        "c10"
+       ]
+      ]
+     ]
+    },
+    [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "mon",
+        [
+         "c25",
+         "c10",
+         "c10"
+        ]
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "trk",
+        [
+         "25",
+         "35",
+         "45"
+        ],
+        {
+         "j": "+10"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     {
+      "k": "gk",
+      "p": [
+       [
+        "mon",
+        [
+         "c25",
+         "c10",
+         "c10"
+        ]
+       ]
+      ]
+     },
+     {
+      "k": "gk",
+      "p": [
+       [
+        "eq",
+        "25 + 10 + 10 = {b:45} dh",
+        36
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ }
+}

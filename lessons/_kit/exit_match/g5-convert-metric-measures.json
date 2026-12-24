@@ -1,0 +1,10 @@
+{
+ "id": "G5_Convert_metric_measures",
+ "module": "g5_convert_metric_measures",
+ "swap": [
+  [
+   "youdo-6",
+   "youdo-4"
+  ]
+ ]
+}

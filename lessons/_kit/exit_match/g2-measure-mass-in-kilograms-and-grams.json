@@ -1,0 +1,101 @@
+{
+ "id": "G2_Measure_mass_in_kilograms_and_grams",
+ "module": "g2_measure_mass_in_kilograms_and_grams",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Write the mass.\", svg=kgline(1, 2, 10, arrows=[6]), work=fr(\"Each interval is {B} g.\") + fr(\"{B} kg {B} g\"), a=\"100 g; 1 kg 600 g\")",
+   "num": {
+    "500": "600",
+    "5": "6",
+    "1,500": "1,600",
+    "1500": "1600"
+   },
+   "fix": [
+    [
+     "\"value\": 1.5",
+     "\"value\": 1.6"
+    ],
+    [
+     "&quot;value&quot;: 1.5",
+     "&quot;value&quot;: 1.6"
+    ],
+    [
+     "1.5 kg",
+     "1.6 kg"
+    ]
+   ],
+   "g3": {
+    "ask": "What is the mass?",
+    "right": "100 g; 1 kg 600 g",
+    "mistake": "Writes 1 kg 6 g: counts each interval as 1 g, not 100 g."
+   },
+   "keep": [
+    {
+     "k": "own"
+    },
+    {
+     "k": "eq",
+     "rows": [
+      "1,000 ÷ 10 = ?"
+     ]
+    },
+    {
+     "k": "line",
+     "lo": 0,
+     "hi": 1000,
+     "step": 100,
+     "lab": [
+      0,
+      1000
+     ],
+     "jumps": [
+      [
+       0,
+       100,
+       ""
+      ],
+      [
+       100,
+       200,
+       ""
+      ],
+      [
+       200,
+       300,
+       ""
+      ],
+      [
+       300,
+       400,
+       ""
+      ],
+      [
+       400,
+       500,
+       ""
+      ],
+      [
+       500,
+       600,
+       ""
+      ]
+     ]
+    },
+    {
+     "k": "line",
+     "lo": 0,
+     "hi": 1000,
+     "step": 100,
+     "lab": 1,
+     "jumps": [
+      [
+       0,
+       600,
+       "600 g"
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

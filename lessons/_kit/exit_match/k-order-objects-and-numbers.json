@@ -1,0 +1,14 @@
+{
+ "id": "K_Order_objects_and_numbers",
+ "module": "k_order_objects_and_numbers",
+ "swap": [
+  [
+   "youdo-1",
+   "youdo-3"
+  ],
+  [
+   "youdo-2",
+   "youdo-5"
+  ]
+ ]
+}

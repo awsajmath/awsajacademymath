@@ -1,0 +1,30 @@
+{
+ "id": "G1_The_2_times_table",
+ "module": "g1_the_2_times_table",
+ "swap": [
+  [
+   "youdo-3",
+   "youdo-4"
+  ]
+ ],
+ "new": {
+  "exit-1": {
+   "item": "dict(wide=True, prompt=\"Find the missing number.\", work=eq(\"{B} × 2 = 16\"), a=\"8\")",
+   "num": {
+    "7": "8",
+    "14": "16"
+   },
+   "fix": [
+    [
+     "Writing 12",
+     "Writing 32"
+    ]
+   ],
+   "g3": {
+    "ask": "What is 6 × 2?",
+    "right": "1: 12 · 2: 8",
+    "mistake": "2: writes 32: doubles 16 instead of finding how many 2s."
+   }
+  }
+ }
+}

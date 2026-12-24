@@ -1,0 +1,150 @@
+{
+ "id": "K_Describe_turns",
+ "module": "k_describe_turns",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"The arrow turns. What turn is it?\", svg=before_after(\"left\", \"up\"), work=mc(MC3), a=\"a) quarter turn\")",
+   "fix": [
+    [
+     "Right to left: a half turn.",
+     "Left to up: a quarter turn."
+    ],
+    [
+     "Start: right.",
+     "Start: left."
+    ],
+    [
+     "End: left.",
+     "End: up."
+    ],
+    [
+     "Right to left / faces the *other way*. | It is a [half turn].",
+     "Left to up / is *1 quarter* of the way around. | It is a [quarter turn]."
+    ],
+    [
+     "Circling quarter",
+     "Circling half"
+    ],
+    [
+     "pointing right",
+     "pointing left"
+    ],
+    [
+     "until it points left",
+     "until it points up"
+    ],
+    [
+     "on the slide: right",
+     "on the slide: left"
+    ],
+    [
+     "Point to the End arrow: left",
+     "Point to the End arrow: up"
+    ],
+    [
+     "Start right. End left. That is a half turn.",
+     "Start left. End up. That is a quarter turn."
+    ],
+    [
+     "\"start\": \"right\", \"turn\": 2",
+     "\"start\": \"left\", \"turn\": 1"
+    ],
+    [
+     "&quot;start&quot;: &quot;right&quot;, &quot;turn&quot;: 2",
+     "&quot;start&quot;: &quot;left&quot;, &quot;turn&quot;: 1"
+    ],
+    [
+     "12:30",
+     "12:15"
+    ],
+    [
+     "\"shaded\": 2",
+     "\"shaded\": 1"
+    ],
+    [
+     "&quot;shaded&quot;: 2",
+     "&quot;shaded&quot;: 1"
+    ]
+   ],
+   "steps_set": {
+    "steps": [
+     "Look at the start: left. Look at the end: up.",
+     "Turn your pencil from the start to the end. Count: 1.",
+     "1 quarter of the way around is a quarter turn.",
+     "So circle a) quarter turn."
+    ],
+    "why": "Left to up is 1 of the 4 quarters of a full turn.",
+    "say": [
+     "Left to up.",
+     "That is 1 quarter.",
+     "It is a quarter turn."
+    ],
+    "answer": "a) quarter turn."
+   },
+   "g3": {
+    "ask": "What turn is it?",
+    "right": "a) quarter turn",
+    "mistake": "Circles b) half turn: does not count the quarters."
+   },
+   "np": {
+    "mode": "hold_up",
+    "card": "word",
+    "prompt": "Show the card for the turn.",
+    "choices": [
+     "quarter turn",
+     "half turn",
+     "three-quarter turn",
+     "full turn"
+    ],
+    "answer": "quarter turn",
+    "correct_when": "Shows quarter turn: a) quarter turn"
+   },
+   "keep": [
+    {
+     "k": "own"
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "turn",
+       270,
+       90,
+       "1"
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "turn",
+       270,
+       90,
+       "1 quarter turn"
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "opt",
+       [
+        [
+         "a) quarter turn",
+         "now"
+        ],
+        "b) half turn",
+        "c) full turn"
+       ],
+       {
+        "per": 3
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

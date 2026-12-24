@@ -1,0 +1,137 @@
+{
+ "id": "G2_Fractions_and_scales",
+ "module": "g2_fractions_and_scales",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"How heavy is the bag?\", svg=dial1(3, 2), work=fr(\"{B} kg\"), a=\"2/3\")",
+   "num": {
+    "4": "3",
+    "3": "2"
+   },
+   "text": [
+    [
+     "fourths",
+     "thirds"
+    ],
+    [
+     "fourth",
+     "third"
+    ],
+    [
+     "quarters",
+     "thirds"
+    ],
+    [
+     "quarter",
+     "third"
+    ]
+   ],
+   "fix": [
+    [
+     "{\"k\": \"scale\", \"mode\": \"dial\", \"max\": 1, \"unit\": \"kg\", \"step\": 0.25, \"minor\": 1, \"value\": 0.75}, ",
+     ""
+    ],
+    [
+     "{&quot;k&quot;: &quot;scale&quot;, &quot;mode&quot;: &quot;dial&quot;, &quot;max&quot;: 1, &quot;unit&quot;: &quot;kg&quot;, &quot;step&quot;: 0.25, &quot;minor&quot;: 1, &quot;value&quot;: 0.75}, ",
+     ""
+    ],
+    [
+     "2rd mark",
+     "2nd mark"
+    ],
+    [
+     "2 over 5",
+     "2 over 4"
+    ],
+    [
+     "1/3, 2/3, 2/3",
+     "1/3, 2/3"
+    ]
+   ],
+   "g3": {
+    "ask": "How heavy is the bag?",
+    "right": "2/3",
+    "mistake": "Writes 2 kg: counts the parts but forgets the whole is 1 kg."
+   },
+   "np": {
+    "mode": "hold_up",
+    "card": "word",
+    "prompt": "Say the fraction. Point to the needle.",
+    "choices": [
+     "1 third",
+     "2 thirds",
+     "3 thirds"
+    ],
+    "answer": "2 thirds",
+    "correct_when": "Says or points to 2 thirds"
+   },
+   "keep": [
+    {
+     "k": "gk",
+     "p": [
+      [
+       "fr",
+       [
+        [
+         0,
+         3,
+         "3 parts"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "fr",
+       [
+        [
+         1,
+         3,
+         "1/3"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "fr",
+       [
+        [
+         1,
+         3,
+         "1/3"
+        ],
+        [
+         2,
+         3,
+         "2/3"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "k": "gk",
+     "p": [
+      [
+       "fr",
+       [
+        [
+         2,
+         3,
+         "2/3 kg"
+        ]
+       ]
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

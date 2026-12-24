@@ -1,0 +1,60 @@
+{
+ "id": "G1_Add_three_1digit_numbers",
+ "module": "g1_add_three_1digit_numbers",
+ "swap": [
+  [
+   "youdo-3",
+   "youdo-4"
+  ]
+ ],
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"\", **cq(\"6 + 8 + 4 =\", \"18 (6 + 4 = 10, 10 + 8 = 18)\"))",
+   "num": {
+    "8": "6",
+    "5": "8",
+    "2": "4",
+    "15": "18"
+   },
+   "fix": [
+    [
+     "\"frames\": 4",
+     "\"frames\": 2"
+    ],
+    [
+     "&quot;frames&quot;: 4",
+     "&quot;frames&quot;: 2"
+    ],
+    [
+     "[\"nl\", 8, 17, 1,",
+     "[\"nl\", 5, 19, 1,"
+    ],
+    [
+     "[&quot;nl&quot;, 8, 17, 1,",
+     "[&quot;nl&quot;, 5, 19, 1,"
+    ],
+    [
+     "{\"8\": \"r\", \"15\"",
+     "{\"6\": \"r\", \"18\""
+    ],
+    [
+     "{&quot;8&quot;: &quot;r&quot;, &quot;15&quot;",
+     "{&quot;6&quot;: &quot;r&quot;, &quot;18&quot;"
+    ],
+    [
+     "{\"8\": \"r\"}",
+     "{\"6\": \"r\"}"
+    ],
+    [
+     "{&quot;8&quot;: &quot;r&quot;}",
+     "{&quot;6&quot;: &quot;r&quot;}"
+    ]
+   ],
+   "g3": {
+    "ask": "Which two numbers make 10?",
+    "right": "1: 18 (6 + 4 = 10, 10 + 8 = 18) · 2: 7",
+    "mistake": "Writes 14, adding only 6 + 8."
+   }
+  }
+ }
+}

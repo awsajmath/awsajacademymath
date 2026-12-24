@@ -1,0 +1,18 @@
+{
+ "id": "K_1_more",
+ "module": "k_1_more",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Draw 1 more counter. Write the number.\", svg=TEN(9, cell=50, write=True), work=fr(\"1 more than 9 is {B}.\"), a=\"10\")",
+   "num": {
+    "6": "9",
+    "7": "10"
+   },
+   "g3": {
+    "ask": "What is 1 more than 9?",
+    "right": "10",
+    "mistake": "Writes 9 or draws 2."
+   }
+  }
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "id": "G1_Find_a_half",
+ "module": "g1_find_a_half",
+ "new": {
+  "exit-0": {
+   "item": "dict(wide=True, prompt=\"Find half of 14. Draw or share if it helps.\", svg=plates([0, 0], empty=True), work=big(f\"{H} of 14 = {{B}}\"), a=\"7\")",
+   "num": {
+    "16": "14",
+    "8": "7"
+   },
+   "g3": {
+    "ask": "What is half of 14?",
+    "right": "7",
+    "mistake": "Writes 12, taking away 2."
+   }
+  }
+ }
+}
