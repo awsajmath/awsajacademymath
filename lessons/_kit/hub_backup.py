@@ -140,7 +140,7 @@ def test_files(it):
         f = it['quiz']['files']
         t = safe(it['quiz']['title']) if not it['w'] else 'Weekly quiz'
         return [(f['paper'], t), (f['key'], t + ' - Key')]
-    t = KIND[it['k']] + (' - ' + safe(it.get('sn', '')) if it['k'] == 's' else '')
+    t = KIND[it['k']] + (' - ' + short(it.get('sn', ''), 32) if it['k'] == 's' else '')
     t += ' - ' + it['part'] if it.get('part') else ''
     hb = it.get('hb')
     if not hb and it['h'].endswith('rung-post.pdf') and os.path.exists(os.path.join(ROOT, it['h'][:-4] + 'b.pdf')):
