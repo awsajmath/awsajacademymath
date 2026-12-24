@@ -6,7 +6,7 @@ The lesson's player (lessons/player/mastery.js) makes the slides from it, lesson
 import json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from content import LESSONS
-import column, fracadd, fracmul, fraccmp, decimals, percent, place
+import glob, importlib
 from draw import T, keep, plain
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..'))
@@ -22,6 +22,8 @@ def prob(p):
                 done=p['done'], ans=T(p['ans']), atext=p['ans'], tools=p['tools'], say=list(p['say']), pic=p['pic'], make=p['make'], see=p['see'])
     if p.get('sum'): d['sum'] = p['sum']      # [the bare sum, its answer, a story's last line]: for a tool that cannot read the words
     if p.get('fig'): d['fig'] = p['fig']      # [before, after]: the Steps' own picture
+    for k in ('art', 'key', 'big', 'short'):   # the question's picture; the answer's picture; a tall picture; the short answer the Steps and tools end on
+        if p.get(k): d[k] = p[k]
     return d
 
 
@@ -46,7 +48,13 @@ def page(h):
 
 def main():
     stale = []
-    for m in (column, fracadd, fracmul, fraccmp, decimals, percent, place): LESSONS.update(m.lessons())
+    # every file here with a lessons() of its own: a new family of problems is a new file, nothing to add here
+    for f in sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), '*.py'))):
+        n = os.path.basename(f)[:-3]
+        if n in ('build', 'content', 'draw', 'order'): continue
+        for slug, l in importlib.import_module(n).lessons().items():
+            assert slug not in LESSONS, f'{slug} is in two files'
+            LESSONS[slug] = l
     for slug, l in LESSONS.items():
         d = os.path.join(ROOT, 'lessons', slug)
         js = '/* made by lessons/_kit/mastery/build.py: edit content.py there, not here */\nwindow.MASTERY = ' + json.dumps(data(slug, l), ensure_ascii=False, separators=(',', ':')) + ';\n'

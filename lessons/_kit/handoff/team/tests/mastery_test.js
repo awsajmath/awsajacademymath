@@ -9,7 +9,7 @@ const core = s => { s = String(s); const cmp = /^[\d./ ]+ [<>=] [\d./ ]+$/.exec(
 const tidy = s => s.replace(/(\d\.\d*[1-9])0+(?!\d)/g, '$1').replace(/(\d)\.0+(?!\d)/g, '$1').replace(/ ,/g, ',').replace(/([\d.]+) and ([\d.]+) make 1\b/g, '$1 + $2 = 1');      // 0.40 is 0.4, 1.0 is 1; "0.9 and 0.1 make 1" says 0.9 + 0.1 = 1
 async function lesson(b, l) {
   const w = {}; new Function('window', fs.readFileSync(path.join(DIR, l, 'mastery.js'), 'utf8'))(w);
-  const M = w.MASTERY, P = [].concat(...M.types.map(t => t.finish.concat(t.own)), M.exit).map((p, i) => ({ q: 'mastery-' + (i + 1), a: core(p.atext), t: p.text, tools: p.tools }));
+  const M = w.MASTERY, P = [].concat(...M.types.map(t => t.finish.concat(t.own)), M.exit).map((p, i) => ({ q: 'mastery-' + (i + 1), a: p.short || core(p.atext), t: p.text, full: p.short && p.atext, tools: p.tools }));
   const ctx = await b.newContext({ viewport: { width: 1366, height: 768 } }), p = await ctx.newPage(), errs = []; p.on('pageerror', e => errs.push(String(e).slice(0, 160)));
   await ctx.addInitScript(() => { localStorage.setItem('awsajPlayer:layout', 'aplus'); localStorage.setItem('awsajPlayer:toolTips', '0'); localStorage.setItem('awsajPlayer:stemsIcan', 'on'); localStorage.setItem('awsajPlayer:tk:mode', '"show"'); });
   await p.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.fulfill({ status: 204, body: '' }));
@@ -38,8 +38,8 @@ async function lesson(b, l) {
       }
       return out;
     }, x);
-    const has = s => new RegExp('(^|[^\\d.,/])' + tidy(x.a).replace(/[.+\/]/g, '\\$&') + '(?:\\.0+)?(?![\\d/]|[.,]\\d)').test(tidy(String(s)).replace(/ ?\/ ?/g, '/'));
-    r.o.length ? no(t, r.o.join(' | ')) : yes(); has(r.ans) ? yes() : no(t, 'Show answer: ' + r.ans);
+    const has = s => new RegExp('(^|[^\\d.,/])' + tidy(x.a).replace(/[.+\/()\[\]{}]/g, '\\$&') + '(?:\\.0+)?(?![\\d/]|[.,]\\d)').test(tidy(String(s)).replace(/ ?\/ ?/g, '/'));
+    r.o.length ? no(t, r.o.join(' | ')) : yes(); (x.full ? r.ans.includes(x.full.replace(/\s+/g, ' ')) : has(r.ans)) ? yes() : no(t, 'Show answer: ' + r.ans);
     if (process.env.SEE) console.log(t, JSON.stringify(r.end || r.st).slice(0, 300), r.tools.map(z => z[0] + ': ' + (z[2] || [z[1]]).join(' → ')).join('\n      '));
     if (!r.st) no(t, 'Steps did not open'); else has(r.words) ? yes() : no(t, 'Steps end without the answer: ' + String(r.words).slice(0, 200));
     r.tools.forEach(z => z[1] ? no(t, `${z[0]}: ${z[1]}`) : has(z[3]) ? yes() : no(t, `${z[0]} ends: ${z[3].slice(0, 160)}`));

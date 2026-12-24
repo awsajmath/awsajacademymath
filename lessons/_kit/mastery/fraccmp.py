@@ -309,5 +309,6 @@ EQV = {
 
 
 def lessons():
+    from benchmark import TYPES          # compare with 1/2 and with 1 (Tim, 23 Dec: both added to this lesson)
     I_ = index(); o = {s: fracmul.lesson(s, C, L, I_[s]) for s, (C, L) in EQV.items()}
-    o.update({s: lesson(s, L, I_[s]) for s, L in CMP.items()}); return o
+    o.update({s: lesson(s, L, I_[s]) for s, L in CMP.items()}); o['g4-compare-fractions-less-than-1']['types'] += TYPES; return o
