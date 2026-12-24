@@ -2383,6 +2383,8 @@ h1{font:700 22px Andika,Lexend,sans-serif;text-align:center;margin:6px 0 0}.gl{f
     return { I, TILE, esc, factHTML, D, lv: levelOf(D, cur || lessonLevel), cur, lessonLevel, GID, gname: GNAME(GID), drill: drillOf(), DRILLS, line: drillLine(),
       picks: picks.length, title: title(), lesson: L.title || '', count: SET.count, sec: SET.sec, skillOf: id => skillOf(D, id), topic: topicHTML(D, cur || lessonLevel) };
   }
-  window.AwsajNF = { open, close, home, act, isOpen, state, away, isAway: () => AWAY, tab: () => tab, inRound: () => !!(G && root && root.classList.contains('full')), facts: (ps, n) => facts(ps || picks, n || 10), loadV, factHTML, plain, notesSVG, fracSVG, gPic };
+  window.AwsajNF = { open, close, home, act, isOpen, state, away, isAway: () => AWAY, tab: () => tab, inRound: () => !!(G && root && root.classList.contains('full')), facts: (ps, n) => facts(ps || picks, n || 10), loadV,
+    code: (type, ps, opt, seed) => { const k = SET.psec; SET.psec = 'skill'; try { return encCode(type, ps, opt, seed); } finally { SET.psec = k; } },   // the sheet code of an assigned sheet (lessons/student/fluency.js), for Mark with the class
+    factHTML, plain, notesSVG, fracSVG, gPic };
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();
