@@ -312,18 +312,18 @@
    "Same day means a common multiple of 3 and 10.",
    "Count in 10s: 10, 20, 30.",
    "Check each in the 3s: 30 = 3 × 10.",
-   "They swim together again 30 days after 1 March.",
-   "So 1 + 30 = 31. They next swim on the same day on 31 March."
+   "They swim together again 30 days after March 1.",
+   "So 1 + 30 = 31. They next swim on the same day on March 31."
   ],
   "why": "30 is the first common multiple of 3 and 10, and 1 + 30 = 31.",
   "say": [
    "Same day means a common multiple.",
    "30 is the first.",
-   "They swim on 31 March."
+   "They swim on March 31."
   ],
-  "answer": "They next swim on the same day on 31 March.",
+  "answer": "They next swim on the same day on March 31.",
   "pic": {
-   "fp": "qrdqlj",
+   "fp": "qix9en",
    "make": [
     ["Take a chart of the days in March. Both swim on day 1. Color it for Noor. Ring it for Ali.", {"k": "sq100", "nums": true, "upto": 31, "shade": [1], "ring": [1]}],
     ["Noor swims every 3 days. Color 4, 7, 10 and go on to 22.", {"+": 1, "shade": [1, 4, 7, 10, 13, 16, 19, 22]}],
@@ -331,14 +331,14 @@
     ["Keep going for Noor and for Ali. Stop at the first day with both.", {"+": 1}]
    ],
    "see": [
-    ["Read the story two times. Circle 3 days, 10 days and 1 March.", {"k": "story", "nums": ["3 days", "10 days", "1 March"], "q": "When do they next swim on the same day?"}],
-    ["Count the days after 1 March. Noor swims every 3 days. Jump in 3s above the line.", {"k": "line", "lo": 0, "hi": 30, "step": 1, "lab": [0, 10, 20], "jumps": [[0, 3, "3"], [3, 6, "3"], [6, 9, "3"], [9, 12, "3"], [12, 15, "3"], [15, 18, "3"], [18, 21, "3"], [21, 24, "3"], [24, 27, "3"], [27, 30, "3"]]}],
+    ["Read the story two times. Circle 3 days, 10 days and March 1.", {"k": "story", "nums": ["3 days", "10 days", "March 1"], "q": "When do they next swim on the same day?"}],
+    ["Count the days after March 1. Noor swims every 3 days. Jump in 3s above the line.", {"k": "line", "lo": 0, "hi": 30, "step": 1, "lab": [0, 10, 20], "jumps": [[0, 3, "3"], [3, 6, "3"], [6, 9, "3"], [9, 12, "3"], [12, 15, "3"], [15, 18, "3"], [18, 21, "3"], [21, 24, "3"], [24, 27, "3"], [27, 30, "3"]]}],
     ["Ali swims every 10 days. Jump in 10s under the line.", {"+": 1, "jumps": [[0, 3, "3"], [3, 6, "3"], [6, 9, "3"], [9, 12, "3"], [12, 15, "3"], [15, 18, "3"], [18, 21, "3"], [21, 24, "3"], [24, 27, "3"], [27, 30, "3"], [0, 10, "10", "b"], [10, 20, "10", "b"], [20, 30, "10", "b"]]}],
-    ["The jumps first land together at 30. That is 30 days after 1 March.", {"+": 1, "ring": [30]}],
-    ["So count on 30 days from 1 March and write the date.", {"k": "open", "stops": ["1 March", "?"], "jumps": [[0, 1, "+ 30 days"]]}]
+    ["The jumps first land together at 30. That is 30 days after March 1.", {"+": 1, "ring": [30]}],
+    ["So count on 30 days from March 1 and write the date.", {"k": "open", "stops": ["March 1", "?"], "jumps": [[0, 1, "+ 30 days"]]}]
    ]
   },
-  "fill": ["31 March"]
+  "fill": ["March 31"]
  },
  "exit-0": {
   "goal": "We find: the first 3 common multiples of 3 and 6.",

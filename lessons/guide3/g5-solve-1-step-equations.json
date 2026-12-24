@@ -216,6 +216,51 @@
     "right": "1: 6 · 2: 7",
     "mistake": "Writing 18 for 2: takes away 3."
    }
+  },
+  {
+   "n": 25,
+   "say": "x and 4 make 13.",
+   "ask": "What is the inverse of + 4?",
+   "look_for": {
+    "right": "x = 9",
+    "mistake": "Writes 17: adds 4."
+   }
+  },
+  {
+   "n": 26,
+   "say": "4d means 4 times d.",
+   "ask": "What is the inverse of × 4?",
+   "look_for": {
+    "right": "d = 6",
+    "mistake": "Writes 20: subtracts 4."
+   }
+  },
+  {
+   "n": 27,
+   "say": "The letter is on the other side.",
+   "ask": "5 times what makes 30?",
+   "look_for": {
+    "right": "r = 6",
+    "mistake": "Writes 25: subtracts 5."
+   }
+  },
+  {
+   "n": 28,
+   "say": "h is shared into 6 parts of 4.",
+   "ask": "What is the inverse of ÷ 6?",
+   "look_for": {
+    "right": "h = 24",
+    "mistake": "Writes 10: adds 6 and 4."
+   }
+  },
+  {
+   "n": 29,
+   "say": "Start with d. 9 dates are eaten.",
+   "ask": "Do we add or subtract 9 to find d?",
+   "look_for": {
+    "right": "d − 9 = 23; d = 32",
+    "mistake": "Writes d = 14: subtracts 9 from 23."
+   }
   }
  ]
 }

@@ -558,5 +558,21 @@
   ],
   "answer": "2 groups of 5 and 3 more lines.",
   "keep": [{"k": "own", "marks": [["line", 40, 98, 40, 146, "b"], ["line", 60, 98, 60, 146, "b"], ["line", 80, 98, 80, 146, "b"], ["line", 100, 98, 100, 146, "b"], ["line", 26, 140, 114, 104, "r"]]}, {"k": "own", "marks": [["line", 40, 98, 40, 146, "b"], ["line", 60, 98, 60, 146, "b"], ["line", 80, 98, 80, 146, "b"], ["line", 100, 98, 100, 146, "b"], ["line", 26, 140, 114, 104, "r"], ["line", 150, 98, 150, 146, "b"], ["line", 170, 98, 170, 146, "b"], ["line", 190, 98, 190, 146, "b"], ["line", 210, 98, 210, 146, "b"], ["line", 136, 140, 224, 104, "r"]]}, [{"k": "own", "marks": [["line", 40, 98, 40, 146, "b"], ["line", 60, 98, 60, 146, "b"], ["line", 80, 98, 80, 146, "b"], ["line", 100, 98, 100, 146, "b"], ["line", 26, 140, 114, 104, "r"], ["line", 150, 98, 150, 146, "b"], ["line", 170, 98, 170, 146, "b"], ["line", 190, 98, 190, 146, "b"], ["line", 210, 98, 210, 146, "b"], ["line", 136, 140, 224, 104, "r"]]}, {"k": "eq", "rows": ["10 + ? = 13"]}], [{"k": "own", "marks": [["line", 40, 98, 40, 146, "b"], ["line", 60, 98, 60, 146, "b"], ["line", 80, 98, 80, 146, "b"], ["line", 100, 98, 100, 146, "b"], ["line", 26, 140, 114, 104, "r"], ["line", 150, 98, 150, 146, "b"], ["line", 170, 98, 170, 146, "b"], ["line", 190, 98, 190, 146, "b"], ["line", 210, 98, 210, 146, "b"], ["line", 136, 140, 224, 104, "r"], ["line", 260, 98, 260, 146, "b"], ["line", 280, 98, 280, 146, "b"], ["line", 300, 98, 300, 146, "b"]]}, {"k": "eq", "rows": ["5 + 5 + 3 = 13"]}]]
+ },
+ "pre-2": {
+  "goal": "We find: how many children chose blue.",
+  "steps": [
+   "Read the key. 1 picture is 1 child.",
+   "Find the blue row.",
+   "Count the pictures: 1, 2, 3, 4, 5, 6.",
+   "So 6 children chose blue."
+  ],
+  "why": "Each picture is 1 child, so we count the pictures.",
+  "say": [
+   "Read the key.",
+   "Count the blue row.",
+   "6 children chose blue."
+  ],
+  "answer": "6 children chose blue."
  }
 }

@@ -20,10 +20,10 @@
   const canvas = (w, h) => { const c = document.createElement('canvas'); c.width = Math.round(w); c.height = Math.round(h); return c; };
 
   /* ---- a paper, opened out of sight */
-  async function open(url) {
+  async function open(url, text) {   // text: the page's HTML, for one the site keeps packed
     const f = document.createElement('iframe'); f.setAttribute('aria-hidden', 'true'); f.tabIndex = -1;
     f.style.cssText = 'position:fixed;left:-3000px;top:0;width:1000px;height:1400px;border:0;visibility:hidden';
-    const loaded = new Promise(r => { f.onload = r; }); f.src = url; document.body.append(f); await loaded;
+    const loaded = new Promise(r => { f.onload = r; }); if (text) f.srcdoc = text.replace(/<head[^>]*>/i, m => `${m}<base href="${url}">`); else f.src = url; document.body.append(f); await loaded;
     const d = f.contentDocument;
     for (let i = 0; i < 100 && !(d.querySelector('.page [data-q]') && (!/lessons\/(paper|mastery)\//.test(url) || f.contentWindow.__done || f.contentWindow.__report)); i++) await wait(100);
     if (d.fonts) await d.fonts.ready;
@@ -64,14 +64,14 @@
   }
 
   /* ---- one paper's cards. pick(card key) -> its part, or null */
-  async function cards(html, pdfUrl, pick) {
+  async function cards(html, pdfUrl, pick, text) {
     const out = [], pdf = pdfUrl ? await pdfOf(pdfUrl) : null;
     async function pdfPage(i, s) { const p = await pdf.getPage(i + 1), v = p.getViewport({ scale: s * 96 / 72 }), c = canvas(v.width, v.height); await p.render({ canvasContext: c.getContext('2d'), viewport: v }).promise; return c; }
     if (!html) {                                        // a paper with only a PDF: each page is one card
       for (let i = 1; i <= pdf.numPages; i++) { const v = (await pdf.getPage(i)).getViewport({ scale: 96 / 72 }); out.push({ part: pick(''), pg: i - 1, x: 0, y: 0, w: v.width, h: v.height, pw: v.width, whole: true, page: s => pdfPage(i - 1, s) }); }
       return out;
     }
-    const f = await open(html);
+    const f = await open(html, text);
     const d = f.contentDocument, pages = [...d.querySelectorAll('.page')].filter(p => p.querySelector('[data-q]')), all = [...d.querySelectorAll('.page')];
     if (pdf && pdf.numPages !== all.length) throw new Error('The sheet and its PDF do not match.');
     let css; const memo = {};
@@ -110,7 +110,7 @@
   const drawCard = async (it, s) => { const pg = await it.page(s), c = canvas(it.w * s, it.h * s); const g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height); g.drawImage(pg, -it.x * s, -it.y * s); return c; };
 
   // the paper's title, without its small print (grade, school, pacing); an assessment keeps its version
-  const titleOf = h => { const t = new DOMParser().parseFromString(h, 'text/html').querySelector('.title'); if (!t) return ''; const v = t.querySelector('.frm'), f = v ? ', ' + v.textContent.trim() : ''; t.querySelectorAll('small, .gchip, .trk').forEach(x => x.remove()); return t.textContent.replace(/\s+/g, ' ').trim() + f; };
+  const titleOf = h => { const D = new DOMParser().parseFromString(h, 'text/html'), t = D.querySelector('.title'), q = D.querySelector('.qtitle h1'); if (q) return [q, D.querySelector('.qsub')].map(e => (e ? e.textContent.split('·')[0].trim() : '')).filter(Boolean).join(': '); if (!t) return ''; const v = t.querySelector('.frm'), f = v ? ', ' + v.textContent.trim() : ''; t.querySelectorAll('small, .gchip, .trk').forEach(x => x.remove()); return t.textContent.replace(/\s+/g, ' ').trim() + f; };
 
   async function load(req) {
     const items = []; let title = '', word = '';
@@ -122,10 +122,11 @@
       }
     } else if (req.t) {
       if (!TEST.test(req.t)) throw new Error('This link is not complete. Ask your teacher for a new one.');
-      const u = ROOT + 'lessons/tests/' + req.t, res = await fetch(u + '.html'), h = res.ok ? await res.text() : '';
+      const u = ROOT + 'lessons/tests/' + req.t, quiz = /^quiz-/.test(req.t); if (quiz) await script(ROOT + 'lessons/player/databundles.js');   // the weekly quizzes' pages are packed on the site
+      const res = await fetch(u + '.html'), h = res.ok ? await res.text() : '', cut = /data-q=/.test(h);
       title = titleOf(h) || 'Assessment';
       const part = { key: 'test', name: 'Assessment', color: '#1F4E8C' };
-      items.push(...await cards(h ? u + '.html' : '', u + '.pdf', () => part));
+      items.push(...await cards(cut ? u + '.html' : '', u + '.pdf', () => part, quiz ? h : ''));
     } else {
       const S = req.l, want = PARTS.filter(p => (req.p || []).includes(p[0]));
       if (!LESSON.test(S || '') || !want.length) throw new Error('This link is not complete. Ask your teacher for a new one.');

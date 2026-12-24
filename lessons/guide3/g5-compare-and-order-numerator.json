@@ -216,6 +216,51 @@
     "right": "1: 4/7 < 4/5 ; 3/10 > 3/11 · 2: 3/11 , 3/8 , 3/5",
     "mistake": "Writes 3/5, 3/8, 3/11: thinks a bigger denominator means a bigger fraction."
    }
+  },
+  {
+   "n": 25,
+   "say": "The numerators are the same.",
+   "ask": "Which parts are bigger, sevenths or fifths?",
+   "look_for": {
+    "right": "3/7 < 3/5",
+    "mistake": "Writes >: thinks 7 is more than 5, so 3/7 is more."
+   }
+  },
+  {
+   "n": 26,
+   "say": "The numerators are the same.",
+   "ask": "Which parts are bigger, ninths or elevenths?",
+   "look_for": {
+    "right": "2/9 > 2/11",
+    "mistake": "Writes <: compares 9 and 11 like whole numbers."
+   }
+  },
+  {
+   "n": 27,
+   "say": "All 3 fractions have 5 parts.",
+   "ask": "Which parts are the smallest?",
+   "look_for": {
+    "right": "5/12, 5/9, 5/6",
+    "mistake": "Writes 5/6 first: thinks a small denominator is a small part."
+   }
+  },
+  {
+   "n": 28,
+   "say": "Make the numerators the same.",
+   "ask": "3 times what makes 6?",
+   "look_for": {
+    "right": "3/4 = 6/8; 6/8 > 6/11, so 3/4 > 6/11",
+    "mistake": "Doubles only the numerator and writes 6/4."
+   }
+  },
+  {
+   "n": 29,
+   "say": "Make the numerators the same.",
+   "ask": "3 fifths is how many tenths?",
+   "look_for": {
+    "right": "Maryam: 3/5 = 6/10, and 6/10 > 6/11",
+    "mistake": "Says Khalid: 6 is more than 3."
+   }
   }
  ]
 }

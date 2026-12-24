@@ -86,7 +86,7 @@
   "steps": [
    "23 is 2 tens and 3 ones. 3 ones are not enough.",
    "Exchange 1 ten for 10 ones.",
-   "Now there are 1 ten and 13 ones.",
+   "Now there is 1 ten and 13 ones.",
    "13 − 7 = 6. 6 ones are left.",
    "So 1 ten and 6 ones is 16. 23 − 7 = 16."
   ],
@@ -104,14 +104,14 @@
     ["Build 23: 2 rods and 3 cubes.", {"k": "gk", "p": [["b10", 0, 2, 3, {"lab": "23"}]]}],
     ["We need to take 7 cubes. Do we have 7?", {"k": "gk", "p": [["row", ["b10", 0, 2, 3, {"lab": "23"}], ["t", "take 7?", "r", 28], {"gap": 60}]]}],
     ["No, only 3. Exchange 1 rod for 10 cubes. How many cubes now?", {"k": "gk", "p": [["row", ["b10", 0, 2, 3, {"x": [0, 1, 0]}], ["eq", "3 + 10 = [?]", 32], {"gap": 50}]]}],
-    ["Now there are 1 rod and 13 cubes. It is still 23.", {"k": "gk", "p": [["b10", 0, 1, 13, {"lab": "1 ten and 13 ones"}]]}],
+    ["Now there is 1 rod and 13 cubes. It is still 23.", {"k": "gk", "p": [["b10", 0, 1, 13, {"lab": "1 ten and 13 ones"}]]}],
     ["Take 7 cubes away. Count the cubes that are left.", {"k": "gk", "p": [["row", ["b10", 0, 1, 13, {}], ["eq", "13 − 7 = [?]", 32], {"gap": 50}]]}]
    ],
    "see": [
     ["Talal has 23. Point to the 2 tens. Point to the 3 ones.", {"k": "gk", "p": [["b10", 0, 2, 3, {"lab": "23"}]]}],
     ["Look at the ones. Can Talal take 7 from 3?", {"k": "gk", "p": [["b10", 0, 2, 3, {"lab": "23"}], ["t", "take away 7?", "r", 30]]}],
     ["Not enough ones. Exchange 1 ten for 10 ones. How many ones now?", {"k": "gk", "p": [["b10", 0, 2, 3, {"x": [0, 1, 0]}], ["eq", "3 + 10 = [?]", 36]]}],
-    ["Now there are 1 ten and 13 ones.", {"k": "gk", "p": [["b10", 0, 1, 13, {}], ["eq", "3 + 10 = 13", 36]]}],
+    ["Now there is 1 ten and 13 ones.", {"k": "gk", "p": [["b10", 0, 1, 13, {}], ["eq", "3 + 10 = 13", 36]]}],
     ["Look at Talal's drawing. 7 ones are crossed out. How many are left?", [{"k": "own", "marks": [["fill", 159, 31, 136, 29, "w"], ["fill", 159, 59, 30, 27, "w"], ["t", 226, 45, "?", "o", 34]], "h": 250}, {"k": "eq", "rows": ["13 − 7 = ?"]}]],
     ["So write 1 ten and the ones that are left.", [{"k": "own", "marks": [["fill", 159, 31, 136, 29, "w"], ["fill", 159, 59, 30, 27, "w"], ["t", 226, 45, "?", "o", 34]], "h": 250}, {"k": "eq", "rows": ["23 − 7 = ?"]}]]
    ]

@@ -132,7 +132,7 @@
    "Each rod is 1 ten. Count the rods.",
    "Each cube is 1 one. Count the cubes.",
    "1 rod is 10. Count on the cubes from 10.",
-   "So there are 1 ten and 8 ones: 18."
+   "So there is 1 ten and 8 ones: 18."
   ],
   "why": "The rods are the tens. The cubes are the ones.",
   "say": [
@@ -140,7 +140,7 @@
    "Then count the ones.",
    "1 ten and 8 ones is 18."
   ],
-  "answer": "There are 1 ten and 8 ones: 18.",
+  "answer": "There is 1 ten and 8 ones: 18.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "wedo-4": {
@@ -216,7 +216,7 @@
    "Each rod is 1 ten. Count the rods.",
    "Each cube is 1 one. Count the cubes.",
    "1 rod is 10. Count on the cubes from 10.",
-   "So there are 1 ten and 6 ones: 16."
+   "So there is 1 ten and 6 ones: 16."
   ],
   "why": "The rods are the tens. The cubes are the ones.",
   "say": [
@@ -224,7 +224,7 @@
    "Then count the ones.",
    "1 ten and 6 ones is 16."
   ],
-  "answer": "There are 1 ten and 6 ones: 16.",
+  "answer": "There is 1 ten and 6 ones: 16.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  },
  "youdo-3": {
@@ -460,7 +460,7 @@
    "Each rod is 1 ten. Count the rods.",
    "Each cube is 1 one. Count the cubes.",
    "1 rod is 10. Count on the cubes from 10.",
-   "So there are 1 ten and 7 ones: 17."
+   "So there is 1 ten and 7 ones: 17."
   ],
   "why": "The rods are the tens. The cubes are the ones.",
   "say": [
@@ -468,7 +468,7 @@
    "Then count the ones.",
    "1 ten and 7 ones is 17."
   ],
-  "answer": "There are 1 ten and 7 ones: 17.",
+  "answer": "There is 1 ten and 7 ones: 17.",
   "note": "The numbers are only in the card's picture; they are taken from the key and guide."
  }
 }

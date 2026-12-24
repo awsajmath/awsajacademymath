@@ -186,7 +186,7 @@
    "say": "Use the divisibility rule for 3.",
    "ask": "Is 69 prime?",
    "look_for": {
-    "right": "6 + 9 = 15, so 69 ÷ 3. 69 = 3 × 23. Not prime.",
+    "right": "6 + 9 = 15, so 3 is a factor of 69. 69 = 3 × 23. Not prime.",
     "mistake": "Saying yes because 69 is odd."
    }
   },
