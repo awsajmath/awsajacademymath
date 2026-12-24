@@ -124,7 +124,7 @@
     }
     W.show = () => { if (!note || note.hidden) noteShow(); };
     // the first problem after the warm-up: any sheet problem whose key is not a warm-up one (warm, warm-0 .. warm-3)
-    const lessonQ = q => !!q && !!q.q && !/^warm(-|$)/.test(q.q);
+    const lessonQ = q => !!q && !!q.q && !/^(warm|mastery|mchart)(-|$)/.test(q.q);      // Mastery Practice comes after the lesson: no intro there
     const tick = () => {
       if (seen()) { clearInterval(timer); return; }
       let m = '', q = null; try { m = N.mode(); q = N.sheetQ(); } catch (e) { return; }

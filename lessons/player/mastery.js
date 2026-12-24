@@ -47,7 +47,7 @@
   function pages(key) {
     const N = total * 2 + 1, out = [];
     const page = (k, body, x) => out.push(`<div class="page msp ${esc(M.cls)}${key ? ' iskey' : ''}">${key ? '<div class="ms-kt">TEACHER ANSWER KEY</div>' : ''}<div class="ms-pn">${k}</div>${key || x ? '<div style="height:8mm;flex:none"></div>' : NAME}` +
-      (x ? '' : `<div class="ms-tt">${esc(M.title)}<small>${GN} · ${M.std ? esc(M.std) + ' · ' : ''}Awsaj Academy</small></div>`) + `${body}<div class="ms-ft">Awsaj Academy · Mastery Practice · ${esc(M.title)} · page ${k} of ${N}</div></div>`);
+      (x ? '' : `<div class="ms-tt">${esc(M.title)}<small>${GN}${M.std ? ' · ' + esc(M.std) : ''}</small></div>`) + `${body}<div class="ms-ft">Mastery Practice · ${esc(M.title)} · page ${k} of ${N}<div class="ms-cr">© 2027 Cultivating the Digital</div></div></div>`);
     M.types.forEach((t, i) => {
       page(2 * i + 1, bar('Mastery Practice', `Type ${i + 1} of ${total}, ${PK ? 'front: look at the chart, then finish it. The teacher reads the words.' : 'front: read the chart, then finish it.'}`) + `<div data-q="mchart-${i + 1}">${t.chart}</div>` + '<div class="ms-sh">Finish it<small>Some steps are done. Do the next step. Check it off ✓</small></div>' +
         `<div class="ms-pg">${t.finish.map(p => cell(p, key, true) + work(p, key)).join('')}</div>`);
@@ -67,6 +67,7 @@
   if (!stage || !L) return;
   const J = o => esc(JSON.stringify(o));
   const li = a => '<ol>' + a.map(x => `<li>${esc(x)}</li>`).join('') + '</ol>';
+  /* the paper has no school name; the small line at its foot is Tim's (24 Dec) */
   const intro = p => p.done || p.first ? 'In this problem we finish the steps.' : 'In this problem we use the steps on our own.';
   function note(p, t) {
     return `<div class="gtools" data-tools="${J(p.tools.slice(0, 1))}"></div><div class="gbest" data-src="best" data-best="${J(p.tools)}"></div>` +
@@ -105,7 +106,11 @@
   M.exit.forEach(p => problem(p, 'On your own', null, true));
   stage.insertAdjacentHTML('beforeend', html.join(''));
   // lessons/<slug>/#mastery opens the lesson on its Mastery part (player.js reads the slide from the address)
-  if (/^#mastery\b/.test(location.hash)) history.replaceState(history.state, '', '#slide=' + ([...document.querySelectorAll('#stage section')].findIndex(x => x.dataset.ms) + 1));
+  const MSHEET = /^#mastery\b.*sheet/.test(location.hash);
+  if (/^#mastery\b/.test(location.hash)) history.replaceState(history.state, '', (/sheet/.test(location.hash) ? '#sheet&' : '#') + 'slide=' + ([...document.querySelectorAll('#stage section')].findIndex(x => x.dataset.ms) + 1));
+  // lessons/<slug>/#mastery&sheet (lessons/mastery/ sends teachers here): the paper view, at the first Mastery page
+  if (MSHEET) { const t0 = Date.now(), iv = setInterval(() => { const P = window.AwsajPlayer, m = P && P.sheetMap && P.nav && P.sheetMap.find(x => x.q === 'mchart-1');
+    if (m) { clearInterval(iv); setTimeout(() => P.nav.sheet(m), 400); } else if (Date.now() - t0 > 40000) clearInterval(iv); }, 200); }
   // the chart fills its slide: as big as its width and height allow, set when the slide first shows
   if (window.ResizeObserver) {
     const ro = new ResizeObserver(es => es.forEach(({ target: w }) => { const c = w.firstElementChild; if (!w.clientHeight) return;
