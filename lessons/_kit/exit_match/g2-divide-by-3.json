@@ -34,7 +34,8 @@
     "ask": "What is 12 ÷ 3?",
     "right": "1: 4 · 2: 11",
     "mistake": "Writing 9: taking away 3."
-   }
+   },
+   "line": "12 balloons in 3 bags: 4. Shows: sharing into 3 groups."
   },
   "exit-1": {
    "item": "dict(prompt=\"How many groups of 3 can be made from 33?\", work=fr(\"33 ÷ 3 = {B}\"), a=\"11\", calc=False)",
@@ -305,7 +306,8 @@
       ]
      ]
     }
-   ]
+   ],
+   "line": "Groups of 3 from 33: 11. Shows: grouping with no picture."
   }
  }
 }

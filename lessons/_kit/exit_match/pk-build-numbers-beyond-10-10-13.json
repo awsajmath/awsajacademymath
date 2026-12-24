@@ -6,5 +6,9 @@
    "youdo-1",
    "youdo-3"
   ]
- ]
+ ],
+ "answers3": {
+  "ask": "How many are in the full box?",
+  "mistake": "Draws 12 pom-poms: does not use the full box of 10."
+ }
 }

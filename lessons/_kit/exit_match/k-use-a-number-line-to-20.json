@@ -49,7 +49,8 @@
     "ask": "What number is at the start of the line?",
     "right": "1: 7 · 2: 15 and 13",
     "mistake": "Writes 8 for 1: counts the start mark."
-   }
+   },
+   "line": "The arrow points to 7: counts the marks from 0."
   }
  }
 }

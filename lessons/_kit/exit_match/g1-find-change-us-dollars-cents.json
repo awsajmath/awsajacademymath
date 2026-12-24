@@ -30,7 +30,8 @@
     "ask": "What is 100 − 80?",
     "right": "20 dh",
     "mistake": "Writes 80 dh, giving the cost."
-   }
+   },
+   "line": "20 dh: change from QR 1 with a bond to 100."
   }
  }
 }

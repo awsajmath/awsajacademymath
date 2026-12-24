@@ -6,5 +6,8 @@
    "youdo-3",
    "youdo-4"
   ]
- ]
+ ],
+ "answers3": {
+  "mistake": "Puts 2.212 km before 2.002 km: does not compare the tenths first."
+ }
 }

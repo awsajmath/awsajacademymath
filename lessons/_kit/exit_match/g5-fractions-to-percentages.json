@@ -12,7 +12,8 @@
     "ask": "What is 9/10 as a percent?",
     "right": "90 hundredths = 90%.",
     "mistake": "Writes 9%: multiplies the bottom by 10 but not the top."
-   }
+   },
+   "line": "9 tenths = 90 hundredths = 90% (× 10)."
   }
  }
 }

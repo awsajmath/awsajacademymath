@@ -18,7 +18,8 @@
     "ask": "What is 4 + 1?",
     "right": "5",
     "mistake": "Writes 41: copies the digits."
-   }
+   },
+   "line": "4 + 1 = 5 with cookies. Shows: adds in a column."
   }
  }
 }

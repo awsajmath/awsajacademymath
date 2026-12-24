@@ -6,5 +6,9 @@
    "youdo-1",
    "youdo-3"
   ]
- ]
+ ],
+ "answers3": {
+  "ask": "Which plate has 0 dates?",
+  "mistake": "Circles a plate that has dates."
+ }
 }

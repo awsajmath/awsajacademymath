@@ -40,7 +40,8 @@
       "9 × 4 = 36"
      ]
     }
-   ]
+   ],
+   "line": "9 × 4 = 36 cm²: ignores the 5 cm slant side."
   },
   "exit-1": {
    "item": "dict(wide=True, prompt=\"The area is 45 cm². The base is 9 cm. Find the perpendicular height.\", work=fr(\"height = {B} cm\"), a=\"5 cm\")",
@@ -246,7 +247,8 @@
       ]
      }
     ]
-   ]
+   ],
+   "line": "Height 5 cm: works backwards from the area."
   }
  }
 }

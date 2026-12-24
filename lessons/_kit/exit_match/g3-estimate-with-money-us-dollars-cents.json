@@ -43,7 +43,8 @@
     "ask": "What is QR 4 and 85 dh to the nearest riyal?",
     "right": "1: QR 8 · 2: QR 8",
     "mistake": "Writes QR 7 and 55 dh for box 2: finds the exact total."
-   }
+   },
+   "line": "QR 8: rounds past halfway up."
   }
  }
 }

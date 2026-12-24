@@ -6,5 +6,9 @@
    "youdo-3",
    "youdo-4"
   ]
- ]
+ ],
+ "answers3": {
+  "ask": "Which letters are spheres?",
+  "mistake": "Puts a ball with the cylinders because both can roll."
+ }
 }

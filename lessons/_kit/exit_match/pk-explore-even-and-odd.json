@@ -6,5 +6,9 @@
    "youdo-2",
    "youdo-5"
   ]
- ]
+ ],
+ "answers3": {
+  "ask": "Is 5 odd or even?",
+  "mistake": "Says 5 is even: does not see the one left over."
+ }
 }

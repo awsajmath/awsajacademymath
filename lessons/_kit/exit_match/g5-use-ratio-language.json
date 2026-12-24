@@ -19,7 +19,8 @@
     "ask": "What is 30 ÷ 5?",
     "right": "1: For every 2 red, there is 1 yellow. · 2: 6",
     "mistake": "Writing 6 and 3 for 1: does not simplify."
-   }
+   },
+   "line": "30 green, so 6 red: scales a ratio."
   }
  }
 }

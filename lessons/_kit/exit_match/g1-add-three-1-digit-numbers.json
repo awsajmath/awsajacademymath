@@ -54,7 +54,8 @@
     "ask": "Which two numbers make 10?",
     "right": "1: 18 (6 + 4 = 10, 10 + 8 = 18) · 2: 7",
     "mistake": "Writes 14, adding only 6 + 8."
-   }
+   },
+   "line": "18: makes 10 (6 + 4) and adds 8."
   }
  }
 }

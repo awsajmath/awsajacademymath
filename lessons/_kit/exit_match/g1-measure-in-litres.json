@@ -6,5 +6,9 @@
    "youdo-3",
    "youdo-2"
   ]
- ]
+ ],
+ "answers3": {
+  "ask": "Which line shows 6 L?",
+  "mistake": "Writes 2 L for the volume in 1: counts each line as 1."
+ }
 }

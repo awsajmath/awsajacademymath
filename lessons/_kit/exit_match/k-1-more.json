@@ -12,7 +12,8 @@
     "ask": "What is 1 more than 9?",
     "right": "10",
     "mistake": "Writes 9 or draws 2."
-   }
+   },
+   "line": "1 more than 9 is 10. Shows: adds 1 and counts on."
   }
  }
 }

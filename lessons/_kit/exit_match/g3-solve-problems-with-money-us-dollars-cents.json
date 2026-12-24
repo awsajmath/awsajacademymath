@@ -26,7 +26,8 @@
     "ask": "How much are 2 drinks?",
     "right": "1: QR 3 and 55 dh · 2: QR 8 and 75 dh",
     "mistake": "Writes QR 6 and 25 dh for 2: counts only 1 drink."
-   }
+   },
+   "line": "QR 3 and 55 dh: difference by counting up."
   },
   "exit-1": {
    "item": "dict(wide=True, prompt=\"Reem buys 2 drinks for QR 2 and 50 dh each and a sandwich for QR 3 and 75 dh. How much does she spend?\", work=QR, a=\"QR 8 and 75 dh\", multistep=False)",
@@ -94,7 +95,8 @@
      "[&quot;Total&quot;, &quot;6&quot;",
      "[&quot;Total&quot;, &quot;7&quot;"
     ]
-   ]
+   ],
+   "line": "QR 8 and 75 dh: 2 steps (multiply, then add)."
   }
  }
 }

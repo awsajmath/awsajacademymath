@@ -1,6 +1,10 @@
 {
  "id": "PK_Talk_about_time",
  "module": "pk_talk_about_time",
+ "answers3": {
+  "ask": "If today is Friday, what was yesterday?",
+  "mistake": "Circles Saturday: that is tomorrow."
+ },
  "new": {
   "youdo-2": {
    "item": "dict(stars=2, wide=True, prompt=\"Today is Friday. Circle yesterday.\", svg=week({}, s=96, hl=5), work=\"\", a=\"Thursday (the day before the yellow day)\")",

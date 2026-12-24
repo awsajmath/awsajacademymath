@@ -1,6 +1,10 @@
 {
  "id": "G5_Endofyear_investigation_projects",
  "module": "g5_endofyear_investigation_projects",
+ "answers3": {
+  "ask": "What fraction is 4 out of 24?",
+  "mistake": "Writes 1/4: uses the 4 students as the denominator."
+ },
  "new": {
   "youdo-6": {
    "item": "dict(stars=3, prompt=\"24 students chose a fruit. 4 chose apples. What fraction chose apples?\", work=fr(\"{B}\"), a=\"1/6\")",

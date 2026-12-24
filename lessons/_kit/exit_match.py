@@ -162,6 +162,15 @@ CELL = re.compile(r'<div class="ecell">.*?(?=<div class="ecell">|</div><div clas
 BODY = re.compile(r'(<b class="badge pb">\d+</b>)(.*)(</section>)$', re.S)
 
 
+def exit_lines(guide, d):
+    """the whole-lesson Guide's list of what each Exit problem shows, with the new problems"""
+    was = guide.get('Exit', '')
+    for q, it in d.get('new', {}).items():
+        n = iter(range(99)); k = idx(q)
+        if it.get('line'): guide['Exit'] = re.sub(r'<li>.*?</li>', lambda m: f"<li>{it['line']}</li>" if next(n) == k else m[0], guide['Exit'], flags=re.S)
+    return guide.get('Exit', '') != was
+
+
 def rekey(g, a, b): return g.replace(f'&quot;key&quot;: &quot;{a}&quot;', f'&quot;key&quot;: &quot;{b}&quot;')
 
 
@@ -241,8 +250,12 @@ def apply(slug, d, L):
         for q, a, b in zip(on, was, now):
             if q in new_y or any(q in p for p in d.get('swap', [])): ss[ans] = ss[ans].replace(a, b, 1)
         if ans + 1 in g3:
-            e = line(g3[ans + 1]); part = lambda n: str(L['youdo'][idx(on[n])]['a'])
-            if d.get('answers3'): e.update(d['answers3']); g3new[ans + 1] = e
+            e = line(g3[ans + 1]); n = 0
+            for n, q in enumerate(on, 1):                          # "1: 24 · 2: 8": the answers of the problems that changed
+                if q not in new_y and not any(q in p for p in d.get('swap', [])): continue
+                a = H.unescape(re.sub(r'</?[a-z][^>]*>', '', L['youdo'][idx(q)]['a'])).strip()
+                e['right'] = re.sub(rf'(^|· ){n}: .*?(?= · {n + 1}: |$)', lambda m: f'{m[1]}{n}: {a}', e['right'], count=1)
+            e.update(d.get('answers3') or {}); g3new[ans + 1] = e
     for q, it in d.get('new', {}).items():
         seen = set(); i = where[q]; p = of(L, q); v = gp[q]; w = was_gp[it.get('like', q)]
         g = it.get('page_guide') or rekey(guide_of(w['html'], it, seen), it.get('like', q), q); intro = R.student_line(p) if it.get('guide') else words(sub(w['intro'], it), it, seen)
@@ -259,6 +272,9 @@ def apply(slug, d, L):
         elif q.startswith('youdo'):
             fresh = next(s['html'] for s in R.build(L, youdo=[idx(q)], extra=[], exits=[0]) if XN.bar(s['html']) == 'You Do'); A, C = BODY.search(ss[i]), BODY.search(fresh)
             ss[i] = ss[i][:A.start(2)] + C[2] + '</section>'; gi[i], notes[i] = intro, XN.flat(R.teacher_notes(p))
+        for a, b in it.get('cell', []):                            # a box of the slide that needs its own drawing
+            if a not in ss[i]: raise ValueError(f'{q}: not on its slide: {a[:60]}')
+            ss[i] = ss[i].replace(a, b, 1)
         if v['html'] in gs[i]: gs[i] = gs[i].replace(v['html'], g, 1)
         elif gs[i]: raise ValueError(f'{q}: its Guide is not on the Guide of its slide')
         gp[q] = dict(v, html=g, intro=intro)
@@ -270,6 +286,8 @@ def apply(slug, d, L):
         if sec.get('Tier 2-3 access'): tiers[key] = sec['Tier 2-3 access']
         for f in sheets: sheets[f] = cell(sheets[f], q, p, q.split('-')[0], W, R2)
     it = iter(ss); t = XN.SEC.sub(lambda m: next(it), t)
+    whole = SS.field(t, 'guide')[2] if any('line' in x for x in d.get('new', {}).values()) else None
+    if whole and exit_lines(whole, d): t = XN.put(t, 'guide', whole)
     for name, v in zip(names, (gp, gs, gi, notes)): t = XN.put(t, name, v)
     t = t.rstrip('\n') + f'\n<!--exit-match {mark}-->\n'
     open(page, 'w', encoding='utf-8').write(t)

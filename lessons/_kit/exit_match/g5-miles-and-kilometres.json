@@ -62,7 +62,8 @@
     "ask": "What is 20 miles in km?",
     "right": "1: 32 · 2: 45",
     "mistake": "Writing 23 by adding 3."
-   }
+   },
+   "line": "45: reverses the direction (72 = 8 × 9)."
   }
  }
 }

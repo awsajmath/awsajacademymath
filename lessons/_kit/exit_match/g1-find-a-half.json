@@ -12,7 +12,8 @@
     "ask": "What is half of 14?",
     "right": "7",
     "mistake": "Writes 12, taking away 2."
-   }
+   },
+   "line": "Half of 14 = 7: halves a 2-digit even number."
   }
  }
 }

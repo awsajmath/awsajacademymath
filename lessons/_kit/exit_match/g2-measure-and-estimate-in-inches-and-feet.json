@@ -47,7 +47,8 @@
     "ask": "About how long is a bed?",
     "right": "c) 6 feet",
     "mistake": "Circles 6 inches: that is about as long as a pencil."
-   }
+   },
+   "line": "6 feet (from 6 cm, 6 inches, 6 feet, 6 meters). Shows: estimates with the right unit."
   }
  }
 }

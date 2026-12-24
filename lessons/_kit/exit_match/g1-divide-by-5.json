@@ -30,7 +30,8 @@
     "ask": "What is 35 ÷ 5?",
     "right": "1: 7 · 2: 8",
     "mistake": "Writes 30 for 35 ÷ 5, taking away 5."
-   }
+   },
+   "line": "35 ÷ 5 = 7 (groups of 5)."
   }
  }
 }

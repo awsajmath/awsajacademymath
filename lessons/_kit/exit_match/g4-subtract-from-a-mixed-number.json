@@ -152,7 +152,8 @@
       "5 3/8 − 3 = 2 3/8"
      ]
     }
-   ]
+   ],
+   "line": "<span class=\"mixw\">5</span><span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">8</span></span> − 3 = <span class=\"mixw\">2</span><span class=\"sfrac\"><span class=\"fn\">3</span><span class=\"fd\">8</span></span>. Shows: subtracts a whole, keeps the fraction."
   }
  }
 }

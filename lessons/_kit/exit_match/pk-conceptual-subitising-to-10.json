@@ -6,5 +6,9 @@
    "youdo-1",
    "youdo-4"
   ]
- ]
+ ],
+ "answers3": {
+  "ask": "What are your 2 parts?",
+  "mistake": "Draws 10 dots in each group."
+ }
 }

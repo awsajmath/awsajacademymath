@@ -19,7 +19,8 @@
     "ask": "What goes with 8 to make 10?",
     "right": "1: 2; 5; 15 · 2: 5",
     "mistake": "Writes 10 + 7 = 17, forgetting 2 were used."
-   }
+   },
+   "line": "8 + 7: 2, 5, 15. Shows: partitions to make 10, then adds the rest."
   },
   "exit-1": {
    "item": "dict(wide=True, prompt=\"Complete the sentence.\", work=big(\"9 + 6 is the same as 10 + {B}\"), a=\"5\")",
@@ -27,7 +28,8 @@
     "7": "6",
     "6": "5",
     "16": "15"
-   }
+   },
+   "line": "5. Shows: knows the same total can be 10 and some more."
   }
  }
 }

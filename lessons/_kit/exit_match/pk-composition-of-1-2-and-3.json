@@ -6,5 +6,9 @@
    "youdo-1",
    "youdo-3"
   ]
- ]
+ ],
+ "answers3": {
+  "ask": "How many sheep in all?",
+  "mistake": "Draws 3 sheep in each field."
+ }
 }

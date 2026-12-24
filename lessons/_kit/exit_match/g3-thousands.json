@@ -6,5 +6,9 @@
    "youdo-6",
    "youdo-5"
   ]
- ]
+ ],
+ "answers3": {
+  "ask": "How many hundreds are in 6,000?",
+  "mistake": "Writes 6 for the hundreds in 6,000: counts thousands."
+ }
 }

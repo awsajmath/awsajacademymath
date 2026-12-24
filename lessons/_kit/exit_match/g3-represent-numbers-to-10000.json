@@ -1,6 +1,9 @@
 {
  "id": "G3_Represent_numbers_to_10000",
  "module": "g3_represent_numbers_to_10000",
+ "answers3": {
+  "ask": "What is the 7 worth in 2,471?"
+ },
  "new": {
   "youdo-3": {
    "item": "dict(stars=2, prompt=\"What is the value of the 7 in 2,471?\", work=f'<p class=\"frame\">The 7 is worth {BOX}</p>', a=\"70 (seven tens)\")",

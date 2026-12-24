@@ -13,7 +13,8 @@
     "ask": "How many coins does each person get?",
     "right": "1: 6 · 2: 5. 5 groups of 8 make 40.",
     "mistake": "Writes 8 for 1: gives the number of people."
-   }
+   },
+   "line": "48 ÷ 8 = 6 by sharing."
   }
  }
 }
